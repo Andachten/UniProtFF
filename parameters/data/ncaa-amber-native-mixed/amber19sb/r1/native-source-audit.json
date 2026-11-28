@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "entries": [
+    {
+      "ccd": "HYP",
+      "amber_residue": "HYP",
+      "heavy_atoms": 8,
+      "heavy_bonds": 8,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.747278674,
+          "native_signed_volume_angstrom3": 2.2886942713282887
+        },
+        {
+          "atom": "CG",
+          "ccd_cip": "R",
+          "ccd_signed_volume_angstrom3": 2.6980813359999996,
+          "native_signed_volume_angstrom3": 2.585000154842922
+        }
+      ],
+      "native_charge_e": 6.678685382510707e-17,
+      "ccd_sha256": "4150e8042bfe6d386eec2ca80ff0dfbeea3c67284d84b84c19c2aa90257d912d",
+      "native_library_sha256": "f05cce0c1db68f29ec029a804f37961393417fe5f2cbe6fc2bc034879bb11eac"
+    },
+    {
+      "ccd": "MSE",
+      "amber_residue": "MSE",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.601089011,
+          "native_signed_volume_angstrom3": 2.5351467302017476
+        }
+      ],
+      "native_charge_e": 2.000000000092206e-06,
+      "ccd_sha256": "2f8373207105fd6e18aa25ec22cfb229987da61cc79a3980e64d7ee31fb4d31c",
+      "native_library_sha256": "38d91743e52c0deb9256f9cc8bfc2ed335566983b96a75088516573eeed5ffe8"
+    },
+    {
+      "ccd": "ALY",
+      "amber_residue": "ALY",
+      "heavy_atoms": 12,
+      "heavy_bonds": 11,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6060395789999995,
+          "native_signed_volume_angstrom3": 2.5907750359999993
+        }
+      ],
+      "native_charge_e": 9.99999999926407e-07,
+      "ccd_sha256": "2b51dcd1dc065fb46df3a05ea166b61271aa5d6d60341dc792df1e1b53ff92c2",
+      "native_library_sha256": "38d91743e52c0deb9256f9cc8bfc2ed335566983b96a75088516573eeed5ffe8"
+    },
+    {
+      "ccd": "4II",
+      "amber_residue": "AZF",
+      "heavy_atoms": 14,
+      "heavy_bonds": 14,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6091359369999996,
+          "native_signed_volume_angstrom3": 2.6213290173545882
+        }
+      ],
+      "native_charge_e": 6.938893903907228e-17,
+      "ccd_sha256": "a465d8dad422a39d154a976bd78f405011b6c6158afd927246c4b6d8ee01e09e",
+      "native_library_sha256": "38d91743e52c0deb9256f9cc8bfc2ed335566983b96a75088516573eeed5ffe8"
+    },
+    {
+      "ccd": "4CF",
+      "amber_residue": "CYF",
+      "heavy_atoms": 13,
+      "heavy_bonds": 13,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6071758529999998,
+          "native_signed_volume_angstrom3": 2.3912999409999887
+        }
+      ],
+      "native_charge_e": 9.999999999732445e-07,
+      "ccd_sha256": "cc04d226a2d310c5a9fe53b559aece2f5a7eef5622ec9461eb281310d9b4e2ad",
+      "native_library_sha256": "38d91743e52c0deb9256f9cc8bfc2ed335566983b96a75088516573eeed5ffe8"
+    },
+    {
+      "ccd": "PTR",
+      "amber_residue": "PTR",
+      "heavy_atoms": 16,
+      "heavy_bonds": 16,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6034991840000004,
+          "native_signed_volume_angstrom3": 2.309368954
+        }
+      ],
+      "native_charge_e": -2.0,
+      "ccd_sha256": "b78f4345d0daeea714cd3af836934b5aec24e5cad8f4d5a5ecbaa4a99722ad6d",
+      "native_library_sha256": "f9d005804d916465197349d4e1ba1860da24707d1530f171adfd2ffdd6efe108"
+    },
+    {
+      "ccd": "SEP",
+      "amber_residue": "SEP",
+      "heavy_atoms": 10,
+      "heavy_bonds": 9,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6025505520000003,
+          "native_signed_volume_angstrom3": 2.5099527700000004
+        }
+      ],
+      "native_charge_e": -1.9999999999999998,
+      "ccd_sha256": "8a64575a99938ed0960684067183d8b7a85daabb204fda3c13c24fa9353e86a9",
+      "native_library_sha256": "f9d005804d916465197349d4e1ba1860da24707d1530f171adfd2ffdd6efe108"
+    },
+    {
+      "ccd": "TPO",
+      "amber_residue": "TPO",
+      "heavy_atoms": 11,
+      "heavy_bonds": 10,
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ccd_signed_volume_angstrom3": 2.6023879230000007,
+          "native_signed_volume_angstrom3": 2.436751675
+        },
+        {
+          "atom": "CB",
+          "ccd_cip": "R",
+          "ccd_signed_volume_angstrom3": 2.5714449120000005,
+          "native_signed_volume_angstrom3": 2.323172588
+        }
+      ],
+      "native_charge_e": -1.9999999999999998,
+      "ccd_sha256": "d642585cb6396dd78eccb0240a3ed654a27b772881e719b8d3d298cd57d57b1b",
+      "native_library_sha256": "f9d005804d916465197349d4e1ba1860da24707d1530f171adfd2ffdd6efe108"
+    }
+  ]
+}

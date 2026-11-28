@@ -1,0 +1,462 @@
+{
+  "case": "8fns",
+  "forcefield": "ff19sb",
+  "water_model": "OPC",
+  "input_structure": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/source/8fns.cif",
+  "input_sha256": "bb593dc407de9f1d00138ea19c417a503b88bae3a2926967d53595da312b2d9f",
+  "protein_observed_residues": 105,
+  "crystal_water_residues": 167,
+  "metal_sites": [
+    {
+      "atom_index": 1544,
+      "source": {
+        "chain": "A",
+        "residue": "201",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 794,
+        "altloc": null,
+        "serial": 794
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        99,
+        125,
+        159,
+        160,
+        173,
+        267,
+        268,
+        1648,
+        1724
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Li, Merz 2021 ion-oxygen-distance 12–6 Nd(III) in OPC",
+        "reference_doi": "https://doi.org/10.1021/acs.jctc.0c01320",
+        "openmm_source": "/home/b208/large_data/zb/design/UniProtFF/.venv/lib/python3.14/site-packages/openmm/app/data/amber19/opc.xml",
+        "charge_e": 3.0,
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "Nd",
+      "charge_e": 3.0,
+      "sigma_nm": 0.29613473390984874,
+      "epsilon_kj_mol": 0.47580293192
+    },
+    {
+      "atom_index": 1545,
+      "source": {
+        "chain": "A",
+        "residue": "202",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 795,
+        "altloc": null,
+        "serial": 795
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        439,
+        465,
+        499,
+        500,
+        513,
+        598,
+        599,
+        1632,
+        1656
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Li, Merz 2021 ion-oxygen-distance 12–6 Nd(III) in OPC",
+        "reference_doi": "https://doi.org/10.1021/acs.jctc.0c01320",
+        "openmm_source": "/home/b208/large_data/zb/design/UniProtFF/.venv/lib/python3.14/site-packages/openmm/app/data/amber19/opc.xml",
+        "charge_e": 3.0,
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "Nd",
+      "charge_e": 3.0,
+      "sigma_nm": 0.29613473390984874,
+      "epsilon_kj_mol": 0.47580293192
+    },
+    {
+      "atom_index": 1546,
+      "source": {
+        "chain": "A",
+        "residue": "203",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 796,
+        "altloc": null,
+        "serial": 796
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        828,
+        854,
+        880,
+        881,
+        894,
+        991,
+        992,
+        1624,
+        1668
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Li, Merz 2021 ion-oxygen-distance 12–6 Nd(III) in OPC",
+        "reference_doi": "https://doi.org/10.1021/acs.jctc.0c01320",
+        "openmm_source": "/home/b208/large_data/zb/design/UniProtFF/.venv/lib/python3.14/site-packages/openmm/app/data/amber19/opc.xml",
+        "charge_e": 3.0,
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "Nd",
+      "charge_e": 3.0,
+      "sigma_nm": 0.29613473390984874,
+      "epsilon_kj_mol": 0.47580293192
+    },
+    {
+      "atom_index": 1547,
+      "source": {
+        "chain": "A",
+        "residue": "204",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 797,
+        "altloc": null,
+        "serial": 797
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        1183,
+        1211,
+        1212,
+        1237,
+        1238,
+        1251,
+        1338,
+        1339,
+        1692,
+        1712
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Li, Merz 2021 ion-oxygen-distance 12–6 Nd(III) in OPC",
+        "reference_doi": "https://doi.org/10.1021/acs.jctc.0c01320",
+        "openmm_source": "/home/b208/large_data/zb/design/UniProtFF/.venv/lib/python3.14/site-packages/openmm/app/data/amber19/opc.xml",
+        "charge_e": 3.0,
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "Nd",
+      "charge_e": 3.0,
+      "sigma_nm": 0.29613473390984874,
+      "epsilon_kj_mol": 0.47580293192
+    }
+  ],
+  "atom_count": 32432,
+  "total_charge_e": 4.277611251324309e-15,
+  "box_nm": [
+    6.410266870435553,
+    6.410266870435553,
+    6.410266870435553
+  ],
+  "first_shell": {
+    "dynamic_neighborhood_cutoff_angstrom": 3.05,
+    "acceptance": {
+      "minimum_total_oxygen": 6,
+      "minimum_protein_oxygen": 3,
+      "nearest_oxygen_bounds_angstrom": [
+        2.05,
+        2.9
+      ]
+    },
+    "input": [
+      {
+        "nd_atom": 1545,
+        "residue": "201",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.388279715611217,
+        "distances_angstrom": [
+          2.388279715611217,
+          2.4104194655702633,
+          2.4383622332993484,
+          2.4676829212846636,
+          2.500432762543317,
+          2.528711416842444,
+          2.5335368558598055,
+          2.582268189015228,
+          2.7625649313636087
+        ],
+        "oxygen_atom_indices": [
+          100,
+          160,
+          1649,
+          126,
+          174,
+          1725,
+          268,
+          269,
+          161
+        ]
+      },
+      {
+        "nd_atom": 1546,
+        "residue": "202",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.4150623180365307,
+        "distances_angstrom": [
+          2.4150623180365307,
+          2.435732949237254,
+          2.52534908478016,
+          2.543278328155789,
+          2.5591920600064375,
+          2.564901752504372,
+          2.6147789581530607,
+          2.624366521382319,
+          2.6407917373393897
+        ],
+        "oxygen_atom_indices": [
+          440,
+          500,
+          514,
+          1633,
+          600,
+          599,
+          466,
+          1657,
+          501
+        ]
+      },
+      {
+        "nd_atom": 1547,
+        "residue": "203",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.351439133807214,
+        "distances_angstrom": [
+          2.351439133807214,
+          2.4438185396268186,
+          2.453714327300548,
+          2.487521055187275,
+          2.496199074983864,
+          2.5275317999977784,
+          2.542833458958727,
+          2.6303600513998155,
+          2.674858874781997
+        ],
+        "oxygen_atom_indices": [
+          829,
+          1625,
+          881,
+          855,
+          1669,
+          895,
+          992,
+          993,
+          882
+        ]
+      },
+      {
+        "nd_atom": 1548,
+        "residue": "204",
+        "protein_oxygen_count": 8,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 10,
+        "nearest_oxygen_angstrom": 2.444922493659049,
+        "distances_angstrom": [
+          2.444922493659049,
+          2.478317471765768,
+          2.4951306579015045,
+          2.5015703068273023,
+          2.5134098352636376,
+          2.5141634847588645,
+          2.5599453119158713,
+          2.6012152928967605,
+          2.6296513076832,
+          2.6631291744862833
+        ],
+        "oxygen_atom_indices": [
+          1184,
+          1713,
+          1340,
+          1252,
+          1238,
+          1693,
+          1339,
+          1239,
+          1213,
+          1212
+        ]
+      }
+    ],
+    "equilibrated": [
+      {
+        "nd_atom": 1545,
+        "residue": "201",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.2747162306538367,
+        "distances_angstrom": [
+          2.2747162306538367,
+          2.2869803693954176,
+          2.314655954996334,
+          2.323379504084513,
+          2.3602153651732727,
+          2.3844105980304606,
+          2.4711750524800955,
+          2.641658011552592,
+          2.6559313714778114
+        ],
+        "oxygen_atom_indices": [
+          268,
+          126,
+          100,
+          160,
+          1649,
+          269,
+          174,
+          161,
+          1725
+        ]
+      },
+      {
+        "nd_atom": 1546,
+        "residue": "202",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.290504854830039,
+        "distances_angstrom": [
+          2.290504854830039,
+          2.3070428452891782,
+          2.3179493286092345,
+          2.3683838772462535,
+          2.37491497742551,
+          2.4227490563407508,
+          2.4456730075789004,
+          2.468205449309278,
+          2.484283466112516
+        ],
+        "oxygen_atom_indices": [
+          500,
+          440,
+          600,
+          599,
+          466,
+          501,
+          1657,
+          514,
+          1633
+        ]
+      },
+      {
+        "nd_atom": 1547,
+        "residue": "203",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.236403284293774,
+        "distances_angstrom": [
+          2.236403284293774,
+          2.305201739544723,
+          2.3596713881386084,
+          2.360545617013147,
+          2.3652320710661825,
+          2.387924896222664,
+          2.4179370504626476,
+          2.518672035021634,
+          2.561207920103322
+        ],
+        "oxygen_atom_indices": [
+          829,
+          855,
+          882,
+          993,
+          1625,
+          881,
+          992,
+          1669,
+          895
+        ]
+      },
+      {
+        "nd_atom": 1548,
+        "residue": "204",
+        "protein_oxygen_count": 8,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 10,
+        "nearest_oxygen_angstrom": 2.2934971419210335,
+        "distances_angstrom": [
+          2.2934971419210335,
+          2.336944434512721,
+          2.3568003415648127,
+          2.3646193160845197,
+          2.385755723036208,
+          2.4224808895015073,
+          2.440676875376988,
+          2.506395677062982,
+          2.546789378806188,
+          2.6387447678773253
+        ],
+        "oxygen_atom_indices": [
+          1339,
+          1340,
+          1239,
+          1212,
+          1238,
+          1693,
+          1184,
+          1713,
+          1213,
+          1252
+        ]
+      }
+    ],
+    "passed": true
+  },
+  "monitored_indices": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/monitoring.ndx",
+  "grompp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/format-check/grompp.log",
+  "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/qc/qc-report.json",
+  "export_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/exports",
+  "amber26_verification": {
+    "passed": true,
+    "verification": "one native steepest-descent minimization step",
+    "summary": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/format-check/amber26/minimization-report.json",
+    "native_output": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/ff19sb/format-check/amber26/pmemd.out",
+    "reported_energy_kcal_mol": -111260.0
+  }
+}

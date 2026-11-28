@@ -1,0 +1,455 @@
+{
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/heparan-sulfate-check-BkMkN6/1AXM-chain-G.cif",
+  "source_sha256": "b5b72e7f8176991d3f09052666660c929db62e7001c18721d5d00b76d984c961",
+  "atoms": 4835,
+  "solute_charge_e": -10.0,
+  "glycosidic_bonds": [
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 21,
+        "altloc": null,
+        "serial": 21
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "atoms": [
+        30,
+        21
+      ],
+      "minimum_angstrom": 1.31,
+      "maximum_angstrom": 1.49,
+      "mean_angstrom": 1.4065534465534466
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 37,
+        "altloc": null,
+        "serial": 37
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 29,
+        "altloc": null,
+        "serial": 29
+      },
+      "atoms": [
+        52,
+        48
+      ],
+      "minimum_angstrom": 1.33,
+      "maximum_angstrom": 1.49,
+      "mean_angstrom": 1.413996003996004
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 56,
+        "altloc": null,
+        "serial": 56
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 45,
+        "altloc": null,
+        "serial": 45
+      },
+      "atoms": [
+        80,
+        71
+      ],
+      "minimum_angstrom": 1.32,
+      "maximum_angstrom": 1.5,
+      "mean_angstrom": 1.408861138861139
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 72,
+        "altloc": null,
+        "serial": 72
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 64,
+        "altloc": null,
+        "serial": 64
+      },
+      "atoms": [
+        102,
+        98
+      ],
+      "minimum_angstrom": 1.31,
+      "maximum_angstrom": 1.5,
+      "mean_angstrom": 1.4113586413586414
+    }
+  ],
+  "sulfate_sites": [
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 7,
+        "altloc": null,
+        "serial": 7
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 13,
+        "altloc": null,
+        "serial": 13
+      },
+      "atoms": [
+        9,
+        13
+      ],
+      "patch": "SUFMB",
+      "minimum_angstrom": 1.51,
+      "maximum_angstrom": 1.7599999999999998,
+      "mean_angstrom": 1.6274125874125873
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 12,
+        "altloc": null,
+        "serial": 12
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 17,
+        "altloc": null,
+        "serial": 17
+      },
+      "atoms": [
+        25,
+        26
+      ],
+      "patch": "6TSUF",
+      "minimum_angstrom": 1.47,
+      "maximum_angstrom": 1.7100000000000002,
+      "mean_angstrom": 1.585674325674326
+    },
+    {
+      "kind": "2-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "O2",
+        "model": 1,
+        "model_atom_index": 27,
+        "altloc": null,
+        "serial": 27
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "S",
+        "model": 1,
+        "model_atom_index": 33,
+        "altloc": null,
+        "serial": 33
+      },
+      "atoms": [
+        37,
+        38
+      ],
+      "patch": "2ASUF",
+      "minimum_angstrom": 1.45,
+      "maximum_angstrom": 1.6900000000000002,
+      "mean_angstrom": 1.5798501498501498
+    },
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 43,
+        "altloc": null,
+        "serial": 43
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 48,
+        "altloc": null,
+        "serial": 48
+      },
+      "atoms": [
+        59,
+        63
+      ],
+      "patch": "SUFMB",
+      "minimum_angstrom": 1.47,
+      "maximum_angstrom": 1.7399999999999998,
+      "mean_angstrom": 1.628711288711289
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 47,
+        "altloc": null,
+        "serial": 47
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 52,
+        "altloc": null,
+        "serial": 52
+      },
+      "atoms": [
+        75,
+        76
+      ],
+      "patch": "6TSUF",
+      "minimum_angstrom": 1.45,
+      "maximum_angstrom": 1.6900000000000002,
+      "mean_angstrom": 1.5846653346653348
+    },
+    {
+      "kind": "2-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "O2",
+        "model": 1,
+        "model_atom_index": 62,
+        "altloc": null,
+        "serial": 62
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "S",
+        "model": 1,
+        "model_atom_index": 68,
+        "altloc": null,
+        "serial": 68
+      },
+      "atoms": [
+        87,
+        88
+      ],
+      "patch": "2ASUF",
+      "minimum_angstrom": 1.48,
+      "maximum_angstrom": 1.6800000000000002,
+      "mean_angstrom": 1.578911088911089
+    },
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 78,
+        "altloc": null,
+        "serial": 78
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 83,
+        "altloc": null,
+        "serial": 83
+      },
+      "atoms": [
+        109,
+        113
+      ],
+      "patch": "SUFMB",
+      "minimum_angstrom": 1.5,
+      "maximum_angstrom": 1.79,
+      "mean_angstrom": 1.6317882117882119
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 82,
+        "altloc": null,
+        "serial": 82
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 87,
+        "altloc": null,
+        "serial": 87
+      },
+      "atoms": [
+        126,
+        127
+      ],
+      "patch": "6TSUF",
+      "minimum_angstrom": 1.47,
+      "maximum_angstrom": 1.73,
+      "mean_angstrom": 1.586893106893107
+    }
+  ],
+  "patches": [
+    "14AB",
+    "14AA",
+    "14AB",
+    "14AA",
+    "SUFMB",
+    "6TSUF",
+    "2ASUF",
+    "SUFMB",
+    "6TSUF",
+    "2ASUF",
+    "SUFMB",
+    "6TSUF"
+  ],
+  "forcefield_source_sha256": {
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_prot.rtf": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199",
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_carb.rtf": "41749e71731d46d479b041ba8a0877477bb0e46e4264ea25fbee73299eb19a59",
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36m_prot.prm": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984",
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_carb.prm": "9acd5f1d887afaf5e2cdc0e420440ab912cc2b584f787120d6845dd077d58ee6",
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/carb/toppar_all36_carb_glycopeptide.str": "5a605c266d66a456c5f1a730c36f3db4988a3dd8178b54f40d0db7c7b376efe9",
+    "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/toppar_water_ions.str": "54d5acdc55fd0b0b5f1969caca0cc178a5478968e3e510d01038bebf2be05804"
+  },
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "total_charge_e": -4.3021142204224816e-16,
+  "solvation": {
+    "padding_nm": 1.35,
+    "ionic_strength_molar": 0.15,
+    "neutralize": true,
+    "positive_ion": "Na+",
+    "negative_ion": "Cl-",
+    "added_ions": {
+      "SOD": 14,
+      "CLA": 4
+    },
+    "replaced_input_waters": 0
+  },
+  "production": {
+    "output_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/heparan-sulfate-check-BkMkN6/production-1AXM/md",
+    "schema_version": 1,
+    "steps": 5000000,
+    "dt_ps": 0.002,
+    "elapsed_ps": 10000.0,
+    "elapsed_ns": 10.0,
+    "checkpoint_step": 5000000,
+    "checkpoint_time_ps": 10000.0,
+    "trajectory_frames": 1001,
+    "trajectory_stride_steps": 5000,
+    "first_time_ps": 0.0,
+    "last_time_ps": 10000.0,
+    "trajectory_sha256": "ed92318ee1a818dd5023ce3b2bc2f4d7c95994637cf74e7fc45f7c5dd795e32c",
+    "checkpoint_sha256": "bbcefae4453d0cf4df54a354a0c47936fe2f583ab230c9e72cec546e997d32df",
+    "thermodynamic_samples": 1001,
+    "thermo_mean": {
+      "Potential": -73251.39776629476,
+      "Temperature": 300.2013231048948,
+      "Pressure": 18.312364988011947,
+      "Density": 1052.828605828172
+    }
+  },
+  "gromacs_version": "2026.4",
+  "pair_validation": {
+    "explicit_pairs": 345,
+    "coulomb_scales": {
+      "1.0": 345
+    },
+    "max_abs_error_charge_product_e2_sigma_A_epsilon_kcal_mol": [
+      0.0,
+      4.955147403506999e-12,
+      1.170175067954915e-13
+    ]
+  },
+  "water_validation": {
+    "molecules": 1562,
+    "virtual_sites": 0
+  },
+  "amber26_minimization_steps": 5
+}

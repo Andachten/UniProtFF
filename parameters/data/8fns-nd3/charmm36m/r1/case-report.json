@@ -1,0 +1,498 @@
+{
+  "case": "8fns",
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "input_structure": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/source/8fns.cif",
+  "input_sha256": "bb593dc407de9f1d00138ea19c417a503b88bae3a2926967d53595da312b2d9f",
+  "protein_observed_residues": 105,
+  "crystal_water_residues": 167,
+  "metal_sites": [
+    {
+      "atom_index": 1544,
+      "source": {
+        "chain": "A",
+        "residue": "201",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 794,
+        "altloc": null,
+        "serial": 794
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        99,
+        125,
+        159,
+        160,
+        173,
+        267,
+        268,
+        1623,
+        1680
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Merz 2015 added ion-oxygen-distance 12–6 TIP3P Nd(III)",
+        "reference_doi": "https://doi.org/10.1021/jp505875v",
+        "tool_parameter_file": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ions234lm_iod_tip3p",
+        "tool_parameter_sha256": "081a17684c4a1589d93af3c45b196ff6ca182912e443887ae799bbe3b633e16e",
+        "epsilon_kj_mol": 0.52569060488,
+        "sigma_nm": 0.2995201490387821,
+        "charge_e": 3.0,
+        "nd_water_oxygen_pair": [
+          0.3072976948481473,
+          0.5782061938481149
+        ],
+        "nd_water_hydrogen_epsilon_kj_mol": 0.0,
+        "adaptation": "Match the original TIP3P Nd–O LJ and Nd–H zero LJ as pair overrides with unchanged CHARMM bulk water",
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "native:ND:",
+      "charge_e": 3.0,
+      "sigma_nm": 0.2995201490387821,
+      "epsilon_kj_mol": 0.52569060488
+    },
+    {
+      "atom_index": 1545,
+      "source": {
+        "chain": "A",
+        "residue": "202",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 795,
+        "altloc": null,
+        "serial": 795
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        439,
+        465,
+        499,
+        500,
+        513,
+        598,
+        599,
+        1611,
+        1629
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Merz 2015 added ion-oxygen-distance 12–6 TIP3P Nd(III)",
+        "reference_doi": "https://doi.org/10.1021/jp505875v",
+        "tool_parameter_file": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ions234lm_iod_tip3p",
+        "tool_parameter_sha256": "081a17684c4a1589d93af3c45b196ff6ca182912e443887ae799bbe3b633e16e",
+        "epsilon_kj_mol": 0.52569060488,
+        "sigma_nm": 0.2995201490387821,
+        "charge_e": 3.0,
+        "nd_water_oxygen_pair": [
+          0.3072976948481473,
+          0.5782061938481149
+        ],
+        "nd_water_hydrogen_epsilon_kj_mol": 0.0,
+        "adaptation": "Match the original TIP3P Nd–O LJ and Nd–H zero LJ as pair overrides with unchanged CHARMM bulk water",
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "native:ND:",
+      "charge_e": 3.0,
+      "sigma_nm": 0.2995201490387821,
+      "epsilon_kj_mol": 0.52569060488
+    },
+    {
+      "atom_index": 1546,
+      "source": {
+        "chain": "A",
+        "residue": "203",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 796,
+        "altloc": null,
+        "serial": 796
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        828,
+        854,
+        880,
+        881,
+        894,
+        991,
+        992,
+        1605,
+        1638
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Merz 2015 added ion-oxygen-distance 12–6 TIP3P Nd(III)",
+        "reference_doi": "https://doi.org/10.1021/jp505875v",
+        "tool_parameter_file": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ions234lm_iod_tip3p",
+        "tool_parameter_sha256": "081a17684c4a1589d93af3c45b196ff6ca182912e443887ae799bbe3b633e16e",
+        "epsilon_kj_mol": 0.52569060488,
+        "sigma_nm": 0.2995201490387821,
+        "charge_e": 3.0,
+        "nd_water_oxygen_pair": [
+          0.3072976948481473,
+          0.5782061938481149
+        ],
+        "nd_water_hydrogen_epsilon_kj_mol": 0.0,
+        "adaptation": "Match the original TIP3P Nd–O LJ and Nd–H zero LJ as pair overrides with unchanged CHARMM bulk water",
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "native:ND:",
+      "charge_e": 3.0,
+      "sigma_nm": 0.2995201490387821,
+      "epsilon_kj_mol": 0.52569060488
+    },
+    {
+      "atom_index": 1547,
+      "source": {
+        "chain": "A",
+        "residue": "204",
+        "resname": "ND",
+        "atom": "ND",
+        "model": 1,
+        "model_atom_index": 797,
+        "altloc": null,
+        "serial": 797
+      },
+      "element": "Nd",
+      "requested_model": "nonbonded",
+      "model": "nonbonded",
+      "contacts": [
+        1183,
+        1211,
+        1212,
+        1237,
+        1238,
+        1251,
+        1338,
+        1339,
+        1656,
+        1671
+      ],
+      "donors": [],
+      "parameter_provenance": {
+        "published_model": "Li, Song, Merz 2015 added ion-oxygen-distance 12–6 TIP3P Nd(III)",
+        "reference_doi": "https://doi.org/10.1021/jp505875v",
+        "tool_parameter_file": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ions234lm_iod_tip3p",
+        "tool_parameter_sha256": "081a17684c4a1589d93af3c45b196ff6ca182912e443887ae799bbe3b633e16e",
+        "epsilon_kj_mol": 0.52569060488,
+        "sigma_nm": 0.2995201490387821,
+        "charge_e": 3.0,
+        "nd_water_oxygen_pair": [
+          0.3072976948481473,
+          0.5782061938481149
+        ],
+        "nd_water_hydrogen_epsilon_kj_mol": 0.0,
+        "adaptation": "Match the original TIP3P Nd–O LJ and Nd–H zero LJ as pair overrides with unchanged CHARMM bulk water",
+        "interaction_terms": [
+          "Coulomb",
+          "Lennard-Jones r^-12 and r^-6"
+        ]
+      },
+      "explicit_covalent_contacts": 0,
+      "template": "native:ND:",
+      "charge_e": 3.0,
+      "sigma_nm": 0.2995201490387821,
+      "epsilon_kj_mol": 0.52569060488
+    }
+  ],
+  "atom_count": 24692,
+  "total_charge_e": 1.3183898417423734e-16,
+  "box_nm": [
+    6.410266870435553,
+    6.410266870435553,
+    6.410266870435553
+  ],
+  "first_shell": {
+    "dynamic_neighborhood_cutoff_angstrom": 3.05,
+    "acceptance": {
+      "minimum_total_oxygen": 6,
+      "minimum_protein_oxygen": 3,
+      "nearest_oxygen_bounds_angstrom": [
+        2.05,
+        2.9
+      ]
+    },
+    "input": [
+      {
+        "nd_atom": 1545,
+        "residue": "201",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.388279715611217,
+        "distances_angstrom": [
+          2.388279715611217,
+          2.4104194655702633,
+          2.4344227285634994,
+          2.4676829212846636,
+          2.500432762543317,
+          2.523977038847514,
+          2.5335368558598055,
+          2.582268189015228,
+          2.7625649313636087
+        ],
+        "oxygen_atom_indices": [
+          100,
+          160,
+          1624,
+          126,
+          174,
+          1681,
+          268,
+          269,
+          161
+        ]
+      },
+      {
+        "nd_atom": 1546,
+        "residue": "202",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.4150623180365307,
+        "distances_angstrom": [
+          2.4150623180365307,
+          2.435732949237254,
+          2.52534908478016,
+          2.540525385957122,
+          2.5591920600064375,
+          2.564901752504372,
+          2.6147789581530607,
+          2.6192712217167244,
+          2.6407917373393897
+        ],
+        "oxygen_atom_indices": [
+          440,
+          500,
+          514,
+          1612,
+          600,
+          599,
+          466,
+          1630,
+          501
+        ]
+      },
+      {
+        "nd_atom": 1547,
+        "residue": "203",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.351439133807214,
+        "distances_angstrom": [
+          2.351439133807214,
+          2.4392393430609367,
+          2.453714327300548,
+          2.487521055187275,
+          2.492823973752593,
+          2.5275317999977784,
+          2.542833458958727,
+          2.6303600513998155,
+          2.674858874781997
+        ],
+        "oxygen_atom_indices": [
+          829,
+          1606,
+          881,
+          855,
+          1639,
+          895,
+          992,
+          993,
+          882
+        ]
+      },
+      {
+        "nd_atom": 1548,
+        "residue": "204",
+        "protein_oxygen_count": 8,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 10,
+        "nearest_oxygen_angstrom": 2.444922493659049,
+        "distances_angstrom": [
+          2.444922493659049,
+          2.476342036228606,
+          2.4951306579015045,
+          2.5015703068273023,
+          2.5105146032045353,
+          2.5134098352636376,
+          2.5599453119158713,
+          2.6012152928967605,
+          2.6296513076832,
+          2.6631291744862833
+        ],
+        "oxygen_atom_indices": [
+          1184,
+          1672,
+          1340,
+          1252,
+          1657,
+          1238,
+          1339,
+          1239,
+          1213,
+          1212
+        ]
+      }
+    ],
+    "equilibrated": [
+      {
+        "nd_atom": 1545,
+        "residue": "201",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.247151988629165,
+        "distances_angstrom": [
+          2.247151988629165,
+          2.2910064207679572,
+          2.3112736467151613,
+          2.315447673777148,
+          2.377404080083993,
+          2.4488119364295877,
+          2.462333277604802,
+          2.5374438732708935,
+          2.6183927226449386
+        ],
+        "oxygen_atom_indices": [
+          100,
+          268,
+          126,
+          160,
+          1624,
+          269,
+          174,
+          161,
+          1681
+        ]
+      },
+      {
+        "nd_atom": 1546,
+        "residue": "202",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.322672439238907,
+        "distances_angstrom": [
+          2.322672439238907,
+          2.3280689959706944,
+          2.3294261460711714,
+          2.3310325201506705,
+          2.363778039495253,
+          2.4105412566475666,
+          2.4139489741914617,
+          2.4247484921121174,
+          2.5686999318721555
+        ],
+        "oxygen_atom_indices": [
+          440,
+          500,
+          466,
+          600,
+          501,
+          1630,
+          599,
+          1612,
+          514
+        ]
+      },
+      {
+        "nd_atom": 1547,
+        "residue": "203",
+        "protein_oxygen_count": 7,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 9,
+        "nearest_oxygen_angstrom": 2.2458048490463285,
+        "distances_angstrom": [
+          2.2458048490463285,
+          2.2631653010772266,
+          2.356249872148535,
+          2.3834316142906276,
+          2.405635726788238,
+          2.415238675576389,
+          2.443267965246552,
+          2.5048241974238388,
+          2.693987590914267
+        ],
+        "oxygen_atom_indices": [
+          829,
+          855,
+          993,
+          881,
+          1606,
+          882,
+          1639,
+          992,
+          895
+        ]
+      },
+      {
+        "nd_atom": 1548,
+        "residue": "204",
+        "protein_oxygen_count": 8,
+        "water_oxygen_count": 2,
+        "total_oxygen_count": 10,
+        "nearest_oxygen_angstrom": 2.300392568671703,
+        "distances_angstrom": [
+          2.300392568671703,
+          2.3524331595180463,
+          2.3569897114752085,
+          2.3581399491972492,
+          2.3650522383237096,
+          2.408376376316624,
+          2.4614678710070543,
+          2.4624113466275293,
+          2.5241925877396945,
+          2.6638575581288095
+        ],
+        "oxygen_atom_indices": [
+          1339,
+          1239,
+          1238,
+          1340,
+          1212,
+          1184,
+          1672,
+          1657,
+          1213,
+          1252
+        ]
+      }
+    ],
+    "passed": true
+  },
+  "monitored_indices": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/monitoring.ndx",
+  "grompp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/format-check/grompp.log",
+  "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/qc/qc-report.json",
+  "export_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/exports",
+  "amber26_verification": {
+    "passed": true,
+    "verification": "one native steepest-descent minimization step",
+    "summary": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/format-check/amber26/minimization-report.json",
+    "native_output": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/8fns/charmm36m/format-check/amber26/pmemd.out",
+    "reported_energy_kcal_mol": -92367.0
+  }
+}

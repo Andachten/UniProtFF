@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "engine": "OpenMM",
+  "status": "passed",
+  "passed": true,
+  "report": "/home/b208/large_data/zb/design/UniProtFF/runs/proposal-p0-9xEHbE/mg-1264/md/trajectory-qc.json",
+  "checks": {
+    "temperature_mean_kelvin": 300.45186373726574,
+    "temperature_target_kelvin": 300,
+    "finite_energies_positions_and_positive_boxes": true,
+    "min_water_oxygen_distance_nm_by_metal": [
+      0.19371616280857756
+    ]
+  }
+}

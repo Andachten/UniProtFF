@@ -1,0 +1,3062 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "frame_count": 1001,
+  "last_time_ps": 10000.0,
+  "source_mapping_sha256": "44b06a14b1d79427f76de64465aca34c918f74fb87a1cacd4f5cf178bd6522a0",
+  "trajectory_sha256": "cdf9bb522f61be7432bb460573715e9dc60803f05a62535b004e992924becb46",
+  "production_TPR_sha256": "cc39aa274312124f029c7c91c55596fb5f5dc2e222b6d1ed09c8d6c95453ea44",
+  "sites": [
+    {
+      "chain": "A",
+      "residue": "2",
+      "ccd": "DAL",
+      "native_template": "DALA",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.086946000000003,
+            "median": -2.4527559999999795,
+            "max": -1.746299000000021
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            12,
+            14
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3669308687713522,
+            "median": 1.450551619212502,
+            "max": 1.5549276510500345
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            14,
+            16
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.432899159047838,
+            "median": 1.5411035007422482,
+            "max": 1.6688019654830244
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            14,
+            20
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4226735395022958,
+            "median": 1.5301633899685303,
+            "max": 1.622528890343709
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            20,
+            21
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1575836902790235,
+            "median": 1.2308533625091158,
+            "max": 1.301153334545931
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            10,
+            12
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2615070352558433,
+            "median": 1.3495925310996666,
+            "max": 1.4484819639885027
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            20,
+            22
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2565428763078503,
+            "median": 1.3517766087634453,
+            "max": 1.4357228144736056
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "3",
+      "ccd": "DAR",
+      "native_template": "DARG",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.045881999999987,
+            "median": -2.22759,
+            "max": -1.1526679999999876
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            22,
+            24
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.374990909060863,
+            "median": 1.4553693689232292,
+            "max": 1.5483539646992928
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            24,
+            26
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4458907289280172,
+            "median": 1.5574658904772205,
+            "max": 1.6649324310613993
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            26,
+            29
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4263940549511556,
+            "median": 1.5466415227841246,
+            "max": 1.6568343308852593
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            29,
+            32
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4255174499107282,
+            "median": 1.5385707653533522,
+            "max": 1.63914611917303
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            32,
+            35
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4002856851371424,
+            "median": 1.494857852773968,
+            "max": 1.6184251604569193
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            35,
+            37
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.365,
+          "distance_angstrom": {
+            "min": 1.2549900398011131,
+            "median": 1.3268006632497593,
+            "max": 1.399464183178691
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            37,
+            38
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.365,
+          "distance_angstrom": {
+            "min": 1.2357184145265434,
+            "median": 1.3154466921924313,
+            "max": 1.4051334456200204
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            37,
+            41
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.365,
+          "distance_angstrom": {
+            "min": 1.2492397688194206,
+            "median": 1.3106486943494895,
+            "max": 1.4060583202698236
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            24,
+            44
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4037806096395484,
+            "median": 1.5272524349301324,
+            "max": 1.6190738093119796
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            44,
+            45
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1583609109426984,
+            "median": 1.2298780427343268,
+            "max": 1.2986916493148
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            20,
+            22
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2565428763078503,
+            "median": 1.3517766087634453,
+            "max": 1.4357228144736056
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            44,
+            46
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2532757078951204,
+            "median": 1.348388760706647,
+            "max": 1.4353745155881736
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "4",
+      "ccd": "DSG",
+      "native_template": "DASN",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.121335999999992,
+            "median": -2.4858620000000107,
+            "max": -1.8313979999999925
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            46,
+            48
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.358418197757968,
+            "median": 1.4559189537882917,
+            "max": 1.5446358794227193
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            48,
+            50
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4417350658147958,
+            "median": 1.5571127126833084,
+            "max": 1.6590660023036994
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            50,
+            53
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.522,
+          "distance_angstrom": {
+            "min": 1.4250263155464835,
+            "median": 1.5303921066184294,
+            "max": 1.613877318757537
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            53,
+            54
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.16142154276559,
+            "median": 1.232761128524093,
+            "max": 1.2959166639873059
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            53,
+            55
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.36,
+          "distance_angstrom": {
+            "min": 1.2765970390064343,
+            "median": 1.3505924625881804,
+            "max": 1.4297202523570738
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            48,
+            58
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4024977718342404,
+            "median": 1.52983659258106,
+            "max": 1.6233915116200368
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            58,
+            59
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1587061750072776,
+            "median": 1.2316655390161664,
+            "max": 1.3066751700403647
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            44,
+            46
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2532757078951204,
+            "median": 1.348388760706647,
+            "max": 1.4353745155881736
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            58,
+            60
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.259999999999999,
+            "median": 1.3485177047410237,
+            "max": 1.4619507515644954
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "5",
+      "ccd": "DAS",
+      "native_template": "DASP",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.08267800000003,
+            "median": -2.4396869999999833,
+            "max": -1.5422400000000043
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            60,
+            62
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3605682673059802,
+            "median": 1.450448206589946,
+            "max": 1.5575942989109866
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            62,
+            64
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.46335231574628,
+            "median": 1.5562454819211522,
+            "max": 1.65737744644966
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            64,
+            67
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.522,
+          "distance_angstrom": {
+            "min": 1.414390328021228,
+            "median": 1.513737097385144,
+            "max": 1.6302453803032229
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            67,
+            68
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.26,
+          "distance_angstrom": {
+            "min": 1.1812705024675785,
+            "median": 1.2601983970788089,
+            "max": 1.3477759457714082
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            67,
+            69
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.26,
+          "distance_angstrom": {
+            "min": 1.1836384583140231,
+            "median": 1.2576963067449969,
+            "max": 1.3306013678032953
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            62,
+            70
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.3860375175297355,
+            "median": 1.53417730396457,
+            "max": 1.6473311749614898
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            70,
+            71
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1495216396397243,
+            "median": 1.230690862889621,
+            "max": 1.318825234820746
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            58,
+            60
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.259999999999999,
+            "median": 1.3485177047410237,
+            "max": 1.4619507515644954
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            70,
+            72
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2424572427250762,
+            "median": 1.3468852957843147,
+            "max": 1.4418391033676397
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "6",
+      "ccd": "DCY",
+      "native_template": "DCYS",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": {
+            "min": -3.053613000000016,
+            "median": -2.458747999999972,
+            "max": -1.4773520000000335
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            72,
+            74
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.352442235365344,
+            "median": 1.4546820958546214,
+            "max": 1.558717421471899
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            74,
+            76
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4504482065899555,
+            "median": 1.5570806016388496,
+            "max": 1.6606023003717687
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            76,
+            79
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.818,
+          "distance_angstrom": {
+            "min": 1.709824552402964,
+            "median": 1.8239791665476885,
+            "max": 1.9764867821465448
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            74,
+            81
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4174977954127477,
+            "median": 1.5255818562109302,
+            "max": 1.6617460696508357
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            81,
+            82
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1275242968557277,
+            "median": 1.2299999999999986,
+            "max": 1.2977673135042385
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            70,
+            72
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2424572427250762,
+            "median": 1.3468852957843147,
+            "max": 1.4418391033676397
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            81,
+            83
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2436639417463204,
+            "median": 1.3484064669082545,
+            "max": 1.4432255540974868
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "7",
+      "ccd": "DGN",
+      "native_template": "DGLN",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.088639979999981,
+            "median": -2.4996979999999844,
+            "max": -1.7331964399999937
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            83,
+            85
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3614697940093976,
+            "median": 1.4545446022724793,
+            "max": 1.545639026422407
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            85,
+            87
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4498620624045555,
+            "median": 1.555570634847549,
+            "max": 1.6695508378003916
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            87,
+            90
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4727185746095612,
+            "median": 1.5544774041458373,
+            "max": 1.6469669092000578
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            90,
+            93
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.522,
+          "distance_angstrom": {
+            "min": 1.4110279940525614,
+            "median": 1.5315351775261292,
+            "max": 1.6428024835627728
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            93,
+            94
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1707689780652712,
+            "median": 1.233734169098026,
+            "max": 1.3150285168010616
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            93,
+            95
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.36,
+          "distance_angstrom": {
+            "min": 1.2460337074092362,
+            "median": 1.3502962637880658,
+            "max": 1.429020643657742
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            85,
+            98
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4252350297407044,
+            "median": 1.5229576487873882,
+            "max": 1.6395731151735782
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            98,
+            99
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1612062693595857,
+            "median": 1.231665539016173,
+            "max": 1.2993844696624635
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            81,
+            83
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2436639417463204,
+            "median": 1.3484064669082545,
+            "max": 1.4432255540974868
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            98,
+            100
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2412090879461055,
+            "median": 1.3484806264830007,
+            "max": 1.4421581085304092
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "8",
+      "ccd": "DGL",
+      "native_template": "DGLU",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.0893670000000095,
+            "median": -2.4638539999999916,
+            "max": -1.7618580000000084
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            100,
+            102
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3477759457714016,
+            "median": 1.4526183256451084,
+            "max": 1.5512897859523207
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            102,
+            104
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4512753012437027,
+            "median": 1.552481883952275,
+            "max": 1.6523014252853523
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            104,
+            107
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4475496537252206,
+            "median": 1.5502902953963207,
+            "max": 1.6553247415537515
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            107,
+            110
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.522,
+          "distance_angstrom": {
+            "min": 1.4124092891226687,
+            "median": 1.5167728900530861,
+            "max": 1.6216041440499578
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            110,
+            111
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.26,
+          "distance_angstrom": {
+            "min": 1.1930632841555402,
+            "median": 1.2580143083446989,
+            "max": 1.3315780112332891
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            110,
+            112
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.26,
+          "distance_angstrom": {
+            "min": 1.1920570456148463,
+            "median": 1.2583719640869342,
+            "max": 1.3348033563038408
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            102,
+            113
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4112760183606894,
+            "median": 1.5260406285548285,
+            "max": 1.6187958487715466
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            113,
+            114
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.162896422730763,
+            "median": 1.2304470732217605,
+            "max": 1.2969579792730372
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            98,
+            100
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2412090879461055,
+            "median": 1.3484806264830007,
+            "max": 1.4421581085304092
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            113,
+            115
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2638829059687442,
+            "median": 1.3484064669082523,
+            "max": 1.4332131732579085
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "A",
+      "residue": "9",
+      "ccd": "DHI",
+      "native_template": "DHSP",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.056632000000003,
+            "median": -2.418372999999997,
+            "max": -0.9442239999999963
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            115,
+            117
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3515176654413323,
+            "median": 1.4567086187704092,
+            "max": 1.555731342488152
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            117,
+            119
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4256928140381437,
+            "median": 1.5571127126833133,
+            "max": 1.6732602905704788
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            122,
+            124
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.36,
+          "distance_angstrom": {
+            "min": 1.270629765116495,
+            "median": 1.3545848072379973,
+            "max": 1.4366976021418023
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            119,
+            124
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.5,
+          "distance_angstrom": {
+            "min": 1.4117011015083858,
+            "median": 1.513175469005493,
+            "max": 1.6260381299342295
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            122,
+            125
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.37,
+          "distance_angstrom": {
+            "min": 1.2833160171991893,
+            "median": 1.370364914904058,
+            "max": 1.452480636703983
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            125,
+            129
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.32,
+          "distance_angstrom": {
+            "min": 1.243221621433602,
+            "median": 1.3224976370489248,
+            "max": 1.4168274418573317
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            124,
+            127
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.37,
+          "distance_angstrom": {
+            "min": 1.271141219534637,
+            "median": 1.3703766489545839,
+            "max": 1.4478872918842802
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            127,
+            129
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.32,
+          "distance_angstrom": {
+            "min": 1.2356779515715228,
+            "median": 1.3256696421054566,
+            "max": 1.4010353314602755
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            117,
+            131
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4134001556530325,
+            "median": 1.523614124376642,
+            "max": 1.6378644632569577
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            131,
+            132
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1609048195265628,
+            "median": 1.2308127396155768,
+            "max": 1.29664952859283
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            113,
+            115
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2638829059687442,
+            "median": 1.3484064669082523,
+            "max": 1.4332131732579085
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            131,
+            133
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2418534535121282,
+            "median": 1.344656089860899,
+            "max": 1.435583505059875
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "2",
+      "ccd": "DIL",
+      "native_template": "DILE",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.041061719999997,
+            "median": -2.3627500000000152,
+            "max": -1.5990959999999963
+          },
+          "wrong_or_degenerate_frames": 0
+        },
+        {
+          "atom": "CB",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.1970778600000074,
+            "median": -2.5858621599999982,
+            "max": -1.876963000000027
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            156,
+            158
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3546217184144114,
+            "median": 1.4588351517563551,
+            "max": 1.544959546395959
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            158,
+            160
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.5,
+          "distance_angstrom": {
+            "min": 1.4142489172702326,
+            "median": 1.5365545873804791,
+            "max": 1.6408839081421944
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            160,
+            162
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4477914214416352,
+            "median": 1.5495160534825057,
+            "max": 1.6579505420850238
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            160,
+            166
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4610612581271127,
+            "median": 1.5526429080764184,
+            "max": 1.6831815113053026
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            166,
+            169
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.528,
+          "distance_angstrom": {
+            "min": 1.4325850760077055,
+            "median": 1.534046935396693,
+            "max": 1.6618664206247118
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            158,
+            173
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.404502506227737,
+            "median": 1.5301307133705995,
+            "max": 1.6479684462998658
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            173,
+            174
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1608617488745145,
+            "median": 1.2313001258832066,
+            "max": 1.3002307487519273
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            154,
+            156
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2671227249165746,
+            "median": 1.3510736471414055,
+            "max": 1.4487580888471352
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            173,
+            175
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2725564820470638,
+            "median": 1.3514436725220922,
+            "max": 1.4455448799674115
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "3",
+      "ccd": "DLE",
+      "native_template": "DLEU",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.1232510000000135,
+            "median": -2.4845749999999978,
+            "max": -1.7542319999999711
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            175,
+            177
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3686124360095524,
+            "median": 1.455266298654648,
+            "max": 1.5478048972657978
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            177,
+            179
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.449206679531943,
+            "median": 1.5542844012599586,
+            "max": 1.6688019654830188
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            179,
+            182
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4611296999239964,
+            "median": 1.547998708009794,
+            "max": 1.6616558007000108
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            182,
+            184
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4368716017793548,
+            "median": 1.5384082683085145,
+            "max": 1.6386579875007476
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            182,
+            188
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4437104972950772,
+            "median": 1.538635759366071,
+            "max": 1.6330952207388283
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            177,
+            192
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4097872179871678,
+            "median": 1.5251557297535219,
+            "max": 1.6353592877407699
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            192,
+            193
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.149826073804212,
+            "median": 1.2302032352420538,
+            "max": 1.30345694213503
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            173,
+            175
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2725564820470638,
+            "median": 1.3514436725220922,
+            "max": 1.4455448799674115
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            192,
+            194
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2629330940315087,
+            "median": 1.3484064669082538,
+            "max": 1.4700680256369076
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "4",
+      "ccd": "DLY",
+      "native_template": "DLYS",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -2.9684120000000167,
+            "median": -2.3776879999999907,
+            "max": -1.260157999999995
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            194,
+            196
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.362387610043492,
+            "median": 1.452756001536388,
+            "max": 1.5554742042219756
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            196,
+            198
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.459246380841836,
+            "median": 1.5596473960482184,
+            "max": 1.6740967713964434
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            198,
+            201
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4297901943991569,
+            "median": 1.5407141201403982,
+            "max": 1.6332482971061062
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            201,
+            204
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.4350609743143345,
+            "median": 1.5410061648157036,
+            "max": 1.665803109614092
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            204,
+            207
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.448033148791839,
+            "median": 1.5401623291069004,
+            "max": 1.6461773901982673
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            207,
+            210
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.48,
+          "distance_angstrom": {
+            "min": 1.3745544732748842,
+            "median": 1.4746525014388956,
+            "max": 1.6087262041752148
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            196,
+            214
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4089002803605397,
+            "median": 1.5237453855549508,
+            "max": 1.6258536219475574
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            214,
+            215
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1611201488218177,
+            "median": 1.2314625451064267,
+            "max": 1.3143439428094903
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            192,
+            194
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2629330940315087,
+            "median": 1.3484064669082538,
+            "max": 1.4700680256369076
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            214,
+            216
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2532757078951169,
+            "median": 1.346625411909339,
+            "max": 1.432270924092223
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "5",
+      "ccd": "MED",
+      "native_template": "DMET",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.0091790000000125,
+            "median": -2.3908959999999957,
+            "max": -1.4998520000000242
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            216,
+            218
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.358270959713123,
+            "median": 1.4525150601628911,
+            "max": 1.575880706144979
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            218,
+            220
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4464093473149302,
+            "median": 1.5566952174398165,
+            "max": 1.6649924924755661
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            220,
+            223
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.53,
+          "distance_angstrom": {
+            "min": 1.445821565754224,
+            "median": 1.5482570845954438,
+            "max": 1.645904006921426
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            223,
+            226
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.818,
+          "distance_angstrom": {
+            "min": 1.7049926686059393,
+            "median": 1.8180484041961014,
+            "max": 1.934244038377792
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            226,
+            227
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.816,
+          "distance_angstrom": {
+            "min": 1.6764247671756707,
+            "median": 1.8148278155241069,
+            "max": 1.9478706322546195
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            218,
+            231
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.3761903938045843,
+            "median": 1.5276125163142658,
+            "max": 1.6427111736394833
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            231,
+            232
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1604740410711476,
+            "median": 1.2320714265009172,
+            "max": 1.3014147532589304
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            214,
+            216
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2532757078951169,
+            "median": 1.346625411909339,
+            "max": 1.432270924092223
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            231,
+            233
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2467958934805656,
+            "median": 1.3508885964431008,
+            "max": 1.43808900976261
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "6",
+      "ccd": "DPN",
+      "native_template": "DPHE",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -2.9783413599999964,
+            "median": -2.431704999999998,
+            "max": -1.541892000000008
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            233,
+            235
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.339178852879628,
+            "median": 1.455266298654653,
+            "max": 1.5764199947983402
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            235,
+            237
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4569488666387722,
+            "median": 1.563105882530032,
+            "max": 1.6568946858506124
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            237,
+            240
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4006070112633298,
+            "median": 1.5119193100162398,
+            "max": 1.6090059042775424
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            240,
+            241
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3014991356124703,
+            "median": 1.4086518377512587,
+            "max": 1.493351934407961
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            241,
+            243
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3052202879207795,
+            "median": 1.401534872916113,
+            "max": 1.4848905683584877
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            245,
+            249
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3155227098001787,
+            "median": 1.4016812904508709,
+            "max": 1.4868086628749504
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            243,
+            245
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.285068091581142,
+            "median": 1.401035331460274,
+            "max": 1.5100000000000025
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            240,
+            247
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3115639519291458,
+            "median": 1.407444492688789,
+            "max": 1.4894702548221563
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            247,
+            249
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3095419046368884,
+            "median": 1.4007854939283164,
+            "max": 1.4747542168103809
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            235,
+            251
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.408048294626287,
+            "median": 1.5318289721767218,
+            "max": 1.6748731295235446
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            251,
+            252
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1612923835107174,
+            "median": 1.2319496742968037,
+            "max": 1.314610208388783
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            231,
+            233
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2467958934805656,
+            "median": 1.3508885964431008,
+            "max": 1.43808900976261
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            251,
+            253
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2559458587057037,
+            "median": 1.3473277589361867,
+            "max": 1.437706506906056
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "7",
+      "ccd": "DSN",
+      "native_template": "DSER",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.1015139999999923,
+            "median": -2.4834600000000076,
+            "max": -1.6332010000000072
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            253,
+            255
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3517766087634424,
+            "median": 1.4592463808418337,
+            "max": 1.5456066770042118
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            255,
+            257
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4630447703334293,
+            "median": 1.5592947123619711,
+            "max": 1.6589454481688033
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            257,
+            260
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.42,
+          "distance_angstrom": {
+            "min": 1.3352625547060066,
+            "median": 1.4327944723511465,
+            "max": 1.507945622361764
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            255,
+            262
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4268146340712937,
+            "median": 1.5244898195789949,
+            "max": 1.6355427233796094
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            262,
+            263
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1496956118903816,
+            "median": 1.2298780427343208,
+            "max": 1.2980369794424198
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            251,
+            253
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2559458587057037,
+            "median": 1.3473277589361867,
+            "max": 1.437706506906056
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            262,
+            264
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2561846997953747,
+            "median": 1.3482210501249443,
+            "max": 1.4343639705458326
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "B",
+      "residue": "8",
+      "ccd": "DTH",
+      "native_template": "DTHR",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.0360373200000206,
+            "median": -2.3042259999999994,
+            "max": -1.4489099999999995
+          },
+          "wrong_or_degenerate_frames": 0
+        },
+        {
+          "atom": "CB",
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": {
+            "min": -3.1013299999999924,
+            "median": -2.515951999999967,
+            "max": -1.8408319999999925
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            264,
+            266
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3698905065734301,
+            "median": 1.460342425597511,
+            "max": 1.5557956163969597
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            266,
+            268
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.5,
+          "distance_angstrom": {
+            "min": 1.4268146340712964,
+            "median": 1.5364976407401347,
+            "max": 1.6416455159381995
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            268,
+            270
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.42,
+          "distance_angstrom": {
+            "min": 1.3472935834479445,
+            "median": 1.4224626532883045,
+            "max": 1.514966996340182
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            268,
+            272
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.424289296456307,
+            "median": 1.5388632167934873,
+            "max": 1.6389325794552987
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            266,
+            276
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.3857128129594525,
+            "median": 1.5181567771478655,
+            "max": 1.6203086125797177
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            276,
+            277
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1407892005098972,
+            "median": 1.232233744059948,
+            "max": 1.2999469066081175
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            262,
+            264
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2561846997953747,
+            "median": 1.3482210501249443,
+            "max": 1.4343639705458326
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            276,
+            278
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2687001221722969,
+            "median": 1.3448419981544297,
+            "max": 1.4435373219975995
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "C",
+      "residue": "2",
+      "ccd": "DTR",
+      "native_template": "DTRP",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.158244000000006,
+            "median": -2.446435999999993,
+            "max": -1.5523710000000084
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            301,
+            303
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3503332921912303,
+            "median": 1.4534097839219333,
+            "max": 1.5439235732379977
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            303,
+            305
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4503447865938608,
+            "median": 1.5572732579736934,
+            "max": 1.6595782596792448
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            305,
+            308
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.492,
+          "distance_angstrom": {
+            "min": 1.4036025078347556,
+            "median": 1.4993998799519788,
+            "max": 1.5925137362044917
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            308,
+            309
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.365,
+          "distance_angstrom": {
+            "min": 1.2805077118080903,
+            "median": 1.3718236038208462,
+            "max": 1.4681280598094966
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            309,
+            311
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.37,
+          "distance_angstrom": {
+            "min": 1.2765578717786341,
+            "median": 1.3766989503882128,
+            "max": 1.4865059703882804
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            311,
+            313
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.37,
+          "distance_angstrom": {
+            "min": 1.2437845472588898,
+            "median": 1.359779393872397,
+            "max": 1.449586147836691
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            313,
+            314
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.385,
+          "distance_angstrom": {
+            "min": 1.3247263868437136,
+            "median": 1.4145670715805643,
+            "max": 1.4980654191322889
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            308,
+            314
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.36124942607885,
+            "median": 1.4414575956302016,
+            "max": 1.5534155915272634
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            314,
+            315
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.36,
+          "distance_angstrom": {
+            "min": 1.3152186130069776,
+            "median": 1.3988924190229903,
+            "max": 1.5023648025696017
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            317,
+            321
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.300192293470466,
+            "median": 1.3957435294494434,
+            "max": 1.4937871334296622
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            315,
+            317
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.311182672246702,
+            "median": 1.3998214171814896,
+            "max": 1.487447478064352
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            313,
+            319
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.36,
+          "distance_angstrom": {
+            "min": 1.2974590552306453,
+            "median": 1.3875518008348378,
+            "max": 1.4788170948430406
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            319,
+            321
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.2990381056766582,
+            "median": 1.3960659010233003,
+            "max": 1.4814182393908866
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            303,
+            323
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4262538343506752,
+            "median": 1.524663897388534,
+            "max": 1.6371316379570584
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            323,
+            324
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1595688854052624,
+            "median": 1.2306908628896185,
+            "max": 1.2996153277027793
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            299,
+            301
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2615070352558482,
+            "median": 1.3495554823718852,
+            "max": 1.4315376348528144
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            323,
+            325
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2624975247500452,
+            "median": 1.3474791278531921,
+            "max": 1.44045131816386
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "C",
+      "residue": "3",
+      "ccd": "DTY",
+      "native_template": "DTYR",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.074910000000014,
+            "median": -2.540879999999991,
+            "max": -1.5513940000000122
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            325,
+            327
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3647710430691324,
+            "median": 1.4561936684383707,
+            "max": 1.5566952174398154
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            327,
+            329
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.451413104529513,
+            "median": 1.562849960808781,
+            "max": 1.6676930173146383
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            329,
+            332
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4040655255364682,
+            "median": 1.5109268678529755,
+            "max": 1.6349006085998015
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            332,
+            333
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3162446581088192,
+            "median": 1.4085830646433306,
+            "max": 1.498497127124375
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            333,
+            335
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3182952059383433,
+            "median": 1.402319507102431,
+            "max": 1.4831722759005426
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            335,
+            337
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3073680583523541,
+            "median": 1.3998214171814924,
+            "max": 1.4871112937504054
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            337,
+            342
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3201893803541966,
+            "median": 1.3991425945914164,
+            "max": 1.5079124643028863
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            337,
+            338
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.411,
+          "distance_angstrom": {
+            "min": 1.3315029102484237,
+            "median": 1.4097517511959352,
+            "max": 1.5154207336578167
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            332,
+            340
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3056798995159564,
+            "median": 1.407302383995705,
+            "max": 1.5239750654128088
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            340,
+            342
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.375,
+          "distance_angstrom": {
+            "min": 1.3092364186807532,
+            "median": 1.4027473043994811,
+            "max": 1.4960614960622463
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            327,
+            344
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.4256226709757367,
+            "median": 1.5329057374802917,
+            "max": 1.6428633540255249
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            344,
+            345
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.154599497661417,
+            "median": 1.2290646850349263,
+            "max": 1.2960709857102741
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            323,
+            325
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2624975247500452,
+            "median": 1.3474791278531921,
+            "max": 1.44045131816386
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            344,
+            346
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2601983970788093,
+            "median": 1.3482952198980818,
+            "max": 1.436593192243371
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "C",
+      "residue": "4",
+      "ccd": "DVA",
+      "native_template": "DVAL",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.084748110000002,
+            "median": -2.5634419999999896,
+            "max": -1.88082399999998
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            346,
+            348
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.43,
+          "distance_angstrom": {
+            "min": 1.3660916843316184,
+            "median": 1.456331006330632,
+            "max": 1.5492578868606728
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            348,
+            350
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.5,
+          "distance_angstrom": {
+            "min": 1.4355835050598749,
+            "median": 1.5349918566559226,
+            "max": 1.6437153038163255
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            350,
+            352
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.4540288855452648,
+            "median": 1.5414927829866798,
+            "max": 1.6449620056402523
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            350,
+            356
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.538,
+          "distance_angstrom": {
+            "min": 1.445025951324058,
+            "median": 1.5441826316857714,
+            "max": 1.650636240968917
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            348,
+            360
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.385857135494133,
+            "median": 1.5290192935342577,
+            "max": 1.6350601334507526
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            360,
+            361
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1622392180614092,
+            "median": 1.2333693688429213,
+            "max": 1.313240267430145
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            344,
+            346
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2601983970788093,
+            "median": 1.3482952198980818,
+            "max": 1.436593192243371
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            360,
+            362
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.3,
+          "distance_angstrom": {
+            "min": 1.2359207094308309,
+            "median": 1.339178852879629,
+            "max": 1.441977808428408
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "chain": "C",
+      "residue": "5",
+      "ccd": "DPR",
+      "native_template": "DPRO",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": {
+            "min": -3.283130350000006,
+            "median": -2.613120000000017,
+            "max": -2.0271580000000045
+          },
+          "wrong_or_degenerate_frames": 0
+        }
+      ],
+      "bond_checks": [
+        {
+          "particles_zero_based": [
+            362,
+            366
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.434,
+          "distance_angstrom": {
+            "min": 1.3655035701161646,
+            "median": 1.4630447703334302,
+            "max": 1.5583645273170212
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            362,
+            363
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.455,
+          "distance_angstrom": {
+            "min": 1.3840881474819398,
+            "median": 1.4697618854766943,
+            "max": 1.5626579920123371
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            366,
+            368
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.527,
+          "distance_angstrom": {
+            "min": 1.4472387501722035,
+            "median": 1.5399350635659934,
+            "max": 1.6483324907311618
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            368,
+            371
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.537,
+          "distance_angstrom": {
+            "min": 1.4255174499107328,
+            "median": 1.53447059274526,
+            "max": 1.6357567056258728
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            363,
+            371
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.537,
+          "distance_angstrom": {
+            "min": 1.3969251948476027,
+            "median": 1.5276452467768824,
+            "max": 1.6356650023767054
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            366,
+            374
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.49,
+          "distance_angstrom": {
+            "min": 1.402034236386543,
+            "median": 1.519572308249926,
+            "max": 1.6686821147240718
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            374,
+            375
+          ],
+          "kind": "internal",
+          "native_equilibrium_angstrom": 1.23,
+          "distance_angstrom": {
+            "min": 1.1593963946813013,
+            "median": 1.2300812981262637,
+            "max": 1.2870508925446555
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            360,
+            362
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.3,
+          "distance_angstrom": {
+            "min": 1.2359207094308309,
+            "median": 1.339178852879629,
+            "max": 1.441977808428408
+          },
+          "outside_window_frames": 0
+        },
+        {
+          "particles_zero_based": [
+            374,
+            376
+          ],
+          "kind": "peptide",
+          "native_equilibrium_angstrom": 1.345,
+          "distance_angstrom": {
+            "min": 1.2560652849274878,
+            "median": 1.3419761547806988,
+            "max": 1.4381237777048261
+          },
+          "outside_window_frames": 0
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 4187,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "0daf902ad7f782721c625982b75a621715840055927c2c0f76994c4816d30536",
+  "checkpoint_sha256": "13e215d2b99af24a6c35a81b3814eebc68efe0c39bc2f86072fed5b57c8a0128",
+  "energy_sha256": "19eb46ec763d492dc7078ecd6b07c82d7e552116b091de865072300c1e9424de",
+  "topology_sha256": "511eaab3e0118ded10d68c1dd59d39e298a0d66d529ca815825be9d61df138d6",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -59366.27802276519,
+    "Temperature": 300.02320250549474,
+    "Pressure": 14.984941485514481,
+    "Density": 1026.8315721088916
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-charmm-feb26/secondary/native-lj14-fixed/md/trajectory-qc.json"
+  }
+}

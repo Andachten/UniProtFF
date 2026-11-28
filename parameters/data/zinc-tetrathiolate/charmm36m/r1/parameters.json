@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "forcefield": "charmm36m",
+  "water_model": "charmm-tip3p",
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "length_angstrom": 2.3805425629085017,
+      "k_kcal_mol_angstrom2": 93.00695792662898,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        6
+      ],
+      "length_angstrom": 2.3807960004808897,
+      "k_kcal_mol_angstrom2": 92.96487721933552,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        11
+      ],
+      "length_angstrom": 2.380796024764251,
+      "k_kcal_mol_angstrom2": 92.96489932800495,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        16
+      ],
+      "length_angstrom": 2.380542545772328,
+      "k_kcal_mol_angstrom2": 93.0070018267522,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [
+    {
+      "atoms": [
+        0,
+        1,
+        2
+      ],
+      "angle_degrees": 99.64787849162869,
+      "k_kcal_mol_rad2": 74.06757307941352,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        6,
+        7
+      ],
+      "angle_degrees": 99.78557674795167,
+      "k_kcal_mol_rad2": 74.66539214405404,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        11,
+        12
+      ],
+      "angle_degrees": 99.78558653417767,
+      "k_kcal_mol_rad2": 74.66533109893162,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        16,
+        17
+      ],
+      "angle_degrees": 99.64787740092312,
+      "k_kcal_mol_rad2": 74.06766959499025,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        6
+      ],
+      "angle_degrees": 107.86078171792177,
+      "k_kcal_mol_rad2": 36.11363324757815,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        11
+      ],
+      "angle_degrees": 108.16065909698615,
+      "k_kcal_mol_rad2": 36.05503184636032,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        16
+      ],
+      "angle_degrees": 112.47629124094237,
+      "k_kcal_mol_rad2": 33.98909958464255,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        0,
+        11
+      ],
+      "angle_degrees": 112.39086363091333,
+      "k_kcal_mol_rad2": 34.130374049808594,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        0,
+        16
+      ],
+      "angle_degrees": 108.16064789858565,
+      "k_kcal_mol_rad2": 36.05512758862128,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        0,
+        16
+      ],
+      "angle_degrees": 107.86077305831144,
+      "k_kcal_mol_rad2": 36.113832681343695,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "torsions": [],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": 0.5442232314234461,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 1,
+      "charge_e": -0.7123228143675874,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 2,
+      "charge_e": -0.23138497902256938,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 3,
+      "charge_e": 0.102550661844765,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 4,
+      "charge_e": 0.10255066184476458,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 5,
+      "charge_e": 0.1025506618447653,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 6,
+      "charge_e": -0.7123228143675874,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 7,
+      "charge_e": -0.23138497902256935,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 8,
+      "charge_e": 0.10255066184476522,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 9,
+      "charge_e": 0.10255066184476522,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 10,
+      "charge_e": 0.10255066184476488,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 11,
+      "charge_e": -0.7123228143675873,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 12,
+      "charge_e": -0.23138497902256958,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.10255066184476508,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 14,
+      "charge_e": 0.10255066184476513,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 15,
+      "charge_e": 0.10255066184476516,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 16,
+      "charge_e": -0.7123228143675874,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 17,
+      "charge_e": -0.2313849790225692,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 18,
+      "charge_e": 0.10255066184476494,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.10255066184476508,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 20,
+      "charge_e": 0.10255066184476488,
+      "source": "CHARMM36m calibrated electrostatics"
+    }
+  ],
+  "nonbonded": [],
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 4,
+      "requested_angles": 10,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "CHARMM36m calibrated electrostatics",
+      "calibration_source": "Unscaled ORCA ESP with thiolate symmetry constraints for this local benchmark",
+      "conformers": 1,
+      "free_parameter_rank": 3,
+      "condition_number": 11.924825558907841,
+      "net_charge_e": -1.9999999999999998,
+      "max_constraint_error_e": 4.440892098500626e-16,
+      "cap_groups": [],
+      "anchor_charges_e": {},
+      "resp_restraint": {
+        "strength": 0.0,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+          "points": 1323,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.004725725150337062
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "reference": "Local zinc methylthiolate acceptance model",
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/metal/inputs/optimized.pdb",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/metal/orca/pbe/site.hess"
+  },
+  "metal_sites": [
+    {
+      "metal": 0,
+      "donors": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "charge_atoms": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "total_charge_e": -2,
+      "provenance": {
+        "method": "orca",
+        "level": "PBE D4 def2-SVPD def2/J RI CPCM(Water) TightSCF Opt Freq KeepDens CHELPG",
+        "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/metal/orca/pbe/site.hess",
+        "hessian_sha256": "2d513b121cedc7a471f0647c86acd49c78832c7b2bc8c153d266952fd6d9e180",
+        "esp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/metal/orca/pbe/esp.json",
+        "esp_sha256": "e89b96c9624abfc486d7782eb0802f2de7507edaa03bb2a4599b6427fb8c4fad",
+        "context_reference": "https://doi.org/10.1021/ct1002626"
+      }
+    }
+  ]
+}

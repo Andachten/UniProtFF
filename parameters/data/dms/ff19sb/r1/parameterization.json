@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "plan": {
+    "cluster_sha256": "65f26bc95e5430284a2defe343b5c939bc6bac37e6ab72c5b55a6afffbce4fd1",
+    "implementation_sha256": "9a2cc681337f8879435b9fa5ba2e7c782cbd69e65b6e6ed35904be8a5996a758",
+    "ambertools": {
+      "antechamber": "59060c69c5fca305794b10f19d950556fbd18db92d6c7af87252389858214c5d",
+      "parmchk2": "c2ef0906b71c64e5277673bcba943512daf75ef334ad9421c0045b6b80b6d7cc",
+      "tleap": "f1c526e0a24ad1fefc6c82be1279aa33eff5f9557d577c2236aa81437dfb52ac"
+    }
+  },
+  "template": "ligand.xml",
+  "strategy": "GAFF2 with ORCA RESP",
+  "bonded_parameters": "native GAFF2",
+  "total_charge_e": 0,
+  "multiplicity": 1,
+  "charge_method": "HF/6-31G*",
+  "microstate_source": "CCD:DMS.cif",
+  "qm": "qm/qm-result.json",
+  "charge_fit": "resp-fit.json",
+  "artifact_sha256": {
+    "ligand.xml": "3cce46dcee195ea82842b6430c13e32f5bd6bdd2645f915e039aab8013bbed29",
+    "ligand.parm7": "0fd02acfd6233a3d5f8d5a989d0117586e1ac1ae5d73e42d9a0caecb1b6e57e4",
+    "ligand.rst7": "c1e88970b4689ad41c1769f08731b01ce0f7f13c5f230c62ec902253d631ce7f",
+    "ligand.mol2": "e23d657ff5c357992d63a33dec8563f2032fa32e22f5cc629b11889d26be3e95",
+    "ligand.frcmod": "bf922808a85c35c2c11e49229322f906ba4bfc17fa247ee240d7221744a82dd5",
+    "resp-fit.json": "35c84681b5bf1105a4b4c89d81d084c5d098391cf3d23d377d83d847bdec949b",
+    "qm/cluster.json": "bd5a8118c1e59002dcf9b4556e8d1d885f2755a8bd962812bfe90462b61a6a76",
+    "qm/qm-result.json": "312cea139eaa233ee4c192f25b44816f36dccabf2589a42a34850c95325070ad",
+    "qm/conformers/0001/esp/attempts/0001/esp.json": "3d717ea6349d4e44eb2df20d286230bfea97e0bd0f13a1ff3912e7f55858c87e"
+  }
+}

@@ -1,0 +1,23 @@
+<ForceField>
+  <Residues>
+    <Residue name="ZNB">
+      <Atom name="ZN" type="ionslm_126_opc-Zn2+" charge="2.0" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+    </Residue>
+    <Residue name="SMT">
+      <Atom name="S1" type="protein-SH" charge="-1.0953" />
+      <Atom name="C1" type="protein-CT" charge="-0.2413" />
+      <Atom name="H1" type="protein-H1" charge="0.1122" />
+      <Atom name="H2" type="protein-H1" charge="0.1122" />
+      <Atom name="H3" type="protein-H1" charge="0.1122" />
+      <Bond atomName1="C1" atomName2="S1" />
+      <Bond atomName1="C1" atomName2="H1" />
+      <Bond atomName1="C1" atomName2="H2" />
+      <Bond atomName1="C1" atomName2="H3" />
+      <ExternalBond atomName="S1" />
+    </Residue>
+  </Residues>
+</ForceField>

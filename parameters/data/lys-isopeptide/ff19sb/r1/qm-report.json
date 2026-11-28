@@ -1,0 +1,16 @@
+{
+  "orca_version": "6.1.1",
+  "atom_count": 45,
+  "charge_e": 0,
+  "multiplicity": 1,
+  "converged": true,
+  "esp_points": 2090,
+  "modes_below_minus20_cm-1": [],
+  "minimum_frequency_cm-1": 0.0,
+  "hessian_sha256": "b7e510786430caa6e0db4d8602ee1d6e44cd2f5dabca2841da6b17b9492b06bd",
+  "hessian_method": "Native GFN2-xTB ALPB(water) optimization and central-difference Hessian",
+  "esp_method": "HF/6-31G(d) gas-phase ESP at the same optimized geometry",
+  "isopeptide_c_n_length_angstrom": 1.3308850792395515,
+  "isopeptide_n_h_length_angstrom": 1.0166878736830365,
+  "cluster_sha256": "2d8e2edbadd35ed0dd5638944ac56434b92a247120741da10ed9150dc9ef182a"
+}

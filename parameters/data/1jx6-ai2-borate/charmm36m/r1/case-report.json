@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "case": "1JX6",
+  "source": "https://www.rcsb.org/structure/1JX6",
+  "structure_sha256": "27409c3ca8650a40219a864a480e63d29106c885505527f59c8ed8b03354e485",
+  "ligand": "AI2",
+  "ligand_charge_e": -1,
+  "ph": 8.5,
+  "boron_neighbors": [
+    "O1",
+    "O10",
+    "O3",
+    "O9"
+  ],
+  "ligand_protein_covalent_links": 0,
+  "protein_repair": {
+    "missing_residues": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          "VAL",
+          "LEU",
+          "ASN"
+        ]
+      ],
+      [
+        [
+          0,
+          338
+        ],
+        [
+          "ASN"
+        ]
+      ]
+    ],
+    "added_heavy_atoms": [],
+    "modeled_terminal_atoms": [
+      [
+        "A",
+        "364",
+        "ASP",
+        "OXT"
+      ]
+    ],
+    "calcium_count": 1,
+    "deposited_calcium_connections": [
+      [
+        "A/ASP 149/OD1",
+        "A/CA 401/CA"
+      ],
+      [
+        "A/ASP 149/OD2",
+        "A/CA 401/CA"
+      ],
+      [
+        "A/CA 401/CA",
+        "A/HOH 677/O"
+      ],
+      [
+        "A/CA 401/CA",
+        "A/HOH 684/O"
+      ]
+    ]
+  },
+  "nonbonded_sources": {
+    "organic_lj": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+    "organic_lj_sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183",
+    "atom_classes": {
+      "O1": "OG301",
+      "B2": "tetrahedral UFF B",
+      "O9": "OG311",
+      "O10": "OG311",
+      "O3": "OG301",
+      "C4": "CG301",
+      "C11": "CG331",
+      "O5": "OG3C51",
+      "C6": "CG3C52",
+      "C7": "CG3C51",
+      "O12": "OG311",
+      "C8": "CG301",
+      "O13": "OG311",
+      "H9": "HGP1",
+      "H10": "HGP1",
+      "H111": "HGA3",
+      "H112": "HGA3",
+      "H113": "HGA3",
+      "H61": "HGA2",
+      "H62": "HGA2",
+      "H7": "HGA1",
+      "H12": "HGP1",
+      "H13": "HGP1"
+    },
+    "boron_lj": "UFF Lennard-Jones for tetrahedral boron from RDKit, parent-family cross mixing",
+    "native_charmm_14_sigma_nm_epsilon_kj_mol": {
+      "O1": [
+        0.293996576986312,
+        0.41840000000000005
+      ],
+      "O9": [
+        0.31448724750353974,
+        0.8037464
+      ],
+      "O10": [
+        0.31448724750353974,
+        0.8037464
+      ],
+      "O3": [
+        0.293996576986312,
+        0.41840000000000005
+      ],
+      "C4": [
+        0.33854151289332896,
+        0.04184
+      ],
+      "C11": [
+        0.33854151289332896,
+        0.04184
+      ],
+      "O5": [
+        0.293996576986312,
+        0.41840000000000005
+      ],
+      "C6": [
+        0.33854151289332896,
+        0.04184
+      ],
+      "C7": [
+        0.33854151289332896,
+        0.04184
+      ],
+      "O12": [
+        0.31448724750353974,
+        0.8037464
+      ],
+      "C8": [
+        0.33854151289332896,
+        0.04184
+      ],
+      "O13": [
+        0.31448724750353974,
+        0.8037464
+      ],
+      "H9": [
+        0.04000135244450124,
+        0.192464
+      ],
+      "H10": [
+        0.04000135244450124,
+        0.192464
+      ],
+      "H111": [
+        0.23876085646161094,
+        0.100416
+      ],
+      "H112": [
+        0.23876085646161094,
+        0.100416
+      ],
+      "H113": [
+        0.23876085646161094,
+        0.100416
+      ],
+      "H61": [
+        0.23876085646161094,
+        0.14644000000000001
+      ],
+      "H62": [
+        0.23876085646161094,
+        0.14644000000000001
+      ],
+      "H7": [
+        0.23876085646161094,
+        0.18828
+      ],
+      "H12": [
+        0.04000135244450124,
+        0.192464
+      ],
+      "H13": [
+        0.04000135244450124,
+        0.192464
+      ]
+    }
+  },
+  "qm_bonded_model": "ORCA B3LYP/def2-SVPD Hessian, modified Seminario",
+  "electrostatics": {
+    "method": "CHARMM36m calibrated electrostatics",
+    "calibration_source": "CHARMM Feb 2026 CGenFF THF and THMI native tetrahydrofuran methyl/ether/methylene charges",
+    "conformers": 1,
+    "free_parameter_rank": 14,
+    "condition_number": 88.2788809370215,
+    "net_charge_e": -0.9999999999999991,
+    "max_constraint_error_e": 6.106226635438361e-16,
+    "cap_groups": [],
+    "anchor_charges_e": {
+      "6": -0.27,
+      "7": -0.4,
+      "8": 0.02,
+      "15": 0.09,
+      "16": 0.09,
+      "17": 0.09,
+      "18": 0.09,
+      "19": 0.09
+    },
+    "resp_restraint": {
+      "strength": 0.0005,
+      "tightness_e": 0.1,
+      "include_hydrogen": false
+    },
+    "datasets": [
+      {
+        "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+        "points": 1216,
+        "scale": 1.0,
+        "kind": "esp",
+        "rmse_au": 0.002118900642818175
+      }
+    ]
+  },
+  "verified_borate_fit": {
+    "ring_atoms": [
+      [
+        "C4",
+        "O5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      [
+        "O1",
+        "B2",
+        "O3",
+        "C4",
+        "C8"
+      ]
+    ],
+    "B_O_bonds": [
+      {
+        "atoms": [
+          0,
+          1
+        ],
+        "length_angstrom": 1.5021983290743461,
+        "k_kcal_mol_angstrom2": 253.1884272463067,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          1,
+          2
+        ],
+        "length_angstrom": 1.4486246506357325,
+        "k_kcal_mol_angstrom2": 411.6408143738223,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          1,
+          3
+        ],
+        "length_angstrom": 1.4601085764042046,
+        "k_kcal_mol_angstrom2": 376.4629574938408,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          1,
+          4
+        ],
+        "length_angstrom": 1.5291018970173726,
+        "k_kcal_mol_angstrom2": 229.8564320237415,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      }
+    ],
+    "O_B_O_angles": [
+      {
+        "atoms": [
+          0,
+          1,
+          2
+        ],
+        "angle_degrees": 114.23069980595417,
+        "k_kcal_mol_rad2": 175.66434479735813,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          0,
+          1,
+          3
+        ],
+        "angle_degrees": 109.14058394542322,
+        "k_kcal_mol_rad2": 157.1623326472921,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          0,
+          1,
+          4
+        ],
+        "angle_degrees": 101.026180736307,
+        "k_kcal_mol_rad2": 206.0464887861231,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          2,
+          1,
+          3
+        ],
+        "angle_degrees": 109.2401795610353,
+        "k_kcal_mol_rad2": 191.30502310825395,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          2,
+          1,
+          4
+        ],
+        "angle_degrees": 109.99577155335908,
+        "k_kcal_mol_rad2": 188.98791921806955,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      },
+      {
+        "atoms": [
+          3,
+          1,
+          4
+        ],
+        "angle_degrees": 113.09787871132448,
+        "k_kcal_mol_rad2": 132.84410692537537,
+        "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+      }
+    ],
+    "fitted_charge_range_e": [
+      -0.8305079581638292,
+      0.679791463436424
+    ]
+  },
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "num_atoms": 62507,
+      "total_charge_e": 1.6826817716975029e-15,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  }
+}

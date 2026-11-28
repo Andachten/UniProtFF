@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 9603,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "eda17df89db6ce898b4c6e6894ff03df17b2b74660674dd0b8363e15da939319",
+  "checkpoint_sha256": "baf08a215f653d062ae121a602c6ba9466f61ed8110f966721cf66cf9174b0ef",
+  "energy_sha256": "b277cb921abf46bfd92938a07ed7c23c6a1e2aa0b4cb015678ba8555f9312b4e",
+  "topology_sha256": "a6e78be46a1df8cc37608ffc136fdd20648b41aa13cb25140ee6ab19f15e8e4b",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -129056.08816182616,
+    "Temperature": 300.057479834166,
+    "Pressure": 9.763403868131853,
+    "Density": 1014.1834816133875
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-amber-d-yiCOCZ/remaining/production/trajectory-qc.json"
+  }
+}

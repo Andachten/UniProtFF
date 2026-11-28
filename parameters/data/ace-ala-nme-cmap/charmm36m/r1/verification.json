@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 2101,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "49cb576fe21e278b20bd892a04b86a8f5039df51702e46980619275c8c5a4922",
+  "checkpoint_sha256": "c89e65fddc22ed54bb80cdfb1acfe4d598e86fe1778ea60f1f626715635b838f",
+  "energy_sha256": "e76d4b2e1317d4424e496beb6524ed22fbcd594534fa8d791f6b796292671964",
+  "topology_sha256": "59933ca5470efa4c7d2c077955960035923e39ca31a549e9b9149b2443003583",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -28436.40236130568,
+    "Temperature": 299.9797277422577,
+    "Pressure": 23.033021920079932,
+    "Density": 1007.4605366573438
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc.json"
+  }
+}

@@ -1,0 +1,614 @@
+data_1AXM
+_entry.id 1AXM
+
+_pdbx_database_status.entry_id 1AXM
+_pdbx_database_status.recvd_initial_deposition_date 1997-10-16
+
+loop_
+_audit_author.pdbx_ordinal
+_audit_author.name
+1 'DiGabriele, A.D.'
+2 'Lax, I.'
+3 'Chen, D.I.'
+4 'Svahn, C.M.'
+5 'Jaye, M.'
+6 'Schlessinger, J.'
+7 'Hendrickson, W.A.'
+
+_cell.entry_id 1AXM
+_cell.length_a 87.69
+_cell.length_b 158.05
+_cell.length_c 190.58
+_cell.angle_alpha 90
+_cell.angle_beta 90
+_cell.angle_gamma 90
+_cell.Z_PDB 48
+
+_symmetry.entry_id 1AXM
+_symmetry.space_group_name_H-M 'C 2 2 21'
+_symmetry.Int_Tables_number 20
+
+loop_
+_entity.id
+_entity.type
+1 polymer
+2 branched
+3 branched
+4 water
+
+loop_
+_entity_poly.entity_id
+_entity_poly.type
+_entity_poly.pdbx_strand_id
+_entity_poly.pdbx_seq_one_letter_code
+1 polypeptide(L) ? GNYKKPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESVGEVYIKSTETGQYLA(MSE)DTDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGPRTHYGQKAILFLPLPVSSD
+
+loop_
+_struct_ref.id
+_struct_ref.entity_id
+_struct_ref.db_name
+_struct_ref.db_code
+_struct_ref.pdbx_db_accession
+_struct_ref.pdbx_db_isoform
+1 1 UNP 'FGF1_HUMAN' P05230 ?
+
+
+loop_
+_chem_comp.id
+_chem_comp.type
+ALA .
+ARG .
+ASN .
+ASP .
+CYS .
+GLN .
+GLU .
+GLY .
+HIS .
+IDS .
+ILE .
+LEU .
+LYS .
+MSE .
+PHE .
+PRO .
+SER .
+SGN .
+THR .
+TRP .
+TYR .
+VAL .
+
+loop_
+_exptl.entry_id
+_exptl.method
+_exptl.crystals_number
+1AXM 'X-RAY DIFFRACTION' 1
+
+loop_
+_exptl_crystal.id
+_exptl_crystal.description
+1 'BOTH MOLECULAR REPLACEMENT AND MAD WERE USED FOR PHASE DETERMINATION AND COMBINATION'
+
+loop_
+_diffrn.id
+_diffrn.crystal_id
+_diffrn.ambient_temp
+1 1 110
+
+loop_
+_diffrn_detector.diffrn_id
+_diffrn_detector.pdbx_collection_date
+_diffrn_detector.detector
+_diffrn_detector.type
+_diffrn_detector.details
+1 1995-02-04 'IMAGE PLATE' FUJI 'BENT MIRROR'
+
+loop_
+_diffrn_radiation.diffrn_id
+_diffrn_radiation.pdbx_scattering_type
+_diffrn_radiation.pdbx_monochromatic_or_laue_m_l
+_diffrn_radiation.monochromator
+1 x-ray M SI(111)
+
+loop_
+_diffrn_source.diffrn_id
+_diffrn_source.source
+_diffrn_source.type
+_diffrn_source.pdbx_synchrotron_site
+_diffrn_source.pdbx_synchrotron_beamline
+_diffrn_source.pdbx_wavelength_list
+1 SYNCHROTRON 'NSLS BEAMLINE X4A' NSLS X4A ?
+
+loop_
+_reflns.entry_id
+_reflns.pdbx_ordinal
+_reflns.pdbx_diffrn_id
+_reflns.number_obs
+_reflns.d_resolution_high
+_reflns.d_resolution_low
+_reflns.percent_possible_obs
+_reflns.pdbx_redundancy
+_reflns.pdbx_Rmerge_I_obs
+_reflns.pdbx_Rsym_value
+_reflns.pdbx_netI_over_sigmaI
+1AXM 1 1 25115 3 30 94.1 3.9 0.095 0.095 5.2
+
+loop_
+_refine.entry_id
+_refine.pdbx_refine_id
+_refine.ls_d_res_high
+_refine.ls_d_res_low
+_refine.ls_percent_reflns_obs
+_refine.ls_number_reflns_obs
+_refine.ls_number_reflns_R_work
+_refine.ls_number_reflns_R_free
+_refine.ls_R_factor_obs
+_refine.ls_R_factor_R_work
+_refine.ls_R_factor_R_free
+1AXM 'X-RAY DIFFRACTION' 3 14 88.6 23540 21463 2077 0.217 0.217 0.304
+
+
+
+
+_struct.entry_id 1AXM
+_struct.title 'HEPARIN-LINKED BIOLOGICALLY-ACTIVE DIMER OF FIBROBLAST GROWTH FACTOR'
+
+_struct_keywords.entry_id 1AXM
+_struct_keywords.pdbx_keywords 'GROWTH FACTOR'
+_struct_keywords.text 'HUMAN ACIDIC FIBROBLAST GROWTH FACTOR, HEPARIN DECASACCHARIDE, GROWTH FACTOR'
+
+loop_
+_struct_ncs_oper.id
+_struct_ncs_oper.code
+_struct_ncs_oper.matrix[1][1]
+_struct_ncs_oper.matrix[1][2]
+_struct_ncs_oper.matrix[1][3]
+_struct_ncs_oper.vector[1]
+_struct_ncs_oper.matrix[2][1]
+_struct_ncs_oper.matrix[2][2]
+_struct_ncs_oper.matrix[2][3]
+_struct_ncs_oper.vector[2]
+_struct_ncs_oper.matrix[3][1]
+_struct_ncs_oper.matrix[3][2]
+_struct_ncs_oper.matrix[3][3]
+_struct_ncs_oper.vector[3]
+1 given 0.95951 0.06361 0.27441 -11.0267 -0.01065 -0.96528 0.26102 2.80977 0.28149 -0.25337 -0.92551 94.12106
+2 given -0.58882 0.72708 -0.35305 28.19709 0.75921 0.64739 0.06701 27.1461 0.27729 -0.22858 -0.9332 157.20302
+3 given -0.62077 0.78394 0.00898 -24.62529 -0.78369 -0.62081 0.02034 37.83826 0.02152 0.00559 0.99975 127.53954
+4 given -0.3997 -0.91033 0.10739 24.34238 0.91606 -0.40089 0.01115 39.48433 0.0329 0.10283 0.99415 63.02549
+5 given -0.40573 -0.91367 -0.0243 -16.08838 -0.88805 0.40036 -0.22602 44.64824 0.21624 -0.07013 -0.97382 221.62483
+6 given -0.63416 -0.77297 -0.01872 25.0228 0.7732 -0.63392 -0.01771 39.55009 0.00182 -0.02571 0.99967 63.28213
+7 given -0.44042 0.82973 0.34289 -46.21931 -0.89751 -0.41654 -0.14484 49.49619 0.02265 -0.37153 0.92814 134.70387
+
+loop_
+_struct_asym.id
+_struct_asym.entity_id
+G 2
+
+
+loop_
+_struct_sheet.id
+_struct_sheet.number_strands
+A 2
+B 2
+C 4
+D 2
+E 2
+F 2
+G 2
+H 2
+I 2
+J 2
+K 2
+L 2
+M 2
+N 2
+O 2
+P 2
+Q 2
+R 2
+S 2
+T 2
+U 2
+V 2
+W 2
+X 2
+Y 2
+Z 2
+AA 2
+AB 2
+AC 2
+
+loop_
+_struct_sheet_order.sheet_id
+_struct_sheet_order.range_id_1
+_struct_sheet_order.range_id_2
+_struct_sheet_order.sense
+A 1 2 anti-parallel
+B 1 2 anti-parallel
+C 1 2 anti-parallel
+C 2 3 anti-parallel
+C 3 4 anti-parallel
+D 1 2 anti-parallel
+E 1 2 anti-parallel
+F 1 2 anti-parallel
+G 1 2 anti-parallel
+H 1 2 anti-parallel
+I 1 2 anti-parallel
+J 1 2 anti-parallel
+K 1 2 anti-parallel
+L 1 2 anti-parallel
+M 1 2 anti-parallel
+N 1 2 anti-parallel
+O 1 2 anti-parallel
+P 1 2 anti-parallel
+Q 1 2 anti-parallel
+R 1 2 anti-parallel
+S 1 2 anti-parallel
+T 1 2 anti-parallel
+U 1 2 anti-parallel
+V 1 2 anti-parallel
+W 1 2 anti-parallel
+X 1 2 anti-parallel
+Y 1 2 anti-parallel
+Z 1 2 anti-parallel
+AA 1 2 anti-parallel
+AB 1 2 anti-parallel
+AC 1 2 anti-parallel
+
+
+
+loop_
+_pdbx_struct_assembly.id
+_pdbx_struct_assembly.details
+_pdbx_struct_assembly.method_details
+_pdbx_struct_assembly.oligomeric_details
+_pdbx_struct_assembly.oligomeric_count
+1 author_defined_assembly ? dimeric 2
+2 author_defined_assembly ? dimeric 2
+3 author_defined_assembly ? dimeric 2
+
+
+loop_
+_pdbx_struct_assembly_gen.assembly_id
+_pdbx_struct_assembly_gen.oper_expression
+_pdbx_struct_assembly_gen.asym_id_list
+1 1 A,B,G,J,K
+2 1 D,F,I,M,O
+3 1 C,E,H,L,N
+
+loop_
+_pdbx_struct_oper_list.id
+_pdbx_struct_oper_list.type
+_pdbx_struct_oper_list.matrix[1][1]
+_pdbx_struct_oper_list.matrix[1][2]
+_pdbx_struct_oper_list.matrix[1][3]
+_pdbx_struct_oper_list.vector[1]
+_pdbx_struct_oper_list.matrix[2][1]
+_pdbx_struct_oper_list.matrix[2][2]
+_pdbx_struct_oper_list.matrix[2][3]
+_pdbx_struct_oper_list.vector[2]
+_pdbx_struct_oper_list.matrix[3][1]
+_pdbx_struct_oper_list.matrix[3][2]
+_pdbx_struct_oper_list.matrix[3][3]
+_pdbx_struct_oper_list.vector[3]
+1 'identity operation' 1 0 0 0 0 1 0 0 0 0 1 0
+
+loop_
+_struct_conn.id
+_struct_conn.conn_type_id
+_struct_conn.ptnr1_label_asym_id
+_struct_conn.ptnr1_label_comp_id
+_struct_conn.ptnr1_label_seq_id
+_struct_conn.ptnr1_label_atom_id
+_struct_conn.pdbx_ptnr1_label_alt_id
+_struct_conn.ptnr1_auth_asym_id
+_struct_conn.ptnr1_auth_seq_id
+_struct_conn.pdbx_ptnr1_PDB_ins_code
+_struct_conn.ptnr1_symmetry
+_struct_conn.ptnr2_label_asym_id
+_struct_conn.ptnr2_label_comp_id
+_struct_conn.ptnr2_label_seq_id
+_struct_conn.ptnr2_label_atom_id
+_struct_conn.pdbx_ptnr2_label_alt_id
+_struct_conn.ptnr2_auth_asym_id
+_struct_conn.ptnr2_auth_seq_id
+_struct_conn.pdbx_ptnr2_PDB_ins_code
+_struct_conn.ptnr2_symmetry
+_struct_conn.details
+_struct_conn.pdbx_dist_value
+covale13 covale G SGN . O4 ? G 1 ? 1_555 G IDS . C1 ? G 2 ? 1_555 ? 1.4011
+covale14 covale G IDS . O4 ? G 2 ? 1_555 G SGN . C1 ? G 3 ? 1_555 ? 1.4080
+covale15 covale G SGN . O4 ? G 3 ? 1_555 G IDS . C1 ? G 4 ? 1_555 ? 1.4054
+covale16 covale G IDS . O4 ? G 4 ? 1_555 G SGN . C1 ? G 5 ? 1_555 ? 1.4121
+
+loop_
+_struct_conn_type.id
+covale
+
+loop_
+_pdbx_struct_mod_residue.id
+_pdbx_struct_mod_residue.auth_asym_id
+_pdbx_struct_mod_residue.auth_seq_id
+_pdbx_struct_mod_residue.PDB_ins_code
+_pdbx_struct_mod_residue.auth_comp_id
+_pdbx_struct_mod_residue.label_comp_id
+_pdbx_struct_mod_residue.parent_comp_id
+_pdbx_struct_mod_residue.details
+1 A 67 ? MSE MSE MET SELENOMETHIONINE
+2 B 67 ? MSE MSE MET SELENOMETHIONINE
+3 C 67 ? MSE MSE MET SELENOMETHIONINE
+4 D 67 ? MSE MSE MET SELENOMETHIONINE
+5 E 67 ? MSE MSE MET SELENOMETHIONINE
+6 F 67 ? MSE MSE MET SELENOMETHIONINE
+
+loop_
+_atom_type.symbol
+C
+N
+O
+S
+
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.num
+_entity_poly_seq.mon_id
+_entity_poly_seq.hetero
+1 1 GLY n
+1 2 ASN n
+1 3 TYR n
+1 4 LYS n
+1 5 LYS n
+1 6 PRO n
+1 7 LYS n
+1 8 LEU n
+1 9 LEU n
+1 10 TYR n
+1 11 CYS n
+1 12 SER n
+1 13 ASN n
+1 14 GLY n
+1 15 GLY n
+1 16 HIS n
+1 17 PHE n
+1 18 LEU n
+1 19 ARG n
+1 20 ILE n
+1 21 LEU n
+1 22 PRO n
+1 23 ASP n
+1 24 GLY n
+1 25 THR n
+1 26 VAL n
+1 27 ASP n
+1 28 GLY n
+1 29 THR n
+1 30 ARG n
+1 31 ASP n
+1 32 ARG n
+1 33 SER n
+1 34 ASP n
+1 35 GLN n
+1 36 HIS n
+1 37 ILE n
+1 38 GLN n
+1 39 LEU n
+1 40 GLN n
+1 41 LEU n
+1 42 SER n
+1 43 ALA n
+1 44 GLU n
+1 45 SER n
+1 46 VAL n
+1 47 GLY n
+1 48 GLU n
+1 49 VAL n
+1 50 TYR n
+1 51 ILE n
+1 52 LYS n
+1 53 SER n
+1 54 THR n
+1 55 GLU n
+1 56 THR n
+1 57 GLY n
+1 58 GLN n
+1 59 TYR n
+1 60 LEU n
+1 61 ALA n
+1 62 MSE n
+1 63 ASP n
+1 64 THR n
+1 65 ASP n
+1 66 GLY n
+1 67 LEU n
+1 68 LEU n
+1 69 TYR n
+1 70 GLY n
+1 71 SER n
+1 72 GLN n
+1 73 THR n
+1 74 PRO n
+1 75 ASN n
+1 76 GLU n
+1 77 GLU n
+1 78 CYS n
+1 79 LEU n
+1 80 PHE n
+1 81 LEU n
+1 82 GLU n
+1 83 ARG n
+1 84 LEU n
+1 85 GLU n
+1 86 GLU n
+1 87 ASN n
+1 88 HIS n
+1 89 TYR n
+1 90 ASN n
+1 91 THR n
+1 92 TYR n
+1 93 ILE n
+1 94 SER n
+1 95 LYS n
+1 96 LYS n
+1 97 HIS n
+1 98 ALA n
+1 99 GLU n
+1 100 LYS n
+1 101 ASN n
+1 102 TRP n
+1 103 PHE n
+1 104 VAL n
+1 105 GLY n
+1 106 LEU n
+1 107 LYS n
+1 108 LYS n
+1 109 ASN n
+1 110 GLY n
+1 111 SER n
+1 112 CYS n
+1 113 LYS n
+1 114 ARG n
+1 115 GLY n
+1 116 PRO n
+1 117 ARG n
+1 118 THR n
+1 119 HIS n
+1 120 TYR n
+1 121 GLY n
+1 122 GLN n
+1 123 LYS n
+1 124 ALA n
+1 125 ILE n
+1 126 LEU n
+1 127 PHE n
+1 128 LEU n
+1 129 PRO n
+1 130 LEU n
+1 131 PRO n
+1 132 VAL n
+1 133 SER n
+1 134 SER n
+1 135 ASP n
+
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+HETATM 1 C C1 . SGN G 2 . ? -13.632 -3.922 46.628 1 48.45 ? 1 G 1
+HETATM 2 C C2 . SGN G 2 . ? -14.489 -2.964 47.46 1 49.19 ? 1 G 1
+HETATM 3 C C3 . SGN G 2 . ? -15.385 -2.172 46.517 1 47.47 ? 1 G 1
+HETATM 4 C C4 . SGN G 2 . ? -14.418 -1.414 45.629 1 45.64 ? 1 G 1
+HETATM 5 C C5 . SGN G 2 . ? -13.762 -2.464 44.8 1 50.09 ? 1 G 1
+HETATM 6 C C6 . SGN G 2 . ? -12.955 -1.929 43.649 1 56.46 ? 1 G 1
+HETATM 7 N N2 . SGN G 2 . ? -15.256 -3.692 48.452 1 51.75 ? 1 G 1
+HETATM 8 O O1 . SGN G 2 . ? -14.469 -4.908 46.017 1 49.54 ? 1 G 1
+HETATM 9 O O3 . SGN G 2 . ? -16.199 -1.27 47.232 1 48 ? 1 G 1
+HETATM 10 O O4 . SGN G 2 . ? -15.088 -0.547 44.792 1 40.13 ? 1 G 1
+HETATM 11 O O5 . SGN G 2 . ? -12.923 -3.226 45.635 1 48.12 ? 1 G 1
+HETATM 12 O O6 . SGN G 2 . ? -11.881 -1.252 44.159 1 62.33 ? 1 G 1
+HETATM 13 S S1 . SGN G 2 . ? -15.029 -3.286 50.019 1 53.7 ? 1 G 1
+HETATM 14 O O1S . SGN G 2 . ? -13.589 -3.419 50.293 1 48.37 ? 1 G 1
+HETATM 15 O O2S . SGN G 2 . ? -15.53 -1.929 50.14 1 54.74 ? 1 G 1
+HETATM 16 O O3S . SGN G 2 . ? -15.858 -4.209 50.755 1 55.56 ? 1 G 1
+HETATM 17 S S2 . SGN G 2 . ? -10.462 -1.82 44.132 1 68.06 ? 1 G 1
+HETATM 18 O O4S . SGN G 2 . ? -9.647 -0.819 43.469 1 71.08 ? 1 G 1
+HETATM 19 O O5S . SGN G 2 . ? -10.092 -1.988 45.523 1 68.85 ? 1 G 1
+HETATM 20 O O6S . SGN G 2 . ? -10.557 -3.065 43.376 1 65.93 ? 1 G 1
+HETATM 21 C C1 . IDS G 2 . ? -14.492 0.72 44.742 1 35.9 ? 2 G 1
+HETATM 22 C C2 . IDS G 2 . ? -14.453 1.174 43.275 1 33.23 ? 2 G 1
+HETATM 23 C C3 . IDS G 2 . ? -15.78 1.757 42.756 1 32.43 ? 2 G 1
+HETATM 24 C C4 . IDS G 2 . ? -16.627 2.457 43.85 1 32.94 ? 2 G 1
+HETATM 25 C C5 . IDS G 2 . ? -16.553 1.691 45.13 1 34.52 ? 2 G 1
+HETATM 26 C C6 . IDS G 2 . ? -17.428 2.229 46.2 1 37.91 ? 2 G 1
+HETATM 27 O O2 . IDS G 2 . ? -13.435 2.139 43.086 1 31.39 ? 2 G 1
+HETATM 28 O O3 . IDS G 2 . ? -16.546 0.702 42.221 1 29.97 ? 2 G 1
+HETATM 29 O O4 . IDS G 2 . ? -16.111 3.733 44.096 1 31.57 ? 2 G 1
+HETATM 30 O O5 . IDS G 2 . ? -15.223 1.623 45.538 1 33.98 ? 2 G 1
+HETATM 31 O O6A . IDS G 2 . ? -16.972 2.477 47.304 1 39.98 ? 2 G 1
+HETATM 32 O O6B . IDS G 2 . ? -18.613 2.424 45.985 1 41.1 ? 2 G 1
+HETATM 33 S S . IDS G 2 . ? -12.792 2.548 41.723 1 31.48 ? 2 G 1
+HETATM 34 O O1S . IDS G 2 . ? -13.367 3.803 41.386 1 31.95 ? 2 G 1
+HETATM 35 O O2S . IDS G 2 . ? -11.385 2.616 41.912 1 29.9 ? 2 G 1
+HETATM 36 O O3S . IDS G 2 . ? -13.181 1.545 40.808 1 32.89 ? 2 G 1
+HETATM 37 C C1 . SGN G 2 . ? -16.95 4.833 43.834 1 29.06 ? 3 G 1
+HETATM 38 C C2 . SGN G 2 . ? -16.124 5.878 43.09 1 27.75 ? 3 G 1
+HETATM 39 C C3 . SGN G 2 . ? -15.016 6.438 43.995 1 25.76 ? 3 G 1
+HETATM 40 C C4 . SGN G 2 . ? -15.652 6.975 45.331 1 27.07 ? 3 G 1
+HETATM 41 C C5 . SGN G 2 . ? -16.475 5.831 45.936 1 28.04 ? 3 G 1
+HETATM 42 C C6 . SGN G 2 . ? -17.177 6.153 47.219 1 30.2 ? 3 G 1
+HETATM 43 N N2 . SGN G 2 . ? -15.577 5.284 41.872 1 24.8 ? 3 G 1
+HETATM 44 O O3 . SGN G 2 . ? -14.382 7.491 43.315 1 19.9 ? 3 G 1
+HETATM 45 O O4 . SGN G 2 . ? -14.625 7.3 46.221 1 28.5 ? 3 G 1
+HETATM 46 O O5 . SGN G 2 . ? -17.475 5.4 45.023 1 27.55 ? 3 G 1
+HETATM 47 O O6 . SGN G 2 . ? -18.05 7.189 46.959 1 34.99 ? 3 G 1
+HETATM 48 S S1 . SGN G 2 . ? -16.456 5.457 40.536 1 21.81 ? 3 G 1
+HETATM 49 O O1S . SGN G 2 . ? -17.783 4.97 40.827 1 20.08 ? 3 G 1
+HETATM 50 O O2S . SGN G 2 . ? -16.465 6.864 40.283 1 24.76 ? 3 G 1
+HETATM 51 O O3S . SGN G 2 . ? -15.792 4.705 39.548 1 21.52 ? 3 G 1
+HETATM 52 S S2 . SGN G 2 . ? -19.352 7.46 47.76 1 40.2 ? 3 G 1
+HETATM 53 O O4S . SGN G 2 . ? -18.948 7.67 49.123 1 39.87 ? 3 G 1
+HETATM 54 O O5S . SGN G 2 . ? -19.912 8.649 47.162 1 42.69 ? 3 G 1
+HETATM 55 O O6S . SGN G 2 . ? -20.191 6.283 47.592 1 37.55 ? 3 G 1
+HETATM 56 C C1 . IDS G 2 . ? -14.852 8.329 47.151 1 28.93 ? 4 G 1
+HETATM 57 C C2 . IDS G 2 . ? -13.817 8.212 48.276 1 29.48 ? 4 G 1
+HETATM 58 C C3 . IDS G 2 . ? -12.392 8.645 47.834 1 30.57 ? 4 G 1
+HETATM 59 C C4 . IDS G 2 . ? -12.408 9.909 46.987 1 30.84 ? 4 G 1
+HETATM 60 C C5 . IDS G 2 . ? -13.527 9.868 45.981 1 30.17 ? 4 G 1
+HETATM 61 C C6 . IDS G 2 . ? -13.625 11.088 45.185 1 32.72 ? 4 G 1
+HETATM 62 O O2 . IDS G 2 . ? -14.215 9.037 49.339 1 27.22 ? 4 G 1
+HETATM 63 O O3 . IDS G 2 . ? -11.816 7.63 47.057 1 29.27 ? 4 G 1
+HETATM 64 O O4 . IDS G 2 . ? -12.601 11.003 47.819 1 36.49 ? 4 G 1
+HETATM 65 O O5 . IDS G 2 . ? -14.764 9.616 46.566 1 28.11 ? 4 G 1
+HETATM 66 O O6A . IDS G 2 . ? -14.665 11.713 45.134 1 37.2 ? 4 G 1
+HETATM 67 O O6B . IDS G 2 . ? -12.678 11.482 44.575 1 32.6 ? 4 G 1
+HETATM 68 S S . IDS G 2 . ? -15.118 8.644 50.542 1 29.34 ? 4 G 1
+HETATM 69 O O1S . IDS G 2 . ? -14.283 7.892 51.433 1 31.01 ? 4 G 1
+HETATM 70 O O2S . IDS G 2 . ? -15.499 9.899 51.063 1 36.08 ? 4 G 1
+HETATM 71 O O3S . IDS G 2 . ? -16.252 7.901 50.117 1 27.09 ? 4 G 1
+HETATM 72 C C1 . SGN G 2 . ? -11.443 11.722 48.188 1 40.55 ? 5 G 1
+HETATM 73 C C2 . SGN G 2 . ? -11.824 12.717 49.282 1 41.99 ? 5 G 1
+HETATM 74 C C3 . SGN G 2 . ? -12.865 13.694 48.692 1 44.22 ? 5 G 1
+HETATM 75 C C4 . SGN G 2 . ? -12.188 14.449 47.529 1 46.11 ? 5 G 1
+HETATM 76 C C5 . SGN G 2 . ? -11.729 13.419 46.485 1 45.96 ? 5 G 1
+HETATM 77 C C6 . SGN G 2 . ? -10.976 14.022 45.296 1 48 ? 5 G 1
+HETATM 78 N N2 . SGN G 2 . ? -12.328 12.003 50.472 1 38.62 ? 5 G 1
+HETATM 79 O O3 . SGN G 2 . ? -13.265 14.645 49.666 1 44.36 ? 5 G 1
+HETATM 80 O O4 . SGN G 2 . ? -13.167 15.315 46.976 1 47.1 ? 5 G 1
+HETATM 81 O O5 . SGN G 2 . ? -10.862 12.423 47.085 1 42.95 ? 5 G 1
+HETATM 82 O O6 . SGN G 2 . ? -9.737 14.512 45.714 1 52.56 ? 5 G 1
+HETATM 83 S S1 . SGN G 2 . ? -11.221 11.406 51.507 1 34 ? 5 G 1
+HETATM 84 O O1S . SGN G 2 . ? -10.379 10.524 50.757 1 33.99 ? 5 G 1
+HETATM 85 O O2S . SGN G 2 . ? -10.448 12.503 52.015 1 33.67 ? 5 G 1
+HETATM 86 O O3S . SGN G 2 . ? -11.994 10.746 52.506 1 33.48 ? 5 G 1
+HETATM 87 S S2 . SGN G 2 . ? -8.581 15.029 44.772 1 57.49 ? 5 G 1
+HETATM 88 O O4S . SGN G 2 . ? -8.918 16.419 44.553 1 58.07 ? 5 G 1
+HETATM 89 O O5S . SGN G 2 . ? -7.315 14.85 45.476 1 57.68 ? 5 G 1
+HETATM 90 O O6S . SGN G 2 . ? -8.622 14.221 43.565 1 56.61 ? 5 G 1
+
+loop_
+_software.pdbx_ordinal
+_software.classification
+_software.name
+_software.version
+1 phasing MADSYS .
+2 refinement X-PLOR 3.1
+3 'data reduction' DENZO .
+4 'data scaling' CCP4 (AGROVATA
+5 'data scaling' ROTAVATA .

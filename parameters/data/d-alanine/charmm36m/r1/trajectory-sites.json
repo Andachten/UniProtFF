@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "frames": 1001,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "491f40c1634f2d59763f5bb03a9f6bc22272e72d06513864587ec32c41a814f5",
+  "indices_one_based": [
+    13,
+    15,
+    21,
+    17,
+    23,
+    25,
+    47,
+    27,
+    39,
+    41,
+    42,
+    43
+  ],
+  "chirality": {
+    "DAL": {
+      "signed_volume_angstrom3": {
+        "min": -3.113221000000011,
+        "max": -1.4910509999999997,
+        "median": -2.4161160000000073
+      },
+      "signed_volume_expected_sign": -1
+    },
+    "ALY": {
+      "signed_volume_angstrom3": {
+        "min": 1.1073119999999954,
+        "max": 3.1182050000000108,
+        "median": 2.431374000000007
+      },
+      "signed_volume_expected_sign": 1
+    }
+  },
+  "periodic_geometry": "minimum image per frame using the corresponding GROMACS orthorhombic box",
+  "ALY_bond_distance_angstrom": {
+    "NZ–CH": {
+      "min": 1.2465552534885893,
+      "max": 1.4137185009753521,
+      "median": 1.3376098085764767
+    },
+    "CH–OH": {
+      "min": 1.163314230979743,
+      "max": 1.3047605144240066,
+      "median": 1.2294307625889305
+    }
+  }
+}

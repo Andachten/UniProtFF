@@ -1,0 +1,84 @@
+{
+  "case": "6gzr",
+  "forcefield": "amber19sb",
+  "water_model": "OPC",
+  "n_atoms": 33007,
+  "mapped_source_heavy_atoms": 1060,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/6gzr/source/6gzr.cif",
+  "box_vectors_nm": [
+    [
+      6.907886650000001,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      7.258865849999999,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      6.52530575
+    ]
+  ],
+  "source_model": 1,
+  "checks": [
+    {
+      "name": "total_charge",
+      "value": 4.293183535848482e-05,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "energy_minimization",
+      "value": -42760.43563111895,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "bond_error_angstrom",
+      "value": 0.10807702350420256,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_error_degrees",
+      "value": 14.954879658342307,
+      "maximum": 40.0,
+      "passed": true
+    },
+    {
+      "name": "bond_drift_angstrom",
+      "value": 0.22335163904432442,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_drift_degrees",
+      "value": 18.533302401030966,
+      "maximum": 40.0,
+      "passed": true
+    }
+  ],
+  "exports": {
+    "schema_version": 1,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "num_atoms": 33007,
+    "total_charge_e": 4.293183535848482e-05,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "forcefield": "amber19sb",
+  "water_model": "OPC",
+  "CRO_state": "anionic phenolate",
+  "CRO_formal_charge_e": -1,
+  "CRO_atoms": 36,
+  "total_atoms": 2080,
+  "total_charge_e": 2.741476046821869e-06,
+  "geometry": {
+    "maximum_crystal_heavy_atom_deviation_after_rigid_alignment_angstrom": 6.6895289607766e-08,
+    "conjugated_bridge_atoms_one_based": [
+      31,
+      30,
+      29,
+      26
+    ],
+    "peptide_connections_one_based": [
+      [
+        21,
+        48
+      ],
+      [
+        46,
+        59
+      ]
+    ],
+    "peptide_bond_lengths_angstrom": [
+      1.3318682304487823,
+      1.3320923039262547
+    ],
+    "box_lengths_nm": [
+      2.9939178500000003,
+      2.96444425,
+      2.9986575500000003
+    ],
+    "phenolic_oxygen_index_one_based": 37,
+    "family_atom_name_map": {},
+    "native_opc_virtual_sites": {
+      "count": 500,
+      "native_O_H1_H2_weights": [
+        0.7045587810585758,
+        0.1477206094707121,
+        0.1477206094707121
+      ],
+      "GROMACS_virtual_sites3_weights": [
+        0.1477206094707121,
+        0.1477206094707121
+      ]
+    }
+  },
+  "topology_exports": {
+    "schema_version": 1,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "num_atoms": 2080,
+    "total_charge_e": 2.741476046821869e-06,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    }
+  },
+  "provenance": {
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/1EMA.cif",
+    "source_model": 1,
+    "model": 1,
+    "system_scope": "solvated_local_PHE64-CRO66-VAL68_from_1EMA",
+    "forcefield_xml": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/ff19sb_opc/native/solvated.parm7",
+    "expected_charge_e": 0.0,
+    "water_model": "OPC",
+    "CRO_state": "anionic phenolate",
+    "CRO_formal_charge_e": -1,
+    "source_files": [
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/1EMA.cif",
+        "sha256": "b7d583424b6f960a7421fd4c88cdb6bbb10025667cd863d8cd14f70bc775aceb"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/ccd/CRO.cif",
+        "sha256": "628869490a8e0855e57e12f229676095237afbd77124a470cc74f9729dd2a4b2"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/local-heavy-atom-map.json",
+        "sha256": "ee788f648108789756597357f47eeb1c8a0cda8ffc95d9990b973a283d89ed0b"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.protein.ff19SB",
+        "sha256": "bcbfc9c1b0a2e11705f60113a654b95c89511f487c74238ec0389eea9b8741ac"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/parm19.dat",
+        "sha256": "822ca22a6eb4064f79babbabd19c3c6fbf549c0ca94ff329e76a79d7c60503d9"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.xFPchromophores",
+        "sha256": "4342917cb726278217a45d2a679a6485720395bad4939e2dc835076e01359ee1"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/lib/xFPchromophores.lib",
+        "sha256": "17ed07bc331675beccc3c0a5e39979c7f213f46e30180cada7bc232e7e810776"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.xFPchromophores",
+        "sha256": "640fbdec5a14f02c2c3ed7632092e59f0226698d7ef8159f0fcca75e2cdb9e72"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.water.opc",
+        "sha256": "f52a59ec59cb31c7976be5006593061fc27e56ffa33c0c578f2d8d870838c7e6"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.opc",
+        "sha256": "1f8453ea7f74d9bbb7a6c7d40ad389a36f4f2b41257366147ddd422102f7a25f"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/lib/solvents.lib",
+        "sha256": "c8aeb703f5769331541d1233e2f2c8f823dd516e861b04e215ae4da903f1d69b"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ionslm_126_opc",
+        "sha256": "c42d0c52842575282f6a3423767c5a00057be2394ba4e1564db6ccadc81b460f"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/ff19sb_opc/native/solvated.parm7",
+        "sha256": "8a8fc82d5626211c107f1dbacf87c99bbf68aa02f23b7b57f4d497af4a699617"
+      }
+    ],
+    "boundary": "Native N-terminal PHE NH3+ and C-terminal VAL COO\u2212, with both deposited CRO peptide bonds retained",
+    "conformation": "Deposited 1EMA model 1 heavy-atom geometry; modeled terminal and hydrogen coordinates"
+  },
+  "post_QC_peptide_bond_lengths_angstrom": [
+    1.3221613101282323,
+    1.3308293880133604
+  ],
+  "water_oxygen_and_hydrogen_LJ": [
+    {
+      "name": "Na+",
+      "charge_e": 1.0,
+      "sigma_nm": 0.2613896838581434,
+      "epsilon_kj_mol": 0.12386075128664499
+    }
+  ]
+}

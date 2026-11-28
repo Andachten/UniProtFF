@@ -1,0 +1,1771 @@
+{
+  "schema_version": 1,
+  "model": 1,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/source/1CKT-chemically-mapped.cif",
+  "source_sha256": "1d6e5423812c569cf9887e630a03b14fb6a5b456f5855a2402bbfc9672eb1c10",
+  "atoms": [
+    {
+      "qm_index": 0,
+      "name": "PT1",
+      "element": "Pt",
+      "position_angstrom": [
+        26.307,
+        0.297,
+        21.823
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "99",
+        "resname": "CPT",
+        "atom": "PT1",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 316,
+        "serial": 316
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 2
+    },
+    {
+      "qm_index": 1,
+      "name": "N1",
+      "element": "N",
+      "position_angstrom": [
+        28.094,
+        -0.488,
+        21.977
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "99",
+        "resname": "CPT",
+        "atom": "N1",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 317,
+        "serial": 317
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 2,
+      "name": "HN11",
+      "element": "H",
+      "position_angstrom": [
+        28.01755352800152,
+        -1.5047795928794259,
+        22.003743156562656
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 1,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 3,
+      "name": "HN12",
+      "element": "H",
+      "position_angstrom": [
+        28.657685898920523,
+        -0.2104373946029311,
+        21.173496915100287
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 1,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 4,
+      "name": "HN13",
+      "element": "H",
+      "position_angstrom": [
+        28.537735003807835,
+        -0.15774491969332832,
+        22.833989398025025
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 1,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 5,
+      "name": "N2",
+      "element": "N",
+      "position_angstrom": [
+        27.091,
+        1.798,
+        20.791
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "99",
+        "resname": "CPT",
+        "atom": "N2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 318,
+        "serial": 318
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 6,
+      "name": "HN21",
+      "element": "H",
+      "position_angstrom": [
+        27.225415892408122,
+        1.5105112402139584,
+        19.82162773875832
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 5,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 7,
+      "name": "HN22",
+      "element": "H",
+      "position_angstrom": [
+        26.46043601868021,
+        2.599072266108028,
+        20.82374583843304
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 5,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 8,
+      "name": "HN23",
+      "element": "H",
+      "position_angstrom": [
+        27.990395766136032,
+        2.0564506308129182,
+        21.196820806870452
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 5,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 9,
+      "name": "N9",
+      "element": "N",
+      "position_angstrom": [
+        22.966,
+        2.113,
+        22.804
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "N9",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 145,
+        "serial": 145
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 10,
+      "name": "C8",
+      "element": "C",
+      "position_angstrom": [
+        24.313,
+        1.816,
+        22.644
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "C8",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 146,
+        "serial": 146
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 11,
+      "name": "N7",
+      "element": "N",
+      "position_angstrom": [
+        24.558,
+        1.103,
+        21.585
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "N7",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 147,
+        "serial": 147
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 12,
+      "name": "C5",
+      "element": "C",
+      "position_angstrom": [
+        23.313,
+        0.969,
+        20.981
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "C5",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 148,
+        "serial": 148
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 13,
+      "name": "C6",
+      "element": "C",
+      "position_angstrom": [
+        22.924,
+        0.298,
+        19.79
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "C6",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 149,
+        "serial": 149
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 14,
+      "name": "O6",
+      "element": "O",
+      "position_angstrom": [
+        23.629,
+        -0.306,
+        18.978
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "O6",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 150,
+        "serial": 150
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 15,
+      "name": "N1",
+      "element": "N",
+      "position_angstrom": [
+        21.556,
+        0.377,
+        19.581
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "N1",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 151,
+        "serial": 151
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 16,
+      "name": "C2",
+      "element": "C",
+      "position_angstrom": [
+        20.669,
+        1.021,
+        20.405
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "C2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 152,
+        "serial": 152
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 17,
+      "name": "N2",
+      "element": "N",
+      "position_angstrom": [
+        19.381,
+        0.987,
+        20.042
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "N2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 153,
+        "serial": 153
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 18,
+      "name": "N3",
+      "element": "N",
+      "position_angstrom": [
+        21.011,
+        1.653,
+        21.506
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "N3",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 154,
+        "serial": 154
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 19,
+      "name": "C4",
+      "element": "C",
+      "position_angstrom": [
+        22.332,
+        1.593,
+        21.728
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "108",
+        "resname": "DG",
+        "atom": "C4",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 155,
+        "serial": 155
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 20,
+      "name": "C1'",
+      "element": "C",
+      "position_angstrom": [
+        22.304,
+        2.766,
+        23.937
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:108:DG:N-methyl",
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 21,
+      "name": "H8",
+      "element": "H",
+      "position_angstrom": [
+        25.093926075395103,
+        2.1503215809791367,
+        23.342844435664766
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 10,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 22,
+      "name": "H1",
+      "element": "H",
+      "position_angstrom": [
+        21.176257308553712,
+        -0.08373630463107556,
+        18.74170413685755
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 15,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 23,
+      "name": "H21",
+      "element": "H",
+      "position_angstrom": [
+        18.66977369136174,
+        1.4536854609382135,
+        20.62274247171159
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 17,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 24,
+      "name": "H22",
+      "element": "H",
+      "position_angstrom": [
+        19.101166281975306,
+        0.4941530166188206,
+        19.181944803382628
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 17,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 25,
+      "name": "HM1",
+      "element": "H",
+      "position_angstrom": [
+        22.709127249926308,
+        2.3663805223536567,
+        24.878369313528335
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:108:DG:N-methyl",
+      "parent_qm_index": 20,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 26,
+      "name": "HM2",
+      "element": "H",
+      "position_angstrom": [
+        22.483749509384396,
+        3.850258545544694,
+        23.891464076935094
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:108:DG:N-methyl",
+      "parent_qm_index": 20,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 27,
+      "name": "HM3",
+      "element": "H",
+      "position_angstrom": [
+        21.222303361238435,
+        2.5714264627382177,
+        23.891464076935094
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:108:DG:N-methyl",
+      "parent_qm_index": 20,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 28,
+      "name": "N9",
+      "element": "N",
+      "position_angstrom": [
+        24.965,
+        -1.835,
+        24.926
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "N9",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 167,
+        "serial": 167
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 29,
+      "name": "C8",
+      "element": "C",
+      "position_angstrom": [
+        25.483,
+        -0.796,
+        24.189
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "C8",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 168,
+        "serial": 168
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 30,
+      "name": "N7",
+      "element": "N",
+      "position_angstrom": [
+        25.547,
+        -1.054,
+        22.905
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "N7",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 169,
+        "serial": 169
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 31,
+      "name": "C5",
+      "element": "C",
+      "position_angstrom": [
+        25.046,
+        -2.346,
+        22.792
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "C5",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 170,
+        "serial": 170
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 32,
+      "name": "C6",
+      "element": "C",
+      "position_angstrom": [
+        24.9,
+        -3.176,
+        21.656
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "C6",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 171,
+        "serial": 171
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 33,
+      "name": "O6",
+      "element": "O",
+      "position_angstrom": [
+        25.234,
+        -2.95,
+        20.502
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "O6",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 172,
+        "serial": 172
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 34,
+      "name": "N1",
+      "element": "N",
+      "position_angstrom": [
+        24.311,
+        -4.384,
+        21.965
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "N1",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 173,
+        "serial": 173
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 35,
+      "name": "C2",
+      "element": "C",
+      "position_angstrom": [
+        23.923,
+        -4.765,
+        23.2
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "C2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 174,
+        "serial": 174
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 36,
+      "name": "N2",
+      "element": "N",
+      "position_angstrom": [
+        23.331,
+        -5.976,
+        23.268
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "N2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 175,
+        "serial": 175
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 37,
+      "name": "N3",
+      "element": "N",
+      "position_angstrom": [
+        24.086,
+        -4.024,
+        24.292
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "N3",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 176,
+        "serial": 176
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 38,
+      "name": "C4",
+      "element": "C",
+      "position_angstrom": [
+        24.65,
+        -2.831,
+        24.014
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "109",
+        "resname": "DG",
+        "atom": "C4",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 177,
+        "serial": 177
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 39,
+      "name": "C1'",
+      "element": "C",
+      "position_angstrom": [
+        24.798,
+        -1.908,
+        26.38
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:109:DG:N-methyl",
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 40,
+      "name": "H8",
+      "element": "H",
+      "position_angstrom": [
+        25.810753805358566,
+        0.1559565002611375,
+        24.632121049695844
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 29,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 41,
+      "name": "H1",
+      "element": "H",
+      "position_angstrom": [
+        24.1550150356729,
+        -5.0473860763882135,
+        21.19267390011853
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 34,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 42,
+      "name": "H21",
+      "element": "H",
+      "position_angstrom": [
+        23.005680214893907,
+        -6.340011522292064,
+        24.17495239624643
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 36,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 43,
+      "name": "H22",
+      "element": "H",
+      "position_angstrom": [
+        23.20453526131403,
+        -6.536162562694737,
+        22.412941772026983
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 36,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 44,
+      "name": "HM1",
+      "element": "H",
+      "position_angstrom": [
+        25.699104452639705,
+        -1.5141040416604912,
+        26.8728049709943
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:109:DG:N-methyl",
+      "parent_qm_index": 39,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 45,
+      "name": "HM2",
+      "element": "H",
+      "position_angstrom": [
+        23.925032810993343,
+        -1.3093918419949904,
+        26.679326844916503
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:109:DG:N-methyl",
+      "parent_qm_index": 39,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 46,
+      "name": "HM3",
+      "element": "H",
+      "position_angstrom": [
+        24.644502628830384,
+        -2.9553022471838535,
+        26.679326844916503
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:109:DG:N-methyl",
+      "parent_qm_index": 39,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 47,
+      "name": "N1",
+      "element": "N",
+      "position_angstrom": [
+        17.548,
+        3.667,
+        3.046
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "N1",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 36,
+        "serial": 36
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 48,
+      "name": "C2",
+      "element": "C",
+      "position_angstrom": [
+        17.809,
+        4.972,
+        3.427
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "C2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 37,
+        "serial": 37
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 49,
+      "name": "N3",
+      "element": "N",
+      "position_angstrom": [
+        16.775,
+        5.618,
+        4.034
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "N3",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 38,
+        "serial": 38
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 50,
+      "name": "C4",
+      "element": "C",
+      "position_angstrom": [
+        15.536,
+        5.113,
+        4.312
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "C4",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 39,
+        "serial": 39
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 51,
+      "name": "C5",
+      "element": "C",
+      "position_angstrom": [
+        15.483,
+        3.804,
+        3.897
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "C5",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 40,
+        "serial": 40
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 52,
+      "name": "C6",
+      "element": "C",
+      "position_angstrom": [
+        16.327,
+        3.084,
+        3.312
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "C6",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 41,
+        "serial": 41
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 53,
+      "name": "O2",
+      "element": "O",
+      "position_angstrom": [
+        18.875,
+        5.514,
+        3.251
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "O2",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 42,
+        "serial": 42
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 54,
+      "name": "O4",
+      "element": "O",
+      "position_angstrom": [
+        14.705,
+        5.829,
+        4.862
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "O4",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 43,
+        "serial": 43
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 55,
+      "name": "I5",
+      "element": "I",
+      "position_angstrom": [
+        13.475,
+        2.89,
+        4.133
+      ],
+      "role": "core",
+      "source": {
+        "chain": "B",
+        "residue": "103",
+        "resname": "5IU",
+        "atom": "I5",
+        "model": 1,
+        "altloc": null,
+        "model_atom_index": 44,
+        "serial": 44
+      },
+      "cap_group": null,
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 56,
+      "name": "C1'",
+      "element": "C",
+      "position_angstrom": [
+        18.628,
+        2.928,
+        2.316
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:103:5IU:N-methyl",
+      "parent_qm_index": null,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 57,
+      "name": "H3",
+      "element": "H",
+      "position_angstrom": [
+        16.945616693841952,
+        6.59433704059653,
+        4.31427830265943
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 49,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 58,
+      "name": "H6",
+      "element": "H",
+      "position_angstrom": [
+        16.105496666427115,
+        2.04494053578472,
+        3.0268830011368073
+      ],
+      "role": "core",
+      "source": null,
+      "cap_group": null,
+      "parent_qm_index": 52,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 59,
+      "name": "HM1",
+      "element": "H",
+      "position_angstrom": [
+        19.309228465387438,
+        2.461863114887671,
+        3.0430792132110867
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:103:5IU:N-methyl",
+      "parent_qm_index": 56,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 60,
+      "name": "HM2",
+      "element": "H",
+      "position_angstrom": [
+        18.176596687107942,
+        2.148596861888959,
+        1.6845209445969442
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:103:5IU:N-methyl",
+      "parent_qm_index": 56,
+      "formal_charge": 0
+    },
+    {
+      "qm_index": 61,
+      "name": "HM3",
+      "element": "H",
+      "position_angstrom": [
+        19.190981983672604,
+        3.631054399493613,
+        1.6845209445969442
+      ],
+      "role": "cap",
+      "source": null,
+      "cap_group": "B:103:5IU:N-methyl",
+      "parent_qm_index": 56,
+      "formal_charge": 0
+    }
+  ],
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "order": 1.0,
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        1,
+        2
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        1,
+        3
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        1,
+        4
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        5
+      ],
+      "order": 1.0,
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        5,
+        6
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        5,
+        7
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        5,
+        8
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        9,
+        20
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        9,
+        10
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        9,
+        19
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        10,
+        11
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        11,
+        12
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        12,
+        13
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        12,
+        19
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        13,
+        14
+      ],
+      "order": 2.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        13,
+        15
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        15,
+        16
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        16,
+        17
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        16,
+        18
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        18,
+        19
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        10,
+        21
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        15,
+        22
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        17,
+        23
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        17,
+        24
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        20,
+        25
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        20,
+        26
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        20,
+        27
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        11
+      ],
+      "order": 1.0,
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        28,
+        39
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        28,
+        29
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        28,
+        38
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        29,
+        30
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        30,
+        31
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        31,
+        32
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        31,
+        38
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        32,
+        33
+      ],
+      "order": 2.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        32,
+        34
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        34,
+        35
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        35,
+        36
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        35,
+        37
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        37,
+        38
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        29,
+        40
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        34,
+        41
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        36,
+        42
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        36,
+        43
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        39,
+        44
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        39,
+        45
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        39,
+        46
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        30
+      ],
+      "order": 1.0,
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        47,
+        48
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        47,
+        52
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        47,
+        56
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        48,
+        49
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        48,
+        53
+      ],
+      "order": 2.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        49,
+        50
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        50,
+        51
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        50,
+        54
+      ],
+      "order": 2.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        51,
+        52
+      ],
+      "order": 1.5,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        51,
+        55
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        49,
+        57
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        52,
+        58
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        56,
+        59
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        56,
+        60
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        56,
+        61
+      ],
+      "order": 1.0,
+      "kind": "covalent"
+    }
+  ],
+  "torsions": [],
+  "charge": 2,
+  "multiplicity": 1,
+  "qm_index_base": 0,
+  "source_index_base": 1
+}

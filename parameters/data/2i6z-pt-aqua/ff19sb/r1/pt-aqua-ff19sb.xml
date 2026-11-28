@@ -1,0 +1,117 @@
+<ForceField>
+  <AtomTypes>
+    <Type name="UFF_CPT_PT1" class="UFF_CPT_PT1" element="Pt" mass="195.0849" />
+    <Type name="UFF_CPT_N1" class="UFF_CPT_N1" element="N" mass="14.00672" />
+    <Type name="UFF_CPT_H11" class="UFF_CPT_H11" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_H12" class="UFF_CPT_H12" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_H13" class="UFF_CPT_H13" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_N2" class="UFF_CPT_N2" element="N" mass="14.00672" />
+    <Type name="UFF_CPT_H21" class="UFF_CPT_H21" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_H22" class="UFF_CPT_H22" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_H23" class="UFF_CPT_H23" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_OA" class="UFF_CPT_OA" element="O" mass="15.99943" />
+    <Type name="UFF_CPT_H31" class="UFF_CPT_H31" element="H" mass="1.007947" />
+    <Type name="UFF_CPT_H32" class="UFF_CPT_H32" element="H" mass="1.007947" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="CPT">
+      <Atom name="PT1" type="UFF_CPT_PT1" charge="2" />
+      <Atom name="N1" type="UFF_CPT_N1" charge="0" />
+      <Atom name="H11" type="UFF_CPT_H11" charge="0" />
+      <Atom name="H12" type="UFF_CPT_H12" charge="0" />
+      <Atom name="H13" type="UFF_CPT_H13" charge="0" />
+      <Atom name="N2" type="UFF_CPT_N2" charge="0" />
+      <Atom name="H21" type="UFF_CPT_H21" charge="0" />
+      <Atom name="H22" type="UFF_CPT_H22" charge="0" />
+      <Atom name="H23" type="UFF_CPT_H23" charge="0" />
+      <Atom name="OA" type="UFF_CPT_OA" charge="0" />
+      <Atom name="H31" type="UFF_CPT_H31" charge="0" />
+      <Atom name="H32" type="UFF_CPT_H32" charge="0" />
+      <ExternalBond atomName="PT1" />
+      <Bond atomName1="PT1" atomName2="N1" />
+      <Bond atomName1="N1" atomName2="H11" />
+      <Bond atomName1="N1" atomName2="H12" />
+      <Bond atomName1="N1" atomName2="H13" />
+      <Bond atomName1="PT1" atomName2="N2" />
+      <Bond atomName1="N2" atomName2="H21" />
+      <Bond atomName1="N2" atomName2="H22" />
+      <Bond atomName1="N2" atomName2="H23" />
+      <Bond atomName1="PT1" atomName2="OA" />
+      <Bond atomName1="OA" atomName2="H31" />
+      <Bond atomName1="OA" atomName2="H32" />
+    </Residue>
+    <Residue name="UniProtFF_HIS15_PT">
+      <Atom charge="-0.4157" name="N" type="cmap-HIE-N" />
+      <Atom charge="0.2719" name="H" type="protein-H" />
+      <Atom charge="-0.0581" name="CA" type="cmap-HIE-CA" />
+      <Atom charge="0.136" name="HA" type="protein-H1" />
+      <Atom charge="-0.0074" name="CB" type="protein-CT" />
+      <Atom charge="0.0367" name="HB2" type="protein-HC" />
+      <Atom charge="0.0367" name="HB3" type="protein-HC" />
+      <Atom charge="0.1868" name="CG" type="protein-CC" />
+      <Atom charge="-0.5432" name="ND1" type="protein-NB" />
+      <Atom charge="0.1635" name="CE1" type="protein-CR" />
+      <Atom charge="0.1435" name="HE1" type="protein-H5" />
+      <Atom charge="-0.2795" name="NE2" type="protein-NA" />
+      <Atom charge="0.3339" name="HE2" type="protein-H" />
+      <Atom charge="-0.2207" name="CD2" type="protein-CW" />
+      <Atom charge="0.1862" name="HD2" type="protein-H4" />
+      <Atom charge="0.5973" name="C" type="cmap-HIE-C" />
+      <Atom charge="-0.5679" name="O" type="protein-O" />
+      <Bond atomName1="N" atomName2="H" />
+      <Bond atomName1="N" atomName2="CA" />
+      <Bond atomName1="CA" atomName2="HA" />
+      <Bond atomName1="CA" atomName2="CB" />
+      <Bond atomName1="CA" atomName2="C" />
+      <Bond atomName1="CB" atomName2="HB2" />
+      <Bond atomName1="CB" atomName2="HB3" />
+      <Bond atomName1="CB" atomName2="CG" />
+      <Bond atomName1="CG" atomName2="ND1" />
+      <Bond atomName1="CG" atomName2="CD2" />
+      <Bond atomName1="ND1" atomName2="CE1" />
+      <Bond atomName1="CE1" atomName2="HE1" />
+      <Bond atomName1="CE1" atomName2="NE2" />
+      <Bond atomName1="NE2" atomName2="HE2" />
+      <Bond atomName1="NE2" atomName2="CD2" />
+      <Bond atomName1="CD2" atomName2="HD2" />
+      <Bond atomName1="C" atomName2="O" />
+      <ExternalBond atomName="N" />
+      <ExternalBond atomName="C" />
+      <ExternalBond atomName="ND1" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="UFF_CPT_PT1" sigma="0.3659" epsilon="4.41412" />
+    <Atom type="UFF_CPT_N1" sigma="0.33782999999999996" epsilon="0.190372" />
+    <Atom type="UFF_CPT_H11" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_H12" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_H13" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_N2" sigma="0.33782999999999996" epsilon="0.190372" />
+    <Atom type="UFF_CPT_H21" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_H22" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_H23" sigma="0.00936" epsilon="0.077404" />
+    <Atom type="UFF_CPT_OA" sigma="0.3166552081964338" epsilon="0.8903586015920001" />
+    <Atom type="UFF_CPT_H31" sigma="0.08908987181403394" epsilon="0.0" />
+    <Atom type="UFF_CPT_H32" sigma="0.08908987181403394" epsilon="0.0" />
+  </NonbondedForce>
+  <HarmonicBondForce>
+    <Bond type1="UFF_CPT_N1" type2="UFF_CPT_H11" length="0.10303235994861226" k="374342.0920813176" />
+    <Bond type1="UFF_CPT_N1" type2="UFF_CPT_H12" length="0.10294449291385022" k="375637.7961753922" />
+    <Bond type1="UFF_CPT_N1" type2="UFF_CPT_H13" length="0.10302712282137252" k="374560.697455336" />
+    <Bond type1="UFF_CPT_N2" type2="UFF_CPT_H21" length="0.10291776466349827" k="376644.76474487083" />
+    <Bond type1="UFF_CPT_N2" type2="UFF_CPT_H22" length="0.10295881824004494" k="377851.14893846423" />
+    <Bond type1="UFF_CPT_N2" type2="UFF_CPT_H23" length="0.10294856952573554" k="376564.51837620244" />
+    <Bond type1="UFF_CPT_OA" type2="UFF_CPT_H31" length="0.09800671212637378" k="437171.35270826484" />
+    <Bond type1="UFF_CPT_OA" type2="UFF_CPT_H32" length="0.09799976607877837" k="436545.84672316705" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle type1="UFF_CPT_H11" type2="UFF_CPT_N1" type3="UFF_CPT_H12" angle="1.8696223758289787" k="282.7653599719649" />
+    <Angle type1="UFF_CPT_H11" type2="UFF_CPT_N1" type3="UFF_CPT_H13" angle="1.874788349071093" k="283.2997831736295" />
+    <Angle type1="UFF_CPT_H12" type2="UFF_CPT_N1" type3="UFF_CPT_H13" angle="1.8682043346132953" k="283.89821486577307" />
+    <Angle type1="UFF_CPT_H21" type2="UFF_CPT_N2" type3="UFF_CPT_H22" angle="1.8625654797501554" k="280.76620829316806" />
+    <Angle type1="UFF_CPT_H21" type2="UFF_CPT_N2" type3="UFF_CPT_H23" angle="1.864986423530493" k="282.6405097207987" />
+    <Angle type1="UFF_CPT_H22" type2="UFF_CPT_N2" type3="UFF_CPT_H23" angle="1.8673567162764328" k="279.688911213199" />
+    <Angle type1="UFF_CPT_H31" type2="UFF_CPT_OA" type3="UFF_CPT_H32" angle="1.8427808373428696" k="254.31918474611842" />
+  </HarmonicAngleForce>
+</ForceField>

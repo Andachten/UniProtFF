@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "forcefield": "ff19SB",
+  "water_model": "OPC",
+  "md_engine": "GROMACS 2026.4",
+  "scope": "synthetic model peptides spanning the entire approved D-CCD set",
+  "ccd_alias_count": 19,
+  "template_trials": 57,
+  "ccd_reference": "ccd-audit.json",
+  "template_reference": "template-coverage.json",
+  "cases": {
+    "mixed": {
+      "ccd_components": [
+        "DIL",
+        "DTR",
+        "DLY",
+        "DAS"
+      ],
+      "trajectory_frames": 1001,
+      "steps": 5000000,
+      "last_time_ps": 10000.0,
+      "elapsed_ns": 10.0,
+      "mean_temperature_K": 300.2490628861135,
+      "mean_density_kg_m3": 1017.1786525174844,
+      "verification": "mixed/production/verification.json",
+      "trajectory_qc": "mixed/production/trajectory-qc.json",
+      "stereochemistry": "mixed/production-stereochemistry/stereochemistry.json",
+      "energy_parity": "mixed/build/energy-parity/energy-parity.json",
+      "trajectory_sha256": "0d89a190fddb25f0591e097a6632438a9cd9ddebc1f7382ca87b99d28d3cce59",
+      "checkpoint_sha256": "f2a0cf3a956a01fd951ab2d676fc468787f7479741e9b0811111bbc0228acbcc",
+      "topology_sha256": "f19b5d1d9668e625dd78d78b6ecfa013a33fc745985feb2d016cb15d6888d0f9",
+      "energy_sha256": "7730f2c72f08bc1e691a7efc5dd8bb9d56a399fa10044caf8c37b62236260a24",
+      "cmap_energy_spread_kj_mol": 7.214415921907857e-05
+    },
+    "all-d": {
+      "ccd_components": [
+        "DVA",
+        "DPR",
+        "DTH",
+        "DCY",
+        "DPN"
+      ],
+      "trajectory_frames": 1001,
+      "steps": 5000000,
+      "last_time_ps": 10000.0,
+      "elapsed_ns": 10.0,
+      "mean_temperature_K": 300.22378139660316,
+      "mean_density_kg_m3": 1017.3704044425573,
+      "verification": "all-d/production/verification.json",
+      "trajectory_qc": "all-d/production/trajectory-qc.json",
+      "stereochemistry": "all-d/production-stereochemistry/stereochemistry.json",
+      "energy_parity": "all-d/build-relaxed/energy-parity/energy-parity.json",
+      "trajectory_sha256": "8097727a345d33524d5f31f7282b08bc584c13acaf4f6bb1c8e9a88424b57021",
+      "checkpoint_sha256": "b72f1148858e61d322f504813fc743a2464b4addf23fadf9746142f5c569017a",
+      "topology_sha256": "40fa783eeaa3052a7d3e17db973eadd43b21ef98150c6eb072ac0c6ae5061ba1",
+      "energy_sha256": "d4baed2925ffdfea6b819bfd13c09c478d83b27e62f19840d9e20f91aa30acb0",
+      "cmap_energy_spread_kj_mol": 0.00018390546987312462
+    },
+    "remaining": {
+      "ccd_components": [
+        "DAL",
+        "DAR",
+        "DSG",
+        "DGL",
+        "DGN",
+        "DHI",
+        "DLE",
+        "MED",
+        "DSN",
+        "DTY"
+      ],
+      "trajectory_frames": 1001,
+      "steps": 5000000,
+      "last_time_ps": 10000.0,
+      "elapsed_ns": 10.0,
+      "mean_temperature_K": 300.057479834166,
+      "mean_density_kg_m3": 1014.1834816133875,
+      "verification": "remaining/production/verification.json",
+      "trajectory_qc": "remaining/production/trajectory-qc.json",
+      "stereochemistry": "remaining/production-stereochemistry/stereochemistry.json",
+      "energy_parity": "remaining/build/energy-parity/energy-parity.json",
+      "trajectory_sha256": "eda17df89db6ce898b4c6e6894ff03df17b2b74660674dd0b8363e15da939319",
+      "checkpoint_sha256": "baf08a215f653d062ae121a602c6ba9466f61ed8110f966721cf66cf9174b0ef",
+      "topology_sha256": "a6e78be46a1df8cc37608ffc136fdd20648b41aa13cb25140ee6ab19f15e8e4b",
+      "energy_sha256": "b277cb921abf46bfd92938a07ed7c23c6a1e2aa0b4cb015678ba8555f9312b4e",
+      "cmap_energy_spread_kj_mol": 0.0001846267767594556
+    }
+  },
+  "production_coverage_by_ccd": {
+    "DIL": {
+      "case": "mixed",
+      "chain": "A",
+      "residue": "2",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        },
+        {
+          "center": "CB",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DTR": {
+      "case": "mixed",
+      "chain": "A",
+      "residue": "4",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DLY": {
+      "case": "mixed",
+      "chain": "A",
+      "residue": "5",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DAS": {
+      "case": "mixed",
+      "chain": "A",
+      "residue": "6",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DVA": {
+      "case": "all-d",
+      "chain": "A",
+      "residue": "1",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DPR": {
+      "case": "all-d",
+      "chain": "A",
+      "residue": "2",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DTH": {
+      "case": "all-d",
+      "chain": "A",
+      "residue": "3",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        },
+        {
+          "center": "CB",
+          "ccd_cip": "S",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DCY": {
+      "case": "all-d",
+      "chain": "A",
+      "residue": "4",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "S",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DPN": {
+      "case": "all-d",
+      "chain": "A",
+      "residue": "5",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DAL": {
+      "case": "remaining",
+      "chain": "A",
+      "residue": "2",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DAR": {
+      "case": "remaining",
+      "chain": "A",
+      "residue": "3",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DSG": {
+      "case": "remaining",
+      "chain": "A",
+      "residue": "4",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DGL": {
+      "case": "remaining",
+      "chain": "A",
+      "residue": "5",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DGN": {
+      "case": "remaining",
+      "chain": "A",
+      "residue": "6",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DHI": {
+      "case": "remaining",
+      "chain": "B",
+      "residue": "2",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DLE": {
+      "case": "remaining",
+      "chain": "B",
+      "residue": "3",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "MED": {
+      "case": "remaining",
+      "chain": "B",
+      "residue": "4",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DSN": {
+      "case": "remaining",
+      "chain": "B",
+      "residue": "5",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    },
+    "DTY": {
+      "case": "remaining",
+      "chain": "B",
+      "residue": "6",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ccd_cip": "R",
+          "frames_with_ccd_handedness": 1001
+        }
+      ]
+    }
+  }
+}

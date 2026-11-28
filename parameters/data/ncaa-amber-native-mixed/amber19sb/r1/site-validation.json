@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "forcefield": "amber19sb",
+  "water_model": "OPC",
+  "duration_ns": 10.0,
+  "frames": 1001,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "2bf4d614116b4523259763379c080f7433935a9af026d9215464d416d63e6f94",
+  "topology_ir_sha256": "01b9e02fa0b1d150ae57bfa9c0dd292c88f3a11b99123f593ef56864618b5dbe",
+  "sites": [
+    {
+      "residue_index": 1,
+      "chain": "A",
+      "residue": "2",
+      "resname": "DAL",
+      "native_residue": "ALA",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "atom_indices": [
+            14,
+            12,
+            20,
+            16
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5349385599999916,
+          "minimum_angstrom3": -3.105675000000003,
+          "maximum_angstrom3": -1.8217529999999984,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            10,
+            12
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2600396819148196,
+          "maximum_angstrom": 1.415662389130968,
+          "max_error_angstrom": 0.08066238913096813
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            20,
+            22
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2728707711311462,
+          "maximum_angstrom": 1.4409024949662625,
+          "max_error_angstrom": 0.10590249496626258
+        },
+        {
+          "names": [
+            "CA",
+            "CB"
+          ],
+          "atom_indices": [
+            14,
+            16
+          ],
+          "equilibrium_angstrom": 1.5260000000000002,
+          "minimum_angstrom": 1.4242541907960105,
+          "maximum_angstrom": 1.6486054712999108,
+          "max_error_angstrom": 0.1226054712999105
+        }
+      ],
+      "charge_e": -0.0
+    },
+    {
+      "chain": "A",
+      "residue": "3",
+      "resname": "HYP",
+      "residue_index": 2,
+      "native_residue": "HYP",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.452449059999997,
+          "atom_indices": [
+            33,
+            22,
+            35,
+            30
+          ],
+          "minimum_angstrom3": 2.032721999999998,
+          "maximum_angstrom3": 3.0526100000000036,
+          "frames_correct": 1001
+        },
+        {
+          "center": "CG",
+          "ordered_heavy_neighbors": [
+            "CB",
+            "CD",
+            "OD1"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": 2.570625108000004,
+          "atom_indices": [
+            26,
+            30,
+            23,
+            28
+          ],
+          "minimum_angstrom3": 2.041666999999993,
+          "maximum_angstrom3": 3.212424000000002,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            20,
+            22
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2728707711311462,
+          "maximum_angstrom": 1.4409024949662625,
+          "max_error_angstrom": 0.10590249496626258
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            35,
+            37
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2548306658669128,
+          "maximum_angstrom": 1.422286890890864,
+          "max_error_angstrom": 0.08728689089086394
+        },
+        {
+          "names": [
+            "CG",
+            "OD1"
+          ],
+          "atom_indices": [
+            26,
+            28
+          ],
+          "equilibrium_angstrom": 1.41,
+          "minimum_angstrom": 1.3355897573731237,
+          "maximum_angstrom": 1.5489351180730595,
+          "max_error_angstrom": 0.13893511807305958
+        }
+      ],
+      "charge_e": 0.0
+    },
+    {
+      "chain": "A",
+      "residue": "4",
+      "resname": "ALY",
+      "residue_index": 3,
+      "native_residue": "ALY",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.592800751000002,
+          "atom_indices": [
+            39,
+            37,
+            61,
+            41
+          ],
+          "minimum_angstrom3": 1.8533080000000188,
+          "maximum_angstrom3": 3.152610000000017,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            35,
+            37
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2548306658669128,
+          "maximum_angstrom": 1.422286890890864,
+          "max_error_angstrom": 0.08728689089086394
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            61,
+            63
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2628143173087647,
+          "maximum_angstrom": 1.4143196244130953,
+          "max_error_angstrom": 0.07931962441309537
+        },
+        {
+          "names": [
+            "NZ",
+            "CH"
+          ],
+          "atom_indices": [
+            53,
+            55
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.24402572320672,
+          "maximum_angstrom": 1.403887459877036,
+          "max_error_angstrom": 0.09097427679327996
+        }
+      ],
+      "charge_e": 1e-06
+    },
+    {
+      "chain": "A",
+      "residue": "5",
+      "resname": "MSE",
+      "residue_index": 4,
+      "native_residue": "MSE",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.5345235480000015,
+          "atom_indices": [
+            65,
+            63,
+            78,
+            67
+          ],
+          "minimum_angstrom3": 1.8780419999999909,
+          "maximum_angstrom3": 3.1627409999999974,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            61,
+            63
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2628143173087647,
+          "maximum_angstrom": 1.4143196244130953,
+          "max_error_angstrom": 0.07931962441309537
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            78,
+            80
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2488794977899185,
+          "maximum_angstrom": 1.4218649724921137,
+          "max_error_angstrom": 0.08686497249211378
+        },
+        {
+          "names": [
+            "CG",
+            "SE"
+          ],
+          "atom_indices": [
+            70,
+            73
+          ],
+          "equilibrium_angstrom": 1.9610000000000003,
+          "minimum_angstrom": 1.8379908623276684,
+          "maximum_angstrom": 2.0874386218521486,
+          "max_error_angstrom": 0.12643862185214827
+        },
+        {
+          "names": [
+            "SE",
+            "CE"
+          ],
+          "atom_indices": [
+            73,
+            74
+          ],
+          "equilibrium_angstrom": 1.9610000000000003,
+          "minimum_angstrom": 1.830081965377506,
+          "maximum_angstrom": 2.086360467416882,
+          "max_error_angstrom": 0.1309180346224943
+        }
+      ],
+      "charge_e": 2e-06
+    },
+    {
+      "chain": "A",
+      "residue": "6",
+      "resname": "SEP",
+      "residue_index": 5,
+      "native_residue": "SEP",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.5118205329999994,
+          "atom_indices": [
+            82,
+            80,
+            92,
+            84
+          ],
+          "minimum_angstrom3": 1.7095779999999965,
+          "maximum_angstrom3": 3.134785000000001,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            78,
+            80
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2488794977899185,
+          "maximum_angstrom": 1.4218649724921137,
+          "max_error_angstrom": 0.08686497249211378
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            92,
+            94
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2435433245367815,
+          "maximum_angstrom": 1.4179210133149178,
+          "max_error_angstrom": 0.09145667546321845
+        },
+        {
+          "names": [
+            "OG",
+            "P"
+          ],
+          "atom_indices": [
+            87,
+            88
+          ],
+          "equilibrium_angstrom": 1.6100000000000003,
+          "minimum_angstrom": 1.4643770006388372,
+          "maximum_angstrom": 1.6932217811025205,
+          "max_error_angstrom": 0.14562299936116307
+        }
+      ],
+      "charge_e": -2.0
+    },
+    {
+      "chain": "A",
+      "residue": "7",
+      "resname": "TPO",
+      "residue_index": 6,
+      "native_residue": "TPO",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.4385756499999998,
+          "atom_indices": [
+            96,
+            94,
+            109,
+            98
+          ],
+          "minimum_angstrom3": 1.6373699999999989,
+          "maximum_angstrom3": 3.1366829999999823,
+          "frames_correct": 1001
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": 2.325414093999997,
+          "atom_indices": [
+            98,
+            96,
+            104,
+            100
+          ],
+          "minimum_angstrom3": 1.553941000000009,
+          "maximum_angstrom3": 3.0691889999999935,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            92,
+            94
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2435433245367815,
+          "maximum_angstrom": 1.4179210133149178,
+          "max_error_angstrom": 0.09145667546321845
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            109,
+            111
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.248439025343249,
+          "maximum_angstrom": 1.4154504583347305,
+          "max_error_angstrom": 0.08656097465675106
+        },
+        {
+          "names": [
+            "OG1",
+            "P"
+          ],
+          "atom_indices": [
+            104,
+            105
+          ],
+          "equilibrium_angstrom": 1.6100000000000003,
+          "minimum_angstrom": 1.4300699283601483,
+          "maximum_angstrom": 1.6686821147240734,
+          "max_error_angstrom": 0.17993007163985197
+        }
+      ],
+      "charge_e": -2.0
+    },
+    {
+      "chain": "A",
+      "residue": "8",
+      "resname": "PTR",
+      "residue_index": 7,
+      "native_residue": "PTR",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.305973594,
+          "atom_indices": [
+            113,
+            111,
+            133,
+            115
+          ],
+          "minimum_angstrom3": 1.7953199999999945,
+          "maximum_angstrom3": 3.0567629999999926,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            109,
+            111
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.248439025343249,
+          "maximum_angstrom": 1.4154504583347305,
+          "max_error_angstrom": 0.08656097465675106
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            133,
+            135
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2539936203984439,
+          "maximum_angstrom": 1.4101772938180535,
+          "max_error_angstrom": 0.0810063796015561
+        },
+        {
+          "names": [
+            "OH",
+            "P"
+          ],
+          "atom_indices": [
+            128,
+            129
+          ],
+          "equilibrium_angstrom": 1.6100000000000003,
+          "minimum_angstrom": 1.4360013927569844,
+          "maximum_angstrom": 1.6579806995257824,
+          "max_error_angstrom": 0.17399860724301597
+        }
+      ],
+      "charge_e": -2.0
+    },
+    {
+      "chain": "A",
+      "residue": "9",
+      "resname": "4CF",
+      "residue_index": 8,
+      "native_residue": "CYF",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.3896541809999996,
+          "atom_indices": [
+            137,
+            135,
+            154,
+            139
+          ],
+          "minimum_angstrom3": 1.7538229999999961,
+          "maximum_angstrom3": 3.0733740000000034,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            133,
+            135
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2539936203984439,
+          "maximum_angstrom": 1.4101772938180535,
+          "max_error_angstrom": 0.0810063796015561
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            154,
+            156
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2541929676090515,
+          "maximum_angstrom": 1.408119313126556,
+          "max_error_angstrom": 0.08080703239094844
+        },
+        {
+          "names": [
+            "CZ",
+            "C1"
+          ],
+          "atom_indices": [
+            147,
+            152
+          ],
+          "equilibrium_angstrom": 1.4580000000000002,
+          "minimum_angstrom": 1.3719329429676954,
+          "maximum_angstrom": 1.5648961626893976,
+          "max_error_angstrom": 0.10689616268939739
+        },
+        {
+          "names": [
+            "C1",
+            "N1"
+          ],
+          "atom_indices": [
+            152,
+            153
+          ],
+          "equilibrium_angstrom": 1.15,
+          "minimum_angstrom": 1.0927945827098537,
+          "maximum_angstrom": 1.2203687967167947,
+          "max_error_angstrom": 0.07036879671679475
+        }
+      ],
+      "charge_e": 1e-06
+    },
+    {
+      "chain": "A",
+      "residue": "10",
+      "resname": "4II",
+      "residue_index": 9,
+      "native_residue": "AZF",
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": 2.621164662000001,
+          "atom_indices": [
+            158,
+            156,
+            176,
+            160
+          ],
+          "minimum_angstrom3": 1.8078419999999955,
+          "maximum_angstrom3": 3.1390459999999947,
+          "frames_correct": 1001
+        }
+      ],
+      "bonds": [
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            154,
+            156
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2541929676090515,
+          "maximum_angstrom": 1.408119313126556,
+          "max_error_angstrom": 0.08080703239094844
+        },
+        {
+          "names": [
+            "C",
+            "N"
+          ],
+          "atom_indices": [
+            176,
+            178
+          ],
+          "equilibrium_angstrom": 1.335,
+          "minimum_angstrom": 1.2573390314469701,
+          "maximum_angstrom": 1.4174272468102203,
+          "max_error_angstrom": 0.08242724681022029
+        },
+        {
+          "names": [
+            "CZ",
+            "N1"
+          ],
+          "atom_indices": [
+            168,
+            173
+          ],
+          "equilibrium_angstrom": 1.303,
+          "minimum_angstrom": 1.2109500402576474,
+          "maximum_angstrom": 1.3786225009044362,
+          "max_error_angstrom": 0.09204995974235253
+        },
+        {
+          "names": [
+            "N1",
+            "N2"
+          ],
+          "atom_indices": [
+            173,
+            174
+          ],
+          "equilibrium_angstrom": 1.23,
+          "minimum_angstrom": 1.1508692367076283,
+          "maximum_angstrom": 1.31988635874457,
+          "max_error_angstrom": 0.08988635874456996
+        },
+        {
+          "names": [
+            "N2",
+            "N3"
+          ],
+          "atom_indices": [
+            174,
+            175
+          ],
+          "equilibrium_angstrom": 1.135,
+          "minimum_angstrom": 1.078563859954522,
+          "maximum_angstrom": 1.194110547646237,
+          "max_error_angstrom": 0.05911054764623702
+        }
+      ],
+      "charge_e": -0.0
+    }
+  ],
+  "bond_tolerance_angstrom": 0.35
+}

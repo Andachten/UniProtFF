@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "passed",
+  "report": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-solvated/energy-parity/energy-parity.json",
+  "exports": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-solvated/exports",
+  "native_artifacts": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-solvated/energy-parity/native-qqx54q4s",
+  "engines": {
+    "openmm": {
+      "version": "8.6.1",
+      "platform": "Reference",
+      "grouped_kj_mol": {
+        "bond": 44.254619926789694,
+        "angle_and_urey_bradley": 71.3095525010491,
+        "torsion_and_improper": 101.54213050236454,
+        "cmap": -1.5147858739664892,
+        "lj_14": 11.944562498102597,
+        "coulomb_14": 1227.8743155178863,
+        "lj": 3749.458578746659,
+        "coulomb": -34828.73011441742,
+        "total": -29623.86114059854
+      }
+    },
+    "gromacs": {
+      "executable": "/home/b208/large_data/zb/design/UniProtFF/.local/gromacs-2026.4/bin/gmx",
+      "version": "2026.4",
+      "raw_kj_mol": {
+        "Bond": 44.2528,
+        "U-B": 71.3091,
+        "Proper Dih.": 90.5133,
+        "Improper Dih.": 11.0289,
+        "CMAP Dih.": -1.51483,
+        "LJ-14": 11.9449,
+        "Coulomb-14": 1227.87,
+        "LJ (SR)": 3749.46,
+        "Coulomb (SR)": -34828.8,
+        "Potential": -29623.9
+      },
+      "grouped_kj_mol": {
+        "bond": 44.2528,
+        "angle_and_urey_bradley": 71.3091,
+        "torsion_and_improper": 101.54220000000001,
+        "cmap": -1.51483,
+        "lj_14": 11.9449,
+        "coulomb_14": 1227.87,
+        "lj": 3749.46,
+        "coulomb": -34828.8,
+        "total": -29623.9
+      }
+    },
+    "amber": {
+      "executable": "/home/b208/large_data/zb/design/UniProtFF/.local/bin/pmemd26",
+      "version": "26",
+      "backend": "PMEMD",
+      "raw_kcal_mol": {
+        "BOND": 10.5771,
+        "ANGLE": 15.1815,
+        "DIHED": 21.6332,
+        "UB": 1.8619,
+        "IMP": 2.636,
+        "CMAP": -0.362,
+        "VDWAALS": 896.1421,
+        "EEL": -8324.464,
+        "HBOND": 0.0,
+        "1-4 VDW": 2.8548,
+        "1-4 EEL": 293.476,
+        "RESTRAINT": 0.0
+      },
+      "grouped_kj_mol": {
+        "bond": 44.2545864,
+        "angle_and_urey_bradley": 71.30958559999999,
+        "torsion_and_improper": 101.5423328,
+        "cmap": -1.514608,
+        "lj_14": 11.9444832,
+        "coulomb_14": 1227.9035840000001,
+        "lj": 3749.4585464,
+        "coulomb": -34829.557376000004,
+        "total": -29624.658865600006
+      },
+      "native_total_kj_mol": -29624.812
+    }
+  },
+  "terms": {
+    "bond": {
+      "values_kj_mol": {
+        "openmm": 44.254619926789694,
+        "gromacs": 44.2528,
+        "amber": 44.2545864
+      },
+      "spread_kj_mol": 0.001819926789693227,
+      "tolerance_kj_mol": 0.023319096494509226,
+      "passed": true
+    },
+    "angle_and_urey_bradley": {
+      "values_kj_mol": {
+        "openmm": 71.3095525010491,
+        "gromacs": 71.3091,
+        "amber": 71.30958559999999
+      },
+      "spread_kj_mol": 0.000485599999990427,
+      "tolerance_kj_mol": 0.02534821892,
+      "passed": true
+    },
+    "torsion_and_improper": {
+      "values_kj_mol": {
+        "openmm": 101.54213050236454,
+        "gromacs": 101.54220000000001,
+        "amber": 101.5423328
+      },
+      "spread_kj_mol": 0.00020229763545387414,
+      "tolerance_kj_mol": 0.02761567496,
+      "passed": true
+    },
+    "cmap": {
+      "values_kj_mol": {
+        "openmm": -1.5147858739664892,
+        "gromacs": -1.51483,
+        "amber": -1.514608
+      },
+      "spread_kj_mol": 0.00022199999999994446,
+      "tolerance_kj_mol": 0.02011361225,
+      "passed": true
+    },
+    "lj_14": {
+      "values_kj_mol": {
+        "openmm": 11.944562498102597,
+        "gromacs": 11.9449,
+        "amber": 11.9444832
+      },
+      "spread_kj_mol": 0.00041679999999999495,
+      "tolerance_kj_mol": 0.0208958675,
+      "passed": true
+    },
+    "coulomb_14": {
+      "values_kj_mol": {
+        "openmm": 1227.8743155178863,
+        "gromacs": 1227.87,
+        "amber": 1227.9035840000001
+      },
+      "spread_kj_mol": 0.033584000000246306,
+      "tolerance_kj_mol": 0.1120927688,
+      "passed": true
+    },
+    "lj": {
+      "values_kj_mol": {
+        "openmm": 3749.458578746659,
+        "gromacs": 3749.46,
+        "amber": 3749.4585464
+      },
+      "spread_kj_mol": 0.0014535999998770421,
+      "tolerance_kj_mol": 0.3012095,
+      "passed": true
+    },
+    "coulomb": {
+      "values_kj_mol": {
+        "openmm": -34828.73011441742,
+        "gromacs": -34828.8,
+        "amber": -34829.557376000004
+      },
+      "spread_kj_mol": 0.8272615825844696,
+      "tolerance_kj_mol": 2.6322168032,
+      "passed": true
+    },
+    "total": {
+      "values_kj_mol": {
+        "openmm": -29623.86114059854,
+        "gromacs": -29623.9,
+        "amber": -29624.658865600006
+      },
+      "spread_kj_mol": 0.7977250014664605,
+      "tolerance_kj_mol": 2.2418494149200003,
+      "passed": true
+    }
+  },
+  "reasons": [],
+  "unmatched_terms": {
+    "openmm": [],
+    "gromacs": [],
+    "amber": []
+  },
+  "energy_unit": "kJ/mol",
+  "hamiltonian": {
+    "boundary": "isolated",
+    "electrostatics": "complete direct Coulomb",
+    "van_der_waals": "complete direct Lennard-Jones, including exported pair overrides",
+    "outside_scope": [
+      "production PME, switching and dispersion corrections",
+      "forces",
+      "integration, constraints during dynamics and pressure"
+    ]
+  },
+  "comparison_tolerance": {
+    "absolute_kj_mol": 0.02,
+    "relative": 7.5e-05,
+    "basis": "native output precision and Amber charge conversion"
+  },
+  "input_sha256": {
+    "system.gro": "6b4568773b7d1efa570d01773806e8deef382e18ee26352621608059740557db",
+    "system.inpcrd": "075bc86062dfb16919aebae0ccf606e10def68cd1ef760c70d28790d787a5160",
+    "system.itp": "e23cfc77dff148da5a5039c377982360ad5c18c8ed4ef8ae285be906bac26a93",
+    "system.prmtop": "4b031c5c489c594c8f16908341ac8a5803475154d5090e33f91617e1cd20a697",
+    "system.top": "dd22bcee1ae7cccd73d66bfa5262b7dc82fbc5ad77b6d506f7be58380a8f7d70",
+    "system.xml": "6f4ece8ae3a70d271d22f88de6c393a6bbcfd452c137e7fb9fad9d62cf90a80e",
+    "topology-ir.json": "ab58f29c8bff00505ca7a3488ebcf20d070e87869ed6755e44b976b60d04f1f9",
+    "export-report.json": "78784baad1391021fa66dbb7bf5ed1e76672cad0c8934b8a2821ef73a97305f5"
+  },
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "topology_features": {
+    "cmaps": 2,
+    "nonbonded_exceptions": 2576,
+    "nonbonded_pair_overrides": 24,
+    "urey_bradleys": 51,
+    "harmonic_impropers": 9,
+    "virtual_sites": 0,
+    "constraints": 2271,
+    "coordination_pairs": 0
+  },
+  "coordinates": {
+    "atom_count": 2334,
+    "source": "topology-ir.json",
+    "constraints_projected": 2271,
+    "virtual_sites_recomputed": 0,
+    "max_displacement_nm": 1.0919432070421767e-05,
+    "gromacs_frame_sha256": "cacb5b11cf8b07e3632b351e8c3f3b1dbe52301a49cc5c2016298e168d408e98",
+    "amber_frame_sha256": "0c60cd1b76a2bc8e6fb3aaef4999f5e87759fa0976acd0970438086769ca5dbe",
+    "gromacs_cutoff_nm": 5.5,
+    "gromacs_box_length_nm": 13.75
+  }
+}

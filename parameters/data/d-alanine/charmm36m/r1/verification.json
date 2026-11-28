@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 3644,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "491f40c1634f2d59763f5bb03a9f6bc22272e72d06513864587ec32c41a814f5",
+  "checkpoint_sha256": "362594f4a6643e6ae2b0b46e1fcb2ddd4e53453f048b98e7e6f35eebbd545a58",
+  "energy_sha256": "aea65be1d284d901b369699dd5b8e6d45cfcbf85dc33184066dedaedae61a0a5",
+  "topology_sha256": "eac48d2026f61cd5704973ee5f58bac7b70bf08db064ce5efaf1765f2bc89643",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -51747.50958026662,
+    "Temperature": 299.9992978981025,
+    "Pressure": 9.048838519480515,
+    "Density": 1018.0534578911083
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc.json"
+  }
+}

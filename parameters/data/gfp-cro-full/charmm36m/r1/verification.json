@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 31983,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "099acb6df220e6528a247bc3f8f3ab55be7c74d31bc05588fe7f050e64480686",
+  "checkpoint_sha256": "468f0c853cbf18ed2d754ba016f5473c42d45393d2958e7aa01e5d2e000fa6e8",
+  "energy_sha256": "6652487071b638dac54db81280d698d99ae805f3707d058c574c2f1bb70a3e5c",
+  "topology_sha256": "335f0ed72cb74cabfd40e80d034b37354d9a60894cc1fe9c206e41c98a71cf44",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -429772.154532967,
+    "Temperature": 300.08787546353653,
+    "Pressure": 4.204797679320686,
+    "Density": 1049.2350913286716
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/gfp-full-1C4F-charmm36m-v2/md/trajectory-qc.json"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "exports": {
+    "schema_version": 1,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "num_atoms": 3644,
+    "total_charge_e": -1.0408340855860843e-17,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "amber": {
+        "topology": "system.prmtop",
+        "coordinates": "system.inpcrd",
+        "molecule": "system.mol2",
+        "representation": "CHAMBER prmtop",
+        "parameters": "system.frcmod"
+      },
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    },
+    "artifact_sha256": {
+      "system.cif": "84e8f5fbe3712e8f19fe4a15a61d027103a92248aee64124a34453c224b1ad2f",
+      "system.frcmod": "8a8cda16b79cb0556985ac05bd76e77a875659e16c8ee52658b9d3933ab3f159",
+      "system.gro": "77c2bf7a85a9501481190b1376ba5e240338a1220e32aa3be568cd1a2cb91e95",
+      "system.inpcrd": "2ed45c45c3f3d58662eaa4d32e6db6a7d63ed1a8326d5098a1a32bf7bbf2b5a0",
+      "system.itp": "e23cfc77dff148da5a5039c377982360ad5c18c8ed4ef8ae285be906bac26a93",
+      "system.mol2": "924f8bd3c63d47c976ba48d63a02ea77759f13cb1e378ac42a86849e6d070bc4",
+      "system.pdb": "28412aace4309f545bbc901bf1f68874f6f21a674c0c5c71757b76123ed8a805",
+      "system.prmtop": "86660bbd733c8ea571742608fa19a8f84bcc57f98b27faaea01b9f66f5a26074",
+      "system.top": "cd74d9213f77e1adc3eefb6863b2c6279245844dcdb2fec7072adee8344f1e9e",
+      "system.xml": "f1cbf99ab73ae84e4ab53f1219ddfc57fc3e67e4e4ba44be75a75fb7b6e8d719",
+      "topology-ir.json": "019d95b0c4d4ff084d62636a2c2b8d147d8a31f324e35d495f9feb861cbec6d7"
+    }
+  },
+  "native_parameters": {
+    "water_model": "CHARMM-modified TIP3P",
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/source.cif",
+    "source_sha256": "a5df6e0944aed6c3dd16fc209d5d670593fb8b1e23e7d3352f96da8e26550d78",
+    "model": 1,
+    "expected_charge_e": 0,
+    "explicit_gromacs_14": true,
+    "native_protein": {
+      "builder": "PSFGen and ParmEd",
+      "site_templates": [
+        {
+          "chain": "A",
+          "residue": "2",
+          "code": "DAL",
+          "native_template": "DALA",
+          "backbone_cmap": "official DALA CMAP, E_D(phi,psi)=E_L(-phi,-psi)",
+          "cmap_grid_size": 24,
+          "alpha_carbon_type": "CTD1",
+          "signed_alpha_volume_angstrom3": -2.5810535619999997,
+          "total_residue_charge_e": 0.0
+        },
+        {
+          "chain": "A",
+          "residue": "3",
+          "code": "ALY",
+          "native_template": "ALY",
+          "backbone_cmap": "native CHARMM side-chain acetylation",
+          "cmap_grid_size": 24,
+          "alpha_carbon_type": "CT1",
+          "signed_alpha_volume_angstrom3": 2.642460660000001,
+          "total_residue_charge_e": 1.734723475976807e-17
+        }
+      ],
+      "files_sha256": {
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_prot.rtf": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36m_prot.prm": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/toppar_water_ions.str": "54d5acdc55fd0b0b5f1969caca0cc178a5478968e3e510d01038bebf2be05804",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/prot/toppar_all36_prot_modify_res.str": "a7c615cfe823063444254333df12a07b6e8649d9a21c8af683f4ef1a81852843",
+        "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/prot/toppar_all36_prot_c36m_d_aminoacids.str": "1213b7ad85e440fece95eb8333c9d781a86eda5196c5e1ceab59a9a3c980e1c8"
+      },
+      "inferred_peptide_edges": [
+        {
+          "atoms": [
+            2,
+            5
+          ],
+          "distance_angstrom": 1.3742074079264748
+        },
+        {
+          "atoms": [
+            7,
+            10
+          ],
+          "distance_angstrom": 1.377687918216604
+        }
+      ],
+      "solute_translation_angstrom": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "box_vectors_nm": [
+    [
+      3.3963017931451436,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      3.3963017931451436,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      3.3963017931451436
+    ]
+  ],
+  "checks": [
+    {
+      "name": "total_charge",
+      "value": 1.0408340855860843e-17,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "energy_minimization",
+      "value": -17870.37603749156,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "bond_error_angstrom",
+      "value": 0.08212426750459034,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_error_degrees",
+      "value": 8.948929778994398,
+      "maximum": 40.0,
+      "passed": true
+    },
+    {
+      "name": "bond_drift_angstrom",
+      "value": 0.09741871053872164,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_drift_degrees",
+      "value": 7.75123511836496,
+      "maximum": 40.0,
+      "passed": true
+    }
+  ]
+}

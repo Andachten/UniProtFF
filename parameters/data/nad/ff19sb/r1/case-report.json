@@ -1,0 +1,50 @@
+{
+  "cofactor": "nad",
+  "native_solute_charge_e": -1.0001019962353817,
+  "native_input": {
+    "water_model": "OPC",
+    "water_molecules": 2217,
+    "charge_roundoff": {
+      "target_charge_e": 0,
+      "original_charge_e": -8.982982414985734e-05,
+      "solute_atoms": 70,
+      "delta_per_solute_atom_e": 1.2832832021408191e-06
+    },
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nad/ff19sb/native/solvated.inpcrd",
+    "model": 1,
+    "forcefield_xml": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nad/ff19sb/native/solvated.prmtop",
+    "native_format": "Amber prmtop/inpcrd",
+    "inputs_sha256": {
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nad/ff19sb/native/solvated.prmtop": "194449671add6e0388822975f582f0f3b51bb1b6b6e58be434e21b5756cec3c7",
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nad/ff19sb/native/solvated.inpcrd": "bfa333872ec99e72e7c92d083ffd4f1649b77c2a10fa4c34c75209c682cb10eb"
+    }
+  },
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "quality_report": "validation-attempts/attempt-ndyrciel/qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "num_atoms": 8939,
+      "total_charge_e": 3.4954678040932663e-16,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "validation-attempts/attempt-ndyrciel/exports"
+    }
+  }
+}

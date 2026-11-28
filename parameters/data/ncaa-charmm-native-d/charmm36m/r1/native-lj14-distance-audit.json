@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "production_TPR_sha256": "cc39aa274312124f029c7c91c55596fb5f5dc2e222b6d1ed09c8d6c95453ea44",
+  "tuple_units": [
+    "angstrom",
+    "kcal/mol"
+  ],
+  "matching_pairs": [
+    {
+      "particles_zero_based": [
+        12,
+        22
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        22,
+        46
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        46,
+        60
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        60,
+        72
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        72,
+        83
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        83,
+        100
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        100,
+        115
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        115,
+        133
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        156,
+        175
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        175,
+        194
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        194,
+        216
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        216,
+        233
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        233,
+        253
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        253,
+        264
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        264,
+        278
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        301,
+        325
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    },
+    {
+      "particles_zero_based": [
+        325,
+        346
+      ],
+      "type": "NH1",
+      "published_sigma_angstrom": 2.7617860262350518,
+      "published_epsilon_kcal_mol": 0.2,
+      "OpenMM_before": [
+        0.27617860262350524,
+        0.2
+      ],
+      "OpenMM_after": [
+        2.7617860262350518,
+        0.2
+      ],
+      "Amber_after": [
+        2.7617860262350518,
+        0.19999999999999998
+      ],
+      "compiled_GROMACS_after": [
+        2.761785998044192,
+        0.19999998794163376
+      ]
+    }
+  ],
+  "previous_LJ14_Amber_minus_OpenMM_kj_mol": -8.600616380855428,
+  "explained_LJ14_delta_kj_mol": -8.600741851836679,
+  "old_frame_sha256": "c3861fe5ca652dfcb6adaefb73837b975e57d5a1172dff2576160602eeaca5ad"
+}

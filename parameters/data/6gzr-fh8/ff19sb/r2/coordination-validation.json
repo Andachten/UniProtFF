@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "frames": 1001,
+  "units": "angstrom",
+  "matched_pairs": [
+    {
+      "atom_indices": [
+        5,
+        2
+      ],
+      "mean": 2.771778221778222,
+      "sd": 0.33342624627274203,
+      "minimum": 2.06,
+      "maximum": 3.41
+    },
+    {
+      "atom_indices": [
+        5,
+        3
+      ],
+      "mean": 2.8014485514485514,
+      "sd": 0.34328261919846137,
+      "minimum": 2.1,
+      "maximum": 3.3800000000000003
+    },
+    {
+      "atom_indices": [
+        5,
+        4
+      ],
+      "mean": 0.9601698301698303,
+      "sd": 0.005004606157165674,
+      "minimum": 0.95,
+      "maximum": 0.97
+    }
+  ]
+}

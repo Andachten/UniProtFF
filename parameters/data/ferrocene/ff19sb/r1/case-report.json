@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "cofactor": "ferrocene",
+  "charge_e": 0,
+  "Fe_oxidation_state": 2,
+  "hapticity": [
+    5,
+    5
+  ],
+  "fe_c_distances_angstrom": [
+    2.0389088985063863,
+    2.0392986180392105,
+    2.0392362534618917,
+    2.039198474640014,
+    2.0393149938336763,
+    2.038898353793338,
+    2.0392889097835343,
+    2.0392248775483672,
+    2.039188985320296,
+    2.0393045625642094
+  ],
+  "spin_multiplicity": 1,
+  "quantum_method": "ORCA 6.1.1 PBE0/x2c-SVPall, scalar-relativistic X2C",
+  "scope": "Flexible, fixed-hapticity local harmonic model of the eclipsed minimum in explicit water",
+  "rotational_model": "Local curvature fit; the periodic Cp–Cp rotation barrier was not fitted",
+  "nonbonded_reference": "https://doi.org/10.1021/jp062896l",
+  "nonbonded_mixing": "Parent-family Lennard-Jones mixing with published single-site coefficients",
+  "charges": "X2C ESP, restrained and symmetry-constrained",
+  "charge_reference": null,
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "num_atoms": 2313,
+      "total_charge_e": 3.3306690738754696e-16,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  }
+}

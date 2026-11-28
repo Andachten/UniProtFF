@@ -1,0 +1,524 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ForceField>
+  <AtomTypes>
+    <Type name="5l1-site-00" class="5l1-site-00" element="Pt" mass="195.078" />
+    <Type name="5l1-site-01" class="5l1-site-01" element="N" mass="14.007" />
+    <Type name="5l1-site-02" class="5l1-site-02" element="N" mass="14.007" />
+    <Type name="5l1-site-03" class="5l1-site-03" element="N" mass="14.007" />
+    <Type name="5l1-site-04" class="5l1-site-04" element="N" mass="14.007" />
+    <Type name="5l1-site-05" class="5l1-site-05" element="C" mass="12.011" />
+    <Type name="5l1-site-06" class="5l1-site-06" element="N" mass="14.007" />
+    <Type name="5l1-site-07" class="5l1-site-07" element="C" mass="12.011" />
+    <Type name="5l1-site-08" class="5l1-site-08" element="N" mass="14.007" />
+    <Type name="5l1-site-09" class="5l1-site-09" element="C" mass="12.011" />
+    <Type name="5l1-site-10" class="5l1-site-10" element="N" mass="14.007" />
+    <Type name="5l1-site-11" class="5l1-site-11" element="C" mass="12.011" />
+    <Type name="5l1-site-12" class="5l1-site-12" element="C" mass="12.011" />
+    <Type name="5l1-site-13" class="5l1-site-13" element="C" mass="12.011" />
+    <Type name="5l1-site-14" class="5l1-site-14" element="C" mass="12.011" />
+    <Type name="5l1-site-15" class="5l1-site-15" element="C" mass="12.011" />
+    <Type name="5l1-site-16" class="5l1-site-16" element="C" mass="12.011" />
+    <Type name="5l1-site-17" class="5l1-site-17" element="C" mass="12.011" />
+    <Type name="5l1-site-18" class="5l1-site-18" element="C" mass="12.011" />
+    <Type name="5l1-site-19" class="5l1-site-19" element="C" mass="12.011" />
+    <Type name="5l1-site-20" class="5l1-site-20" element="C" mass="12.011" />
+    <Type name="5l1-site-21" class="5l1-site-21" element="C" mass="12.011" />
+    <Type name="5l1-site-22" class="5l1-site-22" element="C" mass="12.011" />
+    <Type name="5l1-site-23" class="5l1-site-23" element="C" mass="12.011" />
+    <Type name="5l1-site-24" class="5l1-site-24" element="C" mass="12.011" />
+    <Type name="5l1-site-25" class="5l1-site-25" element="C" mass="12.011" />
+    <Type name="5l1-site-26" class="5l1-site-26" element="C" mass="12.011" />
+    <Type name="5l1-site-27" class="5l1-site-27" element="F" mass="18.998" />
+    <Type name="5l1-site-28" class="5l1-site-28" element="C" mass="12.011" />
+    <Type name="5l1-site-29" class="5l1-site-29" element="C" mass="12.011" />
+    <Type name="5l1-site-30" class="5l1-site-30" element="C" mass="12.011" />
+    <Type name="5l1-site-31" class="5l1-site-31" element="C" mass="12.011" />
+    <Type name="5l1-site-32" class="5l1-site-32" element="F" mass="18.998" />
+    <Type name="5l1-site-33" class="5l1-site-33" element="C" mass="12.011" />
+    <Type name="5l1-site-34" class="5l1-site-34" element="C" mass="12.011" />
+    <Type name="5l1-site-35" class="5l1-site-35" element="C" mass="12.011" />
+    <Type name="5l1-site-36" class="5l1-site-36" element="C" mass="12.011" />
+    <Type name="5l1-site-37" class="5l1-site-37" element="C" mass="12.011" />
+    <Type name="5l1-site-38" class="5l1-site-38" element="C" mass="12.011" />
+    <Type name="5l1-site-39" class="5l1-site-39" element="H" mass="1.008" />
+    <Type name="5l1-site-40" class="5l1-site-40" element="H" mass="1.008" />
+    <Type name="5l1-site-41" class="5l1-site-41" element="H" mass="1.008" />
+    <Type name="5l1-site-42" class="5l1-site-42" element="H" mass="1.008" />
+    <Type name="5l1-site-43" class="5l1-site-43" element="H" mass="1.008" />
+    <Type name="5l1-site-44" class="5l1-site-44" element="H" mass="1.008" />
+    <Type name="5l1-site-45" class="5l1-site-45" element="H" mass="1.008" />
+    <Type name="5l1-site-46" class="5l1-site-46" element="H" mass="1.008" />
+    <Type name="5l1-site-47" class="5l1-site-47" element="H" mass="1.008" />
+    <Type name="5l1-site-48" class="5l1-site-48" element="H" mass="1.008" />
+    <Type name="5l1-site-49" class="5l1-site-49" element="H" mass="1.008" />
+    <Type name="5l1-site-50" class="5l1-site-50" element="H" mass="1.008" />
+    <Type name="5l1-site-51" class="5l1-site-51" element="H" mass="1.008" />
+    <Type name="5l1-site-52" class="5l1-site-52" element="H" mass="1.008" />
+    <Type name="5l1-site-53" class="5l1-site-53" element="H" mass="1.008" />
+    <Type name="5l1-site-54" class="5l1-site-54" element="H" mass="1.008" />
+    <Type name="5l1-site-55" class="5l1-site-55" element="H" mass="1.008" />
+    <Type name="5l1-site-56" class="5l1-site-56" element="H" mass="1.008" />
+    <Type name="5l1-site-57" class="5l1-site-57" element="H" mass="1.008" />
+    <Type name="5l1-site-58" class="5l1-site-58" element="H" mass="1.008" />
+    <Type name="5l1-site-59" class="5l1-site-59" element="H" mass="1.008" />
+    <Type name="5l1-site-60" class="5l1-site-60" element="H" mass="1.008" />
+    <Type name="5l1-site-61" class="5l1-site-61" element="H" mass="1.008" />
+    <Type name="5l1-site-62" class="5l1-site-62" element="H" mass="1.008" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="5L1_7V3T">
+      <Atom name="PT1" type="5l1-site-00" charge="-1.0536207676994307" />
+      <Atom name="N7" type="5l1-site-01" charge="0.1798675948730732" />
+      <Atom name="N6" type="5l1-site-02" charge="-0.3201059269869775" />
+      <Atom name="N5" type="5l1-site-03" charge="-0.4523974578705195" />
+      <Atom name="N3" type="5l1-site-04" charge="-0.24090119184796138" />
+      <Atom name="C19" type="5l1-site-05" charge="0.2343994948820108" />
+      <Atom name="N1" type="5l1-site-06" charge="0.3193563683167325" />
+      <Atom name="C28" type="5l1-site-07" charge="0.4273020152422839" />
+      <Atom name="N4" type="5l1-site-08" charge="0.22539939573225384" />
+      <Atom name="C25" type="5l1-site-09" charge="0.7232622774222965" />
+      <Atom name="N2" type="5l1-site-10" charge="-0.4061688444659031" />
+      <Atom name="C27" type="5l1-site-11" charge="-0.2158672382326339" />
+      <Atom name="C11" type="5l1-site-12" charge="0.43653430952676064" />
+      <Atom name="C17" type="5l1-site-13" charge="-0.17464224217905436" />
+      <Atom name="C18" type="5l1-site-14" charge="-0.22275226495210365" />
+      <Atom name="C15" type="5l1-site-15" charge="-0.3838549873338316" />
+      <Atom name="C24" type="5l1-site-16" charge="-0.39405650505662293" />
+      <Atom name="C26" type="5l1-site-17" charge="-0.18351642588242004" />
+      <Atom name="C16" type="5l1-site-18" charge="0.6610165415140044" />
+      <Atom name="C14" type="5l1-site-19" charge="0.023049667579746417" />
+      <Atom name="C29" type="5l1-site-20" charge="-0.4608351259264536" />
+      <Atom name="C23" type="5l1-site-21" charge="0.0320909325415485" />
+      <Atom name="C20" type="5l1-site-22" charge="-0.4312583484597557" />
+      <Atom name="C22" type="5l1-site-23" charge="-0.27374289793871254" />
+      <Atom name="C5" type="5l1-site-24" charge="0.2347696012236555" />
+      <Atom name="C21" type="5l1-site-25" charge="0.11566717125739545" />
+      <Atom name="C6" type="5l1-site-26" charge="-0.4405504233505774" />
+      <Atom name="F2" type="5l1-site-27" charge="-0.18118827922876668" />
+      <Atom name="C13" type="5l1-site-28" charge="-0.2540972273787722" />
+      <Atom name="C10" type="5l1-site-29" charge="-0.594309910988942" />
+      <Atom name="C12" type="5l1-site-30" charge="0.09854127034308544" />
+      <Atom name="C1" type="5l1-site-31" charge="-0.1315552549239393" />
+      <Atom name="F1" type="5l1-site-32" charge="-0.17002861150247792" />
+      <Atom name="C4" type="5l1-site-33" charge="-0.2457215350406371" />
+      <Atom name="C9" type="5l1-site-34" charge="0.4937940647178931" />
+      <Atom name="C7" type="5l1-site-35" charge="0.45228428752853217" />
+      <Atom name="C8" type="5l1-site-36" charge="-0.5593180745875264" />
+      <Atom name="C3" type="5l1-site-37" charge="-0.05540171935309232" />
+      <Atom name="C2" type="5l1-site-38" charge="-0.18914156442939078" />
+      <Atom name="H27" type="5l1-site-39" charge="0.2297046527595086" />
+      <Atom name="H17" type="5l1-site-40" charge="0.21935866324824102" />
+      <Atom name="H18" type="5l1-site-41" charge="0.2265333792667746" />
+      <Atom name="H15" type="5l1-site-42" charge="0.2001076665174834" />
+      <Atom name="H24" type="5l1-site-43" charge="0.20089761258040945" />
+      <Atom name="H26" type="5l1-site-44" charge="0.2241262085168574" />
+      <Atom name="H14" type="5l1-site-45" charge="0.14669179016659936" />
+      <Atom name="H3C" type="5l1-site-46" charge="0.18095990079662466" />
+      <Atom name="H3A" type="5l1-site-47" charge="0.1809599007966245" />
+      <Atom name="H3B" type="5l1-site-48" charge="0.18095990079662477" />
+      <Atom name="H23" type="5l1-site-49" charge="0.1457907499205342" />
+      <Atom name="H2A" type="5l1-site-50" charge="0.1700303548404304" />
+      <Atom name="H2B" type="5l1-site-51" charge="0.1700303548404304" />
+      <Atom name="H2C" type="5l1-site-52" charge="0.17003035484043044" />
+      <Atom name="H22" type="5l1-site-53" charge="0.17794448301864313" />
+      <Atom name="H21" type="5l1-site-54" charge="0.11973748094789755" />
+      <Atom name="H13" type="5l1-site-55" charge="0.17437249171175118" />
+      <Atom name="H10" type="5l1-site-56" charge="0.21612953804356527" />
+      <Atom name="H12" type="5l1-site-57" charge="0.11972323671827229" />
+      <Atom name="H1" type="5l1-site-58" charge="0.17423855889628187" />
+      <Atom name="H4" type="5l1-site-59" charge="0.1773343622133276" />
+      <Atom name="H8" type="5l1-site-60" charge="0.24191415948603254" />
+      <Atom name="H3" type="5l1-site-61" charge="0.15708069566288735" />
+      <Atom name="H2" type="5l1-site-62" charge="0.17304133632899862" />
+      <Bond atomName1="C17" atomName2="C18" />
+      <Bond atomName1="N4" atomName2="C18" />
+      <Bond atomName1="N3" atomName2="C17" />
+      <Bond atomName1="C1" atomName2="C2" />
+      <Bond atomName1="C3" atomName2="C2" />
+      <Bond atomName1="C15" atomName2="C14" />
+      <Bond atomName1="C15" atomName2="C16" />
+      <Bond atomName1="N4" atomName2="C20" />
+      <Bond atomName1="C19" atomName2="N4" />
+      <Bond atomName1="C14" atomName2="C13" />
+      <Bond atomName1="N1" atomName2="C1" />
+      <Bond atomName1="C4" atomName2="C3" />
+      <Bond atomName1="N3" atomName2="C16" />
+      <Bond atomName1="N3" atomName2="C19" />
+      <Bond atomName1="N2" atomName2="C16" />
+      <Bond atomName1="PT1" atomName2="C19" />
+      <Bond atomName1="C13" atomName2="C12" />
+      <Bond atomName1="N1" atomName2="C5" />
+      <Bond atomName1="PT1" atomName2="N1" />
+      <Bond atomName1="C5" atomName2="C4" />
+      <Bond atomName1="N2" atomName2="C12" />
+      <Bond atomName1="N7" atomName2="C29" />
+      <Bond atomName1="C5" atomName2="C6" />
+      <Bond atomName1="PT1" atomName2="C28" />
+      <Bond atomName1="PT1" atomName2="C11" />
+      <Bond atomName1="N7" atomName2="C28" />
+      <Bond atomName1="N7" atomName2="C27" />
+      <Bond atomName1="C11" atomName2="C6" />
+      <Bond atomName1="C6" atomName2="C7" />
+      <Bond atomName1="N6" atomName2="C28" />
+      <Bond atomName1="C11" atomName2="C10" />
+      <Bond atomName1="F1" atomName2="C7" />
+      <Bond atomName1="C27" atomName2="C26" />
+      <Bond atomName1="C7" atomName2="C8" />
+      <Bond atomName1="N6" atomName2="C26" />
+      <Bond atomName1="N6" atomName2="C25" />
+      <Bond atomName1="N5" atomName2="C25" />
+      <Bond atomName1="N5" atomName2="C21" />
+      <Bond atomName1="C10" atomName2="C9" />
+      <Bond atomName1="C25" atomName2="C24" />
+      <Bond atomName1="C9" atomName2="C8" />
+      <Bond atomName1="C22" atomName2="C21" />
+      <Bond atomName1="F2" atomName2="C9" />
+      <Bond atomName1="C24" atomName2="C23" />
+      <Bond atomName1="C23" atomName2="C22" />
+      <Bond atomName1="C27" atomName2="H27" />
+      <Bond atomName1="C17" atomName2="H17" />
+      <Bond atomName1="C18" atomName2="H18" />
+      <Bond atomName1="C15" atomName2="H15" />
+      <Bond atomName1="C24" atomName2="H24" />
+      <Bond atomName1="C26" atomName2="H26" />
+      <Bond atomName1="C14" atomName2="H14" />
+      <Bond atomName1="C29" atomName2="H3C" />
+      <Bond atomName1="C29" atomName2="H3A" />
+      <Bond atomName1="C29" atomName2="H3B" />
+      <Bond atomName1="C23" atomName2="H23" />
+      <Bond atomName1="C20" atomName2="H2A" />
+      <Bond atomName1="C20" atomName2="H2B" />
+      <Bond atomName1="C20" atomName2="H2C" />
+      <Bond atomName1="C22" atomName2="H22" />
+      <Bond atomName1="C21" atomName2="H21" />
+      <Bond atomName1="C13" atomName2="H13" />
+      <Bond atomName1="C10" atomName2="H10" />
+      <Bond atomName1="C12" atomName2="H12" />
+      <Bond atomName1="C1" atomName2="H1" />
+      <Bond atomName1="C4" atomName2="H4" />
+      <Bond atomName1="C8" atomName2="H8" />
+      <Bond atomName1="C3" atomName2="H3" />
+      <Bond atomName1="C2" atomName2="H2" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="1.0" lj14scale="1.0">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="5l1-site-00" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-01" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-02" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-03" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-04" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-05" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-06" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-07" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-08" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-09" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-10" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-11" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-12" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-13" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-14" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-15" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-16" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-17" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-18" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-19" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-20" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-21" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-22" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-23" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-24" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-25" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-26" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-27" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-28" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-29" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-30" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-31" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-32" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-33" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-34" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-35" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-36" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-37" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-38" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-39" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-40" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-41" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-42" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-43" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-44" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-45" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-46" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-47" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-48" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-49" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-50" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-51" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-52" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-53" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-54" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-55" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-56" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-57" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-58" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-59" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-60" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-61" sigma="1.0" epsilon="0.0" />
+    <Atom type="5l1-site-62" sigma="1.0" epsilon="0.0" />
+  </NonbondedForce>
+  <LennardJonesForce lj14scale="1.0">
+    <Atom type="5l1-site-00" sigma="0.3659" epsilon="4.41412" />
+    <Atom type="5l1-site-01" sigma="0.3296325257119256" epsilon="0.8368000000000001" sigma14="0.3296325257119256" epsilon14="0.8368000000000001" />
+    <Atom type="5l1-site-02" sigma="0.3296325257119256" epsilon="0.8368000000000001" sigma14="0.3296325257119256" epsilon14="0.8368000000000001" />
+    <Atom type="5l1-site-03" sigma="0.33675971545704825" epsilon="0.25104" sigma14="0.33675971545704825" epsilon14="0.25104" />
+    <Atom type="5l1-site-04" sigma="0.3296325257119256" epsilon="0.8368000000000001" sigma14="0.3296325257119256" epsilon14="0.8368000000000001" />
+    <Atom type="5l1-site-05" sigma="0.39199543598174935" epsilon="0.08368" sigma14="0.39199543598174935" epsilon14="0.08368" />
+    <Atom type="5l1-site-06" sigma="0.33675971545704825" epsilon="0.25104" sigma14="0.33675971545704825" epsilon14="0.25104" />
+    <Atom type="5l1-site-07" sigma="0.39199543598174935" epsilon="0.08368" sigma14="0.39199543598174935" epsilon14="0.08368" />
+    <Atom type="5l1-site-08" sigma="0.3296325257119256" epsilon="0.8368000000000001" sigma14="0.3296325257119256" epsilon14="0.8368000000000001" />
+    <Atom type="5l1-site-09" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-10" sigma="0.33675971545704825" epsilon="0.25104" sigma14="0.33675971545704825" epsilon14="0.25104" />
+    <Atom type="5l1-site-11" sigma="0.37417746161894255" epsilon="0.20920000000000002" sigma14="0.37417746161894255" epsilon14="0.20920000000000002" />
+    <Atom type="5l1-site-12" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-13" sigma="0.37417746161894255" epsilon="0.20920000000000002" sigma14="0.37417746161894255" epsilon14="0.20920000000000002" />
+    <Atom type="5l1-site-14" sigma="0.37417746161894255" epsilon="0.20920000000000002" sigma14="0.37417746161894255" epsilon14="0.20920000000000002" />
+    <Atom type="5l1-site-15" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-16" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-17" sigma="0.37417746161894255" epsilon="0.20920000000000002" sigma14="0.37417746161894255" epsilon14="0.20920000000000002" />
+    <Atom type="5l1-site-18" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-19" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-20" sigma="0.3652684744375391" epsilon="0.32635200000000003" sigma14="0.3385415128933289" epsilon14="0.04184" />
+    <Atom type="5l1-site-21" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-22" sigma="0.3652684744375391" epsilon="0.32635200000000003" sigma14="0.3385415128933289" epsilon14="0.04184" />
+    <Atom type="5l1-site-23" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-24" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-25" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-26" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-27" sigma="0.30290556416771536" epsilon="0.50208" sigma14="0.30290556416771536" epsilon14="0.50208" />
+    <Atom type="5l1-site-28" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-29" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-30" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-31" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-32" sigma="0.30290556416771536" epsilon="0.50208" sigma14="0.30290556416771536" epsilon14="0.50208" />
+    <Atom type="5l1-site-33" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-34" sigma="0.3385415128933289" epsilon="0.29288000000000003" sigma14="0.3385415128933289" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-35" sigma="0.3385415128933289" epsilon="0.29288000000000003" sigma14="0.3385415128933289" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-36" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-37" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-38" sigma="0.3550053212045624" epsilon="0.29288000000000003" sigma14="0.3550053212045624" epsilon14="0.29288000000000003" />
+    <Atom type="5l1-site-39" sigma="0.16036176926526108" epsilon="0.192464" sigma14="0.16036176926526108" epsilon14="0.192464" />
+    <Atom type="5l1-site-40" sigma="0.16036176926526108" epsilon="0.192464" sigma14="0.16036176926526108" epsilon14="0.192464" />
+    <Atom type="5l1-site-41" sigma="0.16036176926526108" epsilon="0.192464" sigma14="0.16036176926526108" epsilon14="0.192464" />
+    <Atom type="5l1-site-42" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-43" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-44" sigma="0.16036176926526108" epsilon="0.192464" sigma14="0.16036176926526108" epsilon14="0.192464" />
+    <Atom type="5l1-site-45" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-46" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-47" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-48" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-49" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-50" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-51" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-52" sigma="0.23876085646161097" epsilon="0.100416" sigma14="0.23876085646161097" epsilon14="0.100416" />
+    <Atom type="5l1-site-53" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-54" sigma="0.19599771799087468" epsilon="0.192464" sigma14="0.19599771799087468" epsilon14="0.192464" />
+    <Atom type="5l1-site-55" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-56" sigma="0.19599771799087468" epsilon="0.192464" sigma14="0.19599771799087468" epsilon14="0.192464" />
+    <Atom type="5l1-site-57" sigma="0.19599771799087468" epsilon="0.192464" sigma14="0.19599771799087468" epsilon14="0.192464" />
+    <Atom type="5l1-site-58" sigma="0.19599771799087468" epsilon="0.192464" sigma14="0.19599771799087468" epsilon14="0.192464" />
+    <Atom type="5l1-site-59" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-60" sigma="0.19599771799087468" epsilon="0.192464" sigma14="0.19599771799087468" epsilon14="0.192464" />
+    <Atom type="5l1-site-61" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+    <Atom type="5l1-site-62" sigma="0.24200372779564178" epsilon="0.12552" sigma14="0.24200372779564178" epsilon14="0.12552" />
+  </LennardJonesForce>
+  <HarmonicBondForce>
+    <Bond length="0.2081944429833786" k="74813.75472949908" type1="5l1-site-00" type2="5l1-site-05" />
+    <Bond length="0.21089518203136326" k="66432.21834345534" type1="5l1-site-00" type2="5l1-site-06" />
+    <Bond length="0.1983933876631716" k="109696.58497422186" type1="5l1-site-00" type2="5l1-site-07" />
+    <Bond length="0.20475868526673616" k="91232.87495359927" type1="5l1-site-00" type2="5l1-site-12" />
+    <Bond length="0.136423896145161" k="289796.35095267696" type1="5l1-site-01" type2="5l1-site-07" />
+    <Bond length="0.13908259775942952" k="259923.06116868366" type1="5l1-site-01" type2="5l1-site-11" />
+    <Bond length="0.14585882871600697" k="210394.7677615268" type1="5l1-site-01" type2="5l1-site-20" />
+    <Bond length="0.13810592758180038" k="249416.51683794262" type1="5l1-site-02" type2="5l1-site-07" />
+    <Bond length="0.14310236128880477" k="211423.72458141524" type1="5l1-site-02" type2="5l1-site-09" />
+    <Bond length="0.1395208749618847" k="251080.9343946974" type1="5l1-site-02" type2="5l1-site-17" />
+    <Bond length="0.1336424365699451" k="318820.48999572" type1="5l1-site-03" type2="5l1-site-09" />
+    <Bond length="0.1344688609442775" k="329014.5647039585" type1="5l1-site-03" type2="5l1-site-25" />
+    <Bond length="0.13820749395331275" k="248039.10156341086" type1="5l1-site-04" type2="5l1-site-05" />
+    <Bond length="0.13941930765807797" k="250026.39462236193" type1="5l1-site-04" type2="5l1-site-13" />
+    <Bond length="0.14309021978023345" k="211770.68703996818" type1="5l1-site-04" type2="5l1-site-18" />
+    <Bond length="0.13632007521147152" k="293454.37890749314" type1="5l1-site-05" type2="5l1-site-08" />
+    <Bond length="0.13770719239579202" k="255133.0808037066" type1="5l1-site-06" type2="5l1-site-24" />
+    <Bond length="0.13511148182989788" k="322557.00059490086" type1="5l1-site-06" type2="5l1-site-31" />
+    <Bond length="0.13905922421031278" k="258107.47678583342" type1="5l1-site-08" type2="5l1-site-14" />
+    <Bond length="0.14587245501390167" k="210701.83307891036" type1="5l1-site-08" type2="5l1-site-22" />
+    <Bond length="0.14054733204044756" k="299683.331926189" type1="5l1-site-09" type2="5l1-site-16" />
+    <Bond length="0.1336723063177876" k="317795.2616607163" type1="5l1-site-10" type2="5l1-site-18" />
+    <Bond length="0.13444745021970808" k="329475.42301959934" type1="5l1-site-10" type2="5l1-site-30" />
+    <Bond length="0.13669461901623872" k="412883.5683437855" type1="5l1-site-11" type2="5l1-site-17" />
+    <Bond length="0.10943622867908337" k="331735.75313024706" type1="5l1-site-11" type2="5l1-site-39" />
+    <Bond length="0.1437852758886554" k="242610.4984017456" type1="5l1-site-12" type2="5l1-site-26" />
+    <Bond length="0.1408619884734098" k="306941.901696603" type1="5l1-site-12" type2="5l1-site-29" />
+    <Bond length="0.13674228597583946" k="411291.06817650265" type1="5l1-site-13" type2="5l1-site-14" />
+    <Bond length="0.10939719411926126" k="332867.3218494238" type1="5l1-site-13" type2="5l1-site-40" />
+    <Bond length="0.10945251603097222" k="331382.3664536933" type1="5l1-site-14" type2="5l1-site-41" />
+    <Bond length="0.14060508727488183" k="298542.07145910535" type1="5l1-site-15" type2="5l1-site-18" />
+    <Bond length="0.14009817454749454" k="336997.3477985595" type1="5l1-site-15" type2="5l1-site-19" />
+    <Bond length="0.10990497184394188" k="313109.9898310831" type1="5l1-site-15" type2="5l1-site-42" />
+    <Bond length="0.1400922978609569" k="337160.5712743014" type1="5l1-site-16" type2="5l1-site-21" />
+    <Bond length="0.10989793052562302" k="313182.2881900414" type1="5l1-site-16" type2="5l1-site-43" />
+    <Bond length="0.10938287910813381" k="332945.7954936185" type1="5l1-site-17" type2="5l1-site-44" />
+    <Bond length="0.14033328771881667" k="331019.6296908765" type1="5l1-site-19" type2="5l1-site-28" />
+    <Bond length="0.11000913083731532" k="311208.6712704392" type1="5l1-site-19" type2="5l1-site-45" />
+    <Bond length="0.11060260673826915" k="295012.84880097146" type1="5l1-site-20" type2="5l1-site-46" />
+    <Bond length="0.11055849547653972" k="296054.3266374711" type1="5l1-site-20" type2="5l1-site-47" />
+    <Bond length="0.11083677535343657" k="289355.49325719173" type1="5l1-site-20" type2="5l1-site-48" />
+    <Bond length="0.14033494222220486" k="331121.5020973286" type1="5l1-site-21" type2="5l1-site-23" />
+    <Bond length="0.11001308075242236" k="311053.562055483" type1="5l1-site-21" type2="5l1-site-49" />
+    <Bond length="0.11058449677803601" k="295445.3487391954" type1="5l1-site-22" type2="5l1-site-50" />
+    <Bond length="0.11083881161365457" k="289276.91648158326" type1="5l1-site-22" type2="5l1-site-51" />
+    <Bond length="0.11061120901106605" k="294974.3423184107" type1="5l1-site-22" type2="5l1-site-52" />
+    <Bond length="0.1403163844055163" k="317711.4378104085" type1="5l1-site-23" type2="5l1-site-25" />
+    <Bond length="0.1099521335143328" k="312607.6602573899" type1="5l1-site-23" type2="5l1-site-53" />
+    <Bond length="0.14683351289716548" k="213885.52320401644" type1="5l1-site-24" type2="5l1-site-26" />
+    <Bond length="0.14120116340371822" k="293319.31859749265" type1="5l1-site-24" type2="5l1-site-33" />
+    <Bond length="0.11032797410940909" k="302130.73412521405" type1="5l1-site-25" type2="5l1-site-54" />
+    <Bond length="0.1413999794204171" k="282225.3895327779" type1="5l1-site-26" type2="5l1-site-35" />
+    <Bond length="0.1349422757234325" k="284087.3599433237" type1="5l1-site-27" type2="5l1-site-34" />
+    <Bond length="0.14029972810655356" k="318315.734981672" type1="5l1-site-28" type2="5l1-site-30" />
+    <Bond length="0.10994854941904038" k="312691.23968284344" type1="5l1-site-28" type2="5l1-site-55" />
+    <Bond length="0.13994304046536535" k="312299.7259631152" type1="5l1-site-29" type2="5l1-site-34" />
+    <Bond length="0.10987367045081536" k="307214.941940938" type1="5l1-site-29" type2="5l1-site-56" />
+    <Bond length="0.11033112270380648" k="302147.02219966456" type1="5l1-site-30" type2="5l1-site-57" />
+    <Bond length="0.13963090851287482" k="333178.9149288067" type1="5l1-site-31" type2="5l1-site-38" />
+    <Bond length="0.10979878777370962" k="313770.37399920786" type1="5l1-site-31" type2="5l1-site-58" />
+    <Bond length="0.1354581427257138" k="271185.3724622992" type1="5l1-site-32" type2="5l1-site-35" />
+    <Bond length="0.13983073230261303" k="340995.582448008" type1="5l1-site-33" type2="5l1-site-37" />
+    <Bond length="0.109439687308944" k="322266.5520907143" type1="5l1-site-33" type2="5l1-site-59" />
+    <Bond length="0.13984741694260217" k="324972.80157266516" type1="5l1-site-34" type2="5l1-site-36" />
+    <Bond length="0.1396545736260278" k="327688.5127832785" type1="5l1-site-35" type2="5l1-site-36" />
+    <Bond length="0.1097826569556812" k="315844.86296432297" type1="5l1-site-36" type2="5l1-site-60" />
+    <Bond length="0.14020737741892808" k="332779.9841806021" type1="5l1-site-37" type2="5l1-site-38" />
+    <Bond length="0.11002032090958991" k="310724.6386024434" type1="5l1-site-37" type2="5l1-site-61" />
+    <Bond length="0.10986167841620068" k="314587.4784845943" type1="5l1-site-38" type2="5l1-site-62" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle angle="2.200827263456954" k="649.0607341864951" type1="5l1-site-00" type2="5l1-site-05" type3="5l1-site-04" />
+    <Angle angle="2.2658849821766576" k="616.2922773328863" type1="5l1-site-00" type2="5l1-site-05" type3="5l1-site-08" />
+    <Angle angle="2.015760215601535" k="691.1941123291932" type1="5l1-site-00" type2="5l1-site-06" type3="5l1-site-24" />
+    <Angle angle="2.1729949708140044" k="699.0725271478497" type1="5l1-site-00" type2="5l1-site-06" type3="5l1-site-31" />
+    <Angle angle="2.245285708603047" k="616.5483757497037" type1="5l1-site-00" type2="5l1-site-07" type3="5l1-site-01" />
+    <Angle angle="2.2143359835092906" k="664.8727304478585" type1="5l1-site-00" type2="5l1-site-07" type3="5l1-site-02" />
+    <Angle angle="1.9888923291845073" k="604.7501766854543" type1="5l1-site-00" type2="5l1-site-12" type3="5l1-site-26" />
+    <Angle angle="2.223485658431489" k="624.85800084933" type1="5l1-site-00" type2="5l1-site-12" type3="5l1-site-29" />
+    <Angle angle="1.8235032846522574" k="567.2005825922857" type1="5l1-site-01" type2="5l1-site-07" type3="5l1-site-02" />
+    <Angle angle="1.8688600613306017" k="477.03159054941557" type1="5l1-site-01" type2="5l1-site-11" type3="5l1-site-17" />
+    <Angle angle="2.1283670887459" k="259.5962566484171" type1="5l1-site-01" type2="5l1-site-11" type3="5l1-site-39" />
+    <Angle angle="1.9057882738791563" k="415.5313818668039" type1="5l1-site-01" type2="5l1-site-20" type3="5l1-site-46" />
+    <Angle angle="1.906208354792201" k="473.49566943154827" type1="5l1-site-01" type2="5l1-site-20" type3="5l1-site-47" />
+    <Angle angle="1.9188185675255924" k="398.853454887529" type1="5l1-site-01" type2="5l1-site-20" type3="5l1-site-48" />
+    <Angle angle="2.0343601365705557" k="608.2903350770246" type1="5l1-site-02" type2="5l1-site-09" type3="5l1-site-03" />
+    <Angle angle="2.083687793631104" k="701.1740218287769" type1="5l1-site-02" type2="5l1-site-09" type3="5l1-site-16" />
+    <Angle angle="1.8578060461453343" k="461.5845952780645" type1="5l1-site-02" type2="5l1-site-17" type3="5l1-site-11" />
+    <Angle angle="2.132491051148492" k="251.69325593712415" type1="5l1-site-02" type2="5l1-site-17" type3="5l1-site-44" />
+    <Angle angle="2.1651363944299087" k="640.6028774649265" type1="5l1-site-03" type2="5l1-site-09" type3="5l1-site-16" />
+    <Angle angle="2.1495916959123664" k="625.4371162212163" type1="5l1-site-03" type2="5l1-site-25" type3="5l1-site-23" />
+    <Angle angle="2.028704123827956" k="274.32998708715706" type1="5l1-site-03" type2="5l1-site-25" type3="5l1-site-54" />
+    <Angle angle="1.8152521751796373" k="567.2653690897689" type1="5l1-site-04" type2="5l1-site-05" type3="5l1-site-08" />
+    <Angle angle="1.8544709986007184" k="462.5282143162918" type1="5l1-site-04" type2="5l1-site-13" type3="5l1-site-14" />
+    <Angle angle="2.1368250906489568" k="253.1560634232353" type1="5l1-site-04" type2="5l1-site-13" type3="5l1-site-40" />
+    <Angle angle="2.031959231087794" k="608.3736252975648" type1="5l1-site-04" type2="5l1-site-18" type3="5l1-site-10" />
+    <Angle angle="2.087421297362668" k="704.1971307860192" type1="5l1-site-04" type2="5l1-site-18" type3="5l1-site-15" />
+    <Angle angle="1.6843164712721685" k="822.5465694666254" type1="5l1-site-05" type2="5l1-site-00" type3="5l1-site-06" />
+    <Angle angle="1.5601223797039578" k="759.9537474433436" type1="5l1-site-05" type2="5l1-site-00" type3="5l1-site-07" />
+    <Angle angle="3.02356556509172" k="1138.3893206517748" type1="5l1-site-05" type2="5l1-site-00" type3="5l1-site-12" />
+    <Angle angle="1.941006694324677" k="572.8111240347084" type1="5l1-site-05" type2="5l1-site-04" type3="5l1-site-13" />
+    <Angle angle="2.176234665648412" k="621.093973975056" type1="5l1-site-05" type2="5l1-site-04" type3="5l1-site-18" />
+    <Angle angle="1.9471099003863113" k="567.2609347084043" type1="5l1-site-05" type2="5l1-site-08" type3="5l1-site-14" />
+    <Angle angle="2.183149030637388" k="525.6690599157191" type1="5l1-site-05" type2="5l1-site-08" type3="5l1-site-22" />
+    <Angle angle="3.0253789114734086" k="894.5769958293969" type1="5l1-site-06" type2="5l1-site-00" type3="5l1-site-07" />
+    <Angle angle="1.3954913545152579" k="830.8616303486664" type1="5l1-site-06" type2="5l1-site-00" type3="5l1-site-12" />
+    <Angle angle="1.9929350478461938" k="556.0702504162607" type1="5l1-site-06" type2="5l1-site-24" type3="5l1-site-26" />
+    <Angle angle="2.08467561624251" k="667.7899475887049" type1="5l1-site-06" type2="5l1-site-24" type3="5l1-site-33" />
+    <Angle angle="2.142973895267738" k="700.8102948567596" type1="5l1-site-06" type2="5l1-site-31" type3="5l1-site-38" />
+    <Angle angle="2.029716430864649" k="268.31267498321023" type1="5l1-site-06" type2="5l1-site-31" type3="5l1-site-58" />
+    <Angle angle="1.6491181937451935" k="757.7629872084988" type1="5l1-site-07" type2="5l1-site-00" type3="5l1-site-12" />
+    <Angle angle="1.9404861029454634" k="561.231473153816" type1="5l1-site-07" type2="5l1-site-01" type3="5l1-site-11" />
+    <Angle angle="2.183370984379762" k="528.7850569190804" type1="5l1-site-07" type2="5l1-site-01" type3="5l1-site-20" />
+    <Angle angle="2.18712436026002" k="617.3337177007803" type1="5l1-site-07" type2="5l1-site-02" type3="5l1-site-09" />
+    <Angle angle="1.9340762748131104" k="574.3701869927689" type1="5l1-site-07" type2="5l1-site-02" type3="5l1-site-17" />
+    <Angle angle="1.8668777156340264" k="482.53567808270077" type1="5l1-site-08" type2="5l1-site-14" type3="5l1-site-13" />
+    <Angle angle="2.1309086582807835" k="260.0844515788952" type1="5l1-site-08" type2="5l1-site-14" type3="5l1-site-41" />
+    <Angle angle="1.9071912792296712" k="477.92932651189324" type1="5l1-site-08" type2="5l1-site-22" type3="5l1-site-50" />
+    <Angle angle="1.9192503620038315" k="412.00643685654325" type1="5l1-site-08" type2="5l1-site-22" type3="5l1-site-51" />
+    <Angle angle="1.908609570050284" k="427.0623071356413" type1="5l1-site-08" type2="5l1-site-22" type3="5l1-site-52" />
+    <Angle angle="2.161837097939911" k="580.4068115772104" type1="5l1-site-09" type2="5l1-site-02" type3="5l1-site-17" />
+    <Angle angle="2.05503977841916" k="1075.5016973577813" type1="5l1-site-09" type2="5l1-site-03" type3="5l1-site-25" />
+    <Angle angle="2.053217857548961" k="747.3398204621775" type1="5l1-site-09" type2="5l1-site-16" type3="5l1-site-21" />
+    <Angle angle="2.1095587373348126" k="258.6878653301061" type1="5l1-site-09" type2="5l1-site-16" type3="5l1-site-43" />
+    <Angle angle="2.163716546996173" k="639.3520251477504" type1="5l1-site-10" type2="5l1-site-18" type3="5l1-site-15" />
+    <Angle angle="2.149457779333142" k="621.6131462312062" type1="5l1-site-10" type2="5l1-site-30" type3="5l1-site-28" />
+    <Angle angle="2.028300469204388" k="275.40491011037244" type1="5l1-site-10" type2="5l1-site-30" type3="5l1-site-57" />
+    <Angle angle="2.159046791002094" k="555.4448200105572" type1="5l1-site-11" type2="5l1-site-01" type3="5l1-site-20" />
+    <Angle angle="2.2924387436392246" k="232.19614481800193" type1="5l1-site-11" type2="5l1-site-17" type3="5l1-site-44" />
+    <Angle angle="2.0306806982294963" k="516.3137940053193" type1="5l1-site-12" type2="5l1-site-26" type3="5l1-site-24" />
+    <Angle angle="2.0699192824558463" k="598.1234904839803" type1="5l1-site-12" type2="5l1-site-26" type3="5l1-site-35" />
+    <Angle angle="2.1005721366245234" k="624.6034441307379" type1="5l1-site-12" type2="5l1-site-29" type3="5l1-site-34" />
+    <Angle angle="2.1294998808626158" k="240.40718880553126" type1="5l1-site-12" type2="5l1-site-29" type3="5l1-site-56" />
+    <Angle angle="2.165503199254902" k="580.268668956237" type1="5l1-site-13" type2="5l1-site-04" type3="5l1-site-18" />
+    <Angle angle="2.2853962930593736" k="234.08414058697645" type1="5l1-site-13" type2="5l1-site-14" type3="5l1-site-41" />
+    <Angle angle="2.152683140364339" k="560.7451465532806" type1="5l1-site-14" type2="5l1-site-08" type3="5l1-site-22" />
+    <Angle angle="2.291531267294432" k="234.05210001259243" type1="5l1-site-14" type2="5l1-site-13" type3="5l1-site-40" />
+    <Angle angle="2.078629991152141" k="755.5213120998047" type1="5l1-site-15" type2="5l1-site-19" type3="5l1-site-28" />
+    <Angle angle="2.0952153061893792" k="253.83030156730223" type1="5l1-site-15" type2="5l1-site-19" type3="5l1-site-45" />
+    <Angle angle="2.0778312703440296" k="755.836513141815" type1="5l1-site-16" type2="5l1-site-21" type3="5l1-site-23" />
+    <Angle angle="2.095464221223282" k="253.79204830417208" type1="5l1-site-16" type2="5l1-site-21" type3="5l1-site-49" />
+    <Angle angle="2.285948872316647" k="233.94264183528279" type1="5l1-site-17" type2="5l1-site-11" type3="5l1-site-39" />
+    <Angle angle="2.056268927875587" k="1073.8473048446274" type1="5l1-site-18" type2="5l1-site-10" type3="5l1-site-30" />
+    <Angle angle="2.0530905413662306" k="747.7367968071383" type1="5l1-site-18" type2="5l1-site-15" type3="5l1-site-19" />
+    <Angle angle="2.110727970951689" k="260.2214991596236" type1="5l1-site-18" type2="5l1-site-15" type3="5l1-site-42" />
+    <Angle angle="2.1189762353079553" k="263.837624394716" type1="5l1-site-19" type2="5l1-site-15" type3="5l1-site-42" />
+    <Angle angle="2.064889218938898" k="774.7801619287043" type1="5l1-site-19" type2="5l1-site-28" type3="5l1-site-30" />
+    <Angle angle="2.11821060890843" k="252.9129411564826" type1="5l1-site-19" type2="5l1-site-28" type3="5l1-site-55" />
+    <Angle angle="2.120091875422915" k="262.11616767450596" type1="5l1-site-21" type2="5l1-site-16" type3="5l1-site-43" />
+    <Angle angle="2.0653449645731614" k="773.8948979853155" type1="5l1-site-21" type2="5l1-site-23" type3="5l1-site-25" />
+    <Angle angle="2.1180859503849003" k="252.81166182487226" type1="5l1-site-21" type2="5l1-site-23" type3="5l1-site-53" />
+    <Angle angle="2.1097637978228727" k="255.3274388888716" type1="5l1-site-23" type2="5l1-site-21" type3="5l1-site-49" />
+    <Angle angle="2.1048526207972547" k="303.6130777153546" type1="5l1-site-23" type2="5l1-site-25" type3="5l1-site-54" />
+    <Angle angle="2.094059075417347" k="643.8068309214653" type1="5l1-site-24" type2="5l1-site-06" type3="5l1-site-31" />
+    <Angle angle="2.1825850503150863" k="569.4943899360276" type1="5l1-site-24" type2="5l1-site-26" type3="5l1-site-35" />
+    <Angle angle="2.0978851995130183" k="723.8305043517618" type1="5l1-site-24" type2="5l1-site-33" type3="5l1-site-37" />
+    <Angle angle="2.0850233799138285" k="252.25831978634858" type1="5l1-site-24" type2="5l1-site-33" type3="5l1-site-59" />
+    <Angle angle="2.099752157533648" k="254.35697462762502" type1="5l1-site-25" type2="5l1-site-23" type3="5l1-site-53" />
+    <Angle angle="2.068846638479235" k="552.8451375639588" type1="5l1-site-26" type2="5l1-site-12" type3="5l1-site-29" />
+    <Angle angle="2.2055361310059824" k="583.6134505942251" type1="5l1-site-26" type2="5l1-site-24" type3="5l1-site-33" />
+    <Angle angle="2.108204745470529" k="440.0671964401937" type1="5l1-site-26" type2="5l1-site-35" type3="5l1-site-32" />
+    <Angle angle="2.1445929625529034" k="675.8409481148043" type1="5l1-site-26" type2="5l1-site-35" type3="5l1-site-36" />
+    <Angle angle="2.079250038671633" k="442.3195398533281" type1="5l1-site-27" type2="5l1-site-34" type3="5l1-site-29" />
+    <Angle angle="2.0669184322221055" k="439.7191503882169" type1="5l1-site-27" type2="5l1-site-34" type3="5l1-site-36" />
+    <Angle angle="2.1091940774846334" k="255.23513423215155" type1="5l1-site-28" type2="5l1-site-19" type3="5l1-site-45" />
+    <Angle angle="2.105398083198242" k="305.51341495118095" type1="5l1-site-28" type2="5l1-site-30" type3="5l1-site-57" />
+    <Angle angle="2.1370166907178128" k="710.2360886646173" type1="5l1-site-29" type2="5l1-site-34" type3="5l1-site-36" />
+    <Angle angle="2.1000806831264587" k="254.73473756124517" type1="5l1-site-30" type2="5l1-site-28" type3="5l1-site-55" />
+    <Angle angle="2.063103079575779" k="758.2204306837147" type1="5l1-site-31" type2="5l1-site-38" type3="5l1-site-37" />
+    <Angle angle="2.0894613737393506" k="252.55648893421056" type1="5l1-site-31" type2="5l1-site-38" type3="5l1-site-62" />
+    <Angle angle="2.0303875050781417" k="442.67131062002085" type1="5l1-site-32" type2="5l1-site-35" type3="5l1-site-36" />
+    <Angle angle="2.082928952863581" k="752.4009033766944" type1="5l1-site-33" type2="5l1-site-37" type3="5l1-site-38" />
+    <Angle angle="2.0928975559924954" k="254.82594056581706" type1="5l1-site-33" type2="5l1-site-37" type3="5l1-site-61" />
+    <Angle angle="2.0531096333267893" k="252.65781124521502" type1="5l1-site-34" type2="5l1-site-29" type3="5l1-site-56" />
+    <Angle angle="2.0451193155256076" k="693.8907080225537" type1="5l1-site-34" type2="5l1-site-36" type3="5l1-site-35" />
+    <Angle angle="2.1290244328531145" k="237.1563959202872" type1="5l1-site-34" type2="5l1-site-36" type3="5l1-site-60" />
+    <Angle angle="2.1090209151992307" k="235.58383969146593" type1="5l1-site-35" type2="5l1-site-36" type3="5l1-site-60" />
+    <Angle angle="2.1002689237479784" k="255.69741515257712" type1="5l1-site-37" type2="5l1-site-33" type3="5l1-site-59" />
+    <Angle angle="2.1306208535972564" k="251.4879624374661" type1="5l1-site-37" type2="5l1-site-38" type3="5l1-site-62" />
+    <Angle angle="2.1104791617785255" k="276.9709263709298" type1="5l1-site-38" type2="5l1-site-31" type3="5l1-site-58" />
+    <Angle angle="2.1073135793667266" k="254.92936937764455" type1="5l1-site-38" type2="5l1-site-37" type3="5l1-site-61" />
+    <Angle angle="1.9224067949820778" k="289.3946911142465" type1="5l1-site-46" type2="5l1-site-20" type3="5l1-site-47" />
+    <Angle angle="1.9047468917209756" k="286.7406175436514" type1="5l1-site-46" type2="5l1-site-20" type3="5l1-site-48" />
+    <Angle angle="1.9058795519901017" k="281.7438804412677" type1="5l1-site-47" type2="5l1-site-20" type3="5l1-site-48" />
+    <Angle angle="1.9031612105266256" k="279.70197216748824" type1="5l1-site-50" type2="5l1-site-22" type3="5l1-site-51" />
+    <Angle angle="1.9189279221600204" k="294.2472694934949" type1="5l1-site-50" type2="5l1-site-22" type3="5l1-site-52" />
+    <Angle angle="1.9066893287726734" k="282.7367153830033" type1="5l1-site-51" type2="5l1-site-22" type3="5l1-site-52" />
+  </HarmonicAngleForce>
+</ForceField>

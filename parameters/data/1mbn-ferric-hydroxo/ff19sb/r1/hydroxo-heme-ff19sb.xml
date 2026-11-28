@@ -1,0 +1,358 @@
+<ForceField>
+  <Info>
+    <DateGenerated>2026-11-27</DateGenerated>
+  </Info>
+  <AtomTypes>
+    <Type element="Fe" name="UPFF_MBN_AMB_FE" class="UPFF_MBN_AMB_FE" mass="55.85" />
+    <Type element="N" name="UPFF_MBN_AMB_NP" class="UPFF_MBN_AMB_NP" mass="14.01" />
+    <Type element="C" name="UPFF_MBN_AMB_CC" class="UPFF_MBN_AMB_CC" mass="12.01" />
+    <Type element="C" name="UPFF_MBN_AMB_CB" class="UPFF_MBN_AMB_CB" mass="12.01" />
+    <Type element="C" name="UPFF_MBN_AMB_CT" class="UPFF_MBN_AMB_CT" mass="12.01" />
+    <Type element="H" name="UPFF_MBN_AMB_HC" class="UPFF_MBN_AMB_HC" mass="1.008" />
+    <Type element="C" name="UPFF_MBN_AMB_C" class="UPFF_MBN_AMB_C" mass="12.01" />
+    <Type element="O" name="UPFF_MBN_AMB_O2" class="UPFF_MBN_AMB_O2" mass="16.0" />
+    <Type element="C" name="UPFF_MBN_AMB_CD" class="UPFF_MBN_AMB_CD" mass="12.01" />
+    <Type element="N" name="UPFF_MBN_AMB_NO" class="UPFF_MBN_AMB_NO" mass="14.01" />
+    <Type element="C" name="UPFF_MBN_AMB_CY" class="UPFF_MBN_AMB_CY" mass="12.01" />
+    <Type element="C" name="UPFF_MBN_AMB_CX" class="UPFF_MBN_AMB_CX" mass="12.01" />
+    <Type name="UPFF_MBN_HYDROXO_O" class="UPFF_MBN_HYDROXO_O" element="O" mass="15.9994" />
+    <Type name="UPFF_MBN_HYDROXO_H" class="UPFF_MBN_HYDROXO_H" element="H" mass="1.008" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="HEM">
+      <Atom name="FE" type="UPFF_MBN_AMB_FE" charge="1.25" />
+      <Atom name="NA" type="UPFF_MBN_AMB_NP" charge="-0.18" />
+      <Atom name="C1A" type="UPFF_MBN_AMB_CC" charge="0.029999999999999995" />
+      <Atom name="C2A" type="UPFF_MBN_AMB_CB" charge="-0.02" />
+      <Atom name="CAA" type="UPFF_MBN_AMB_CT" charge="-0.16" />
+      <Atom name="HP71" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HP72" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="CBA" type="UPFF_MBN_AMB_CT" charge="-0.3" />
+      <Atom name="HP73" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HP74" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="CGA" type="UPFF_MBN_AMB_C" charge="0.3" />
+      <Atom name="O1A" type="UPFF_MBN_AMB_O2" charge="-0.5" />
+      <Atom name="O2A" type="UPFF_MBN_AMB_O2" charge="-0.5" />
+      <Atom name="C3A" type="UPFF_MBN_AMB_CB" charge="0.02" />
+      <Atom name="CMA" type="UPFF_MBN_AMB_CT" charge="-0.265" />
+      <Atom name="HM81" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM82" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM83" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="C4A" type="UPFF_MBN_AMB_CC" charge="0.02" />
+      <Atom name="CHB" type="UPFF_MBN_AMB_CD" charge="-0.10999999999999999" />
+      <Atom name="HDM" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="C1B" type="UPFF_MBN_AMB_CC" charge="0.029999999999999995" />
+      <Atom name="NB" type="UPFF_MBN_AMB_NO" charge="-0.18" />
+      <Atom name="C2B" type="UPFF_MBN_AMB_CB" charge="0.02" />
+      <Atom name="CMB" type="UPFF_MBN_AMB_CT" charge="-0.265" />
+      <Atom name="HM11" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM12" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM13" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="C3B" type="UPFF_MBN_AMB_CB" charge="-0.049999999999999996" />
+      <Atom name="CAB" type="UPFF_MBN_AMB_CY" charge="-0.12999999999999998" />
+      <Atom name="HV2" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="CBB" type="UPFF_MBN_AMB_CX" charge="-0.3" />
+      <Atom name="HVC2" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HVT2" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="C4B" type="UPFF_MBN_AMB_CC" charge="0.02" />
+      <Atom name="CHC" type="UPFF_MBN_AMB_CD" charge="-0.10999999999999999" />
+      <Atom name="HAM" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="C1C" type="UPFF_MBN_AMB_CC" charge="0.029999999999999995" />
+      <Atom name="NC" type="UPFF_MBN_AMB_NP" charge="-0.18" />
+      <Atom name="C2C" type="UPFF_MBN_AMB_CB" charge="0.02" />
+      <Atom name="CMC" type="UPFF_MBN_AMB_CT" charge="-0.265" />
+      <Atom name="HM31" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM32" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM33" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="C3C" type="UPFF_MBN_AMB_CB" charge="-0.049999999999999996" />
+      <Atom name="CAC" type="UPFF_MBN_AMB_CY" charge="-0.11999999999999998" />
+      <Atom name="HV4" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="CBC" type="UPFF_MBN_AMB_CX" charge="-0.3" />
+      <Atom name="HVC4" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HVT4" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="C4C" type="UPFF_MBN_AMB_CC" charge="0.02" />
+      <Atom name="CHD" type="UPFF_MBN_AMB_CD" charge="-0.10999999999999999" />
+      <Atom name="HBM" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="C1D" type="UPFF_MBN_AMB_CC" charge="0.029999999999999995" />
+      <Atom name="ND" type="UPFF_MBN_AMB_NO" charge="-0.18" />
+      <Atom name="C2D" type="UPFF_MBN_AMB_CB" charge="0.02" />
+      <Atom name="CMD" type="UPFF_MBN_AMB_CT" charge="-0.265" />
+      <Atom name="HM51" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM52" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="HM53" type="UPFF_MBN_AMB_HC" charge="0.075" />
+      <Atom name="C3D" type="UPFF_MBN_AMB_CB" charge="-0.02" />
+      <Atom name="C4D" type="UPFF_MBN_AMB_CC" charge="0.02" />
+      <Atom name="CHA" type="UPFF_MBN_AMB_CD" charge="-0.10999999999999999" />
+      <Atom name="HGM" type="UPFF_MBN_AMB_HC" charge="0.15" />
+      <Atom name="CAD" type="UPFF_MBN_AMB_CT" charge="-0.16" />
+      <Atom name="HP61" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HP62" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="CBD" type="UPFF_MBN_AMB_CT" charge="-0.3" />
+      <Atom name="HP63" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="HP64" type="UPFF_MBN_AMB_HC" charge="0.09999999999999999" />
+      <Atom name="CGD" type="UPFF_MBN_AMB_C" charge="0.3" />
+      <Atom name="O1D" type="UPFF_MBN_AMB_O2" charge="-0.5" />
+      <Atom name="O2D" type="UPFF_MBN_AMB_O2" charge="-0.5" />
+      <Bond atomName1="FE" atomName2="NA" />
+      <Bond atomName1="FE" atomName2="NB" />
+      <Bond atomName1="FE" atomName2="NC" />
+      <Bond atomName1="FE" atomName2="ND" />
+      <Bond atomName1="NA" atomName2="C1A" />
+      <Bond atomName1="NA" atomName2="C4A" />
+      <Bond atomName1="C1A" atomName2="C2A" />
+      <Bond atomName1="C1A" atomName2="CHA" />
+      <Bond atomName1="C2A" atomName2="CAA" />
+      <Bond atomName1="C2A" atomName2="C3A" />
+      <Bond atomName1="CAA" atomName2="CBA" />
+      <Bond atomName1="CAA" atomName2="HP71" />
+      <Bond atomName1="CAA" atomName2="HP72" />
+      <Bond atomName1="CBA" atomName2="CGA" />
+      <Bond atomName1="CBA" atomName2="HP73" />
+      <Bond atomName1="CBA" atomName2="HP74" />
+      <Bond atomName1="CGA" atomName2="O1A" />
+      <Bond atomName1="CGA" atomName2="O2A" />
+      <Bond atomName1="C3A" atomName2="CMA" />
+      <Bond atomName1="C3A" atomName2="C4A" />
+      <Bond atomName1="CMA" atomName2="HM81" />
+      <Bond atomName1="CMA" atomName2="HM82" />
+      <Bond atomName1="CMA" atomName2="HM83" />
+      <Bond atomName1="C4A" atomName2="CHB" />
+      <Bond atomName1="CHB" atomName2="C1B" />
+      <Bond atomName1="CHB" atomName2="HDM" />
+      <Bond atomName1="C1B" atomName2="NB" />
+      <Bond atomName1="C1B" atomName2="C2B" />
+      <Bond atomName1="NB" atomName2="C4B" />
+      <Bond atomName1="C2B" atomName2="CMB" />
+      <Bond atomName1="C2B" atomName2="C3B" />
+      <Bond atomName1="CMB" atomName2="HM11" />
+      <Bond atomName1="CMB" atomName2="HM12" />
+      <Bond atomName1="CMB" atomName2="HM13" />
+      <Bond atomName1="C3B" atomName2="CAB" />
+      <Bond atomName1="C3B" atomName2="C4B" />
+      <Bond atomName1="CAB" atomName2="CBB" />
+      <Bond atomName1="CAB" atomName2="HV2" />
+      <Bond atomName1="CBB" atomName2="HVC2" />
+      <Bond atomName1="CBB" atomName2="HVT2" />
+      <Bond atomName1="C4B" atomName2="CHC" />
+      <Bond atomName1="CHC" atomName2="C1C" />
+      <Bond atomName1="CHC" atomName2="HAM" />
+      <Bond atomName1="C1C" atomName2="NC" />
+      <Bond atomName1="C1C" atomName2="C2C" />
+      <Bond atomName1="NC" atomName2="C4C" />
+      <Bond atomName1="C2C" atomName2="CMC" />
+      <Bond atomName1="C2C" atomName2="C3C" />
+      <Bond atomName1="CMC" atomName2="HM31" />
+      <Bond atomName1="CMC" atomName2="HM32" />
+      <Bond atomName1="CMC" atomName2="HM33" />
+      <Bond atomName1="C3C" atomName2="CAC" />
+      <Bond atomName1="C3C" atomName2="C4C" />
+      <Bond atomName1="CAC" atomName2="CBC" />
+      <Bond atomName1="CAC" atomName2="HV4" />
+      <Bond atomName1="CBC" atomName2="HVC4" />
+      <Bond atomName1="CBC" atomName2="HVT4" />
+      <Bond atomName1="C4C" atomName2="CHD" />
+      <Bond atomName1="CHD" atomName2="C1D" />
+      <Bond atomName1="CHD" atomName2="HBM" />
+      <Bond atomName1="C1D" atomName2="ND" />
+      <Bond atomName1="C1D" atomName2="C2D" />
+      <Bond atomName1="ND" atomName2="C4D" />
+      <Bond atomName1="C2D" atomName2="CMD" />
+      <Bond atomName1="C2D" atomName2="C3D" />
+      <Bond atomName1="CMD" atomName2="HM51" />
+      <Bond atomName1="CMD" atomName2="HM52" />
+      <Bond atomName1="CMD" atomName2="HM53" />
+      <Bond atomName1="C3D" atomName2="C4D" />
+      <Bond atomName1="C3D" atomName2="CAD" />
+      <Bond atomName1="C4D" atomName2="CHA" />
+      <Bond atomName1="CHA" atomName2="HGM" />
+      <Bond atomName1="CAD" atomName2="CBD" />
+      <Bond atomName1="CAD" atomName2="HP61" />
+      <Bond atomName1="CAD" atomName2="HP62" />
+      <Bond atomName1="CBD" atomName2="CGD" />
+      <Bond atomName1="CBD" atomName2="HP63" />
+      <Bond atomName1="CBD" atomName2="HP64" />
+      <Bond atomName1="CGD" atomName2="O1D" />
+      <Bond atomName1="CGD" atomName2="O2D" />
+      <ExternalBond atomName="FE" />
+      <ExternalBond atomName="FE" />
+    </Residue>
+    <Residue name="UPFF_MBN_HIS93">
+      <Atom charge="-0.4157" name="N" type="cmap-HID-N" />
+      <Atom charge="0.2719" name="H" type="protein-H" />
+      <Atom charge="0.0188" name="CA" type="cmap-HID-CA" />
+      <Atom charge="0.0881" name="HA" type="protein-H1" />
+      <Atom charge="-0.0462" name="CB" type="protein-CT" />
+      <Atom charge="0.0402" name="HB2" type="protein-HC" />
+      <Atom charge="0.0402" name="HB3" type="protein-HC" />
+      <Atom charge="-0.0266" name="CG" type="protein-CC" />
+      <Atom charge="-0.3811" name="ND1" type="protein-NA" />
+      <Atom charge="0.3649" name="HD1" type="protein-H" />
+      <Atom charge="0.2057" name="CE1" type="protein-CR" />
+      <Atom charge="0.1392" name="HE1" type="protein-H5" />
+      <Atom charge="-0.5727" name="NE2" type="protein-NB" />
+      <Atom charge="0.1292" name="CD2" type="protein-CV" />
+      <Atom charge="0.1147" name="HD2" type="protein-H4" />
+      <Atom charge="0.5973" name="C" type="cmap-HID-C" />
+      <Atom charge="-0.5679" name="O" type="protein-O" />
+      <Bond atomName1="N" atomName2="H" />
+      <Bond atomName1="N" atomName2="CA" />
+      <Bond atomName1="CA" atomName2="HA" />
+      <Bond atomName1="CA" atomName2="CB" />
+      <Bond atomName1="CA" atomName2="C" />
+      <Bond atomName1="CB" atomName2="HB2" />
+      <Bond atomName1="CB" atomName2="HB3" />
+      <Bond atomName1="CB" atomName2="CG" />
+      <Bond atomName1="CG" atomName2="ND1" />
+      <Bond atomName1="CG" atomName2="CD2" />
+      <Bond atomName1="ND1" atomName2="HD1" />
+      <Bond atomName1="ND1" atomName2="CE1" />
+      <Bond atomName1="CE1" atomName2="HE1" />
+      <Bond atomName1="CE1" atomName2="NE2" />
+      <Bond atomName1="NE2" atomName2="CD2" />
+      <Bond atomName1="CD2" atomName2="HD2" />
+      <Bond atomName1="C" atomName2="O" />
+      <ExternalBond atomName="N" />
+      <ExternalBond atomName="C" />
+      <ExternalBond atomName="NE2" />
+    </Residue>
+    <Residue name="OHE" override="1">
+      <Bond atomName1="O" atomName2="H" />
+      <ExternalBond atomName="O" />
+      <Atom name="O" type="UPFF_MBN_HYDROXO_O" charge="-1.0" />
+      <Atom name="H" type="UPFF_MBN_HYDROXO_H" charge="0.0" />
+    </Residue>
+  </Residues>
+  <HarmonicBondForce>
+    <Bond class1="UPFF_MBN_AMB_C" class2="UPFF_MBN_AMB_O2" length="0.125" k="548940.7999999999" />
+    <Bond class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_C" length="0.1522" k="265265.6" />
+    <Bond class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CT" length="0.1526" k="259407.99999999994" />
+    <Bond class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" length="0.1391" k="327188.79999999993" />
+    <Bond class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" length="0.1444" k="228446.39999999997" />
+    <Bond class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" length="0.1501" k="248529.59999999995" />
+    <Bond class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" length="0.13570000000000002" k="349782.3999999999" />
+    <Bond class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" length="0.1384" k="264428.79999999993" />
+    <Bond class1="UPFF_MBN_AMB_CY" class2="UPFF_MBN_AMB_CX" length="0.134" k="476975.9999999999" />
+    <Bond class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" length="0.1501" k="248529.59999999995" />
+    <Bond class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" length="0.1384" k="264428.79999999993" />
+    <Bond class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_HC" length="0.10900000000000001" k="284511.99999999994" />
+    <Bond class1="UPFF_MBN_AMB_CD" class2="UPFF_MBN_AMB_HC" length="0.10900000000000001" k="282838.39999999997" />
+    <Bond class1="UPFF_MBN_AMB_CX" class2="UPFF_MBN_AMB_HC" length="0.10800000000000001" k="284511.99999999994" />
+    <Bond class1="UPFF_MBN_AMB_CY" class2="UPFF_MBN_AMB_HC" length="0.10800000000000001" k="284511.99999999994" />
+    <Bond type1="UPFF_MBN_HYDROXO_O" type2="UPFF_MBN_HYDROXO_H" length="0.09804345485403225" k="434897.5891946704" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle class1="UPFF_MBN_AMB_O2" class2="UPFF_MBN_AMB_C" class3="UPFF_MBN_AMB_O2" angle="2.1991158" k="669.44" />
+    <Angle class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_C" class3="UPFF_MBN_AMB_O2" angle="2.0420361" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_C" angle="1.9390616300000003" k="527.184" />
+    <Angle class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CT" angle="2.17991717" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" angle="2.18864382" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" angle="1.9896762" k="527.184" />
+    <Angle class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" angle="2.23751306" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" angle="1.8675031" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" angle="1.92509899" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" angle="2.19038915" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NO" class3="UPFF_MBN_AMB_CC" angle="1.8395778200000001" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_CC" angle="2.16595453" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CY" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" angle="2.17991717" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CX" angle="2.094396" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CY" angle="2.23751306" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" angle="1.92509899" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" angle="2.19038915" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NP" class3="UPFF_MBN_AMB_CC" angle="1.8395778200000001" k="585.76" />
+    <Angle class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_C" angle="1.91113635" k="418.40000000000003" />
+    <Angle class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_HC" angle="1.91113635" k="292.88" />
+    <Angle class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" angle="1.91113635" k="418.40000000000003" />
+    <Angle class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_HC" angle="2.0594894" k="251.04000000000002" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_HC" angle="1.91113635" k="292.88" />
+    <Angle class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CX" class3="UPFF_MBN_AMB_HC" angle="2.094396" k="292.88" />
+    <Angle class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CX" angle="2.094396" k="292.88" />
+    <Angle class1="UPFF_MBN_AMB_CY" class2="UPFF_MBN_AMB_CX" class3="UPFF_MBN_AMB_HC" angle="2.094396" k="292.88" />
+    <Angle class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_HC" angle="2.094396" k="292.88" />
+  </HarmonicAngleForce>
+  <PeriodicTorsionForce>
+    <Proper class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_C" class4="UPFF_MBN_AMB_O2" periodicity1="2" phase1="0.0" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_CD" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_C" periodicity1="3" phase1="0.0" k1="0.6508444463040001" />
+    <Proper class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="22.489" />
+    <Proper class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="22.489" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_NO" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="5.9622" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NO" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="5.9622" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="22.489" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_NO" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Proper class1="UPFF_MBN_AMB_CX" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_CY" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_CT" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="22.489" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_NP" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="5.9622" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CY" class4="UPFF_MBN_AMB_CX" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NP" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="5.9622" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="22.489" />
+    <Proper class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="3.2949" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_C" class4="UPFF_MBN_AMB_O2" periodicity1="2" phase1="0.0" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_HC" periodicity1="3" phase1="0.0" k1="0.6276" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_C" periodicity1="3" phase1="0.0" k1="0.6508444463040001" />
+    <Proper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_HC" periodicity1="3" phase1="0.0" k1="0.6508444463040001" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_NO" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_HC" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CX" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="31.380000000000003" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CX" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="31.380000000000003" />
+    <Proper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CY" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="0.0" />
+    <Proper class1="UPFF_MBN_AMB_NP" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_HC" periodicity1="2" phase1="3.141594" k1="8.2634" />
+    <Improper class1="UPFF_MBN_AMB_C" class2="UPFF_MBN_AMB_O2" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_O2" periodicity1="2" phase1="3.141594" k1="43.932" />
+    <Improper class1="UPFF_MBN_AMB_C" class2="UPFF_MBN_AMB_O2" class3="UPFF_MBN_AMB_O2" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="43.932" />
+    <Improper class1="UPFF_MBN_AMB_C" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_O2" class4="UPFF_MBN_AMB_O2" periodicity1="2" phase1="3.141594" k1="43.932" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_NO" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_NO" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_NO" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_NO" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NO" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NO" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CT" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CT" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CT" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_NP" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_NP" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NP" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CD" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_NP" class3="UPFF_MBN_AMB_CD" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_NP" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CC" class2="UPFF_MBN_AMB_CD" class3="UPFF_MBN_AMB_NP" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CC" class3="UPFF_MBN_AMB_CY" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CY" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CB" class3="UPFF_MBN_AMB_CY" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CC" class4="UPFF_MBN_AMB_CB" periodicity1="2" phase1="3.141594" k1="4.184" />
+    <Improper class1="UPFF_MBN_AMB_CB" class2="UPFF_MBN_AMB_CY" class3="UPFF_MBN_AMB_CB" class4="UPFF_MBN_AMB_CC" periodicity1="2" phase1="3.141594" k1="4.184" />
+  </PeriodicTorsionForce>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge" />
+    <Atom class="UPFF_MBN_AMB_FE" sigma="0.213815692318498" epsilon="0.20920000020654334" />
+    <Atom class="UPFF_MBN_AMB_NP" sigma="0.3249998524031036" epsilon="0.7112799996555186" />
+    <Atom class="UPFF_MBN_AMB_CC" sigma="0.33996695079448314" epsilon="0.35982400053705343" />
+    <Atom class="UPFF_MBN_AMB_CB" sigma="0.33996695079448314" epsilon="0.35982400053705343" />
+    <Atom class="UPFF_MBN_AMB_CT" sigma="0.33996695084507406" epsilon="0.4577295996474049" />
+    <Atom class="UPFF_MBN_AMB_HC" sigma="0.2649532787260222" epsilon="0.06568880010977264" />
+    <Atom class="UPFF_MBN_AMB_C" sigma="0.33996695079448314" epsilon="0.35982400053705343" />
+    <Atom class="UPFF_MBN_AMB_O2" sigma="0.2959921901644687" epsilon="0.8786399993381852" />
+    <Atom class="UPFF_MBN_AMB_CD" sigma="0.33996695079448314" epsilon="0.35982400053705343" />
+    <Atom class="UPFF_MBN_AMB_NO" sigma="0.3249998524031036" epsilon="0.7112799996555186" />
+    <Atom class="UPFF_MBN_AMB_CY" sigma="0.33996695079448314" epsilon="0.35982400053705343" />
+    <Atom class="UPFF_MBN_AMB_CX" sigma="0.33996695084507406" epsilon="0.4577295996474049" />
+    <Atom type="UPFF_MBN_HYDROXO_O" sigma="0.3066473387839048" epsilon="0.8803136" />
+    <Atom type="UPFF_MBN_HYDROXO_H" sigma="1.0" epsilon="0.0" />
+  </NonbondedForce>
+</ForceField>

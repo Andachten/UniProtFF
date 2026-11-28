@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "Tpr_file_sha256": "24d0f58c734a9efa25fc8029bb92fc2086c0e22c77d0344ae5564b696c361410",
+  "nonzero_1_4_terms": 4050,
+  "coordinates": "Prepared structure and independent 25-step endpoint",
+  "frames": [
+    {
+      "frame": 0,
+      "exact_kj_mol": {
+        "LJ-14": 3688.8640423311354,
+        "Coulomb-14": 8512.747548054454,
+        "periodic_torsions": 7105.593097449341
+      },
+      "GROMACS_kj_mol": {
+        "LJ-14": 3688.865234,
+        "Coulomb-14": 8512.750977,
+        "periodic_torsions": 7105.59147
+      },
+      "absolute_difference_kj_mol": {
+        "LJ-14": 0.001191668864521489,
+        "Coulomb-14": 0.0034289455452380935,
+        "periodic_torsions": 0.0016274493409582647
+      }
+    },
+    {
+      "frame": 1,
+      "exact_kj_mol": {
+        "LJ-14": 3668.5302469198737,
+        "Coulomb-14": 8399.46196278933,
+        "periodic_torsions": 7254.516549578951
+      },
+      "GROMACS_kj_mol": {
+        "LJ-14": 3668.542236,
+        "Coulomb-14": 8399.459961,
+        "periodic_torsions": 7254.5141459999995
+      },
+      "absolute_difference_kj_mol": {
+        "LJ-14": 0.01198908012611355,
+        "Coulomb-14": 0.0020017893293697853,
+        "periodic_torsions": 0.0024035789510890027
+      }
+    }
+  ]
+}

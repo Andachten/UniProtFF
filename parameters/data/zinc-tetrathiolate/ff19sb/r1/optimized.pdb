@@ -1,0 +1,43 @@
+HETATM    1   ZN ZNB Z   1       0.000   0.000   0.002  1.00  0.00          ZN2+
+HETATM    2   S1 SMT Z   2       1.206   1.569   1.325  1.00  0.00           S1-
+HETATM    3   C1 SMT Z   2       2.379   0.424   2.170  1.00  0.00           C  
+HETATM    4   H1 SMT Z   2       1.835  -0.383   2.699  1.00  0.00           H  
+HETATM    5   H2 SMT Z   2       3.068  -0.047   1.442  1.00  0.00           H  
+HETATM    6   H3 SMT Z   2       2.982   0.983   2.911  1.00  0.00           H  
+HETATM    7   S1 SMT Z   3       1.573  -1.200  -1.323  1.00  0.00           S1-
+HETATM    8   C1 SMT Z   3       0.434  -2.372  -2.177  1.00  0.00           C  
+HETATM    9   H1 SMT Z   3      -0.036  -3.067  -1.454  1.00  0.00           H  
+HETATM   10   H2 SMT Z   3      -0.374  -1.828  -2.704  1.00  0.00           H  
+HETATM   11   H3 SMT Z   3       0.996  -2.969  -2.920  1.00  0.00           H  
+HETATM   12   S1 SMT Z   4      -1.573   1.200  -1.323  1.00  0.00           S1-
+HETATM   13   C1 SMT Z   4      -0.434   2.372  -2.177  1.00  0.00           C  
+HETATM   14   H1 SMT Z   4       0.036   3.068  -1.454  1.00  0.00           H  
+HETATM   15   H2 SMT Z   4       0.374   1.828  -2.704  1.00  0.00           H  
+HETATM   16   H3 SMT Z   4      -0.996   2.969  -2.920  1.00  0.00           H  
+HETATM   17   S1 SMT Z   5      -1.206  -1.569   1.325  1.00  0.00           S1-
+HETATM   18   C1 SMT Z   5      -2.379  -0.424   2.170  1.00  0.00           C  
+HETATM   19   H1 SMT Z   5      -1.835   0.383   2.699  1.00  0.00           H  
+HETATM   20   H2 SMT Z   5      -3.068   0.047   1.442  1.00  0.00           H  
+HETATM   21   H3 SMT Z   5      -2.982  -0.983   2.911  1.00  0.00           H  
+CONECT    1    2
+CONECT    2    3
+CONECT    3    4
+CONECT    3    5
+CONECT    3    6
+CONECT    1    7
+CONECT    7    8
+CONECT    8    9
+CONECT    8   10
+CONECT    8   11
+CONECT    1   12
+CONECT   12   13
+CONECT   13   14
+CONECT   13   15
+CONECT   13   16
+CONECT    1   17
+CONECT   17   18
+CONECT   18   19
+CONECT   18   20
+CONECT   18   21
+TER
+END

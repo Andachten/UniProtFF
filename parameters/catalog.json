@@ -1,0 +1,3340 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "1axm-sulfated-gag",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Sulfated heparin oligosaccharide with SGN and IDS (N-, 6-O- and 2-O-sulfation)",
+        "net_charge_e": -10,
+        "charge_scope": "oligosaccharide before adding counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1AXM",
+        "chain": "G",
+        "model": 1
+      },
+      "source": {
+        "description": "AmberTools 26 GLYCAM06j-1 templates, SO3 group charge transfer and OPC",
+        "references": [
+          "https://www.rcsb.org/structure/1AXM",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5464424/"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/1axm-sulfated-gag/amber19sb/r1/verification.json",
+            "sha256": "a288742e6bf42df8fa00a133fa58b2cb76793f3bf8656d5571923a4371a09316"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1axm-sulfated-gag/amber19sb/r1/production-geometry.json",
+            "sha256": "a7bff1355b56e3c4cd1f54aca9ccdae6bfd9c1e2468d2d0527f40306dd94b467"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1axm-sulfated-gag",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Sulfated heparin oligosaccharide with SGN and IDS (N-, 6-O- and 2-O-sulfation)",
+        "net_charge_e": -10,
+        "charge_scope": "oligosaccharide before adding counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1AXM",
+        "chain": "G",
+        "model": 1
+      },
+      "source": {
+        "description": "CHARMM native SUFMB, 6TSUF and 2ASUF patches with modified TIP3P",
+        "references": [
+          "https://www.rcsb.org/structure/1AXM",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3367516/"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/1axm-sulfated-gag/charmm36m/r1/verification.json",
+            "sha256": "c827d229b88a4980f2c13318791459840da5e28409287895d22d11ac10191867"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1axm-sulfated-gag/charmm36m/r1/production-geometry.json",
+            "sha256": "25012939746334e5f57e69e2d6341401b1ced1ab431bd2ac87e933601fb41d22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ckt-cisplatin-5iu",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Pt(II) diammine bridged to two guanines, with 5-iodouracil",
+        "net_charge_e": 2,
+        "charge_scope": "cisplatin-derived Pt diammine fragment"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1CKT",
+        "metal_model": "bonded in the DNA adduct"
+      },
+      "source": {
+        "description": "ORCA site terms for the deposited Pt–DNA connections and modified nucleotide",
+        "references": [
+          "https://www.rcsb.org/structure/1CKT"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "I",
+        "N",
+        "C",
+        "O"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt and 28 I core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/charmm36m/r1/site-templates.xml",
+            "sha256": "49af1c84660e48d9d7700349c687555d2f9b0169c6e90f4601f30918ad5854ae"
+          },
+          {
+            "path": "data/1ckt-cisplatin-5iu/charmm36m/r1/mapped-parameters.json",
+            "sha256": "e3f7bd624a69bc86ebfef76a12aabb0f1bc8caa7944c134f546c03f6b4b91088"
+          },
+          {
+            "path": "data/1ckt-cisplatin-5iu/charmm36m/r1/assembly-cluster.json",
+            "sha256": "4ecd0217ce9df2bc6bc0777dc4b73016a7df18065f88a910cfd5e88cf2b1b2e7"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/charmm36m/r1/verification.json",
+            "sha256": "52f3101b310a22a90decc3e52427e7672edfbd1d875f46cd3d43443dea8e8911"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/charmm36m/r1/coordination-validation.json",
+            "sha256": "15e8c7f3ba7d5e560b6d7a0e9d0a93f66fd83e9b469768a02538b9142024d99b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ckt-cisplatin-5iu",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Pt(II) diammine bridged to two guanines, with 5-iodouracil",
+        "net_charge_e": 2,
+        "charge_scope": "cisplatin-derived Pt diammine fragment"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1CKT",
+        "metal_model": "bonded in the DNA adduct"
+      },
+      "source": {
+        "description": "ORCA site terms for the deposited Pt–DNA connections and modified nucleotide",
+        "references": [
+          "https://www.rcsb.org/structure/1CKT"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "I",
+        "N",
+        "C",
+        "O"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt and 28 I core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/ff19sb/r1/site-templates.xml",
+            "sha256": "c026384a3542f688d38d9b2c7354f741620acc52e4c47a8df4781bb2b92d892f"
+          },
+          {
+            "path": "data/1ckt-cisplatin-5iu/ff19sb/r1/mapped-parameters.json",
+            "sha256": "024934cd4962e9a7f8e612cef7ad33720aae2bb48195c6b8a2bfcc207f17327e"
+          },
+          {
+            "path": "data/1ckt-cisplatin-5iu/ff19sb/r1/assembly-cluster.json",
+            "sha256": "4ecd0217ce9df2bc6bc0777dc4b73016a7df18065f88a910cfd5e88cf2b1b2e7"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/ff19sb/r1/verification.json",
+            "sha256": "33e1789182bc35688fc65cb718fcb3064f3711868778f7eb035ae6b7bf222dbc"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1ckt-cisplatin-5iu/ff19sb/r1/coordination-validation.json",
+            "sha256": "7507e0ef4dd672e4e48fd0ca013adabb6c55d7b483a7117f6d9c3f588fc15614"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1hpn-sulfated-gag",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Sulfated heparin oligosaccharide with SGN and IDS (N-, 6-O- and 2-O-sulfation)",
+        "net_charge_e": -24,
+        "charge_scope": "oligosaccharide before adding counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1HPN",
+        "model": 1
+      },
+      "source": {
+        "description": "AmberTools 26 GLYCAM06j-1 templates, SO3 group charge transfer and OPC",
+        "references": [
+          "https://www.rcsb.org/structure/1HPN",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5464424/"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/1hpn-sulfated-gag/amber19sb/r1/verification.json",
+            "sha256": "ce645057d77aaebc120787311dc7329018c246170c7aa0b45bdf0ec581bb7a56"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1hpn-sulfated-gag/amber19sb/r1/production-geometry.json",
+            "sha256": "bf8c6e06272f5b781376572f6ee9c953594ac56f20af91460c764cc1eedeede2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1jx6-ai2-borate",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "tetrahedral borate anion AI2",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "AI2",
+        "template_name": "AI2"
+      },
+      "source": {
+        "description": "Native deposited AI2 isomer with fitted boron–oxygen terms and family-specific nonbonded parameters",
+        "references": [
+          "https://www.rcsb.org/structure/1JX6",
+          "https://www.rcsb.org/ligand/AI2"
+        ]
+      },
+      "elements": [
+        "B",
+        "O",
+        "H",
+        "C"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/ai2.xml",
+            "sha256": "9b45c5d65750d6edb70c0e1c9dc1676be6fd8b0b7cc3d6361a18a810d3c20c54"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/ai2.pdb",
+            "sha256": "87a50e6d456a4c82c95f9683aa41ba725e1f923390dbbc1750d025b3126c87a0"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/case-report.json",
+            "sha256": "98840c5136f78cab1660f6ec6b68301ba1b7fb4327c55901ea1783e5564d16fe"
+          },
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/qm-fit.json",
+            "sha256": "f9576a7958447fbfb2190e9a2d9c96855b709931fcc07cc7aec3fac381d9273d"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/verification.json",
+            "sha256": "9b717dbe72035b613cdb6af2a3ba662520c67ed6527193949be4506958d6fa3f"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1jx6-ai2-borate/charmm36m/r1/coordination-validation.json",
+            "sha256": "7b18358fc6f048764d147355da8b4bd5b4f017446ee233bcad2fc8d528e9e67d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1jx6-ai2-borate",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "tetrahedral borate anion AI2",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "AI2",
+        "template_name": "AI2"
+      },
+      "source": {
+        "description": "Native deposited AI2 isomer with fitted boron–oxygen terms and family-specific nonbonded parameters",
+        "references": [
+          "https://www.rcsb.org/structure/1JX6",
+          "https://www.rcsb.org/ligand/AI2"
+        ]
+      },
+      "elements": [
+        "B",
+        "O",
+        "H",
+        "C"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/ai2.xml",
+            "sha256": "cf50d104e708dd073d2539b57a58f6d678d0a35105789fa955d8c47cfa9045ef"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/ai2.pdb",
+            "sha256": "87a50e6d456a4c82c95f9683aa41ba725e1f923390dbbc1750d025b3126c87a0"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/case-report.json",
+            "sha256": "bf151825393dc66d566744004c9f53fc30ba0f9166a2d1e6fe71f2a9771c5813"
+          },
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/qm-fit.json",
+            "sha256": "ec9ef38647977dee25f7021d21123e98e8cc4b287c0aff96f160e9ba1599fe31"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/verification.json",
+            "sha256": "e4e79f94df3cc0aa0e4039d3dae4c0cbbb9793e588b4675bcb8e2cfacda61619"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1jx6-ai2-borate/ff19sb/r1/coordination-validation.json",
+            "sha256": "7bc6a64f71e8dd90a18ed996671956216b50d6a6fbdf8f296394098426b91d8c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1mbn-ferric-hydroxo",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "low-spin Fe(III) heme with proximal histidine and hydroxide",
+        "net_charge_e": -2,
+        "charge_scope": "formal ferric heme and hydroxide with both propionates deprotonated",
+        "oxidation_state": 3,
+        "multiplicity": 2,
+        "mapped_patch_charge_e": -0.08999999999999993
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1MBN",
+        "metal_model": "bonded"
+      },
+      "source": {
+        "description": "Native heme scaffold and locally fitted, all-electron X2C ferric hydroxide site",
+        "references": [
+          "https://www.rcsb.org/structure/1MBN",
+          "https://pubmed.ncbi.nlm.nih.gov/8161513/"
+        ]
+      },
+      "elements": [
+        "Fe",
+        "O",
+        "N",
+        "C",
+        "H"
+      ],
+      "relativity": "ORCA all-electron scalar X2C, x2c-SVPall",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/charmm36m/r1/parameters.json",
+            "sha256": "b933c8d1ccd0c2a42fbb04c5c16455e3ddb310a80a1b35a06422bf4af87cffa7"
+          },
+          {
+            "path": "data/1mbn-ferric-hydroxo/charmm36m/r1/hydroxo-heme-charmm36m.xml",
+            "sha256": "5b6661b026b9ec990c0e0d53cd95cc51c4cbb3fd5b82aa2369ce4de29386f1b6"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/charmm36m/r1/case-report.json",
+            "sha256": "dd76dd4747335321798895249ff12c0b48e7551401d24c7614abd06a3053d6d1"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/charmm36m/r1/verification.json",
+            "sha256": "fe39ce8fe4bef875f029949c45033a06abef85f2229cbf041eed9a69d6eead48"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/charmm36m/r1/coordination-validation.json",
+            "sha256": "bdd807b49ab0b75a7c25c2e17d41bc9553df42ac85c308f33c92f638f633e509"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1mbn-ferric-hydroxo",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "low-spin Fe(III) heme with proximal histidine and hydroxide",
+        "net_charge_e": -2,
+        "charge_scope": "formal ferric heme and hydroxide with both propionates deprotonated",
+        "oxidation_state": 3,
+        "multiplicity": 2,
+        "mapped_patch_charge_e": -0.19669999999999993
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "1MBN",
+        "metal_model": "bonded"
+      },
+      "source": {
+        "description": "Native heme scaffold and locally fitted, all-electron X2C ferric hydroxide site",
+        "references": [
+          "https://www.rcsb.org/structure/1MBN",
+          "https://pubmed.ncbi.nlm.nih.gov/8161513/"
+        ]
+      },
+      "elements": [
+        "Fe",
+        "O",
+        "N",
+        "C",
+        "H"
+      ],
+      "relativity": "ORCA all-electron scalar X2C, x2c-SVPall",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/ff19sb/r1/parameters.json",
+            "sha256": "aa31a3be1c69341506b315767c1815ea85427ec10ad1b62f5776e1f52a370f52"
+          },
+          {
+            "path": "data/1mbn-ferric-hydroxo/ff19sb/r1/hydroxo-heme-ff19sb.xml",
+            "sha256": "fd3223ca119c661ca04ed583d2e4863e0d5c217e5492fb62b6e0101c866f9ef2"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/ff19sb/r1/case-report.json",
+            "sha256": "d2b2156ea728db8808a37d96b77f03fd353e45ff5b7db8a7b1d2793999a7d7d2"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/ff19sb/r1/verification.json",
+            "sha256": "fb5a7b8cbd883016da0462691f5f2bc7726856be8c8825ef1e29a9fb9e18b9bd"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/1mbn-ferric-hydroxo/ff19sb/r1/coordination-validation.json",
+            "sha256": "aa8861d9a481967a26a2a4161739dd38436758a8fb9ecf07654ed5154ba1d3a9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2i6z-pt-aqua",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Pt(II) diammine–aqua–His15, singlet",
+        "net_charge_e": 2,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "2I6Z",
+        "metal_model": "bonded"
+      },
+      "source": {
+        "description": "Actual 2I6Z site with a modeled aqua ligand and ORCA-fitted bonded terms",
+        "references": [
+          "https://www.rcsb.org/structure/2I6Z"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "N",
+        "O"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/2i6z-pt-aqua/charmm36m/r1/pt-aqua-charmm36m.xml",
+            "sha256": "c0fba78dd964b5d32153807437ea7ff8cf1179213523379b6e19ee05c6f85e67"
+          },
+          {
+            "path": "data/2i6z-pt-aqua/charmm36m/r1/parameters.json",
+            "sha256": "60c0260c9420d2e309d570d3efb0f06d76e17985ba78a92e9c0347bef66749b4"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/2i6z-pt-aqua/charmm36m/r1/case-report.json",
+            "sha256": "a7576974c336dc9ea0a2b89c5001bf5e88052d631c36a4c107bfb8ca359fa007"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/2i6z-pt-aqua/charmm36m/r1/verification.json",
+            "sha256": "c5e298396b22bc74350d26f4d63d87b00d20703da921c4200bda1e7798ecd983"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/2i6z-pt-aqua/charmm36m/r1/coordination-validation.json",
+            "sha256": "0b5a4f697997e093775c63f470627a96d887523e0bd5a6affb5f9925c39e44de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2i6z-pt-aqua",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Pt(II) diammine–aqua–His15, singlet",
+        "net_charge_e": 2,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "2I6Z",
+        "metal_model": "bonded"
+      },
+      "source": {
+        "description": "Actual 2I6Z site with a modeled aqua ligand and ORCA-fitted bonded terms",
+        "references": [
+          "https://www.rcsb.org/structure/2I6Z"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "N",
+        "O"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/2i6z-pt-aqua/ff19sb/r1/pt-aqua-ff19sb.xml",
+            "sha256": "c6dc3ba58a08fad16492fab49c2e1fb4b6140b02e135419768130ace636cb1fc"
+          },
+          {
+            "path": "data/2i6z-pt-aqua/ff19sb/r1/parameters.json",
+            "sha256": "cb3877ea2f98609399d87c628a24d3239fd127c2c8b9e1910cb1ffa1b576b4a0"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/2i6z-pt-aqua/ff19sb/r1/case-report.json",
+            "sha256": "36bd556555154a8714de62247a2e664c740ef74432cb32adb1cf47ddffb229b2"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/2i6z-pt-aqua/ff19sb/r1/verification.json",
+            "sha256": "2b82b4647a6a571bf285ae657adef4c51fc5a65d73e0e500f2782a8d61d379ed"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/2i6z-pt-aqua/ff19sb/r1/coordination-validation.json",
+            "sha256": "b7a06a045606cb26fdcf253ba33a085144c1802436d2662355bcddb3fe0f5937"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6gzr-fh8",
+      "revision": 2,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "open-form 5-carboxy-TAMRA anion FH8",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "6GZR"
+      },
+      "source": {
+        "description": "GAFF2 and ORCA RESP FH8, with dedicated 1–4 terms in the CHARMM RNA mixed system",
+        "references": [
+          "https://www.rcsb.org/structure/6GZR",
+          "https://www.rcsb.org/ligand/FH8"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/fh8-gaff2-assembled.xml",
+            "sha256": "4690654077acdfcd4bd0dce2a3e58197404224631309e907136ab00fe15130b6"
+          },
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/ligand.parm7",
+            "sha256": "829d256f6ce24f147c90d1a853c514f1dd49957812a7510aa10b4f3c52f63109"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/preparation-report.json",
+            "sha256": "3b1d8c1e14185718ccfa44afa96519fa96bed9855f6fd7f44a6fca3adaabbf4c"
+          },
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/exact-14-report.json",
+            "sha256": "25c90c390d19bf9919e988585fdf362405f7b55b1bcce02a02214f50bd758975"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/verification.json",
+            "sha256": "2688e91ee79b2fae5ba3df65a7b7ed709ea12a250e136c2ebaba01b7c2b87b51"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/6gzr-fh8/charmm36m/r2/coordination-validation.json",
+            "sha256": "0a9195f2c25b780cba6449485420ecfb45381d31520983323350abf1f187fa87"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6gzr-fh8",
+      "revision": 2,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "open-form 5-carboxy-TAMRA anion FH8",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "6GZR"
+      },
+      "source": {
+        "description": "GAFF2 and ORCA RESP FH8, with dedicated 1–4 terms in the CHARMM RNA mixed system",
+        "references": [
+          "https://www.rcsb.org/structure/6GZR",
+          "https://www.rcsb.org/ligand/FH8"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/6gzr-fh8/ff19sb/r2/amber.gaff2-resp.xml",
+            "sha256": "509a844fa97142154705aeb6ccdfad82aa8823d4a51c70132b924258a2cc972f"
+          },
+          {
+            "path": "data/6gzr-fh8/ff19sb/r2/ligand.parm7",
+            "sha256": "829d256f6ce24f147c90d1a853c514f1dd49957812a7510aa10b4f3c52f63109"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/6gzr-fh8/ff19sb/r2/preparation-report.json",
+            "sha256": "2a9ae169236365c63b79694a4d060c686e8a9716520ffba1b5bdedc74fd56a3e"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/6gzr-fh8/ff19sb/r2/verification.json",
+            "sha256": "71f24d39f26b0f54f721c2a6ea62c73e748eb84e17becf336b93a162213739d5"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/6gzr-fh8/ff19sb/r2/coordination-validation.json",
+            "sha256": "531b08d1a8bfc68d82d59ba385c7460ab9f5a71749ce75042987d76d577473b4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7v3t-5l1",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Pt(II) NHC complex 5L1, singlet",
+        "net_charge_e": 1,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "7V3T",
+        "metal_model": "bonded within 5L1"
+      },
+      "source": {
+        "description": "ORCA bonded 5L1 template in a noncovalent DNA complex with modeled channel K",
+        "references": [
+          "https://www.rcsb.org/structure/7V3T"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "K",
+        "C",
+        "N"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/7v3t-5l1/charmm36m/r1/5L1-local-template.xml",
+            "sha256": "69f3ec63a0e1ce2ac37991c24a8e1965b138a66ee6d31787f326602911890196"
+          },
+          {
+            "path": "data/7v3t-5l1/charmm36m/r1/mapped-parameters.json",
+            "sha256": "72b55c704d538bc1c774bc0b3e88b205cc0b986473e1e2f9929dc5a155427f8e"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/7v3t-5l1/charmm36m/r1/fit-report.json",
+            "sha256": "6a3cabc6e2a695be09f6d77cad6ca11c15bfb304a09de5ca6486c4f056810d5f"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/7v3t-5l1/charmm36m/r1/verification.json",
+            "sha256": "b5fa3f114511b6195428c548204f70dece7643a4d16dc9b814e7835db3c4db1a"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/7v3t-5l1/charmm36m/r1/coordination-validation.json",
+            "sha256": "94c4e909f132c36c930b49af7e828bf984637cc147ca95c23e42f3ad8d8776fd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7v3t-5l1",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Pt(II) NHC complex 5L1, singlet",
+        "net_charge_e": 1,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "7V3T",
+        "metal_model": "bonded within 5L1"
+      },
+      "source": {
+        "description": "ORCA bonded 5L1 template in a noncovalent DNA complex with modeled channel K",
+        "references": [
+          "https://www.rcsb.org/structure/7V3T"
+        ]
+      },
+      "elements": [
+        "Pt",
+        "K",
+        "C",
+        "N"
+      ],
+      "relativity": "ORCA def2-ECP, 60 Pt core electrons",
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/7v3t-5l1/ff19sb/r1/5L1-local-template.xml",
+            "sha256": "ec67f04533d59f1ce6ed2bdb2fd3247d1aee69a7fcb106c32476dcda940058ac"
+          },
+          {
+            "path": "data/7v3t-5l1/ff19sb/r1/mapped-parameters.json",
+            "sha256": "3626cc4f6e04cc622d3a4db8a7d70837f16c4623406ad661479c2bc27dfba9f4"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/7v3t-5l1/ff19sb/r1/fit-report.json",
+            "sha256": "5cb936eafdadd5c58e4521474a6c22ea96f8e47743f7020eb93e1ddb01e3ce43"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/7v3t-5l1/ff19sb/r1/verification.json",
+            "sha256": "d75d9a07f5cdf70974a83cb40244c94ebecbcb9be052c4e09ffa1d40df2c4a30"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/7v3t-5l1/ff19sb/r1/coordination-validation.json",
+            "sha256": "9df2a30f1d59d2bdc33c4a8e4fca5222656ce80227ad51f92439f0b930978299"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8fns-nd3",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Nd(III) nonbonded coordination",
+        "net_charge_e": 3,
+        "oxidation_state": 3
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "8FNS",
+        "metal_model": "nonbonded"
+      },
+      "source": {
+        "description": "Published Ln(III) 12–6 ion model with the family-specific water parameters",
+        "references": [
+          "https://www.rcsb.org/structure/8FNS",
+          "https://doi.org/10.1021/acs.jctc.0c01320"
+        ]
+      },
+      "elements": [
+        "Nd"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "provenance": [
+          {
+            "path": "data/8fns-nd3/charmm36m/r1/case-report.json",
+            "sha256": "014ebbc991824418941449197f87ad3089462c13d688d761c7bbddf6db64188b"
+          }
+        ],
+        "native": [
+          {
+            "path": "data/8fns-nd3/charmm36m/r1/nd3-charmm-tip3p.xml",
+            "sha256": "8fe65675cd69910271ea77e005d45522b894c8caed8ed638022698c0b5e3df27"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/8fns-nd3/charmm36m/r1/verification.json",
+            "sha256": "46d32e6abd01f7714534f460878d94649e76b6266685039a2f449ae234c80fb9"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/8fns-nd3/charmm36m/r1/coordination-validation.json",
+            "sha256": "9c80d30610f7053d9d5ded4a37bbace9113fee2ef949c1716ced182044fcd502"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8fns-nd3",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Nd(III) nonbonded coordination",
+        "net_charge_e": 3,
+        "oxidation_state": 3
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "8FNS",
+        "metal_model": "nonbonded"
+      },
+      "source": {
+        "description": "Published Ln(III) 12–6 ion model with the family-specific water parameters",
+        "references": [
+          "https://www.rcsb.org/structure/8FNS",
+          "https://doi.org/10.1021/acs.jctc.0c01320"
+        ]
+      },
+      "elements": [
+        "Nd"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "provenance": [
+          {
+            "path": "data/8fns-nd3/ff19sb/r1/case-report.json",
+            "sha256": "a1ab2cd931ad5dfbbf8c899309ef8939ab3e67f86331dd02a738c0461e451b4f"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/8fns-nd3/ff19sb/r1/verification.json",
+            "sha256": "56855fe9f4a3e283e51ef6350b1023c0b6dc268859215b0b80f9c22fd2539c0f"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/8fns-nd3/ff19sb/r1/coordination-validation.json",
+            "sha256": "4148f57544a8d61afcbe6be4ed5cbec4c09c3e138e94ad5940cee72ba661dbc1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9gxh-ethylene-glycol",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "neutral ethylene glycol EDO, deposited cryosolvent",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "9GXH"
+      },
+      "source": {
+        "description": "The deposited EDO with the author-assigned nanobody–DNA assembly and potassium sites",
+        "references": [
+          "https://www.rcsb.org/structure/9GXH",
+          "https://www.rcsb.org/ligand/EDO"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/9gxh-ethylene-glycol/charmm36m/r1/charmm.native-egly.xml",
+            "sha256": "f3e9e10525dbedf3b44f9e585ba035d409f9cac95bca560635008b9ff1f62e19"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/9gxh-ethylene-glycol/charmm36m/r1/preparation-report.json",
+            "sha256": "409407158374b26aa4f6183f4b14ee41f5e8e5d4a9273736b60481955724072c"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/9gxh-ethylene-glycol/charmm36m/r1/verification.json",
+            "sha256": "9a5caea571be61d33e5f624d2d9cfc2a712e57f5c2cda3da3fc227c8718bfdc6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9gxh-ethylene-glycol",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "neutral ethylene glycol EDO, deposited cryosolvent",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb": "9GXH"
+      },
+      "source": {
+        "description": "The deposited EDO with the author-assigned nanobody–DNA assembly and potassium sites",
+        "references": [
+          "https://www.rcsb.org/structure/9GXH",
+          "https://www.rcsb.org/ligand/EDO"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/9gxh-ethylene-glycol/ff19sb/r1/amber.gaff2-resp.xml",
+            "sha256": "37441df77a872679a5656cbb58513c8ae774633d9648118b7ed01c335682cbcf"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/9gxh-ethylene-glycol/ff19sb/r1/preparation-report.json",
+            "sha256": "997bf245b68b16661600fbf001fa2b6b4f6946339a3c1f4cb310872341322cc1"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/9gxh-ethylene-glycol/ff19sb/r1/verification.json",
+            "sha256": "286b4e83b711e8fbbf4993a0ad7ee10ae5c1e08c7813416aedee8beb97ecd948"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ace-ala-nme-cmap",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "neutral capped alanine workflow benchmark",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "4x4 real ORCA native GFN2-xTB coupled scan with verified 24x24 runtime table"
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ace-ala-nme-cmap/charmm36m/r1/verification.json",
+            "sha256": "72849935e76c70c6a361cc76ccd184444379b24048ff3fffcacb9051ba9261b2"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ace-ala-nme-cmap/charmm36m/r1/trajectory-qc.json",
+            "sha256": "54db32b3c3e92ac58b4bbe3e02be384dbdb19f535b6b7b4385aaa30eacc75adf"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/charmm36m/r1/fit-parameters.json",
+            "sha256": "3b2fbe21bd1611784fc3ad8f9b5c169ba6d09c873858e08a4eee39e38d73716c"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/charmm36m/r1/fit-report.json",
+            "sha256": "bf532e92ca8c90233f7784273db2b4e487438a91892e56113e63e77764f6d553"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/charmm36m/r1/energy-parity.json",
+            "sha256": "b755ebce0eb83ff5d279744e2ead052316448045a0296b5ffcc60ec78def2ff5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ace-ala-nme-cmap",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "neutral capped alanine workflow benchmark",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "4x4 real ORCA native GFN2-xTB coupled scan with verified 24x24 runtime table"
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ace-ala-nme-cmap/ff19sb/r1/verification.json",
+            "sha256": "465ca918c507bcf7aaa00e5aa71dfa150d8a479a8f156bc26f7a2e167fcf1471"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ace-ala-nme-cmap/ff19sb/r1/trajectory-qc.json",
+            "sha256": "7004c6d08bf2179ae1f4705d26f2f3cfc698ac1956134857e8c71b0f4fc9623c"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/ff19sb/r1/fit-parameters.json",
+            "sha256": "cc8118d47d6ee98bea4926fb3f7c188fb1ac31b46db5dbb8cee88e9b861ef97d"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/ff19sb/r1/fit-report.json",
+            "sha256": "e85d0c2cc48c7461943e5f585d47651f6b7fac8504d3d4f92ae32137570b0c1d"
+          },
+          {
+            "path": "data/ace-ala-nme-cmap/ff19sb/r1/energy-parity.json",
+            "sha256": "a296d0c5e243e2a851e7dc90d736a78bec7a7ee1f32acd2d9253a4d49f716773"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-alanine",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "internal D-alanine and Nε-acetyl-l-lysine in a neutral tetrapeptide",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "Official CHARMM36m DALA and ALY templates with native 1–4 and backbone maps"
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/d-alanine/charmm36m/r1/verification.json",
+            "sha256": "868c7e6abd176e957bb0ec5287d3b9afd18024985d275ee3a57cd8f35ae0b08c"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/d-alanine/charmm36m/r1/trajectory-qc.json",
+            "sha256": "3d3090b00594de83a0dcc46b5ebb497a3b7f113d1e5a00a9d51fbc5da642eebc"
+          },
+          {
+            "path": "data/d-alanine/charmm36m/r1/preparation-report.json",
+            "sha256": "9218b7b6d049fe7552aebcadf94215f549f489e413f524985bc08dd975ee32b2"
+          },
+          {
+            "path": "data/d-alanine/charmm36m/r1/trajectory-sites.json",
+            "sha256": "bf4ffe84b5fecf2053b8744dcc5ef503757d69303e8718bf889b5c07f95656f2"
+          },
+          {
+            "path": "data/d-alanine/charmm36m/r1/energy-parity.json",
+            "sha256": "54cfbb8548bb8b2ba00b9f2571727524203f23b4c2f171d5a01f12675da01e5f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-alanine",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "internal D-alanine in neutral Ala–DAL–Ala tripeptide",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "Native ff19SB alpha stereochemistry and reflected 24x24 residue CMAP"
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/d-alanine/ff19sb/r1/verification.json",
+            "sha256": "8e481b8cee7eb23d4af04d37a3ebeb3ac0555cf2115dd652956b049054c6b331"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/d-alanine/ff19sb/r1/trajectory-qc.json",
+            "sha256": "26f4497612caa3d2dd7e50eb3b967c3a0a9ac9ca85af3ebcffdb388cec6bd65c"
+          },
+          {
+            "path": "data/d-alanine/ff19sb/r1/source.pdb",
+            "sha256": "74c372ce15f22959de98e51faeb0307aa49710d11d5505ba4e3ca768d6a31246"
+          },
+          {
+            "path": "data/d-alanine/ff19sb/r1/energy-parity.json",
+            "sha256": "e80c19a2e79c525636ea038ac5fd38479be174608732a88820524064f18e68fb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dms",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "neutral dimethyl sulfoxide",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "DMS",
+        "template_name": "DMSO",
+        "smiles": "CS(C)=O"
+      },
+      "source": {
+        "description": "Native CHARMM February 2026 CGenFF DMSO template",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml",
+          "https://www.rcsb.org/ligand/DMS"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O",
+        "S"
+      ],
+      "files": {
+        "template": [
+          {
+            "path": "data/dms/charmm36m/r1/native-dmso.xml",
+            "sha256": "7e3d2838998db4dde0f63cccf45575b0e038ad59d7b6d954acfe2d3cf9317def"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/dms/charmm36m/r1/dms-ccd-ideal.pdb",
+            "sha256": "6151803dc92380c7527df3752398033bbe702db6fe59ac3db1ee048ef193265e"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/dms/charmm36m/r1/native-source.json",
+            "sha256": "0fc02f7c832cd540cc3eb9b3305f0abcd47977bd3b14e45589875953e1b88d46"
+          },
+          {
+            "path": "data/dms/charmm36m/r1/trajectory-qc.json",
+            "sha256": "dfd1ba43a34f415ef1243c632cedc4e141cc415bafbb60c6dc4fd5faf2c4654d"
+          },
+          {
+            "path": "data/dms/charmm36m/r1/energy-parity.json",
+            "sha256": "9bc6505eae2417a32e6ad4f757356456b76bc08d9c8f0044fe702ab91b964b73"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/dms/charmm36m/r1/verification.json",
+            "sha256": "e48917c76d584bdb4be723dead682295b1344fd6055586917b8572cd4d9fdea7"
+          }
+        ]
+      },
+      "production_ns": 10.0
+    },
+    {
+      "id": "dms",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "neutral dimethyl sulfoxide",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "DMS",
+        "template_name": "DMS",
+        "smiles": "CS(C)=O"
+      },
+      "source": {
+        "description": "GAFF2 native bonded and LJ parameters with ORCA HF/6-31G* RESP charges",
+        "references": [
+          "https://www.rcsb.org/ligand/DMS"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O",
+        "S"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/dms/ff19sb/r1/dms-gaff2-resp.xml",
+            "sha256": "3cce46dcee195ea82842b6430c13e32f5bd6bdd2645f915e039aab8013bbed29"
+          }
+        ],
+        "native": [
+          {
+            "path": "data/dms/ff19sb/r1/dms.mol2",
+            "sha256": "e23d657ff5c357992d63a33dec8563f2032fa32e22f5cc629b11889d26be3e95"
+          },
+          {
+            "path": "data/dms/ff19sb/r1/dms.frcmod",
+            "sha256": "bf922808a85c35c2c11e49229322f906ba4bfc17fa247ee240d7221744a82dd5"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/dms/ff19sb/r1/dms-ccd-ideal.pdb",
+            "sha256": "6151803dc92380c7527df3752398033bbe702db6fe59ac3db1ee048ef193265e"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/dms/ff19sb/r1/DMS.cif",
+            "sha256": "1441b3e337d228f42bd1b6d1467251ffea114073b42443259a9264b552ebc34b"
+          },
+          {
+            "path": "data/dms/ff19sb/r1/parameterization.json",
+            "sha256": "2f4f40971462f9b7dfcbfc21bfeb89c170778e15954c1f90d1f5bf43be88d5de"
+          },
+          {
+            "path": "data/dms/ff19sb/r1/resp-fit.json",
+            "sha256": "35c84681b5bf1105a4b4c89d81d084c5d098391cf3d23d377d83d847bdec949b"
+          },
+          {
+            "path": "data/dms/ff19sb/r1/trajectory-qc.json",
+            "sha256": "50ecef7341309e47bb6b791be8fa693de982ff124061ba49c230a14453e6f03f"
+          },
+          {
+            "path": "data/dms/ff19sb/r1/energy-parity.json",
+            "sha256": "e0efce9156d78fad6c80d69d68d8c0509ffdeb9f052f8267f74d71970c8b536a"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/dms/ff19sb/r1/verification.json",
+            "sha256": "cf2cd782d47fcd3edbae93eebefa713872910dc0cbd60379a3f2d45fced9d3fb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ethanol",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "neutral ethanol",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "EOH",
+        "smiles": "CCO"
+      },
+      "source": {
+        "description": "February 2026 CHARMM General Force Field ETOH, using the benchmark EOH residue and atom names",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/ethanol/charmm36m/r1/eoh-cgenff.xml",
+            "sha256": "c55844ca756d336cd771b8333daeac3004505931c0939cc776edd0ff4e2f6f37"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ethanol/charmm36m/r1/case-report.json",
+            "sha256": "7a9ab20c15b8ddb0bd52f7f4d3f4b6a3235943b13a90dc01fce9f86d05163ed1"
+          },
+          {
+            "path": "data/ethanol/charmm36m/r1/esp-comparison.json",
+            "sha256": "3a374875b2b3dcf1fd2f03c7237736a0581177c61e18577c6c4b8fb70a9a6dff"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/ethanol/charmm36m/r1/verification.json",
+            "sha256": "b12e09655899a2b2e1aa61bfcae9002d8b9f3330a9496229e3057c8dda9488ab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ethanol",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "neutral ethanol",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "EOH",
+        "smiles": "CCO"
+      },
+      "source": {
+        "description": "AmberTools 26 GAFF2 and ORCA HF/6-31G* multiconformer RESP",
+        "references": [
+          "https://ambermd.org/antechamber/antechamber.html"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/ethanol/ff19sb/r1/eoh-gaff2-resp.xml",
+            "sha256": "887cc26584305c02c2697394d0c6ffaa35fe4d1b1aea17071aaacb77bb10e03e"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ethanol/ff19sb/r1/case-report.json",
+            "sha256": "eff3805e13dd99d1ab621ddaaaa151f39ebbef9f4f62872752ce8259edc30503"
+          },
+          {
+            "path": "data/ethanol/ff19sb/r1/esp-comparison.json",
+            "sha256": "3a374875b2b3dcf1fd2f03c7237736a0581177c61e18577c6c4b8fb70a9a6dff"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/ethanol/ff19sb/r1/verification.json",
+            "sha256": "6e5c67cb2d10d4cc098a7c1bec76659273d46f6b3441e36687c42067209a04bd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fad",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "oxidized FAD dianion",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "FAD",
+        "template_name": "FAD"
+      },
+      "source": {
+        "description": "February 2026 native CHARMM nucleotide or flavin cofactor template",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml",
+          "https://www.rcsb.org/ligand/FAD"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/fad/charmm36m/r1/native-cofactor.xml",
+            "sha256": "6e4857e5637bc6b9e8e435a1f37c79517da2d9cc595f67a043230f0d2f43220e"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/fad/charmm36m/r1/solute.pdb",
+            "sha256": "16a286bd3ea5c5f32a814b8ddbd996be9a7eeefec337c5f23a59a336673c021b"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/fad/charmm36m/r1/case-report.json",
+            "sha256": "99d59f7869886ca6ab43a1f7e323ebf2918e110dffff8a6fb5c8c57feed5e576"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/fad/charmm36m/r1/verification.json",
+            "sha256": "8e809b35f9a63e79dc62bdb999a29127dafd8a19782a1fbdc298ff382ce2f1a9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fad",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "oxidized FAD dianion",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "Amber-compatible flavin prepared with AmberTools 26 and ORCA",
+        "references": [
+          "https://ambermd.org/AmberTools.php",
+          "https://www.rcsb.org/ligand/FAD"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/fad/ff19sb/r1/dry.prmtop",
+            "sha256": "8eb787b668bae69f431e552f9c5f1516e9f3ebdc1aa5ef77b18e8536928afd9c"
+          },
+          {
+            "path": "data/fad/ff19sb/r1/dry.inpcrd",
+            "sha256": "614a6d862b7f05fe4ca0f26ec71665166a25c52141eacde54339cf6becb4d74c"
+          },
+          {
+            "path": "data/fad/ff19sb/r1/ligand.mol2",
+            "sha256": "555f387b3b9f2cb96c333ebbc738f79685d3389de5f05f41e9668fcebf256193"
+          },
+          {
+            "path": "data/fad/ff19sb/r1/ligand.frcmod",
+            "sha256": "a976438f325c9f2a89a17fb7074790aff28101ad311bd3df2d3332bed686ff51"
+          },
+          {
+            "path": "data/fad/ff19sb/r1/resp-fit.json",
+            "sha256": "0c5d1c259ac3a97a1f06f050327222506f8377a77407a352c25331fefd427d10"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/fad/ff19sb/r1/case-report.json",
+            "sha256": "120b2ade27ffb305b50b7fe6d99609d92c9ae900c50811c39821fd2805a3e90e"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/fad/ff19sb/r1/verification.json",
+            "sha256": "6d38003d9baf501b4e0e3153c46664f9fcf66e02dffe974f730f41621d96020a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ferrocene",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Fe(II), two η5 ligands, singlet",
+        "net_charge_e": 0,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "site",
+        "model": 1,
+        "structure_sha256": "f404a5c87847aa5c806613ac786f17de010b04c3196c14b3b17e04efff2ea271"
+      },
+      "source": {
+        "description": "ORCA PBE0/x2c-SVPall local harmonic model of the fixed-hapticity eclipsed minimum",
+        "references": [
+          "https://doi.org/10.1021/jp062896l",
+          "https://doi.org/10.1021/acs.jpclett.5b02265"
+        ]
+      },
+      "elements": [
+        "Fe",
+        "C",
+        "H"
+      ],
+      "relativity": "ORCA scalar X2C, all electron",
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/ferrocene.xml",
+            "sha256": "29d11f73242e54d2ff8db14d0d6b7c8c1e4d4f7f6615703448167ce6988dcfe5"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/parameters.json",
+            "sha256": "5fdadfe038491733913c8f1f9d7f1776810642267a3b9e67ba682aa159dfdb6a"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/cluster.json",
+            "sha256": "4a5dc9e7fd73c0fd3102a4c2a4bec199b928a8649dc9ef86577bca1ce0bc41c9"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/solute.pdb",
+            "sha256": "f404a5c87847aa5c806613ac786f17de010b04c3196c14b3b17e04efff2ea271"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/case-report.json",
+            "sha256": "90a1183d10aa8dd99bd35aef29e857ecda157dfe54dbe371cff253c87eba285b"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/verification.json",
+            "sha256": "f1359579c16ab7f0bfc081660b78fcbfbbd9859b889aae2dc821788959314ed0"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/ferrocene/charmm36m/r1/coordination-validation.json",
+            "sha256": "c31092b343cbd96cbacba9815974de9e298475aa4ce048658fa20d50c05d9ea1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ferrocene",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Fe(II), two η5 ligands, singlet",
+        "net_charge_e": 0,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "site",
+        "model": 1,
+        "structure_sha256": "f404a5c87847aa5c806613ac786f17de010b04c3196c14b3b17e04efff2ea271"
+      },
+      "source": {
+        "description": "ORCA PBE0/x2c-SVPall local harmonic model of the fixed-hapticity eclipsed minimum",
+        "references": [
+          "https://doi.org/10.1021/jp062896l",
+          "https://doi.org/10.1021/acs.jpclett.5b02265"
+        ]
+      },
+      "elements": [
+        "Fe",
+        "C",
+        "H"
+      ],
+      "relativity": "ORCA scalar X2C, all electron",
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/ferrocene.xml",
+            "sha256": "4e31a5428958c8e90a62d01344f2196b209ae71b5261880dce29369bcc60331b"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/parameters.json",
+            "sha256": "38ff4e42f954f1c9123b61cb501dad8cb675990520d997cc8baff3d8ed299231"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/cluster.json",
+            "sha256": "849856657d4583a724b0cdb8b0f549ec7cc81b53d2c9d99003ddc4dd65381587"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/solute.pdb",
+            "sha256": "f404a5c87847aa5c806613ac786f17de010b04c3196c14b3b17e04efff2ea271"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/case-report.json",
+            "sha256": "e4d6d1bcfecdf4b831092d0f105d0f8645ae80462ed9fbf315ef8a99c7e5ced9"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/verification.json",
+            "sha256": "5e530ccc2becf5c3bab51c98d1fcdeeec5c7c569c37d4c098829e87ac767346f"
+          }
+        ],
+        "production_geometry": [
+          {
+            "path": "data/ferrocene/ff19sb/r1/coordination-validation.json",
+            "sha256": "cec2cad387eda7f971f13e0bf818d0291936106a02c521daa1cfbcfd73a66a69"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fmn",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "oxidized FMN dianion",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "FMN",
+        "template_name": "FMN"
+      },
+      "source": {
+        "description": "February 2026 native CHARMM nucleotide or flavin cofactor template",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml",
+          "https://www.rcsb.org/ligand/FMN"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/fmn/charmm36m/r1/native-cofactor.xml",
+            "sha256": "0a48a76c84bdbe513e6e60026df497a3772710adfed0c9b75595f0f4369d6c8e"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/fmn/charmm36m/r1/solute.pdb",
+            "sha256": "689d5e0b9cde4d3f8c178c75d3acd46a24fbb7aa960d4924139d86df72d594b4"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/fmn/charmm36m/r1/case-report.json",
+            "sha256": "bc4a3d8bd374354373f88f2c9efc9cecc19d5d29447b4037cb7b45c316985073"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/fmn/charmm36m/r1/verification.json",
+            "sha256": "9969439c6bc969a39564034d9ed062bfe0a9f4030758509d38a50bf8e1b11faa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fmn",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "oxidized FMN dianion",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "Amber-compatible flavin prepared with AmberTools 26 and ORCA",
+        "references": [
+          "https://ambermd.org/AmberTools.php",
+          "https://www.rcsb.org/ligand/FMN"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/fmn/ff19sb/r1/dry.prmtop",
+            "sha256": "9851b9c9f1a9d680c61f2e515b38efb2ac88a2da9d5de934e92cfe188c6618b3"
+          },
+          {
+            "path": "data/fmn/ff19sb/r1/dry.inpcrd",
+            "sha256": "4f4e20fe34cda71fe0524837594098efa783ccfb4479fe124390e4fa5467a728"
+          },
+          {
+            "path": "data/fmn/ff19sb/r1/ligand.mol2",
+            "sha256": "ef2fc83f3d2aa727ede2d36d2f1946edbd258bf5820d0a715cfcb9c86ee48fc6"
+          },
+          {
+            "path": "data/fmn/ff19sb/r1/ligand.frcmod",
+            "sha256": "803c12170f2a9fa6521138c61521264d6f546a1ae98cd967d0fd76f164bb54d0"
+          },
+          {
+            "path": "data/fmn/ff19sb/r1/resp-fit.json",
+            "sha256": "a7dda6fd961811547b4660ff36eb912d22e27f292008acece6bfe44a9c005120"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/fmn/ff19sb/r1/case-report.json",
+            "sha256": "d586b9339618e74c061cecc8a79018a018b494d39d9ee8cd0fa49d825b70f466"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/fmn/ff19sb/r1/verification.json",
+            "sha256": "64c9311e437161485c16a5fbce231b607b416f9521b2269672bbe535f126dce1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gfp-cro",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "neutral phenol",
+        "net_charge_e": 0
+      },
+      "scope": {
+        "kind": "reference",
+        "residue": "CRO"
+      },
+      "source": {
+        "description": "GFP chromophore with both adjacent peptide connections",
+        "references": [
+          "https://www.rcsb.org/ligand/CRO"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/gfp-cro/charmm36m/r1/native.xml",
+            "sha256": "2a0e97332e7f8d9994a5ad55d95e993f8e4a6b96df0956ecb3529487f6e5e3c0"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/gfp-cro/charmm36m/r1/preparation-report.json",
+            "sha256": "64a2806458c5f9396583070f16d38bbcd57c8cbf726d03aaf35681eb5cbcb751"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/gfp-cro/charmm36m/r1/verification.json",
+            "sha256": "4de008d338d19534d61253964114e81ce250d261206d34fea990a1db07b8f9f8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gfp-cro",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "anionic phenolate",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "reference",
+        "residue": "CRO"
+      },
+      "source": {
+        "description": "GFP chromophore with both adjacent peptide connections",
+        "references": [
+          "https://www.rcsb.org/ligand/CRO"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/gfp-cro/ff19sb/r1/dry.parm7",
+            "sha256": "42b2de24a44c90de9361af07867387db6b1f93f5d38b77987bef5e815c299190"
+          },
+          {
+            "path": "data/gfp-cro/ff19sb/r1/dry.rst7",
+            "sha256": "e1cede358b8bd3a0d0a0b958143f45ad0377fb309571a4add7eaff3ecfa33f27"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/gfp-cro/ff19sb/r1/preparation-report.json",
+            "sha256": "40be5ace58443ccd9c87219cf4af8a24b4d7b4571a586afbc912bc4a4b72b7c9"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/gfp-cro/ff19sb/r1/verification.json",
+            "sha256": "9d8b947c1d03fb08c9dbb9b76b2e66f77004ba6b8d3499f94a3653e8bbec2cd4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gfp-cro-full",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "ground-state neutral phenol",
+        "net_charge_e": 0,
+        "charge_scope": "CRO residue"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb_id": "1C4F",
+        "residue": "CRO"
+      },
+      "source": {
+        "description": "Native full 1C4F GFP with both deposited CRO peptide bonds",
+        "references": [
+          "https://www.rcsb.org/structure/1C4F"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/gfp-cro-full/charmm36m/r1/verification.json",
+            "sha256": "12aed374a8cb845817261e54ccc4a80780f4d81e42c85d2a67ae54e301e393e4"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/gfp-cro-full/charmm36m/r1/trajectory-qc.json",
+            "sha256": "146bf21d8e4d35dae6ae0e3c51703c14bc47082a4437f96325a76957902dc4fd"
+          },
+          {
+            "path": "data/gfp-cro-full/charmm36m/r1/cro-geometry.json",
+            "sha256": "1de341836a87de9d3ef464142c6cfb6b7b0c273edba0320e25090c23ed285602"
+          },
+          {
+            "path": "data/gfp-cro-full/charmm36m/r1/dry-energy-parity.json",
+            "sha256": "6f986bdaffecae3a6afe78d8cb43da443a157c633305f64ded860d8d2b7926f0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gfp-cro-full",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "ground-state anionic phenolate",
+        "net_charge_e": -1,
+        "charge_scope": "CRO residue"
+      },
+      "scope": {
+        "kind": "reference",
+        "pdb_id": "1EMA",
+        "residue": "CRO"
+      },
+      "source": {
+        "description": "Native full 1EMA GFP with both deposited CRO peptide bonds",
+        "references": [
+          "https://www.rcsb.org/structure/1EMA"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/gfp-cro-full/ff19sb/r1/verification.json",
+            "sha256": "f5f2335c7ba7a2fe48002ce69e08922863bd4b0f0dfd7f4723698bb0ea4f2a58"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/gfp-cro-full/ff19sb/r1/trajectory-qc.json",
+            "sha256": "4333977d5a35ea30e6e378b61c95ae3952b4ae2c9605f5a66babd0f3bcd16180"
+          },
+          {
+            "path": "data/gfp-cro-full/ff19sb/r1/cro-geometry.json",
+            "sha256": "66c660cffabd3d2d0e49349f88ba52ca6e25a7285ab702f960e4290b493cd46f"
+          },
+          {
+            "path": "data/gfp-cro-full/ff19sb/r1/dry-energy-parity.json",
+            "sha256": "ab520b800a9be8f3f9b0b096e5be804e1c330a9f51046478e97b0e7e4ff64069"
+          },
+          {
+            "path": "data/gfp-cro-full/ff19sb/r1/wet-energy-parity.json",
+            "sha256": "622e1255c6ab4fbc666955032a276807aa4ba0c4d00d76bc3d0e36e31e94aab0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lys-isopeptide",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "lysine side-chain isopeptide amide",
+        "net_charge_e": 0,
+        "charge_scope": "fitted capped amide model"
+      },
+      "scope": {
+        "kind": "site",
+        "structure_sha256": "f95b12c989796bf04a934b8de0ca432dab7155f66de4e549fd973e67eb79ed72",
+        "model": 1,
+        "ph": 7.0,
+        "requires_explicit_hydrogens": true
+      },
+      "source": {
+        "description": "ORCA mapped C–N bridge and family-specific residue templates",
+        "references": [
+          "https://www.faccts.de/docs/orca/6.1/manual/"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/charmm36m-lyn-isopeptide.xml",
+            "sha256": "a934ea55773b0a8179be00c75de181225dd518411b0166914947467eb0b09d05"
+          },
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/fit-parameters.json",
+            "sha256": "77276bb5b97fc380aaed4f107bb9d85ab56e994d55d8a39c11b963fc1f44d7a1"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/fit-report.json",
+            "sha256": "3823866c96fcf14a12a63bcfde60a60c0da08b4c4eb5824a0f8d8038ba9060ad"
+          },
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/qm-report.json",
+            "sha256": "97f92b8ba7773913881c9f1b810c5f20d838108ef2cad312f1e9a4976e07ac23"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/verification.json",
+            "sha256": "85ff58ebf102b01336fd9c89e9064b820ffc9f028fad79e774b7f5b64cec9f53"
+          }
+        ],
+        "template": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/charmm36m-lyn-isopeptide.xml",
+            "sha256": "a934ea55773b0a8179be00c75de181225dd518411b0166914947467eb0b09d05"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/lys-gly-isopeptide.pdb",
+            "sha256": "f95b12c989796bf04a934b8de0ca432dab7155f66de4e549fd973e67eb79ed72"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/cluster.json",
+            "sha256": "2d8e2edbadd35ed0dd5638944ac56434b92a247120741da10ed9150dc9ef182a"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/lys-isopeptide/charmm36m/r1/production-parameters.json",
+            "sha256": "ca0e8fef40972c9aa88b0df5aa1a9ca0835309dd33d9b6754607e331030008c1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lys-isopeptide",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "lysine side-chain isopeptide amide",
+        "net_charge_e": 0,
+        "charge_scope": "fitted capped amide model"
+      },
+      "scope": {
+        "kind": "site",
+        "structure_sha256": "f95b12c989796bf04a934b8de0ca432dab7155f66de4e549fd973e67eb79ed72",
+        "model": 1,
+        "ph": 7.0,
+        "requires_explicit_hydrogens": true
+      },
+      "source": {
+        "description": "ORCA mapped C–N bridge and family-specific residue templates",
+        "references": [
+          "https://www.faccts.de/docs/orca/6.1/manual/"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/amber19sb-lyn-isopeptide.xml",
+            "sha256": "5e2fc265af7d1b11d12e3db00b75df3efb1d1664c8f83f400cf1e5a236292897"
+          },
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/fit-parameters.json",
+            "sha256": "299cdcf094e557776d2f6cc5a1c6c4db0733a2606b791472977529b403a93f91"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/fit-report.json",
+            "sha256": "1a5ab442a03a89a8c3d0e06703b8a620bc0422f5a9c495be3daace1457439307"
+          },
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/qm-report.json",
+            "sha256": "97f92b8ba7773913881c9f1b810c5f20d838108ef2cad312f1e9a4976e07ac23"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/verification.json",
+            "sha256": "a578a42f018b11975e3e19c7e1f9d70c2a90de485a24eeee3b61726eac5cc193"
+          }
+        ],
+        "template": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/amber19sb-lyn-isopeptide.xml",
+            "sha256": "5e2fc265af7d1b11d12e3db00b75df3efb1d1664c8f83f400cf1e5a236292897"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/lys-gly-isopeptide.pdb",
+            "sha256": "f95b12c989796bf04a934b8de0ca432dab7155f66de4e549fd973e67eb79ed72"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/cluster.json",
+            "sha256": "2d8e2edbadd35ed0dd5638944ac56434b92a247120741da10ed9150dc9ef182a"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/lys-isopeptide/ff19sb/r1/production-parameters.json",
+            "sha256": "895b05e0a2e24be64ccfefca60ca67c423cca2c98ac565e0bc6721c3e9182664"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nad",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "oxidized NAD⁺, deprotonated diphosphate",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "component",
+        "residue": "NAD",
+        "template_name": "NAD"
+      },
+      "source": {
+        "description": "February 2026 native CHARMM nucleotide or flavin cofactor template",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml",
+          "https://www.rcsb.org/ligand/NAD"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/nad/charmm36m/r1/native-cofactor.xml",
+            "sha256": "e7894c95abce8c78c5d3042439fc9ec2e26cbff6ba8f72497e6ae22f6b91b9d0"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/nad/charmm36m/r1/solute.pdb",
+            "sha256": "5b66ac936aca54a48f857d0723c17929631dfeb0d3d41cd691b4c7ae09f47e38"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/nad/charmm36m/r1/case-report.json",
+            "sha256": "6dd7d72f0567403d67b7739a41db62ccda4b64d806490525cce2b9c49a6e6d4b"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/nad/charmm36m/r1/verification.json",
+            "sha256": "ffd66917706cccd54cf2141ff36d5eafafaec984756ee140561a05ac4bc14558"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nad",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "oxidized NAD⁺, deprotonated diphosphate",
+        "net_charge_e": -1
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "AmberTools 26 contributed Walker NAD/NADH AMBER-compatible template",
+        "references": [
+          "https://ambermd.org/AmberTools.php",
+          "https://www.rcsb.org/ligand/NAD"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/nad/ff19sb/r1/dry.prmtop",
+            "sha256": "8866c8c96924041b9ce0714482492dfb7764d79e8a90aa1d0d2d699495a224e4"
+          },
+          {
+            "path": "data/nad/ff19sb/r1/dry.inpcrd",
+            "sha256": "c7d1fa7f73399f67d19423c2e3fb691904955488800f2abb21af42011bd62aa7"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/nad/ff19sb/r1/case-report.json",
+            "sha256": "f68f7b6dc3ff98e71da40a98bdd02deca58dada16d3953fc8c032f862572fc0d"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/nad/ff19sb/r1/verification.json",
+            "sha256": "e0d587ae6107511c7704ee471bb6f5c541abf8de915da0571bd936b35f236936"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nadh",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "reduced NADH, deprotonated diphosphate",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "reference",
+        "residue": "NAI",
+        "built_in_template": "NAI"
+      },
+      "source": {
+        "description": "OpenMM CHARMM36m distributed NAI template; charge and classes match February 2026 CHARMM",
+        "references": [
+          "https://mackerell.umaryland.edu/charmm_ff.shtml",
+          "https://www.rcsb.org/ligand/NAI"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "geometry": [
+          {
+            "path": "data/nadh/charmm36m/r1/solute.pdb",
+            "sha256": "22dccf9e22cf9196c4cda3abd8463b5845c95c3d364f36c0844e57a24c38fe0d"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/nadh/charmm36m/r1/case-report.json",
+            "sha256": "13bde4609893ae626cb98d155bce83d9ee7b6e485d96b2303abf3856283b583e"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/nadh/charmm36m/r1/verification.json",
+            "sha256": "e1e0593b00c8f21da9b6acd3c074d6fce87ca69f37709d99edfc14970491efa6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nadh",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "reduced NADH, deprotonated diphosphate",
+        "net_charge_e": -2
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "AmberTools 26 contributed Walker NAD/NADH AMBER-compatible template",
+        "references": [
+          "https://ambermd.org/AmberTools.php",
+          "https://www.rcsb.org/ligand/NAI"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "native": [
+          {
+            "path": "data/nadh/ff19sb/r1/dry.prmtop",
+            "sha256": "f7cdf80e67030d50eb5eba7d3dfe1fb0c7afde9a4c918cc2af568cef1e0c3065"
+          },
+          {
+            "path": "data/nadh/ff19sb/r1/dry.inpcrd",
+            "sha256": "35afdb25034dc07422f03295ef632382576d80cffe6cc6245caae0a84565c062"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/nadh/ff19sb/r1/case-report.json",
+            "sha256": "abeddf0d38628692aae73af553562f26614cfabd26ac27525b3735e95539cc61"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/nadh/ff19sb/r1/verification.json",
+            "sha256": "1c51e794e85ab262c81809731b8d88c01c7c87d7d5aed793c812f6fe526a7fad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opc-magnesium-12-6-4",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Mg(II) Li–Merz nonbonded OPC single ion",
+        "net_charge_e": 2
+      },
+      "scope": {
+        "kind": "reference"
+      },
+      "source": {
+        "description": "AmberTools 26 Li–Merz OPC 12–6–4 plus native atomic polarizabilities, verified in OpenMM"
+      },
+      "elements": [
+        "Mg",
+        "O",
+        "H"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "provenance": [
+          {
+            "path": "data/opc-magnesium-12-6-4/ff19sb/r1/model.json",
+            "sha256": "626de9a19850a9b900f9a3bcc2d3dde875ca01082e763e74cc5bc48f03970c54"
+          },
+          {
+            "path": "data/opc-magnesium-12-6-4/ff19sb/r1/trajectory-qc.json",
+            "sha256": "30f0486578a732b0fe7dce62d079cc918fab072c093d7ff61b8191acd70cf57e"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/opc-magnesium-12-6-4/ff19sb/r1/mg-ccd-ion.pdb",
+            "sha256": "1a3c9b7b84553ee3d0eb6baf3c8be19c26cca016f70746deb777b6233f61832d"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/opc-magnesium-12-6-4/ff19sb/r1/verification.json",
+            "sha256": "399e2ad7c89463d8f73d42218a3b086f35873a2fa01302b7222f565c08280d42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppc-a-reduced-c-heme",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "PpcA with three reduced, bis-His c-type hemes at the source pH",
+        "net_charge_e": 1,
+        "charge_scope": "entire protein solute"
+      },
+      "scope": {
+        "kind": "site",
+        "structure_sha256": "71b7fbf67858294956fc7d4cb04f11fc5a4b232e2cb6e3cdf171a5690d5ee7f3",
+        "model": 1,
+        "native_workflow": "amber-c-type-heme",
+        "solvation": {
+          "padding_nm": 1.05,
+          "ionic_strength_molar": 0.1
+        }
+      },
+      "source": {
+        "description": "AmberTools 26 official bioenergetic heme library, reduced low-spin bis-His state",
+        "references": [
+          "https://www.rcsb.org/structure/2LDO",
+          "https://doi.org/10.1042/BJ20111103"
+        ]
+      },
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S",
+        "Fe"
+      ],
+      "files": {
+        "electronic_state": [
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/electronic-state.json",
+            "sha256": "d92cb81eba660897c3d41532fefb2c491173728c11c0b552e09d697ae16d966b"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/2ldo.cif",
+            "sha256": "71b7fbf67858294956fc7d4cb04f11fc5a4b232e2cb6e3cdf171a5690d5ee7f3"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/preparation-report.json",
+            "sha256": "703a64ff421ea4045634ccc4a883e29bfd260969f483760b37ece4e57021cc99"
+          },
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/trajectory-qc.json",
+            "sha256": "e7c83127f8c4e130af618ddae00f87dfbaf0edf3c70b04ec59267c6f3554d56b"
+          },
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/geometry-audit.json",
+            "sha256": "aa8a7f2c3930bb54276c65bd395dfa34ea896678eff3ba3f0fe0419de607f67f"
+          },
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/energy-parity-dry-pmemd.json",
+            "sha256": "294e5885e12d91aeb73e624db8c10012c66b04261442e7518d3e6d131c6c6f2d"
+          },
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/energy-parity-wet-sander.json",
+            "sha256": "5a768d9688c2ec23728c4b653f6897c6c5b4fc8534cd2511965e1b1e62196786"
+          },
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/sander-angle-diagnostic.json",
+            "sha256": "d6534df016b385d2b9fa617c57444fa014a47a33adac8077256e6890a580f50f"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/ppc-a-reduced-c-heme/ff19sb/r1/verification.json",
+            "sha256": "a33c04d3bf8bdfe6ded274a299a6562cc64f8cdf798eaa726b3d2fce0cb587e8"
+          }
+        ]
+      },
+      "production_ns": 10.0
+    },
+    {
+      "id": "zinc-tetrathiolate",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "tetrahedral Zn(II) methylthiolate",
+        "net_charge_e": -2,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "site",
+        "model": 1,
+        "structure_sha256": "796d37f1d3a0bb4659038482f82135d693e9b721c0e93d0e83f3f350ac2bd56d"
+      },
+      "source": {
+        "description": "ORCA fitted bonds and electrostatics for the Zn(SCH3)4 model",
+        "references": [
+          "https://www.faccts.de/docs/orca/6.1/manual/"
+        ]
+      },
+      "elements": [
+        "Zn",
+        "S",
+        "C",
+        "H"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/zinc-tetrathiolate/charmm36m/r1/charmm36m-bonded.xml",
+            "sha256": "b82a6b68c707d0e72c66e7662056c3b2e33369531c3d792a4bc1db54001d94ad"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/zinc-tetrathiolate/charmm36m/r1/optimized.pdb",
+            "sha256": "796d37f1d3a0bb4659038482f82135d693e9b721c0e93d0e83f3f350ac2bd56d"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/zinc-tetrathiolate/charmm36m/r1/optimized-cluster.json",
+            "sha256": "1f1b6a2fc8fc5a7aff3dd3581464b67f8aea5fb26d317ce9d5aa026f782c02ca"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/zinc-tetrathiolate/charmm36m/r1/parameters.json",
+            "sha256": "36030d4895d06f47713d358f0472b685ce1f129d8e5a4c89697fbe00551eac95"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/zinc-tetrathiolate/charmm36m/r1/verification.json",
+            "sha256": "70e1e00ff3fd9b9905a7d62d6442d068fbe459b2f5dbbe734b4d41106b86acaa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zinc-tetrathiolate",
+      "revision": 1,
+      "forcefield": "ff19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "tetrahedral Zn(II) methylthiolate",
+        "net_charge_e": -2,
+        "oxidation_state": 2
+      },
+      "scope": {
+        "kind": "site",
+        "model": 1,
+        "structure_sha256": "796d37f1d3a0bb4659038482f82135d693e9b721c0e93d0e83f3f350ac2bd56d"
+      },
+      "source": {
+        "description": "ORCA fitted bonds and electrostatics for the Zn(SCH3)4 model",
+        "references": [
+          "https://www.faccts.de/docs/orca/6.1/manual/"
+        ]
+      },
+      "elements": [
+        "Zn",
+        "S",
+        "C",
+        "H"
+      ],
+      "production_ns": 10.0,
+      "files": {
+        "template": [
+          {
+            "path": "data/zinc-tetrathiolate/ff19sb/r1/ff19sb-bonded.xml",
+            "sha256": "6d05fe24cfe1e1da465191122e07d2d0164d0f177f31639cc309b58f9c38d8b3"
+          }
+        ],
+        "geometry": [
+          {
+            "path": "data/zinc-tetrathiolate/ff19sb/r1/optimized.pdb",
+            "sha256": "796d37f1d3a0bb4659038482f82135d693e9b721c0e93d0e83f3f350ac2bd56d"
+          }
+        ],
+        "cluster": [
+          {
+            "path": "data/zinc-tetrathiolate/ff19sb/r1/optimized-cluster.json",
+            "sha256": "1f1b6a2fc8fc5a7aff3dd3581464b67f8aea5fb26d317ce9d5aa026f782c02ca"
+          }
+        ],
+        "parameters": [
+          {
+            "path": "data/zinc-tetrathiolate/ff19sb/r1/parameters.json",
+            "sha256": "5a438b45845baf0186487af97bfae8bc506a5d42b0e11c0fb24204de48d64b04"
+          }
+        ],
+        "verification": [
+          {
+            "path": "data/zinc-tetrathiolate/ff19sb/r1/verification.json",
+            "sha256": "ec2e7068886cefbd1472e9209ed497f33327b0d5a011b582ce9584217f1dba11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-amber-d-mixed",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "ff19SB D/L peptide with residue-specific reflected CMAP",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "DAS",
+          "DIL",
+          "DLY",
+          "DTR"
+        ]
+      },
+      "source": {
+        "description": "ff19SB D/L peptide with residue-specific reflected CMAP",
+        "production_directory": "runs/ncaa-amber-d-yiCOCZ/mixed/production",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-amber-d-mixed/amber19sb/r1/verification.json",
+            "sha256": "be3ed4431191d3f567dcfc0391130f019283b9f39f26e4a6b1ca76a3fc5a1806"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-amber-d-mixed/amber19sb/r1/trajectory-qc.json",
+            "sha256": "53e6724a8d4740bba9f342d3b43822b4175a2827f5a157b5474aafe9274174b5"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-amber-d-mixed/amber19sb/r1/energy-parity.json",
+            "sha256": "958358b9b22ae41f840adf31f038887e20473ff048fc942857a36cb9b0e28eb5"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-amber-d-mixed/amber19sb/r1/source.pdb",
+            "sha256": "757f777e3aa6d188e0ba5975aa56a272d3ab1b0f25ce3659993ab5429e68a455"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-amber-d-mixed/amber19sb/r1/stereochemistry.json",
+            "sha256": "b4d3d8d0346887310704fa1203bf796937191d10f730a5862ee185a77bcc3215"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-amber-d-all",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "ff19SB all-D pentapeptide with the native proline and cysteine side-chain terms",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "DCY",
+          "DPN",
+          "DPR",
+          "DTH",
+          "DVA"
+        ]
+      },
+      "source": {
+        "description": "ff19SB all-D pentapeptide with the native proline and cysteine side-chain terms",
+        "production_directory": "runs/ncaa-amber-d-yiCOCZ/all-d/production",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/verification.json",
+            "sha256": "541b37874166df50f32764612d41ddcf30e0c667dad2f4df655ff9df721e5990"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/trajectory-qc.json",
+            "sha256": "9fe4684cfd11e5a78f8bb6aa79444f6d9273ac0ef9235aa4282dcb3fe05ec748"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/energy-parity.json",
+            "sha256": "573fad06d635a265f0657fbebcd76f8fbf2847a387bd46fb5debbe8c25803d43"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/source.pdb",
+            "sha256": "28690a3cad8e0c66fe75c3ccfb926e51ac3c4859c0c35b14095061f2293b27b6"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/stereochemistry.json",
+            "sha256": "a096fbf0dbbcc171256973879d7a3643af38324930cb56dedbf6f20f97fc6de4"
+          },
+          {
+            "path": "data/ncaa-amber-d-all/amber19sb/r1/template-coverage.json",
+            "sha256": "e436d43469732f436f45dcd00652c8093250a7e191fa13a06535de52cb190828"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-repair-charmm",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "CHARMM36m after CCD reconstruction of DAL CB and ALY CH3/OH",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "ALY",
+          "DAL"
+        ]
+      },
+      "source": {
+        "description": "CHARMM36m after CCD reconstruction of DAL CB and ALY CH3/OH",
+        "production_directory": "runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-solvated/md-10ns",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/verification.json",
+            "sha256": "763bd637e4d16b862860fcfcd85fb33cfc4ae753241ef3d57ec77676b029beb0"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/trajectory-qc.json",
+            "sha256": "7e0cbaaccb7e49911d814a48dcd603b2072fe38b173d05ea476b7195076574ae"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/energy-parity.json",
+            "sha256": "9a79acce320dec2576edcfadf290f5178ae3d96d8ea57758eb455e61c0d739bb"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/source.cif",
+            "sha256": "ae58a54aa0fb113fef17b0ec205b8e6bdd9fdcafc2c3b162a5f9523f0ba68fb8"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/recovery-evidence.json",
+            "sha256": "4b86fd8efc89c80ab1172e54798cec767968638b8036c7a93852322c84e177ac"
+          },
+          {
+            "path": "data/ncaa-repair-charmm/charmm36m/r1/preparation.json",
+            "sha256": "67f53a5d1a45e77de9f18b03bfacc95d066c0690c57a4cc462dc611ade5a9e64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-repair-hyp",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "ff19SB native trans-hydroxyproline from 1CAG with reconstructed OD1 and both deposited peptide bonds",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "HYP"
+        ]
+      },
+      "source": {
+        "description": "ff19SB native trans-hydroxyproline from 1CAG with reconstructed OD1 and both deposited peptide bonds",
+        "production_directory": "runs/ncaa-heavy-repair-GyJSMp/HYP-linked/ff19sb-solvated/md-10ns",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/verification.json",
+            "sha256": "7f3040a70d537465ace45dc68af46cb923dbd93813b60e7e1d4684f9c9cdd8be"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/trajectory-qc.json",
+            "sha256": "874e8e8f662836b63d3cd7b42a95f3b83e8ad0b5ca0b23005c346bbb040d27de"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/energy-parity.json",
+            "sha256": "aaa75422831a1d8a2d704479710158fafdacb3c26e0e6315d9f989f6fd2c6ac6"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/source.cif",
+            "sha256": "a18a2f8b000f0b66c473781b52d06bf5babec9ef9906a6d9ca1fcaab91db4bc2"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/trajectory-evidence.json",
+            "sha256": "0ad21b728a8d96114051eb4e477a692a227d92dd043cdd494107f43020ce909a"
+          },
+          {
+            "path": "data/ncaa-repair-hyp/amber19sb/r1/preparation.json",
+            "sha256": "400c3e66ecac0c9e32c7445ec74c4a9fb868885d6d59a22a42e1e689d1c01213"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-amber-d-remaining",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Two ff19SB peptides carrying ten CCD D templates with reflected backbone maps",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "DAL",
+          "DAR",
+          "DGL",
+          "DGN",
+          "DHI",
+          "DLE",
+          "DSG",
+          "DSN",
+          "DTY",
+          "MED"
+        ]
+      },
+      "source": {
+        "description": "Two ff19SB peptides carrying ten CCD D templates with reflected backbone maps",
+        "production_directory": "runs/ncaa-amber-d-yiCOCZ/remaining/production",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/verification.json",
+            "sha256": "9ff65fd5b0c247aeda0e742021dd363f60be2633b5d132a5a354234e6ea4150d"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/trajectory-qc.json",
+            "sha256": "0acd0af5000938128b732cfa89ec8039f4f0fdcff9ade900426170ed0d0868d1"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/energy-parity.json",
+            "sha256": "fec5eb59789f0395ffc9d727015eb93d519db6b3b55fcd4af66407894d61821f"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/source.pdb",
+            "sha256": "5289b0b5f8dfd7ddec4deb5e64bf89cf81ccfe3d4b6a2e9c75781df6d6b8e93a"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/stereochemistry.json",
+            "sha256": "b2f18680b7133bd386363800e545bdbf40eb1d42ebedc020bd3274d8f8124b59"
+          },
+          {
+            "path": "data/ncaa-amber-d-remaining/amber19sb/r1/production-validation.json",
+            "sha256": "268a2b0e31b0f7ba8514b3aa4b026c7d411105724bacbfd288c05471b8f52727"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-charmm-native-primary",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Official CHARMM36m DALA and native hydroxylation, norleucine and lysine modifications",
+        "net_charge_e": 3,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "ALY",
+          "DAL",
+          "HYP",
+          "M3L",
+          "MLY",
+          "MLZ",
+          "NLE"
+        ]
+      },
+      "source": {
+        "description": "Official CHARMM36m DALA and native hydroxylation, norleucine and lysine modifications",
+        "production_directory": "runs/ncaa-charmm-feb26/primary/native-validation/md",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/verification.json",
+            "sha256": "04744faf6e4265224b7670d3032fd36118fdb65c8bf4120b19119e90cf7597bc"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/trajectory-qc.json",
+            "sha256": "72c555424f5a52374aa53caff47b275af92375e1bac19c2accd8a43b577c4e6f"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/energy-parity.json",
+            "sha256": "59bd2a3b6f2bf763aa37bef911bb50bb810fd89aa2e9032331cda2c91390aa88"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/source.cif",
+            "sha256": "346d5cbc751e98cd1925f68b4d74bbedfcea07e83dc862a66d1afa0ab4ec9234"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/summary.json",
+            "sha256": "2e3fed58262549ce0055cbf16f66dc28f28e8225600697f2c2f0397c3bd66220"
+          },
+          {
+            "path": "data/ncaa-charmm-native-primary/charmm36m/r1/native-source-audit.json",
+            "sha256": "0a4a5904ff7ee36f9714391adf1ffea7d885b2f3be6d4dab15cb204437482efd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-charmm-native-secondary",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Official CHARMM36m epimeric hydroxyproline, ornithine, cysteine modifications and difluorophenylalanine",
+        "net_charge_e": 0,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "F2F",
+          "HZP",
+          "OCS",
+          "ORN",
+          "SMC"
+        ]
+      },
+      "source": {
+        "description": "Official CHARMM36m epimeric hydroxyproline, ornithine, cysteine modifications and difluorophenylalanine",
+        "production_directory": "runs/ncaa-charmm-feb26/secondary/native-lj14-fixed/md",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/verification.json",
+            "sha256": "d584fe733e3fee4200cc0ceefb62fadc337588dbc39c1a7d500b833c05e195ac"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/trajectory-qc.json",
+            "sha256": "f2610e6b7def856e606143abe90a3a6fd441bac83829065c11c72102719b165d"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/energy-parity.json",
+            "sha256": "6d67ddbdc9c5a1f19ae122bc89f5090d37d49aaae9de616445bcc3cc6198e78b"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/source.cif",
+            "sha256": "6d4681c7123e20fb463c7823bda8c4c80eae413294e209a0ed19ae6e30df1aab"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/summary.json",
+            "sha256": "75e26cac34d2931cb14eca70b51ae271a2cb5b7c80e3aa3d3752ee278677767c"
+          },
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/native-lj14-distance-audit.json",
+            "sha256": "f2023e46111df552cae6998c6a6c5165e60b1fb55a434b384fb73647cf9eb529"
+          },
+          {
+            "path": "data/ncaa-charmm-native-secondary/charmm36m/r1/native-source-audit.json",
+            "sha256": "0a4a5904ff7ee36f9714391adf1ffea7d885b2f3be6d4dab15cb204437482efd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-charmm-native-d",
+      "revision": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "chemical_state": {
+        "label": "Official CHARMM36m D amino acids with native CMAP and modified TIP3P",
+        "net_charge_e": 1,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "DAL",
+          "DAR",
+          "DAS",
+          "DCY",
+          "DGL",
+          "DGN",
+          "DHI",
+          "DIL",
+          "DLE",
+          "DLY",
+          "DPN",
+          "DPR",
+          "DSG",
+          "DSN",
+          "DTH",
+          "DTR",
+          "DTY",
+          "DVA",
+          "MED"
+        ]
+      },
+      "source": {
+        "description": "Official CHARMM36m D amino acids with native CMAP and modified TIP3P",
+        "production_directory": "runs/ncaa-charmm-feb26/d-series/native-lj14-fixed/md",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/verification.json",
+            "sha256": "6b300cce1aef1c8e03d10dab16e23365570de5409747c5272ec3a62a2235da12"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/trajectory-qc.json",
+            "sha256": "6a2411e71d892cfe8e9572d83fb8fe0503bddfe8f35f2d3f6014c2fe15ef9a07"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/energy-parity.json",
+            "sha256": "80e33caf7380dbfd35e12313f4b522f2af8951fca94e1a27a80ea80cf73b946c"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/source.cif",
+            "sha256": "f423fe345fff05f4e7e6d198222593fa88de896205b11962239fde32097d848f"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/summary.json",
+            "sha256": "41fb44589fd8321aad349a47fd5480cf9af4b486d0c09ab19d38847374d62e8c"
+          },
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/native-lj14-distance-audit.json",
+            "sha256": "3e1b6c14d250c106d44e11d75b74b865002e15ad75343617ad892f99e3718a84"
+          },
+          {
+            "path": "data/ncaa-charmm-native-d/charmm36m/r1/native-source-audit.json",
+            "sha256": "0a4a5904ff7ee36f9714391adf1ffea7d885b2f3be6d4dab15cb204437482efd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ncaa-amber-native-mixed",
+      "revision": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "chemical_state": {
+        "label": "Native ff19SB and OPC peptide combining reflected D-Ala, selenium reconstruction and eight CCD-verified modifications",
+        "net_charge_e": -6,
+        "charge_scope": "peptide before adding solvent and counterions"
+      },
+      "scope": {
+        "kind": "reference",
+        "ncaa_residues": [
+          "4CF",
+          "4II",
+          "ALY",
+          "DAL",
+          "HYP",
+          "MSE",
+          "PTR",
+          "SEP",
+          "TPO"
+        ]
+      },
+      "source": {
+        "description": "Native ff19SB and OPC peptide combining reflected D-Ala, selenium reconstruction and eight CCD-verified modifications",
+        "production_directory": "runs/ncaa-amber-mixed/wet-corrected/md",
+        "references": [
+          "https://www.wwpdb.org/data/ccd"
+        ]
+      },
+      "production_ns": 10.0,
+      "files": {
+        "verification": [
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/verification.json",
+            "sha256": "a8259271dee09bd79cb2529195aa53181c8d8653826a7fb25b9314d78df792be"
+          }
+        ],
+        "trajectory_qc": [
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/trajectory-qc.json",
+            "sha256": "b22d93b57f9dd7fb9977591e05f076aaa284e26c4e649b1b4c28e8f561724892"
+          }
+        ],
+        "energy_parity": [
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/energy-parity.json",
+            "sha256": "2134eb6b7fed1dd51e48fa6f3a5e7ffaff00c28b5768505d4a440ce288d7e442"
+          }
+        ],
+        "structure": [
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/source.cif",
+            "sha256": "8435c46ac4ffaf1428db433ad89b9430878bc63d9f8645fd3f5d4d5875d71f70"
+          }
+        ],
+        "provenance": [
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/site-validation.json",
+            "sha256": "abe1abaa2c16c2dcdfe8e4d9e34648044958ce2998c9e6ad3c7f53cd4ce6f9a7"
+          },
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/native-source-audit.json",
+            "sha256": "510dc6819c12740383231497a7b934aa26c7d2e02cbf294791325883adc723e9"
+          },
+          {
+            "path": "data/ncaa-amber-native-mixed/amber19sb/r1/preparation.json",
+            "sha256": "c79e53a7eef18c51736b09eb13f160f46a47f5dbf66df207ab6fea7cd2d6bc48"
+          }
+        ]
+      }
+    }
+  ]
+}

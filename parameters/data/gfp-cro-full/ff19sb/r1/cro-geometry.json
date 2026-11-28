@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "frames": 1001,
+  "water_model": "OPC",
+  "state": "ground-state anionic phenolate",
+  "bonds": [
+    {
+      "atoms": [
+        945,
+        972
+      ],
+      "source": [
+        {
+          "chain": "A",
+          "residue": "64",
+          "resname": "PHE",
+          "atom": "C",
+          "model": 1,
+          "model_atom_index": 464,
+          "altloc": null,
+          "serial": 464
+        },
+        {
+          "chain": "A",
+          "residue": "66",
+          "resname": "CRO",
+          "atom": "N1",
+          "model": 1,
+          "model_atom_index": 473,
+          "altloc": null,
+          "serial": 473
+        }
+      ],
+      "minimum_angstrom": 1.25,
+      "maximum_angstrom": 1.42,
+      "mean_angstrom": 1.333016983016983
+    },
+    {
+      "atoms": [
+        970,
+        983
+      ],
+      "source": [
+        {
+          "chain": "A",
+          "residue": "66",
+          "resname": "CRO",
+          "atom": "C3",
+          "model": 1,
+          "model_atom_index": 485,
+          "altloc": null,
+          "serial": 485
+        },
+        {
+          "chain": "A",
+          "residue": "68",
+          "resname": "VAL",
+          "atom": "N",
+          "model": 1,
+          "model_atom_index": 495,
+          "altloc": null,
+          "serial": 495
+        }
+      ],
+      "minimum_angstrom": 1.25,
+      "maximum_angstrom": 1.43,
+      "mean_angstrom": 1.3324875124875126
+    }
+  ]
+}

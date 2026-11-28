@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 8615,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "2bf4d614116b4523259763379c080f7433935a9af026d9215464d416d63e6f94",
+  "checkpoint_sha256": "cced8cff7d796b3cbaafa7d510658d29c07759ed97cbd6193e55c15966ef4fd3",
+  "energy_sha256": "82f37029b26578047a8c3616dbef73f1cecee7a1f6d3f0fd8fc5cd3d863a80dc",
+  "topology_sha256": "b891d1bda6223324c36b658c4b61f7810b898c3908d02911833b40c91b11ca7b",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -120410.86867038975,
+    "Temperature": 300.0507220139859,
+    "Pressure": 6.315099262737259,
+    "Density": 1024.6144731138854
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-amber-mixed/wet-corrected/md/trajectory-qc.json"
+  }
+}

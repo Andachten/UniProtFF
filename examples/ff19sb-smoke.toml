@@ -1,0 +1,21 @@
+source = "../tests/data/chemistry_ala_tripeptide.pdb"
+forcefield = "ff19sb"
+
+[selection]
+chain_name = "A"
+seqid = "2"
+
+[quantum]
+method = "HF"
+basis = "STO-3G"
+esp_basis = "STO-3G"
+scan_points = 0
+keep_conformers = 1
+
+[topology]
+solvent_padding_nm = 0.8
+ionic_strength_molar = 0.0
+cutoff_nm = 0.7
+
+[quality]
+steps = 10

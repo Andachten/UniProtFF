@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "scope": "all registered D alpha and beta centers in the sampled trajectory",
+  "case": "remaining",
+  "preview": false,
+  "frames": 1001,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "eda17df89db6ce898b4c6e6894ff03df17b2b74660674dd0b8363e15da939319",
+  "periodic_geometry": "orthorhombic minimum image relative to the chiral center",
+  "coordinates_sha256": "5d8a2e4ff496d954976aac488b457063b5695287709f74d9e0e99ff058d0e974",
+  "box_sha256": "386246fec0c61364291e9870e918a27c2f4368a56e89abb3502c5dc6112119b6",
+  "centers": [
+    {
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DAL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        12,
+        10,
+        14,
+        16
+      ],
+      "minimum_signed_volume_angstrom3": -3.0685669999999994,
+      "maximum_signed_volume_angstrom3": -1.8689882399999953,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DAR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 11,
+        "altloc": null,
+        "serial": 11
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        22,
+        20,
+        24,
+        26
+      ],
+      "minimum_signed_volume_angstrom3": -3.0270629999999987,
+      "maximum_signed_volume_angstrom3": -1.8524719999999897,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "DSG",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 22,
+        "altloc": null,
+        "serial": 22
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        46,
+        44,
+        48,
+        50
+      ],
+      "minimum_signed_volume_angstrom3": -3.1619299999999977,
+      "maximum_signed_volume_angstrom3": -1.951818000000001,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "DGL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 30,
+        "altloc": null,
+        "serial": 30
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        60,
+        58,
+        62,
+        64
+      ],
+      "minimum_signed_volume_angstrom3": -3.0837988799999874,
+      "maximum_signed_volume_angstrom3": -1.8227070000000019,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "DGN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 39,
+        "altloc": null,
+        "serial": 39
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        75,
+        73,
+        77,
+        79
+      ],
+      "minimum_signed_volume_angstrom3": -3.0926659999999995,
+      "maximum_signed_volume_angstrom3": -1.7829869999999997,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "DHI",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 57,
+        "altloc": null,
+        "serial": 57
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        109,
+        107,
+        111,
+        113
+      ],
+      "minimum_signed_volume_angstrom3": -3.0556690000000057,
+      "maximum_signed_volume_angstrom3": -1.7801389999999924,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "B",
+        "residue": "3",
+        "resname": "DLE",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 67,
+        "altloc": null,
+        "serial": 67
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        126,
+        124,
+        128,
+        130
+      ],
+      "minimum_signed_volume_angstrom3": -3.102765000000002,
+      "maximum_signed_volume_angstrom3": -1.6392380000000004,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "B",
+        "residue": "4",
+        "resname": "MED",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 75,
+        "altloc": null,
+        "serial": 75
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        145,
+        143,
+        147,
+        149
+      ],
+      "minimum_signed_volume_angstrom3": -2.9557650000000004,
+      "maximum_signed_volume_angstrom3": -1.795618920000003,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "B",
+        "residue": "5",
+        "resname": "DSN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 83,
+        "altloc": null,
+        "serial": 83
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        162,
+        160,
+        164,
+        166
+      ],
+      "minimum_signed_volume_angstrom3": -3.0481099999999985,
+      "maximum_signed_volume_angstrom3": -1.656399999999997,
+      "frames_with_ccd_handedness": 1001
+    },
+    {
+      "site": {
+        "chain": "B",
+        "residue": "6",
+        "resname": "DTY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 89,
+        "altloc": null,
+        "serial": 89
+      },
+      "center": "CA",
+      "ccd_cip": "R",
+      "names": [
+        "CA",
+        "N",
+        "C",
+        "CB"
+      ],
+      "one_based_gromacs_atoms": [
+        173,
+        171,
+        175,
+        177
+      ],
+      "minimum_signed_volume_angstrom3": -3.0702200000000035,
+      "maximum_signed_volume_angstrom3": -1.8025780000000038,
+      "frames_with_ccd_handedness": 1001
+    }
+  ]
+}

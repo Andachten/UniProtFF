@@ -1,0 +1,402 @@
+<ForceField>
+  <Info>
+    <DateGenerated>2026-11-27</DateGenerated>
+  </Info>
+  <AtomTypes>
+    <Type name="EGLY-C1" class="CC321" mass="12.011" element="C"/>
+    <Type name="EGLY-H11" class="HCA2" mass="1.008" element="H"/>
+    <Type name="EGLY-H12" class="HCA2" mass="1.008" element="H"/>
+    <Type name="EGLY-O1" class="OC311M" mass="15.9994" element="O"/>
+    <Type name="EGLY-HO1" class="HCP1M" mass="1.008" element="H"/>
+    <Type name="EGLY-C2" class="CC321" mass="12.011" element="C"/>
+    <Type name="EGLY-H21" class="HCA2" mass="1.008" element="H"/>
+    <Type name="EGLY-H22" class="HCA2" mass="1.008" element="H"/>
+    <Type name="EGLY-O2" class="OC311M" mass="15.9994" element="O"/>
+    <Type name="EGLY-HO2" class="HCP1M" mass="1.008" element="H"/>
+    <Type name="11AA-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="11AA-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="11AA-2C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="12AA-1C2" class="CC3161" mass="12.011" element="C"/>
+    <Type name="12AA-1O2" class="OC301" mass="15.9994" element="O"/>
+    <Type name="12AA-2C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="16AT-1C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="16AT-1O6" class="OC301" mass="15.9994" element="O"/>
+    <Type name="16AT-2C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="OMEA-C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="OMEA-O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="OMEA-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="OMEA-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEA-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEA-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEF-C1" class="CC312C" mass="12.011" element="C"/>
+    <Type name="OMEF-H1B" class="HCA1C2" mass="1.008" element="H"/>
+    <Type name="OMEF-OM" class="OC301" mass="15.9994" element="O"/>
+    <Type name="OMEF-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="OMEF-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEF-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEF-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="FOMEA-C1" class="CC3152" mass="12.011" element="C"/>
+    <Type name="FOMEA-O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="FOMEA-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="FOMEA-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="FOMEA-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="FOMEA-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="SUCR-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="SUCR-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="SUCR-2C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="SUCR-1H1" class="HCA1" mass="1.008" element="H"/>
+    <Type name="SUCR-1C5" class="CC3163" mass="12.011" element="C"/>
+    <Type name="SUCR-1H5" class="HCA1" mass="1.008" element="H"/>
+    <Type name="SUCR-1O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="SUCR-2O5" class="OC3C51" mass="15.9994" element="O"/>
+    <Type name="SUCR-2C5" class="CC3153" mass="12.011" element="C"/>
+    <Type name="SUCR-2H5" class="HCA1" mass="1.008" element="H"/>
+    <Type name="LCTL-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="LCTL-1O1" class="OC303" mass="15.9994" element="O"/>
+    <Type name="LCTL-2C4" class="CC3151" mass="12.011" element="C"/>
+    <Type name="MELZ-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="MELZ-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="MELZ-2C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="MELZ-3C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="MELZ-3O1" class="OC303" mass="15.9994" element="O"/>
+    <Type name="MELZ-2C3" class="CC3151" mass="12.011" element="C"/>
+    <Type name="RAFF-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="RAFF-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="RAFF-2C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="RAFF-1C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="RAFF-3O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="RAFF-3C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="KES-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="KES-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="KES-2C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="KES-2C1" class="CC321" mass="12.011" element="C"/>
+    <Type name="KES-2O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="KES-3C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="PEKH-1C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="PEKH-1O1" class="OC302" mass="15.9994" element="O"/>
+    <Type name="PEKH-2C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="PEKH-2C1" class="CC321" mass="12.011" element="C"/>
+    <Type name="PEKH-2O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="PEKH-3C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="PEKH-3C1" class="CC321" mass="12.011" element="C"/>
+    <Type name="PEKH-3O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="PEKH-4C2" class="CC3051" mass="12.011" element="C"/>
+    <Type name="AR15-1C1" class="CC3152" mass="12.011" element="C"/>
+    <Type name="AR15-1O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="AR15-2C5" class="CC321" mass="12.011" element="C"/>
+    <Type name="AR15-2C1" class="CC3152" mass="12.011" element="C"/>
+    <Type name="AR15-2O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="AR15-2CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="AR15-2HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="AR15-2HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="AR15-2HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="AB15-1C1" class="CC3152" mass="12.011" element="C"/>
+    <Type name="AB15-1O1" class="OC301" mass="15.9994" element="O"/>
+    <Type name="AB15-2C5" class="CC321" mass="12.011" element="C"/>
+    <Type name="SA23AB-1C3" class="CC3161" mass="12.011" element="C"/>
+    <Type name="SA23AB-1O3" class="OC301" mass="15.9994" element="O"/>
+    <Type name="SA23AB-2C2" class="CC3062" mass="12.011" element="C"/>
+    <Type name="I3P1-C13" class="CC3161" mass="12.011" element="C"/>
+    <Type name="I3P1-H3" class="HCA1" mass="1.008" element="H"/>
+    <Type name="I3P1-O3" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="I3P1-P3" class="PC" mass="30.974" element="P"/>
+    <Type name="I3P1-OP32" class="OC312" mass="15.9994" element="O"/>
+    <Type name="I3P1-OP33" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="I3P1-OP34" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="I3P1-H32" class="HCP1" mass="1.008" element="H"/>
+    <Type name="I3P2-C13" class="CC3161" mass="12.011" element="C"/>
+    <Type name="I3P2-H3" class="HCA1" mass="1.008" element="H"/>
+    <Type name="I3P2-O3" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="I3P2-P3" class="PC" mass="30.974" element="P"/>
+    <Type name="I3P2-OP32" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="I3P2-OP33" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="I3P2-OP34" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="1ASUF-C1" class="CC3162" mass="12.011" element="C"/>
+    <Type name="1ASUF-H1" class="HCA1" mass="1.008" element="H"/>
+    <Type name="1ASUF-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="1ASUF-S1" class="SC" mass="32.06" element="S"/>
+    <Type name="1ASUF-OS12" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="1ASUF-OS13" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="1ASUF-OS14" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="2ASUF-C2" class="CC3161" mass="12.011" element="C"/>
+    <Type name="2ASUF-H2" class="HCA1" mass="1.008" element="H"/>
+    <Type name="2ASUF-O2" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="2ASUF-S2" class="SC" mass="32.06" element="S"/>
+    <Type name="2ASUF-OS22" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="2ASUF-OS23" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="2ASUF-OS24" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="6TSUF-C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="6TSUF-H61" class="HCA2" mass="1.008" element="H"/>
+    <Type name="6TSUF-H62" class="HCA2" mass="1.008" element="H"/>
+    <Type name="6TSUF-O6" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="6TSUF-S6" class="SC" mass="32.06" element="S"/>
+    <Type name="6TSUF-OS62" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="6TSUF-OS63" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="6TSUF-OS64" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SA26AT-1C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="SA26AT-1O6" class="OC301" mass="15.9994" element="O"/>
+    <Type name="SA26AT-2C2" class="CC3062" mass="12.011" element="C"/>
+    <Type name="SA28AA-1C8" class="CC312" mass="12.011" element="C"/>
+    <Type name="SA28AA-1O8" class="OC301" mass="15.9994" element="O"/>
+    <Type name="SA28AA-2C2" class="CC3062" mass="12.011" element="C"/>
+    <Type name="SA29AT-1C9" class="CC322" mass="12.011" element="C"/>
+    <Type name="SA29AT-1O9" class="OC301" mass="15.9994" element="O"/>
+    <Type name="SA29AT-2C2" class="CC3062" mass="12.011" element="C"/>
+    <Type name="OB2AC-C2" class="CC3161" mass="12.011" element="C"/>
+    <Type name="OB2AC-O2" class="OC301" mass="15.9994" element="O"/>
+    <Type name="OB2AC-CA2" class="CC2O5" mass="12.011" element="C"/>
+    <Type name="OB2AC-OA2" class="OC2D1" mass="15.9994" element="O"/>
+    <Type name="OB2AC-CB2" class="CC331" mass="12.011" element="C"/>
+    <Type name="OB2AC-HB1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OB2AC-HB2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OB2AC-HB3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="SUFMA-C2" class="CC3161" mass="12.011" element="C"/>
+    <Type name="SUFMA-H2" class="HCA1" mass="1.008" element="H"/>
+    <Type name="SUFMA-S2" class="SC" mass="32.06" element="S"/>
+    <Type name="SUFMA-OS22" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SUFMA-OS23" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SUFMA-OS24" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SUFMA-N" class="NC311" mass="14.007" element="N"/>
+    <Type name="SUFMA-HN" class="HCP1" mass="1.008" element="H"/>
+    <Type name="OMEAM-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="OMEAM-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="OMEAM-OM" class="OC301" mass="15.9994" element="O"/>
+    <Type name="OMEAM-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="OMEAM-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEAM-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEAM-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEAM-C5" class="CC321C" mass="12.011" element="C"/>
+    <Type name="OMEAM-H5A" class="HCA2" mass="1.008" element="H"/>
+    <Type name="OMEAM-H5B" class="HCA2" mass="1.008" element="H"/>
+    <Type name="OMEAM-O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="11AAMO-1H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="11AAMO-1C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="11AAMO-1O11" class="OC302" mass="15.9994" element="O"/>
+    <Type name="11AAMO-2C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="11AAMO-2H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="12AAM-1C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="12AAM-1H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="12AAM-1O12" class="OC301" mass="15.9994" element="O"/>
+    <Type name="12AAM-2C2" class="CC311C" mass="12.011" element="C"/>
+    <Type name="12AAM-2H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="COCA-C5" class="CC311C" mass="12.011" element="C"/>
+    <Type name="COCA-H5B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="COCA-C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="COCA-H61" class="HCA2" mass="1.008" element="H"/>
+    <Type name="COCA-H62" class="HCA2" mass="1.008" element="H"/>
+    <Type name="COCA-O1P" class="OC301" mass="15.9994" element="O"/>
+    <Type name="COCA-C1P" class="CC331" mass="12.011" element="C"/>
+    <Type name="COCA-H11P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="COCA-H12P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="COCA-H13P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="PH_A-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="PH_A-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="PH_A-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="PH_A-P1" class="PC" mass="30.974" element="P"/>
+    <Type name="PH_A-O2" class="OC312" mass="15.9994" element="O"/>
+    <Type name="PH_A-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="PH_A-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="PH_A-H2" class="HCP1" mass="1.008" element="H"/>
+    <Type name="PH_A-C5" class="CC321C" mass="12.011" element="C"/>
+    <Type name="PH_A-H5A" class="HCA2" mass="1.008" element="H"/>
+    <Type name="PH_A-H5B" class="HCA2" mass="1.008" element="H"/>
+    <Type name="PH_A-O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="DPH_A-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="DPH_A-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="DPH_A-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="DPH_A-P1" class="PC" mass="30.974" element="P"/>
+    <Type name="DPH_A-O2" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="DPH_A-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="DPH_A-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="DPH_A-C5" class="CC321C" mass="12.011" element="C"/>
+    <Type name="DPH_A-H5A" class="HCA2" mass="1.008" element="H"/>
+    <Type name="DPH_A-H5B" class="HCA2" mass="1.008" element="H"/>
+    <Type name="DPH_A-O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="CHPHA-C2" class="CC311D" mass="12.011" element="C"/>
+    <Type name="CHPHA-H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="CHPHA-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="CHPHA-P1" class="PC" mass="30.974" element="P"/>
+    <Type name="CHPHA-O2" class="OC312" mass="15.9994" element="O"/>
+    <Type name="CHPHA-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHPHA-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHPHA-H2" class="HCP1" mass="1.008" element="H"/>
+    <Type name="CHDPA-C2" class="CC311D" mass="12.011" element="C"/>
+    <Type name="CHDPA-H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="CHDPA-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="CHDPA-P1" class="PC" mass="30.974" element="P"/>
+    <Type name="CHDPA-O2" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHDPA-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHDPA-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="P2HAA-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="P2HAA-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="P2HAA-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="P2HAA-P1" class="PC" mass="30.974" element="P"/>
+    <Type name="P2HAA-O2" class="OC312" mass="15.9994" element="O"/>
+    <Type name="P2HAA-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="P2HAA-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="P2HAA-H2" class="HCP1" mass="1.008" element="H"/>
+    <Type name="P2HAA-C5" class="CC321C" mass="12.011" element="C"/>
+    <Type name="P2HAA-H5A" class="HCA2" mass="1.008" element="H"/>
+    <Type name="P2HAA-H5B" class="HCA2" mass="1.008" element="H"/>
+    <Type name="P2HAA-O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="P2HAA-C2" class="CC311D" mass="12.011" element="C"/>
+    <Type name="P2HAA-H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="P2HAA-O1A" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="P2HAA-P2" class="PC" mass="30.974" element="P"/>
+    <Type name="P2HAA-O2A" class="OC312" mass="15.9994" element="O"/>
+    <Type name="P2HAA-O3A" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="P2HAA-O4A" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="P2HAA-H3" class="HCP1" mass="1.008" element="H"/>
+    <Type name="SH_A-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="SH_A-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="SH_A-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="SH_A-S1" class="SC" mass="32.06" element="S"/>
+    <Type name="SH_A-O2" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SH_A-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SH_A-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SH_A-C5" class="CC321C" mass="12.011" element="C"/>
+    <Type name="SH_A-H5A" class="HCA2" mass="1.008" element="H"/>
+    <Type name="SH_A-H5B" class="HCA2" mass="1.008" element="H"/>
+    <Type name="SH_A-O5" class="OC3C61" mass="15.9994" element="O"/>
+    <Type name="CHSHA-C2" class="CC311D" mass="12.011" element="C"/>
+    <Type name="CHSHA-H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="CHSHA-O1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="CHSHA-S1" class="SC" mass="32.06" element="S"/>
+    <Type name="CHSHA-O2" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHSHA-O3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="CHSHA-O4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SHOM-C5" class="CC311C" mass="12.011" element="C"/>
+    <Type name="SHOM-H5A" class="HCA1" mass="1.008" element="H"/>
+    <Type name="SHOM-C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="SHOM-H61" class="HCA2" mass="1.008" element="H"/>
+    <Type name="SHOM-H62" class="HCA2" mass="1.008" element="H"/>
+    <Type name="SHOM-OS1" class="OC30P" mass="15.9994" element="O"/>
+    <Type name="SHOM-S1" class="SC" mass="32.06" element="S"/>
+    <Type name="SHOM-OS2" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SHOM-OS3" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="SHOM-OS4" class="OC2DP" mass="15.9994" element="O"/>
+    <Type name="POEA-C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="POEA-H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="POEA-OE" class="OC301" mass="15.9994" element="O"/>
+    <Type name="POEA-C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="POEA-H61" class="HCA2" mass="1.008" element="H"/>
+    <Type name="POEA-H62" class="HCA2" mass="1.008" element="H"/>
+    <Type name="POEA-C7" class="CC331" mass="12.011" element="C"/>
+    <Type name="POEA-H71" class="HCA3" mass="1.008" element="H"/>
+    <Type name="POEA-H72" class="HCA3" mass="1.008" element="H"/>
+    <Type name="POEA-H73" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEFB-C2" class="CC312D" mass="12.011" element="C"/>
+    <Type name="OMEFB-H2A" class="HCA1" mass="1.008" element="H"/>
+    <Type name="OMEFB-OM" class="OC301" mass="15.9994" element="O"/>
+    <Type name="OMEFB-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="OMEFB-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEFB-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEFB-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OMEFB-C5" class="CC322C" mass="12.011" element="C"/>
+    <Type name="OMEFB-H5A" class="HCA2C2" mass="1.008" element="H"/>
+    <Type name="OMEFB-H5B" class="HCA2C2" mass="1.008" element="H"/>
+    <Type name="OMEFB-O5" class="OC3C5M" mass="15.9994" element="O"/>
+    <Type name="OM3FA-C3" class="CC312C" mass="12.011" element="C"/>
+    <Type name="OM3FA-H3B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="OM3FA-OM" class="OC303" mass="15.9994" element="O"/>
+    <Type name="OM3FA-CM" class="CC331" mass="12.011" element="C"/>
+    <Type name="OM3FA-HM1" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OM3FA-HM2" class="HCA3" mass="1.008" element="H"/>
+    <Type name="OM3FA-HM3" class="HCA3" mass="1.008" element="H"/>
+    <Type name="PFAA-2C2" class="CC312D" mass="12.011" element="C"/>
+    <Type name="PFAA-1O11" class="OC302" mass="15.9994" element="O"/>
+    <Type name="PFAA-1C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="PFAA-1H1B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="PFAA-2H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="COCFA-C5" class="CC312C" mass="12.011" element="C"/>
+    <Type name="COCFA-H5B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="COCFA-C6" class="CC321" mass="12.011" element="C"/>
+    <Type name="COCFA-H61" class="HCA2" mass="1.008" element="H"/>
+    <Type name="COCFA-H62" class="HCA2" mass="1.008" element="H"/>
+    <Type name="COCFA-O1P" class="OC301" mass="15.9994" element="O"/>
+    <Type name="COCFA-C1P" class="CC331" mass="12.011" element="C"/>
+    <Type name="COCFA-H11P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="COCFA-H12P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="COCFA-H13P" class="HCA3" mass="1.008" element="H"/>
+    <Type name="CHFAA-2C2" class="CC312D" mass="12.011" element="C"/>
+    <Type name="CHFAA-2H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="CHFAA-1O11" class="OC301" mass="15.9994" element="O"/>
+    <Type name="CHFAA-1C2" class="CC311C" mass="12.011" element="C"/>
+    <Type name="CHFAA-1H2B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="PF3AA-2C3" class="CC312C" mass="12.011" element="C"/>
+    <Type name="PF3AA-2H3B" class="HCA1" mass="1.008" element="H"/>
+    <Type name="PF3AA-1O11" class="OC303" mass="15.9994" element="O"/>
+    <Type name="PF3AA-1C1" class="CC311D" mass="12.011" element="C"/>
+    <Type name="PF3AA-1H1B" class="HCA1" mass="1.008" element="H"/>
+  </AtomTypes>
+  <Residues>
+    <Residue name="EGLY">
+      <Atom name="C1" type="EGLY-C1" charge="0.05"/>
+      <Atom name="H11" type="EGLY-H11" charge="0.09"/>
+      <Atom name="H12" type="EGLY-H12" charge="0.09"/>
+      <Atom name="O1" type="EGLY-O1" charge="-0.65"/>
+      <Atom name="HO1" type="EGLY-HO1" charge="0.42"/>
+      <Atom name="C2" type="EGLY-C2" charge="0.05"/>
+      <Atom name="H21" type="EGLY-H21" charge="0.09"/>
+      <Atom name="H22" type="EGLY-H22" charge="0.09"/>
+      <Atom name="O2" type="EGLY-O2" charge="-0.65"/>
+      <Atom name="HO2" type="EGLY-HO2" charge="0.42"/>
+      <Bond atomName1="C1" atomName2="O1"/>
+      <Bond atomName1="C1" atomName2="H11"/>
+      <Bond atomName1="C1" atomName2="H12"/>
+      <Bond atomName1="O1" atomName2="HO1"/>
+      <Bond atomName1="C1" atomName2="C2"/>
+      <Bond atomName1="C2" atomName2="O2"/>
+      <Bond atomName1="C2" atomName2="H21"/>
+      <Bond atomName1="C2" atomName2="H22"/>
+      <Bond atomName1="O2" atomName2="HO2"/>
+    </Residue>
+  </Residues>
+  <Patches/>
+  <HarmonicBondForce>
+    <Bond class1="CC321" class2="CC321" length="0.15300000000000002" k="186187.99999999997"/>
+    <Bond class1="CC321" class2="OC311M" length="0.142" k="358150.3999999999"/>
+    <Bond class1="CC321" class2="HCA2" length="0.1111" k="258571.19999999995"/>
+    <Bond class1="OC311M" class2="HCP1M" length="0.096" k="456055.99999999994"/>
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle class1="CC321" class2="CC321" class3="CC321" angle="1.9826940302655582" k="488.2728"/>
+    <Angle class1="HCA2" class2="CC321" class3="CC321" angle="1.9216075064457567" k="221.752"/>
+    <Angle class1="HCA2" class2="CC321" class3="HCA2" angle="1.9024088846738192" k="297.064"/>
+    <Angle class1="CC321" class2="CC321" class3="OC311M" angle="1.9216075064457567" k="633.4576000000001"/>
+    <Angle class1="HCP1M" class2="OC311M" class3="CC321" angle="1.8500490071139892" k="418.40000000000003"/>
+    <Angle class1="HCA2" class2="CC321" class3="OC311M" angle="1.9004890224966255" k="460.24"/>
+  </HarmonicAngleForce>
+  <!--Urey-Bradley terms-->
+  <AmoebaUreyBradleyForce>
+    <UreyBradley class1="CC321" class2="CC321" class3="CC321" d="0.2561" k="4669.344"/>
+    <UreyBradley class1="HCA2" class2="CC321" class3="CC321" d="0.21789999999999998" k="9426.552000000001"/>
+    <UreyBradley class1="CC321" class2="CC321" class3="HCA2" d="0.21789999999999998" k="9426.552000000001"/>
+    <UreyBradley class1="HCA2" class2="CC321" class3="HCA2" d="0.18020000000000003" k="2259.36"/>
+  </AmoebaUreyBradleyForce>
+  <PeriodicTorsionForce>
+    <Proper class1="OC311M" class2="CC321" class3="CC321" class4="OC311M" periodicity1="1" phase1="0.0" k1="1.3807200000000002" periodicity2="2" phase2="0.0" k2="9.07928" periodicity3="3" phase3="0.0" k3="1.8828"/>
+    <Proper class1="HCA2" class2="CC321" class3="OC311M" class4="HCP1M" periodicity1="3" phase1="0.0" k1="0.75312"/>
+    <Proper class1="OC311M" class2="CC321" class3="CC321" class4="HCA2" periodicity1="3" phase1="0.0" k1="0.5857600000000001"/>
+    <Proper class1="HCA2" class2="CC321" class3="CC321" class4="HCA2" periodicity1="3" phase1="0.0" k1="0.79496"/>
+    <Proper class1="CC321" class2="CC321" class3="CC321" class4="HCA2" periodicity1="3" phase1="0.0" k1="0.79496"/>
+    <Proper class1="HCP1M" class2="OC311M" class3="CC321" class4="CC321" periodicity1="1" phase1="3.141592653589793" k1="1.6736000000000002" periodicity2="2" phase2="0.0" k2="0.04184" periodicity3="3" phase3="0.0" k3="1.0878400000000001"/>
+  </PeriodicTorsionForce>
+  <CustomTorsionForce energy="k*(theta-theta0)^2">
+    <PerTorsionParameter name="k"/>
+    <PerTorsionParameter name="theta0"/>
+  </CustomTorsionForce>
+  <NonbondedForce coulomb14scale="1.0" lj14scale="1.0">
+    <UseAttributeFromResidue name="charge"/>
+    <Atom class="CC321" sigma="1.0" epsilon="0.0"/>
+    <Atom class="HCA2" sigma="1.0" epsilon="0.0"/>
+    <Atom class="HCP1M" sigma="1.0" epsilon="0.0"/>
+    <Atom class="OC311M" sigma="1.0" epsilon="0.0"/>
+  </NonbondedForce>
+  <LennardJonesForce lj14scale="1.0">
+    <Atom class="CC321" sigma="0.35814128469241635" epsilon="0.234304" epsilon14="0.04184" sigma14="0.3385415128933289"/>
+    <Atom class="HCA2" sigma="0.23876085646161097" epsilon="0.14644000000000001"/>
+    <Atom class="HCP1M" sigma="0.04000135244450124" epsilon="0.192464"/>
+    <Atom class="OC311M" sigma="0.3144872475035398" epsilon="0.8037464"/>
+  </LennardJonesForce>
+</ForceField>

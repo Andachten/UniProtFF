@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "backend": "SANDER",
+  "description": "Reconstructing same-frame Amber angle energies with a cosine bound of ±0.999 reproduces the PMEMD gap.",
+  "amber_minus_openmm_kj_mol": 5.5230786106294545,
+  "predicted_gap_kj_mol": 5.522883520555031,
+  "residual_kj_mol": 0.0001950900744231987,
+  "affected_angles": [
+    {
+      "atoms_zero_based": [
+        258,
+        1053,
+        471
+      ],
+      "names": [
+        "NE2",
+        "FE",
+        "NE2"
+      ],
+      "angle_degrees": 179.3990403599784,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        307,
+        1144,
+        801
+      ],
+      "names": [
+        "NE2",
+        "FE",
+        "NE2"
+      ],
+      "angle_degrees": 177.81936950159724,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        707,
+        1235,
+        1000
+      ],
+      "names": [
+        "NE2",
+        "FE",
+        "NE2"
+      ],
+      "angle_degrees": 178.56534236767195,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        1072,
+        1053,
+        1088
+      ],
+      "names": [
+        "NB",
+        "FE",
+        "ND"
+      ],
+      "angle_degrees": 179.5310437687668,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        1066,
+        1053,
+        1080
+      ],
+      "names": [
+        "NA",
+        "FE",
+        "NC"
+      ],
+      "angle_degrees": 178.77821842611817,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        1163,
+        1144,
+        1179
+      ],
+      "names": [
+        "NB",
+        "FE",
+        "ND"
+      ],
+      "angle_degrees": 178.55779582998574,
+      "clipped_angle_degrees": 177.43744126687687
+    },
+    {
+      "atoms_zero_based": [
+        1248,
+        1235,
+        1262
+      ],
+      "names": [
+        "NA",
+        "FE",
+        "NC"
+      ],
+      "angle_degrees": 178.0251022638867,
+      "clipped_angle_degrees": 177.43744126687687
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "output_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/glycam-sulfated-native-I8uIsl/production-1HPN/md",
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "61e7e8d6503ad367464868c30df5bc6011cca10fc82b5d7cd42d9ccdf6891cc4",
+  "checkpoint_sha256": "d2ec401bb65791208cb3bda980fe76e5903529264e2375766fd9fa8d25516611",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -375098.73183066933,
+    "Temperature": 300.0122625164834,
+    "Pressure": 9.809061223776208,
+    "Density": 1024.7850771648355
+  }
+}

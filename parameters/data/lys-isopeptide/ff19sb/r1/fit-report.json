@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "forcefield": "amber19sb",
+  "water_model": "opc",
+  "scope": "single-conformer comparison",
+  "native_capped_bridge": {
+    "length_angstrom": 1.335,
+    "k_kcal_mol_angstrom2": 979.9999999999999,
+    "angle_count": 4,
+    "central_proper_dihedral_terms": 5
+  },
+  "production_bridge": {
+    "length_angstrom": 1.3308850792395517,
+    "k_kcal_mol_angstrom2": 829.371302202857,
+    "angle_count": 4,
+    "central_proper_dihedral_terms": 5
+  },
+  "production_residue_charges_e": {
+    "A:1:GLY": 1.0,
+    "A:2:LYS": -2.7755575615628914e-16,
+    "A:3:GLY": -0.9999999999999999,
+    "B:1:GLY": 1.0,
+    "B:2:GLY": 5.551115123125783e-17
+  },
+  "production_cmap_count": 3,
+  "production_assignment": "ORCA sidechain RESP plus bridge stretch",
+  "esp_scale": 1.0,
+  "native_esp_rmse_au": 0.004160352765751066,
+  "fitted_esp_rmse_au": 0.002898867243578506,
+  "charge_max_constraint_error_e": 9.020562075079397e-16,
+  "fit_warnings": []
+}

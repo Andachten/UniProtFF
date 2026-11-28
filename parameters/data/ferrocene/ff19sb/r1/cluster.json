@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "qm_index_base": 0,
+  "source_index_base": 1,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/ferrocene/ff19sb/solute.pdb",
+  "source_sha256": "f404a5c87847aa5c806613ac786f17de010b04c3196c14b3b17e04efff2ea271",
+  "model": 1,
+  "charge": 0,
+  "multiplicity": 1,
+  "atoms": [
+    {
+      "name": "FE",
+      "element": "Fe",
+      "qm_index": 0,
+      "position_angstrom": [
+        0.00038845139300139087,
+        1.0331247333854515e-05,
+        -3.854330476857383e-06
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "FE",
+        "model_atom_index": 1,
+        "model": 1
+      }
+    },
+    {
+      "name": "C11",
+      "element": "C",
+      "qm_index": 1,
+      "position_angstrom": [
+        1.2130020861646593,
+        -7.2254957016275685e-06,
+        1.6391171506188695
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C11",
+        "model_atom_index": 2,
+        "model": 1
+      }
+    },
+    {
+      "name": "H11",
+      "element": "H",
+      "qm_index": 2,
+      "position_angstrom": [
+        2.301791752947519,
+        -2.720399442818979e-05,
+        1.6099811343082782
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H11",
+        "model_atom_index": 3,
+        "model": 1
+      }
+    },
+    {
+      "name": "C12",
+      "element": "C",
+      "qm_index": 3,
+      "position_angstrom": [
+        0.37478348330860806,
+        1.1539853964734874,
+        1.6391754410639716
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C12",
+        "model_atom_index": 4,
+        "model": 1
+      }
+    },
+    {
+      "name": "H12",
+      "element": "H",
+      "qm_index": 4,
+      "position_angstrom": [
+        0.7112388742354662,
+        2.1894832822784966,
+        1.6103493864287624
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H12",
+        "model_atom_index": 5,
+        "model": 1
+      }
+    },
+    {
+      "name": "C13",
+      "element": "C",
+      "qm_index": 5,
+      "position_angstrom": [
+        -0.9816735129932406,
+        0.7131086678831051,
+        1.6387546873181777
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C13",
+        "model_atom_index": 6,
+        "model": 1
+      }
+    },
+    {
+      "name": "H13",
+      "element": "H",
+      "qm_index": 6,
+      "position_angstrom": [
+        -1.8625458486563566,
+        1.353044513881465,
+        1.6088928267192555
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H13",
+        "model_atom_index": 7,
+        "model": 1
+      }
+    },
+    {
+      "name": "C14",
+      "element": "C",
+      "qm_index": 7,
+      "position_angstrom": [
+        -0.9817088025191067,
+        -0.7131391340290777,
+        1.6386642765027388
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C14",
+        "model_atom_index": 8,
+        "model": 1
+      }
+    },
+    {
+      "name": "H14",
+      "element": "H",
+      "qm_index": 8,
+      "position_angstrom": [
+        -1.8625822925373274,
+        -1.3530602321707943,
+        1.6087741022665827
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H14",
+        "model_atom_index": 9,
+        "model": 1
+      }
+    },
+    {
+      "name": "C15",
+      "element": "C",
+      "qm_index": 9,
+      "position_angstrom": [
+        0.37476376124598265,
+        -1.1539688085999484,
+        1.6391974500384097
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C15",
+        "model_atom_index": 10,
+        "model": 1
+      }
+    },
+    {
+      "name": "H15",
+      "element": "H",
+      "qm_index": 10,
+      "position_angstrom": [
+        0.7112261807183098,
+        -2.1894695762389573,
+        1.610504545702363
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H15",
+        "model_atom_index": 11,
+        "model": 1
+      }
+    },
+    {
+      "name": "C21",
+      "element": "C",
+      "qm_index": 11,
+      "position_angstrom": [
+        1.2130001926664689,
+        1.1607126397463152e-06,
+        -1.6391131435308075
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C21",
+        "model_atom_index": 12,
+        "model": 1
+      }
+    },
+    {
+      "name": "H21",
+      "element": "H",
+      "qm_index": 12,
+      "position_angstrom": [
+        2.301789566913817,
+        -1.2075918667334767e-05,
+        -1.60997911678365
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H21",
+        "model_atom_index": 13,
+        "model": 1
+      }
+    },
+    {
+      "name": "C22",
+      "element": "C",
+      "qm_index": 13,
+      "position_angstrom": [
+        0.37477713848761224,
+        1.1539860489828555,
+        -1.6391720615070546
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C22",
+        "model_atom_index": 14,
+        "model": 1
+      }
+    },
+    {
+      "name": "H22",
+      "element": "H",
+      "qm_index": 14,
+      "position_angstrom": [
+        0.7112089888842368,
+        2.1894912404248092,
+        -1.6103409768053878
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H22",
+        "model_atom_index": 15,
+        "model": 1
+      }
+    },
+    {
+      "name": "C23",
+      "element": "C",
+      "qm_index": 15,
+      "position_angstrom": [
+        -0.9816738719187964,
+        0.7131008419115016,
+        -1.638751430360508
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C23",
+        "model_atom_index": 16,
+        "model": 1
+      }
+    },
+    {
+      "name": "H23",
+      "element": "H",
+      "qm_index": 16,
+      "position_angstrom": [
+        -1.8625537354828103,
+        1.3530252796487887,
+        -1.6088954044335246
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H23",
+        "model_atom_index": 17,
+        "model": 1
+      }
+    },
+    {
+      "name": "C24",
+      "element": "C",
+      "qm_index": 17,
+      "position_angstrom": [
+        -0.9816994630541134,
+        -0.7131453195857251,
+        -1.6386630818190386
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C24",
+        "model_atom_index": 18,
+        "model": 1
+      }
+    },
+    {
+      "name": "H24",
+      "element": "H",
+      "qm_index": 18,
+      "position_angstrom": [
+        -1.8625756716567519,
+        -1.3530623861596418,
+        -1.6087725281321301
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H24",
+        "model_atom_index": 19,
+        "model": 1
+      }
+    },
+    {
+      "name": "C25",
+      "element": "C",
+      "qm_index": 19,
+      "position_angstrom": [
+        0.37477078563741056,
+        -1.1539653528346339,
+        -1.6391930097510659
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "C25",
+        "model_atom_index": 20,
+        "model": 1
+      }
+    },
+    {
+      "name": "H25",
+      "element": "H",
+      "qm_index": 20,
+      "position_angstrom": [
+        0.7112379640157382,
+        -2.189464254659358,
+        -1.610494383534027
+      ],
+      "role": "core",
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "FRC",
+        "atom": "H25",
+        "model_atom_index": 21,
+        "model": 1
+      }
+    }
+  ],
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        1,
+        2
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        1,
+        3
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        3
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        3,
+        4
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        3,
+        5
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        5
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        5,
+        6
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        5,
+        7
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        7
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        7,
+        8
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        7,
+        9
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        9
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        9,
+        10
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        1,
+        9
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        11
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        11,
+        12
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        11,
+        13
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        13
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        13,
+        14
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        13,
+        15
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        15
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        15,
+        16
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        15,
+        17
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        17
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        17,
+        18
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        17,
+        19
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        0,
+        19
+      ],
+      "kind": "coordination"
+    },
+    {
+      "atoms": [
+        19,
+        20
+      ],
+      "kind": "covalent"
+    },
+    {
+      "atoms": [
+        11,
+        19
+      ],
+      "kind": "covalent"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<ForceField>
+  <AtomTypes>
+    <Type name="UPFF_Nd3_TIP3P_IOD" class="UPFF_Nd3_TIP3P_IOD" element="Nd" mass="144.24" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="ND3P" override="1">
+      <Atom name="ND" type="UPFF_Nd3_TIP3P_IOD" charge="3.0" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="1.0" lj14scale="1.0">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="UPFF_Nd3_TIP3P_IOD" sigma="1.0" epsilon="0.0" />
+  </NonbondedForce>
+  <LennardJonesForce lj14scale="1.0">
+    <Atom type="UPFF_Nd3_TIP3P_IOD" sigma="0.2995201490387821" epsilon="0.52569060488" />
+    <NBFixPair class1="UPFF_Nd3_TIP3P_IOD" class2="OT" sigma="0.3072976948481473" epsilon="0.5782061938481149" />
+    <NBFixPair class1="UPFF_Nd3_TIP3P_IOD" class2="HT" sigma="0.1" epsilon="0.0" />
+  </LennardJonesForce>
+</ForceField>

@@ -1,0 +1,79 @@
+{
+  "ligand_bonded_parameters": "AmberTools 26 GAFF2",
+  "ligand_electrostatics": "ORCA HF/6-31G* ESP from two conformers, multiconformer RESP",
+  "atoms": {
+    "C1": {
+      "type": "c3",
+      "charge_e": -0.2086829431
+    },
+    "C2": {
+      "type": "c3",
+      "charge_e": 0.4004231282
+    },
+    "O1": {
+      "type": "oh",
+      "charge_e": -0.6511733259
+    },
+    "H11": {
+      "type": "hc",
+      "charge_e": 0.046843421
+    },
+    "H12": {
+      "type": "hc",
+      "charge_e": 0.046843421
+    },
+    "H13": {
+      "type": "hc",
+      "charge_e": 0.046843421
+    },
+    "H21": {
+      "type": "h1",
+      "charge_e": -0.0289296712
+    },
+    "H22": {
+      "type": "h1",
+      "charge_e": -0.0289296712
+    },
+    "H1": {
+      "type": "ho",
+      "charge_e": 0.3767622204
+    }
+  },
+  "sources_sha256": {
+    "EOH.prmtop": "4f6cefa800911fcc03153e57a220fd8fc7a2ccf0308b9d1aa4bd167ad4c6fc2f",
+    "EOH.inpcrd": "91679c4277787f4fa7d17a3dec7e82ec38a9b79f2c18a69550b636656cbbcea7",
+    "charges.txt": "5c40e4e5e35b73f794bd07abcdff9a03feac8156d8ff60dc40ae121b8b5cb798",
+    "ff19sb-qm-fit.json": "1712eaefab61e098245cfb3f296107ab9f28f87d297090dd6d2a69b3f27dce50"
+  },
+  "ligand_template": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/eoh-gaff2-resp.xml",
+  "ligand_template_sha256": "887cc26584305c02c2697394d0c6ffaa35fe4d1b1aea17071aaacb77bb10e03e",
+  "source_structure_sha256": "7cd9d569b53d578bd29339735682144cf69ee2f4b47168ca151581e672579ed0",
+  "simulation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "num_atoms": 3338,
+      "total_charge_e": 1.9999996797581687e-10,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  }
+}

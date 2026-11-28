@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "tests": {
+    "MSE": {
+      "family": "ff19sb",
+      "complete_source": "/home/b208/large_data/zb/design/UniProtFF/tests/data/chemistry_mse_tripeptide.pdb",
+      "complete_source_sha256": "6df01bf507a2240d45c536c0c85818951a820d35b4ee0ef1947b04c4cf92374a",
+      "preparation": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/MSE/ff19sb-missing/preparation/7e2c7a7cc3a18a0e/preparation.json",
+      "completed_atom_slots": [
+        {
+          "residue": "MSE",
+          "atom": "SE",
+          "coordinate_deviation_angstrom": 0.1340241440068427,
+          "anchor_rmsd_angstrom": 0.06339224786078526,
+          "stereocenters": {
+            "CA": "S"
+          },
+          "template_sha256": "2f8373207105fd6e18aa25ec22cfb229987da61cc79a3980e64d7ee31fb4d31c"
+        }
+      ],
+      "identical_particletype_and_bond_topology": true
+    },
+    "DAL-ALY": {
+      "family": "charmm36m",
+      "complete_source": "/home/b208/large_data/zb/design/UniProtFF/tests/data/chemistry_dal_aly.cif",
+      "complete_source_sha256": "a5df6e0944aed6c3dd16fc209d5d670593fb8b1e23e7d3352f96da8e26550d78",
+      "preparation": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-missing/preparation/69699a7fb6e41090/preparation.json",
+      "completed_atom_slots": [
+        {
+          "residue": "DAL",
+          "atom": "CB",
+          "coordinate_deviation_angstrom": 0.07575575109395757,
+          "anchor_rmsd_angstrom": 0.016670739854242726,
+          "stereocenters": {
+            "CA": "R"
+          },
+          "template_sha256": "f29d3359f7a31a3a3a0298e04ae698f06a0002642a2c73075f6511801d75a824"
+        },
+        {
+          "residue": "ALY",
+          "atom": "CH3",
+          "coordinate_deviation_angstrom": 0.20989635273871932,
+          "anchor_rmsd_angstrom": 0.013761754099605797,
+          "stereocenters": {
+            "CA": "S"
+          },
+          "template_sha256": "2b51dcd1dc065fb46df3a05ea166b61271aa5d6d60341dc792df1e1b53ff92c2"
+        },
+        {
+          "residue": "ALY",
+          "atom": "OH",
+          "coordinate_deviation_angstrom": 0.14659259486260104,
+          "anchor_rmsd_angstrom": 0.013761754099605797,
+          "stereocenters": {
+            "CA": "S"
+          },
+          "template_sha256": "2b51dcd1dc065fb46df3a05ea166b61271aa5d6d60341dc792df1e1b53ff92c2"
+        }
+      ],
+      "identical_particletype_and_bond_topology": true
+    },
+    "HYP-linked": {
+      "family": "ff19sb",
+      "complete_source": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/full.cif",
+      "complete_source_sha256": "b9f9222bad3aad685f272c0e6dfa50c09d9532c05008c051657ff223b8f8fb3a",
+      "preparation": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/ff19sb-missing/preparation/3b030223f6461532/preparation.json",
+      "completed_atom_slots": [
+        {
+          "residue": "HYP",
+          "atom": "OD1",
+          "coordinate_deviation_angstrom": 0.10805834287425307,
+          "anchor_rmsd_angstrom": 0.04078294684932077,
+          "stereocenters": {
+            "CA": "S",
+            "CG": "R"
+          },
+          "template_sha256": "4150e8042bfe6d386eec2ca80ff0dfbeea3c67284d84b84c19c2aa90257d912d"
+        }
+      ],
+      "identical_particletype_and_bond_topology": true
+    }
+  }
+}

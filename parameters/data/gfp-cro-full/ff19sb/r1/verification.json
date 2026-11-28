@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 58104,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "27420f30e1c26d16c0e9ad9e7695559739e4a15c2e3b2e6b5b87e1d694c7cc1d",
+  "checkpoint_sha256": "bb99d032dbd36873ff2fb340fd8cfd43649ba625ee3203b1b1efb49b4d1600b1",
+  "energy_sha256": "a9cb41e0070d0c28b1524697ac7e7598ed2253553f96f6645628737df46fd329",
+  "topology_sha256": "fb1b8acf86aefec055f5212168afccbe12b37d3cd12e01d7662f2abb452fdfa9",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -763715.8150599401,
+    "Temperature": 300.0374515974029,
+    "Pressure": 6.162641255744265,
+    "Density": 1029.5170560029972
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/proposal-p0-9xEHbE/gfp-amber-build/md/trajectory-qc.json"
+  }
+}

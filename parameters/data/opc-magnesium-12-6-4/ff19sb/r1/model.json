@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "model": "12-6-4",
+  "water_model": "OPC",
+  "sites": [
+    {
+      "resname": "MG",
+      "element": "Mg",
+      "formal_charge_e": 2,
+      "native_atom_name": "MG",
+      "native_atom_type": "Mg2+",
+      "water_oxygen_c4_kcal_mol_angstrom4": 127.0,
+      "charge_evidence": "deposited formal charge",
+      "native_atom_index": 0,
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "MG",
+        "atom": "MG",
+        "model": 1,
+        "model_atom_index": 1,
+        "altloc": null,
+        "serial": 1
+      }
+    }
+  ],
+  "amber_inputs_sha256": {
+    "lib/atomic_ions.lib": "0f56b0f1b1cbf0e275c7e5e815f7f85b9b22e26de3b591a0b8a87c28d75d0d53",
+    "parm/frcmod.ionslm_1264_opc": "385b6099614063d8a29f93a4a44c4831d8fdc968051ee8aea1331b0d7ce08ecb",
+    "parm/lj_1264_pol.dat": "9a64b54fc4ba6b683bb9ea1bd51b5f6d36793cce53d3a5e54838c719722c7429"
+  },
+  "native_topology_sha256": "e272eddf11b8d2fb3a97a1ec2ec86e27d7bd8047e8f4084384703fb9f64918e5",
+  "nonzero_c4_coefficients": 4,
+  "cutoff_nm": 1.0,
+  "formats": [
+    "amber",
+    "openmm"
+  ],
+  "native_potential": "OpenMM from Amber prmtop LENNARD_JONES_CCOEF"
+}

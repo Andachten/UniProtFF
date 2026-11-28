@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "forcefield": "charmm36m",
+  "water_model": "charmm-tip3p",
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "length_angstrom": 2.064066124127113,
+      "k_kcal_mol_angstrom2": 235.58917851107105,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        5
+      ],
+      "length_angstrom": 2.0650102427609647,
+      "k_kcal_mol_angstrom2": 227.06886003781057,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        11
+      ],
+      "length_angstrom": 2.0314966011646143,
+      "k_kcal_mol_angstrom2": 245.85292565222355,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        30
+      ],
+      "length_angstrom": 2.0358839345580337,
+      "k_kcal_mol_angstrom2": 237.61481207242002,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        2
+      ],
+      "length_angstrom": 1.0489486137362865,
+      "k_kcal_mol_angstrom2": 759.7813218708193,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        3
+      ],
+      "length_angstrom": 1.0306050074642288,
+      "k_kcal_mol_angstrom2": 911.6113712136304,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        4
+      ],
+      "length_angstrom": 1.031595866138058,
+      "k_kcal_mol_angstrom2": 903.3605126884829,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        6
+      ],
+      "length_angstrom": 1.0328211209282459,
+      "k_kcal_mol_angstrom2": 894.8855316005682,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        7
+      ],
+      "length_angstrom": 1.032026508596696,
+      "k_kcal_mol_angstrom2": 899.3966616371433,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        8
+      ],
+      "length_angstrom": 1.03266963413409,
+      "k_kcal_mol_angstrom2": 895.0054690527195,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        51,
+        55
+      ],
+      "length_angstrom": 2.1019383647364918,
+      "k_kcal_mol_angstrom2": 263.42198723667786,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [
+    {
+      "atoms": [
+        0,
+        1,
+        2
+      ],
+      "angle_degrees": 106.36157879206127,
+      "k_kcal_mol_rad2": 82.46345629440198,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3
+      ],
+      "angle_degrees": 114.89733211808259,
+      "k_kcal_mol_rad2": 81.39802177619715,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        4
+      ],
+      "angle_degrees": 112.28421470429912,
+      "k_kcal_mol_rad2": 83.35876522358691,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        6
+      ],
+      "angle_degrees": 111.49001905269252,
+      "k_kcal_mol_rad2": 77.34441687568233,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        7
+      ],
+      "angle_degrees": 112.62112119009862,
+      "k_kcal_mol_rad2": 76.75362874641311,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        8
+      ],
+      "angle_degrees": 112.70052378366361,
+      "k_kcal_mol_rad2": 80.56457204781654,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        11,
+        10
+      ],
+      "angle_degrees": 127.02308850726854,
+      "k_kcal_mol_rad2": 141.71607854701193,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        11,
+        12
+      ],
+      "angle_degrees": 125.87187823543486,
+      "k_kcal_mol_rad2": 147.36479619520046,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        30,
+        29
+      ],
+      "angle_degrees": 124.45746597198402,
+      "k_kcal_mol_rad2": 136.72546165190795,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        30,
+        31
+      ],
+      "angle_degrees": 128.6772125128903,
+      "k_kcal_mol_rad2": 151.65551588156362,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        5
+      ],
+      "angle_degrees": 90.48193822070326,
+      "k_kcal_mol_rad2": 172.60349282409396,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        11
+      ],
+      "angle_degrees": 178.58976218603,
+      "k_kcal_mol_rad2": 201.59224548183448,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        0,
+        30
+      ],
+      "angle_degrees": 90.18352803972182,
+      "k_kcal_mol_rad2": 182.1189325071077,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        1,
+        3
+      ],
+      "angle_degrees": 108.36482251513382,
+      "k_kcal_mol_rad2": 68.90867715368563,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        1,
+        4
+      ],
+      "angle_degrees": 107.97739079055496,
+      "k_kcal_mol_rad2": 68.95547764878982,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        1,
+        4
+      ],
+      "angle_degrees": 106.72493146936728,
+      "k_kcal_mol_rad2": 64.79585979503064,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        11
+      ],
+      "angle_degrees": 90.70627156907679,
+      "k_kcal_mol_rad2": 181.03977993240855,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        30
+      ],
+      "angle_degrees": 178.91652225325907,
+      "k_kcal_mol_rad2": 192.25301600163675,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        5,
+        7
+      ],
+      "angle_degrees": 106.33411194131513,
+      "k_kcal_mol_rad2": 67.77623149184062,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        5,
+        8
+      ],
+      "angle_degrees": 106.74945974937754,
+      "k_kcal_mol_rad2": 67.02352648766585,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        5,
+        8
+      ],
+      "angle_degrees": 106.51032510281927,
+      "k_kcal_mol_rad2": 67.38509656213475,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        0,
+        30
+      ],
+      "angle_degrees": 88.61711608982151,
+      "k_kcal_mol_rad2": 192.43631364952608,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        50,
+        51,
+        55
+      ],
+      "angle_degrees": 117.62885478296809,
+      "k_kcal_mol_rad2": 80.39672954147872,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        52,
+        51,
+        55
+      ],
+      "angle_degrees": 121.77988189455525,
+      "k_kcal_mol_rad2": 80.76400082500457,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "torsions": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": 0.14103397695425035,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 1,
+      "charge_e": -0.5742266029626056,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 2,
+      "charge_e": 0.3380046895252264,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 3,
+      "charge_e": 0.33800468952522567,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 4,
+      "charge_e": 0.3380046895252262,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 5,
+      "charge_e": -0.37508386129532334,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 6,
+      "charge_e": 0.3013162007293511,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 7,
+      "charge_e": 0.30131620072935006,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 8,
+      "charge_e": 0.3013162007293502,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 9,
+      "charge_e": -0.02000000000000016,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 10,
+      "charge_e": 0.16314121370336604,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 11,
+      "charge_e": -0.35604934787305875,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 12,
+      "charge_e": -0.3680366890418216,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.5400000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 14,
+      "charge_e": -0.5099999999999999,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 15,
+      "charge_e": -0.3399999999999994,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 16,
+      "charge_e": 0.7500000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 17,
+      "charge_e": -0.6800000000000005,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 18,
+      "charge_e": -0.7400000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.8630398355026709,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 21,
+      "charge_e": 0.19388538640223524,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 22,
+      "charge_e": 0.2599999999999998,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 23,
+      "charge_e": 0.319999999999999,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 24,
+      "charge_e": 0.34999999999999976,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 28,
+      "charge_e": -0.020000000000000417,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 29,
+      "charge_e": -0.02179976575560441,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 30,
+      "charge_e": -0.3172160997680715,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 31,
+      "charge_e": -0.3203805200348012,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 32,
+      "charge_e": 0.5400000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 33,
+      "charge_e": -0.5100000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 34,
+      "charge_e": -0.34000000000000047,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 35,
+      "charge_e": 0.7500000000000008,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 36,
+      "charge_e": -0.6799999999999997,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 37,
+      "charge_e": -0.74,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 38,
+      "charge_e": 0.9139869414811764,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 40,
+      "charge_e": 0.27974286192385844,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 41,
+      "charge_e": 0.2600000000000002,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 42,
+      "charge_e": 0.3199999999999997,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 43,
+      "charge_e": 0.34999999999999953,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 47,
+      "charge_e": 0.11574773635466161,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 48,
+      "charge_e": 0.49199748296765533,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 49,
+      "charge_e": -0.5642609863474601,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 50,
+      "charge_e": 0.7617031089535669,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 51,
+      "charge_e": -0.5143390897964529,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 52,
+      "charge_e": 0.11394888489439947,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 53,
+      "charge_e": -0.41655604272838354,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 54,
+      "charge_e": -0.4646920853113499,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 55,
+      "charge_e": 0.06267462509342836,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 57,
+      "charge_e": 0.3187626861143255,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 58,
+      "charge_e": 0.09501367980560974,
+      "source": "CHARMM36m calibrated electrostatics"
+    }
+  ],
+  "provenance": {
+    "cisplatin": {
+      "reference": "family-matched nucleic acid base and explicitly neutral methyl cap",
+      "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/source/1CKT.cif",
+      "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/qm/cisplatin-mpi/model.hess"
+    },
+    "iodouracil": {
+      "reference": "family-matched nucleic acid base and explicitly neutral methyl cap",
+      "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/source/1CKT.cif",
+      "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/qm/iodouracil/model.hess"
+    }
+  },
+  "metal_sites": [
+    {
+      "metal": 0,
+      "donors": [
+        1,
+        5,
+        11,
+        30
+      ],
+      "charge_atoms": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43
+      ],
+      "total_charge_e": 2,
+      "provenance": {
+        "method": "orca",
+        "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/qm/cisplatin-mpi/model.hess",
+        "esp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/1ckt/qm/cisplatin-mpi/esp.json",
+        "electronic_state": "Pt(II) singlet with two N7 and two NH3 donors"
+      }
+    }
+  ]
+}

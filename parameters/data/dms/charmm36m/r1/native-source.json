@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "path": "/home/b208/large_data/zb/design/UniProtFF/parameters/data/dms/charmm36m/r1/native-dmso.xml",
+  "residue_names": [
+    "DMSO"
+  ],
+  "source_files": [
+    {
+      "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf",
+      "sha256": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069"
+    },
+    {
+      "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+      "sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+    }
+  ],
+  "required_parent_classes": [],
+  "nbfix": [],
+  "out_of_scope_nbfix": []
+}

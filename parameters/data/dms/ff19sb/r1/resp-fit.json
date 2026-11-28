@@ -1,0 +1,43 @@
+{
+  "atoms": {
+    "S": 0.40671694519472473,
+    "O": -0.48934015573447853,
+    "C1": -0.6464818207182197,
+    "C2": -0.6464818207182198,
+    "H11": 0.22926447532936545,
+    "H12": 0.22926447532936536,
+    "H13": 0.22926447532936567,
+    "H21": 0.2292644753293654,
+    "H22": 0.22926447532936547,
+    "H23": 0.22926447532936559
+  },
+  "fit": {
+    "method": "multi-conformer RESP",
+    "calibration_source": null,
+    "conformers": 1,
+    "free_parameter_rank": 3,
+    "condition_number": 23.89105821492513,
+    "net_charge_e": -2.7755575615628914e-16,
+    "max_constraint_error_e": 3.885780586188048e-16,
+    "cap_groups": [],
+    "anchor_charges_e": {},
+    "resp_restraint": {
+      "strength": 0.0005,
+      "tightness_e": 0.1,
+      "include_hydrogen": false
+    },
+    "datasets": [
+      {
+        "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+        "points": 763,
+        "scale": 1.0,
+        "kind": "esp",
+        "rmse_au": 0.003333376727570339
+      }
+    ],
+    "cross_validation": {
+      "status": "requires_multiple_conformers",
+      "folds": []
+    }
+  }
+}

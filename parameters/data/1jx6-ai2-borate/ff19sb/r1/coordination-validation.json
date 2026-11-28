@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "frames": 1001,
+  "units": "angstrom",
+  "matched_pairs": [
+    {
+      "atom_indices": [
+        5382,
+        5381
+      ],
+      "mean": 1.4445854145854145,
+      "sd": 0.04533869594180276,
+      "minimum": 1.29,
+      "maximum": 1.59,
+      "donor_name": "O1",
+      "deposited_angstrom": 1.4123052078074345,
+      "gas_phase_qm_angstrom": 1.5021983290743461
+    },
+    {
+      "atom_indices": [
+        5382,
+        5384
+      ],
+      "mean": 1.3513686313686315,
+      "sd": 0.03996533181743519,
+      "minimum": 1.23,
+      "maximum": 1.47,
+      "donor_name": "O10",
+      "deposited_angstrom": 1.4639310093033737,
+      "gas_phase_qm_angstrom": 1.4601085764042046
+    },
+    {
+      "atom_indices": [
+        5382,
+        5385
+      ],
+      "mean": 1.4512887112887114,
+      "sd": 0.04818418668599658,
+      "minimum": 1.31,
+      "maximum": 1.6,
+      "donor_name": "O3",
+      "deposited_angstrom": 1.5114314407210159,
+      "gas_phase_qm_angstrom": 1.5291018970173726
+    },
+    {
+      "atom_indices": [
+        5382,
+        5383
+      ],
+      "mean": 1.3517082917082919,
+      "sd": 0.03811464410280827,
+      "minimum": 1.24,
+      "maximum": 1.47,
+      "donor_name": "O9",
+      "deposited_angstrom": 1.5085403541171836,
+      "gas_phase_qm_angstrom": 1.4486246506357325
+    }
+  ]
+}

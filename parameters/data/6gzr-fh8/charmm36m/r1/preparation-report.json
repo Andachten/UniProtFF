@@ -1,0 +1,84 @@
+{
+  "case": "6gzr",
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "n_atoms": 43886,
+  "mapped_source_heavy_atoms": 1061,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/6gzr/source/6gzr.model1-complete-charmm.cif",
+  "box_vectors_nm": [
+    [
+      7.733160191793955,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      7.733160191793955,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      7.733160191793955
+    ]
+  ],
+  "source_model": 1,
+  "checks": [
+    {
+      "name": "total_charge",
+      "value": 5.860952820074469e-09,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "energy_minimization",
+      "value": -89380.39964331075,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "bond_error_angstrom",
+      "value": 0.12656651908338135,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_error_degrees",
+      "value": 17.462385687867197,
+      "maximum": 40.0,
+      "passed": true
+    },
+    {
+      "name": "bond_drift_angstrom",
+      "value": 0.2212490184381155,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_drift_degrees",
+      "value": 17.156305476235275,
+      "maximum": 40.0,
+      "passed": true
+    }
+  ],
+  "exports": {
+    "schema_version": 1,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "num_atoms": 43886,
+    "total_charge_e": 5.860952820074469e-09,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    }
+  }
+}

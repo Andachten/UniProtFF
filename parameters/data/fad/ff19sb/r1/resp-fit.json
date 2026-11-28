@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "forcefield": "amber19sb",
+  "water_model": "opc",
+  "bonds": [],
+  "angles": [],
+  "torsions": [],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": 0.8284976955351943,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 1,
+      "charge_e": -0.6790751677856168,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 2,
+      "charge_e": -0.7192396227085698,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 3,
+      "charge_e": -0.36105874317785036,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 4,
+      "charge_e": 0.07336799140222203,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 5,
+      "charge_e": 0.14356512527380053,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 6,
+      "charge_e": -0.3462838006570138,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 7,
+      "charge_e": 0.5007714055631066,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 8,
+      "charge_e": -0.7342466250550841,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 9,
+      "charge_e": 0.2769927824726516,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 10,
+      "charge_e": -0.6394533313512186,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 11,
+      "charge_e": 0.07991234809980835,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 12,
+      "charge_e": -0.04421891416903088,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.1358432942606454,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 14,
+      "charge_e": -0.6209564812402055,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 15,
+      "charge_e": 0.12643217917106817,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 16,
+      "charge_e": 0.6722668597990383,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 17,
+      "charge_e": -1.020763656902059,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 18,
+      "charge_e": -0.7422657477532378,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.5040394682290859,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 20,
+      "charge_e": -0.629068138513457,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 21,
+      "charge_e": 0.35979999924677986,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 22,
+      "charge_e": -0.6868018064286069,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 23,
+      "charge_e": 0.8434931803201003,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 24,
+      "charge_e": -0.6404731906009534,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 25,
+      "charge_e": -0.5658875680726304,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 26,
+      "charge_e": 0.502308970008466,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 27,
+      "charge_e": -0.5758399238900271,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 28,
+      "charge_e": 0.4449698431989528,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 29,
+      "charge_e": -0.5509249097209887,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 30,
+      "charge_e": 0.32164193709477973,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 31,
+      "charge_e": -0.23326258553132015,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 32,
+      "charge_e": 0.09680785689138782,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 33,
+      "charge_e": -0.5071165839679489,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 34,
+      "charge_e": 0.29270697858948075,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 35,
+      "charge_e": -0.5738869972290093,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 36,
+      "charge_e": -0.29970639832659274,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 37,
+      "charge_e": -0.12049058403484739,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 38,
+      "charge_e": 0.1285725904408723,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 39,
+      "charge_e": 0.2717880958855934,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 40,
+      "charge_e": -0.2767620374854613,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 41,
+      "charge_e": 0.4422880182934849,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 42,
+      "charge_e": -0.7632801324050061,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 43,
+      "charge_e": 0.18375593391990253,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 44,
+      "charge_e": -0.66703660027158,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 45,
+      "charge_e": 0.2616700899970504,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 46,
+      "charge_e": -0.5687172283567749,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 47,
+      "charge_e": 0.30435699096277197,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 48,
+      "charge_e": -0.4953201236036498,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 49,
+      "charge_e": 0.9994975624211818,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 50,
+      "charge_e": -0.7049733778197411,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 51,
+      "charge_e": -0.7465172816440758,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 52,
+      "charge_e": -0.375180067815458,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 53,
+      "charge_e": 0.0805503333479983,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 54,
+      "charge_e": 0.019243976399648095,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 55,
+      "charge_e": 0.07747700878044045,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 56,
+      "charge_e": -0.07417431104113081,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 57,
+      "charge_e": 0.4114814839555345,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 58,
+      "charge_e": -0.014435274900715566,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 59,
+      "charge_e": 0.34795733858079037,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 60,
+      "charge_e": 0.062108545399080416,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 61,
+      "charge_e": 0.14695094549285193,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 62,
+      "charge_e": 0.4042316351805078,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 63,
+      "charge_e": 0.45363257132272955,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 64,
+      "charge_e": 0.07575120893875878,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 65,
+      "charge_e": 0.3839705256981815,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 66,
+      "charge_e": 0.18980643444921158,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 67,
+      "charge_e": 0.1262244951313268,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 68,
+      "charge_e": 0.15501838633892828,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 69,
+      "charge_e": 0.14875804138778068,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 70,
+      "charge_e": 0.17238882116441112,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 71,
+      "charge_e": 0.17609874225489355,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 72,
+      "charge_e": 0.1483567309957012,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 73,
+      "charge_e": 0.1494096404587167,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 74,
+      "charge_e": 0.1009148475428581,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 75,
+      "charge_e": 0.1153954210918142,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 76,
+      "charge_e": 0.06359973239053457,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 77,
+      "charge_e": 0.4521307553944371,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 78,
+      "charge_e": 0.05629136643994303,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 79,
+      "charge_e": 0.436197492426506,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 80,
+      "charge_e": -0.04991569445643813,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 81,
+      "charge_e": 0.33745407335648064,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 82,
+      "charge_e": -0.023810226422079632,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 83,
+      "charge_e": -0.03560461765911049,
+      "source": "multi-conformer RESP"
+    }
+  ],
+  "nonbonded": [],
+  "diagnostics": {
+    "electrostatics": {
+      "method": "multi-conformer RESP",
+      "calibration_source": null,
+      "conformers": 2,
+      "free_parameter_rank": 83,
+      "condition_number": 984.5539553837032,
+      "net_charge_e": -1.9999999999999991,
+      "max_constraint_error_e": 0.0,
+      "cap_groups": [],
+      "anchor_charges_e": {},
+      "resp_restraint": {
+        "strength": 0.0005,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+          "points": 3876,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.003200754371133266
+        },
+        {
+          "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+          "points": 3721,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.0027071550198008464
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "reference": null,
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/fad/ff19sb/qm/ligand.sdf",
+    "esp_sha256": {
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/fad/ff19sb/qm/esp-0/attempts/0001/esp.json": "059a8e7bb67b2a649630df2f71194af428685786b4423317b7bf523446c1c09f",
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/fad/ff19sb/qm/esp-1/attempts/0001/esp.json": "293afc5e812ecd905faede28da0989d7adcc109375e4d5dbdb13b8c0d72ca588"
+    }
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/missing.cif",
+  "source_sha256": "a18a2f8b000f0b66c473781b52d06bf5babec9ef9906a6d9ca1fcaab91db4bc2",
+  "prepared": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/ff19sb-solvated/preparation/3b030223f6461532/prepared.cif",
+  "prepared_sha256": "4111e9d63dbbd7f4b266de119300c980cd994089990de029086492075f4122a5",
+  "source_model": 1,
+  "prepared_model_index": 1,
+  "assembly": {
+    "id": null,
+    "selection": "asymmetric_unit"
+  },
+  "removed_components": [],
+  "excluded_source_atom_indices": [],
+  "observed_atom_mapping": [
+    {
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "N",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 1,
+        "serial": 1,
+        "position_angstrom": [
+          9.564,
+          0.954,
+          7.322
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "N",
+        "altloc": null,
+        "model_atom_index": 1
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "CA",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 2,
+        "serial": 2,
+        "position_angstrom": [
+          10.271,
+          -0.01,
+          8.133
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "CA",
+        "altloc": null,
+        "model_atom_index": 2
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "C",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 3,
+        "serial": 3,
+        "position_angstrom": [
+          11.582,
+          0.516,
+          8.692
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "C",
+        "altloc": null,
+        "model_atom_index": 3
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "O",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 4,
+        "serial": 4,
+        "position_angstrom": [
+          11.982,
+          1.659,
+          8.429
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "atom": "O",
+        "altloc": null,
+        "model_atom_index": 4
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "N",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 5,
+        "serial": 5,
+        "position_angstrom": [
+          12.28,
+          -0.325,
+          9.48
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "N",
+        "altloc": null,
+        "model_atom_index": 5
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CA",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 6,
+        "serial": 6,
+        "position_angstrom": [
+          13.552,
+          -0.116,
+          10.171
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CA",
+        "altloc": null,
+        "model_atom_index": 6
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "C",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 7,
+        "serial": 7,
+        "position_angstrom": [
+          14.676,
+          0.304,
+          9.243
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "C",
+        "altloc": null,
+        "model_atom_index": 7
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "O",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 8,
+        "serial": 8,
+        "position_angstrom": [
+          14.585,
+          0.106,
+          7.992
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "O",
+        "altloc": null,
+        "model_atom_index": 8
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CB",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 9,
+        "serial": 9,
+        "position_angstrom": [
+          13.835,
+          -1.469,
+          10.835
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CB",
+        "altloc": null,
+        "model_atom_index": 9
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CG",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 10,
+        "serial": 10,
+        "position_angstrom": [
+          12.513,
+          -2.168,
+          10.903
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CG",
+        "altloc": null,
+        "model_atom_index": 10
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CD",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 11,
+        "serial": 11,
+        "position_angstrom": [
+          11.81,
+          -1.716,
+          9.656
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "4",
+        "resname": "PRO",
+        "atom": "CD",
+        "altloc": null,
+        "model_atom_index": 11
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "N",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 12,
+        "serial": 12,
+        "position_angstrom": [
+          15.739,
+          0.908,
+          9.828
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "N",
+        "altloc": null,
+        "model_atom_index": 12
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CA",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 13,
+        "serial": 13,
+        "position_angstrom": [
+          16.933,
+          1.352,
+          9.091
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CA",
+        "altloc": null,
+        "model_atom_index": 13
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "C",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 14,
+        "serial": 14,
+        "position_angstrom": [
+          17.547,
+          0.117,
+          8.478
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "C",
+        "altloc": null,
+        "model_atom_index": 14
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "O",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 15,
+        "serial": 15,
+        "position_angstrom": [
+          17.377,
+          -0.977,
+          9.039
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "O",
+        "altloc": null,
+        "model_atom_index": 15
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CB",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 16,
+        "serial": 16,
+        "position_angstrom": [
+          17.835,
+          1.911,
+          10.152
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CB",
+        "altloc": null,
+        "model_atom_index": 16
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CG",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 17,
+        "serial": 17,
+        "position_angstrom": [
+          16.916,
+          2.371,
+          11.262
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CG",
+        "altloc": null,
+        "model_atom_index": 17
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CD",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 18,
+        "serial": 18,
+        "position_angstrom": [
+          15.852,
+          1.277,
+          11.25
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "5",
+        "resname": "HYP",
+        "atom": "CD",
+        "altloc": null,
+        "model_atom_index": 18
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "N",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 19,
+        "serial": 19,
+        "position_angstrom": [
+          18.234,
+          0.317,
+          7.354
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "N",
+        "altloc": null,
+        "model_atom_index": 20
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "CA",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 20,
+        "serial": 20,
+        "position_angstrom": [
+          18.913,
+          -0.751,
+          6.65
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "CA",
+        "altloc": null,
+        "model_atom_index": 21
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "C",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 21,
+        "serial": 21,
+        "position_angstrom": [
+          20.15,
+          -1.222,
+          7.36
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "C",
+        "altloc": null,
+        "model_atom_index": 22
+      }
+    },
+    {
+      "source": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "O",
+        "altloc": null,
+        "model": 1,
+        "model_atom_index": 22,
+        "serial": 22,
+        "position_angstrom": [
+          20.646,
+          -0.519,
+          8.238
+        ]
+      },
+      "prepared": {
+        "chain": "A",
+        "residue": "6",
+        "resname": "GLY",
+        "atom": "O",
+        "altloc": null,
+        "model_atom_index": 23
+      }
+    }
+  ],
+  "added_atoms": [
+    {
+      "chain": "A",
+      "residue": "5",
+      "resname": "HYP",
+      "altloc": null,
+      "atom": "OD1",
+      "method": "wwPDB CCD ideal geometry, proper local rigid fit",
+      "reason": "modified_residue_template",
+      "position_angstrom": [
+        16.340355848106388,
+        3.633919621411282,
+        10.959130103264874
+      ],
+      "template_path": "/home/b208/large_data/zb/design/UniProtFF/downloads/ccd/HYP.cif",
+      "template_sha256": "4150e8042bfe6d386eec2ca80ff0dfbeea3c67284d84b84c19c2aa90257d912d",
+      "anchor_atoms": [
+        "CB",
+        "CD",
+        "CG"
+      ],
+      "anchor_rmsd_angstrom": 0.04078294684932077,
+      "stereocenters": {
+        "CA": "S",
+        "CG": "R"
+      },
+      "ccd_neighbors": [
+        "CG"
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "6",
+      "resname": "GLY",
+      "atom": "OXT",
+      "altloc": null,
+      "method": "trigonal carboxylate placement from observed CA, C and O",
+      "reason": "native_free_termini",
+      "position_angstrom": [
+        20.61803073755747,
+        -2.3275146192753295,
+        7.011740534558019
+      ]
+    }
+  ],
+  "breaks": [],
+  "caps": [
+    {
+      "chain": "A",
+      "residue": "6",
+      "resname": "GLY",
+      "atom": "OXT",
+      "altloc": null,
+      "method": "trigonal carboxylate placement from observed CA, C and O",
+      "reason": "native_free_termini",
+      "position_angstrom": [
+        20.61803073755747,
+        -2.3275146192753295,
+        7.011740534558019
+      ]
+    }
+  ],
+  "diagnostics": []
+}

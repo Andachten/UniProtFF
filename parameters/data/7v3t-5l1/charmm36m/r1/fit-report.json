@@ -1,0 +1,120 @@
+{
+  "family": "charmm36m",
+  "bond_count": 69,
+  "angle_count": 116,
+  "torsion_count": 104,
+  "esp_scale": 0.9930842578588399,
+  "esp_points": 2548,
+  "minimum_frequency_cm-1": 0.0,
+  "source_hessian_sha256": "95fb934a0ab4b60851235523919e21221e41ce048ef585d890ef036c41b345cf",
+  "fit_charge_e": 1.0000000000000007,
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 69,
+      "requested_angles": 116,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "CHARMM36m calibrated electrostatics",
+      "calibration_source": "actual DFT ESP calibrated on the native CGenFF pyridyl solvent-facing patches",
+      "conformers": 1,
+      "free_parameter_rank": 58,
+      "condition_number": 661.9373097371538,
+      "net_charge_e": 1.0000000000000007,
+      "max_constraint_error_e": 4.440892098500626e-16,
+      "cap_groups": [],
+      "anchor_charges_e": {},
+      "resp_restraint": {
+        "strength": 0.0,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA optimized PBE-D3(BJ) def2-SVP/ECP CPCM final SCF density",
+          "points": 2548,
+          "scale": 0.9930842578588399,
+          "kind": "esp",
+          "rmse_au": 0.0007755398891330161
+        }
+      ]
+    },
+    "native_proper_coordinates": 96,
+    "compliance_projections": [
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          8,
+          22,
+          50
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          4,
+          18,
+          10
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          6,
+          0,
+          5,
+          4
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          6,
+          24
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          7,
+          1,
+          20,
+          46
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          7,
+          1
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          12,
+          26
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          7,
+          2,
+          9,
+          3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "run": "/home/b208/large_data/zb/design/UniProtFF/runs/glycam-sulfated-native-I8uIsl/production-1AXM-v2",
+  "source": "/home/b208/large_data/zb/design/UniProtFF/tests/data/1axm-chain-g.cif",
+  "source_sha256": "b5b72e7f8176991d3f09052666660c929db62e7001c18721d5d00b76d984c961",
+  "source_atoms": 90,
+  "forcefield": "amber19sb",
+  "water_model": "OPC",
+  "water": {
+    "molecules": 2828,
+    "virtual_sites": 2828
+  },
+  "total_atoms": 11469,
+  "gag_charge_e": -10.0,
+  "total_charge_e": 1.5519445630551854e-05,
+  "added_ions": {
+    "Na+": 18,
+    "Cl-": 8
+  },
+  "glycosidic_bonds": [
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 21,
+        "altloc": null,
+        "serial": 21
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "atoms": [
+        20,
+        19
+      ],
+      "minimum_angstrom": 1.37,
+      "maximum_angstrom": 1.6,
+      "mean_angstrom": 1.47014985014985
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 37,
+        "altloc": null,
+        "serial": 37
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 29,
+        "altloc": null,
+        "serial": 29
+      },
+      "atoms": [
+        38,
+        30
+      ],
+      "minimum_angstrom": 1.3800000000000001,
+      "maximum_angstrom": 1.59,
+      "mean_angstrom": 1.4757642357642358
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 56,
+        "altloc": null,
+        "serial": 56
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 45,
+        "altloc": null,
+        "serial": 45
+      },
+      "atoms": [
+        58,
+        57
+      ],
+      "minimum_angstrom": 1.36,
+      "maximum_angstrom": 1.59,
+      "mean_angstrom": 1.4717082917082915
+    },
+    {
+      "kind": "glycosidic",
+      "donor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "C1",
+        "model": 1,
+        "model_atom_index": 72,
+        "altloc": null,
+        "serial": 72
+      },
+      "acceptor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "O4",
+        "model": 1,
+        "model_atom_index": 64,
+        "altloc": null,
+        "serial": 64
+      },
+      "atoms": [
+        76,
+        68
+      ],
+      "minimum_angstrom": 1.3800000000000001,
+      "maximum_angstrom": 1.59,
+      "mean_angstrom": 1.4774725274725276
+    }
+  ],
+  "sulfate_sites": [
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 7,
+        "altloc": null,
+        "serial": 7
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 13,
+        "altloc": null,
+        "serial": 13
+      },
+      "atoms": [
+        4,
+        97
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.48,
+      "maximum_angstrom": 1.7100000000000002,
+      "mean_angstrom": 1.6165334665334665
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 12,
+        "altloc": null,
+        "serial": 12
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "1",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 17,
+        "altloc": null,
+        "serial": 17
+      },
+      "atoms": [
+        17,
+        101
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.45,
+      "maximum_angstrom": 1.6900000000000002,
+      "mean_angstrom": 1.5596503496503498
+    },
+    {
+      "kind": "2-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "O2",
+        "model": 1,
+        "model_atom_index": 27,
+        "altloc": null,
+        "serial": 27
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "2",
+        "resname": "IDS",
+        "atom": "S",
+        "model": 1,
+        "model_atom_index": 33,
+        "altloc": null,
+        "serial": 33
+      },
+      "atoms": [
+        37,
+        105
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.43,
+      "maximum_angstrom": 1.6800000000000002,
+      "mean_angstrom": 1.5649350649350648
+    },
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 43,
+        "altloc": null,
+        "serial": 43
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 48,
+        "altloc": null,
+        "serial": 48
+      },
+      "atoms": [
+        42,
+        109
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.51,
+      "maximum_angstrom": 1.73,
+      "mean_angstrom": 1.6220579420579422
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 47,
+        "altloc": null,
+        "serial": 47
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "3",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 52,
+        "altloc": null,
+        "serial": 52
+      },
+      "atoms": [
+        55,
+        113
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.45,
+      "maximum_angstrom": 1.6800000000000002,
+      "mean_angstrom": 1.5604495504495504
+    },
+    {
+      "kind": "2-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "O2",
+        "model": 1,
+        "model_atom_index": 62,
+        "altloc": null,
+        "serial": 62
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "4",
+        "resname": "IDS",
+        "atom": "S",
+        "model": 1,
+        "model_atom_index": 68,
+        "altloc": null,
+        "serial": 68
+      },
+      "atoms": [
+        75,
+        117
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.42,
+      "maximum_angstrom": 1.6900000000000002,
+      "mean_angstrom": 1.5645054945054946
+    },
+    {
+      "kind": "N-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "N2",
+        "model": 1,
+        "model_atom_index": 78,
+        "altloc": null,
+        "serial": 78
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "S1",
+        "model": 1,
+        "model_atom_index": 83,
+        "altloc": null,
+        "serial": 83
+      },
+      "atoms": [
+        80,
+        121
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.5,
+      "maximum_angstrom": 1.7399999999999998,
+      "mean_angstrom": 1.6214585414585414
+    },
+    {
+      "kind": "6-O-sulfation",
+      "anchor": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "O6",
+        "model": 1,
+        "model_atom_index": 82,
+        "altloc": null,
+        "serial": 82
+      },
+      "sulfur": {
+        "chain": "G",
+        "residue": "5",
+        "resname": "SGN",
+        "atom": "S2",
+        "model": 1,
+        "model_atom_index": 87,
+        "altloc": null,
+        "serial": 87
+      },
+      "atoms": [
+        96,
+        125
+      ],
+      "patch": "SO3",
+      "minimum_angstrom": 1.44,
+      "maximum_angstrom": 1.6800000000000002,
+      "mean_angstrom": 1.5569230769230769
+    }
+  ],
+  "charge_transfer": [
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "UYA",
+      "anchor": "N2",
+      "base_charge_e": -0.552,
+      "delta_charge_e": -0.09100000000000025,
+      "charge_e": -0.6430000000000002,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "UYA",
+      "anchor": "O6",
+      "base_charge_e": -0.461,
+      "delta_charge_e": 0.03099999999999975,
+      "charge_e": -0.43000000000000027,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "YuA",
+      "anchor": "O2",
+      "base_charge_e": -0.494,
+      "delta_charge_e": 0.03099999999999975,
+      "charge_e": -0.46300000000000024,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "UYA",
+      "anchor": "N2",
+      "base_charge_e": -0.552,
+      "delta_charge_e": -0.09100000000000025,
+      "charge_e": -0.6430000000000002,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "UYA",
+      "anchor": "O6",
+      "base_charge_e": -0.461,
+      "delta_charge_e": 0.03099999999999975,
+      "charge_e": -0.43000000000000027,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "YuA",
+      "anchor": "O2",
+      "base_charge_e": -0.494,
+      "delta_charge_e": 0.03099999999999975,
+      "charge_e": -0.46300000000000024,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "6YA",
+      "anchor": "N2",
+      "base_charge_e": -0.552,
+      "delta_charge_e": -0.09100000000000025,
+      "charge_e": -0.6430000000000002,
+      "derivative": "SO3"
+    },
+    {
+      "method": "GLYCAM06 group charge transfer",
+      "template": "6YA",
+      "anchor": "O6",
+      "base_charge_e": -0.461,
+      "delta_charge_e": 0.03099999999999975,
+      "charge_e": -0.43000000000000027,
+      "derivative": "SO3"
+    }
+  ],
+  "source_inputs_sha256": {
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.protein.ff19SB": "bcbfc9c1b0a2e11705f60113a654b95c89511f487c74238ec0389eea9b8741ac",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.GLYCAM_06j-1": "7850155b96636ece51f66b1502fb6a768a6ac3da9865f250aa4c49ce56c17f62",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/cmd/leaprc.water.opc": "f52a59ec59cb31c7976be5006593061fc27e56ffa33c0c578f2d8d870838c7e6",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/parm19.dat": "822ca22a6eb4064f79babbabd19c3c6fbf549c0ca94ff329e76a79d7c60503d9",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ff19SB": "36735a8bacb9c65760422ba67d4a8681f4069259888e9daab3635b83c55be269",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/GLYCAM_06j.dat": "16378615e5b3754e5b0a53b57c7c99108da6625577051278a37763fdac998535",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/prep/GLYCAM_06j-1.prep": "263f5f926fddf9179643917aadc8eee203e4fa87547af9ca86e3912052c30cd5",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/lib/GLYCAM_amino_06j_12SB.lib": "49ea0a746ef3be678fae04090e1aebdd74fa1c20327c2ff903a736ef238df4bf",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/lib/GLYCAM_aminoct_06j_12SB.lib": "b520b021e76220ef32852a80f1b5717c345fbf558d21b3340dad5a42e66d6591",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/lib/GLYCAM_aminont_06j_12SB.lib": "538edba29807b8702c1cb6e18aeb0c0826d8f86e730731432f36c41d679571c8",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.opc": "1f8453ea7f74d9bbb7a6c7d40ad389a36f4f2b41257366147ddd422102f7a25f",
+    "/home/b208/large_data/zb/design/UniProtFF/.local/ambertools-26/dat/leap/parm/frcmod.ionslm_126_opc": "c42d0c52842575282f6a3423767c5a00057be2394ba4e1564db6ccadc81b460f"
+  },
+  "pair_validation": {
+    "explicit_pairs": 345,
+    "coulomb_scales": {
+      "1.0": 345
+    },
+    "max_abs_error_charge_product_e2_sigma_A_epsilon_kcal_mol": [
+      1.1102230246251565e-16,
+      4.772182649048773e-12,
+      1.157685058927882e-13
+    ]
+  },
+  "status": "complete",
+  "production": {
+    "output_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/glycam-sulfated-native-I8uIsl/production-1AXM-v2/md",
+    "schema_version": 1,
+    "steps": 5000000,
+    "dt_ps": 0.002,
+    "elapsed_ps": 10000.0,
+    "elapsed_ns": 10.0,
+    "checkpoint_step": 5000000,
+    "checkpoint_time_ps": 10000.0,
+    "trajectory_frames": 1001,
+    "trajectory_stride_steps": 5000,
+    "first_time_ps": 0.0,
+    "last_time_ps": 10000.0,
+    "trajectory_sha256": "62d8c875f1a7392ee4a7d25dfcb1435ec364501eb672289faf8a95ec42beadea",
+    "checkpoint_sha256": "6d5cef933b48425aae418823bba01cf65685ae806da2b0dac9029f921e100550",
+    "thermodynamic_samples": 1001,
+    "thermo_mean": {
+      "Potential": -160046.70287524976,
+      "Temperature": 300.07670110489556,
+      "Pressure": -2.2418055274725353,
+      "Density": 1025.0727409680335
+    }
+  },
+  "gromacs_version": "2026.4",
+  "amber26_min_steps": 5
+}

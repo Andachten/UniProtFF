@@ -1,0 +1,88 @@
+{
+  "ligand_bonded_parameters": "Native CGenFF ETOH from the February 2026 CHARMM release",
+  "ligand_electrostatics": "Native CGenFF ETOH charges",
+  "native_to_input_atom_names": {
+    "C1": "C2",
+    "C2": "C1",
+    "O1": "O1",
+    "HO1": "H1",
+    "H11": "H21",
+    "H12": "H22",
+    "H21": "H11",
+    "H22": "H12",
+    "H23": "H13"
+  },
+  "native_to_input_atom_classes": {
+    "CG321": "EOH_CG321",
+    "OG311": "EOH_OG311",
+    "HGP1": "EOH_HGP1",
+    "HGA2": "EOH_HGA2",
+    "CG331": "EOH_CG331",
+    "HGA3": "EOH_HGA3"
+  },
+  "native_to_input_atom_types": {
+    "ETOH-C1": "EOH-native-ETOH-C1",
+    "ETOH-O1": "EOH-native-ETOH-O1",
+    "ETOH-HO1": "EOH-native-ETOH-HO1",
+    "ETOH-H11": "EOH-native-ETOH-H11",
+    "ETOH-H12": "EOH-native-ETOH-H12",
+    "ETOH-C2": "EOH-native-ETOH-C2",
+    "ETOH-H21": "EOH-native-ETOH-H21",
+    "ETOH-H22": "EOH-native-ETOH-H22",
+    "ETOH-H23": "EOH-native-ETOH-H23"
+  },
+  "native_conversion": {
+    "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/cgenff-native-etoh.xml",
+    "residue_names": [
+      "ETOH"
+    ],
+    "source_files": [
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/cgenff-etoh.rtf",
+        "sha256": "ad5a65c439c764620cb5dbdfbf7a5e2d65be99a3f0b0706247e3c00c1a85b741"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+        "sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+      }
+    ],
+    "required_parent_classes": [],
+    "nbfix": []
+  },
+  "sources_sha256": {
+    "toppar_c36_feb26.tgz": "7d4d21ebdb216a48f600fadee862dc77d369a10d5753150635f35e09c3209e08",
+    "top_all36_cgenff.rtf": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069",
+    "par_all36_cgenff.prm": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+  },
+  "ligand_template": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/eoh-cgenff.xml",
+  "ligand_template_sha256": "c55844ca756d336cd771b8333daeac3004505931c0939cc776edd0ff4e2f6f37",
+  "source_structure_sha256": "7cd9d569b53d578bd29339735682144cf69ee2f4b47168ca151581e672579ed0",
+  "simulation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "num_atoms": 2491,
+      "total_charge_e": -9.71445146547012e-17,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  }
+}

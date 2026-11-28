@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "production_TPR_sha256": "511eaab3e0118ded10d68c1dd59d39e298a0d66d529ca815825be9d61df138d6",
+  "tuple_units": [
+    "angstrom",
+    "kcal/mol"
+  ],
+  "matching_pairs": [
+    {
+      "particles_zero_based": [
+        96,
+        100
+      ],
+      "type": "FGR1",
+      "published_sigma_angstrom": 3.0290556416771532,
+      "published_epsilon_kcal_mol": 0.12,
+      "OpenMM_before": [
+        0.3029055641677154,
+        0.11999999999999998
+      ],
+      "OpenMM_after": [
+        3.0290556416771537,
+        0.11999999999999998
+      ],
+      "Amber_after": [
+        3.0290556416771532,
+        0.12000000000000001
+      ],
+      "compiled_GROMACS_after": [
+        3.0290555585403944,
+        0.1200000188044695
+      ]
+    }
+  ],
+  "previous_LJ14_Amber_minus_OpenMM_kj_mol": 4.7905075966176724,
+  "explained_LJ14_delta_kj_mol": 4.790376480958521,
+  "old_frame_sha256": "0c242fdc03a70c5120856ffb7b9217749f696711c7e454ea5171d98d067f30b1"
+}

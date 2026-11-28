@@ -1,0 +1,2391 @@
+{
+  "schema_version": 1,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/source/lys-gly-isopeptide.pdb",
+  "source_sha256": "f95b12c989796bf04a934b8de0ca432dab7155f66de4e549fd973e67eb79ed72",
+  "model": 1,
+  "residue": {
+    "chain": "A",
+    "residue": "2",
+    "resname": "LYS"
+  },
+  "ph": 7.0,
+  "charge": 0,
+  "multiplicity": 1,
+  "electronic_state": {
+    "charge_source": "sum of template formal charges",
+    "spin_source": "electron parity and covalent valence",
+    "formal_charge_sum": 0,
+    "electron_count": 162,
+    "ligand_radical_electrons": 0,
+    "metals": []
+  },
+  "qm_index_base": 0,
+  "source_index_base": 1,
+  "atoms": [
+    {
+      "name": "N",
+      "element": "N",
+      "position_angstrom": [
+        -2.872,
+        -0.152,
+        -0.613
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 10,
+        "atom": "N",
+        "altloc": null,
+        "serial": 10
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 0
+    },
+    {
+      "name": "CA",
+      "element": "C",
+      "position_angstrom": [
+        -2.987,
+        0.836,
+        0.463
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 11,
+        "atom": "CA",
+        "altloc": null,
+        "serial": 11
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 1
+    },
+    {
+      "name": "CB",
+      "element": "C",
+      "position_angstrom": [
+        -1.591,
+        1.283,
+        0.952
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 12,
+        "atom": "CB",
+        "altloc": null,
+        "serial": 12
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 2
+    },
+    {
+      "name": "CG",
+      "element": "C",
+      "position_angstrom": [
+        -0.943,
+        0.305,
+        1.952
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 13,
+        "atom": "CG",
+        "altloc": null,
+        "serial": 13
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 3
+    },
+    {
+      "name": "CD",
+      "element": "C",
+      "position_angstrom": [
+        -0.569,
+        -1.075,
+        1.379
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 14,
+        "atom": "CD",
+        "altloc": null,
+        "serial": 14
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 4
+    },
+    {
+      "name": "CE",
+      "element": "C",
+      "position_angstrom": [
+        0.478,
+        -1.024,
+        0.255
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 15,
+        "atom": "CE",
+        "altloc": null,
+        "serial": 15
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 5
+    },
+    {
+      "name": "NZ",
+      "element": "N",
+      "position_angstrom": [
+        1.694,
+        -0.337,
+        0.688
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 16,
+        "atom": "NZ",
+        "altloc": null,
+        "serial": 16
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 6
+    },
+    {
+      "name": "C",
+      "element": "C",
+      "position_angstrom": [
+        -3.775,
+        2.017,
+        -0.038
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 17,
+        "atom": "C",
+        "altloc": null,
+        "serial": 17
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 7
+    },
+    {
+      "name": "O",
+      "element": "O",
+      "position_angstrom": [
+        -4.83,
+        2.357,
+        0.563
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 18,
+        "atom": "O",
+        "altloc": null,
+        "serial": 18
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 8
+    },
+    {
+      "name": "H",
+      "element": "H",
+      "position_angstrom": [
+        -2.184,
+        0.018,
+        -1.381
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 19,
+        "atom": "H",
+        "altloc": null,
+        "serial": 19
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 0,
+      "radical_electrons": 0,
+      "qm_index": 9
+    },
+    {
+      "name": "HA",
+      "element": "H",
+      "position_angstrom": [
+        -3.531,
+        0.394,
+        1.328
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 20,
+        "atom": "HA",
+        "altloc": null,
+        "serial": 20
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 1,
+      "radical_electrons": 0,
+      "qm_index": 10
+    },
+    {
+      "name": "HB2",
+      "element": "H",
+      "position_angstrom": [
+        -0.911,
+        1.473,
+        0.094
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 21,
+        "atom": "HB2",
+        "altloc": null,
+        "serial": 21
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 2,
+      "radical_electrons": 0,
+      "qm_index": 11
+    },
+    {
+      "name": "HB3",
+      "element": "H",
+      "position_angstrom": [
+        -1.696,
+        2.255,
+        1.484
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 22,
+        "atom": "HB3",
+        "altloc": null,
+        "serial": 22
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 2,
+      "radical_electrons": 0,
+      "qm_index": 12
+    },
+    {
+      "name": "HG2",
+      "element": "H",
+      "position_angstrom": [
+        -0.029,
+        0.782,
+        2.37
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 23,
+        "atom": "HG2",
+        "altloc": null,
+        "serial": 23
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 3,
+      "radical_electrons": 0,
+      "qm_index": 13
+    },
+    {
+      "name": "HG3",
+      "element": "H",
+      "position_angstrom": [
+        -1.636,
+        0.155,
+        2.809
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 24,
+        "atom": "HG3",
+        "altloc": null,
+        "serial": 24
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 3,
+      "radical_electrons": 0,
+      "qm_index": 14
+    },
+    {
+      "name": "HD2",
+      "element": "H",
+      "position_angstrom": [
+        -0.171,
+        -1.696,
+        2.209
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 25,
+        "atom": "HD2",
+        "altloc": null,
+        "serial": 25
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 4,
+      "radical_electrons": 0,
+      "qm_index": 15
+    },
+    {
+      "name": "HD3",
+      "element": "H",
+      "position_angstrom": [
+        -1.477,
+        -1.596,
+        1.014
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 26,
+        "atom": "HD3",
+        "altloc": null,
+        "serial": 26
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 4,
+      "radical_electrons": 0,
+      "qm_index": 16
+    },
+    {
+      "name": "HE2",
+      "element": "H",
+      "position_angstrom": [
+        0.059,
+        -0.508,
+        -0.632
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 27,
+        "atom": "HE2",
+        "altloc": null,
+        "serial": 27
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 5,
+      "radical_electrons": 0,
+      "qm_index": 17
+    },
+    {
+      "name": "HE3",
+      "element": "H",
+      "position_angstrom": [
+        0.729,
+        -2.058,
+        -0.065
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 28,
+        "atom": "HE3",
+        "altloc": null,
+        "serial": 28
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 5,
+      "radical_electrons": 0,
+      "qm_index": 18
+    },
+    {
+      "name": "HZ1",
+      "element": "H",
+      "position_angstrom": [
+        1.898,
+        0.606,
+        0.286
+      ],
+      "role": "core",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS",
+        "model": 1,
+        "model_atom_index": 29,
+        "atom": "HZ1",
+        "altloc": null,
+        "serial": 29
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 6,
+      "radical_electrons": 0,
+      "qm_index": 19
+    },
+    {
+      "name": "N",
+      "element": "N",
+      "position_angstrom": [
+        5.039,
+        -0.707,
+        1.325
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 47,
+        "atom": "N",
+        "altloc": null,
+        "serial": 47
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 20
+    },
+    {
+      "name": "CA",
+      "element": "C",
+      "position_angstrom": [
+        3.863,
+        -0.176,
+        2.009
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 48,
+        "atom": "CA",
+        "altloc": null,
+        "serial": 48
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 21
+    },
+    {
+      "name": "C",
+      "element": "C",
+      "position_angstrom": [
+        2.638,
+        -0.931,
+        1.591
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 49,
+        "atom": "C",
+        "altloc": null,
+        "serial": 49
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 22
+    },
+    {
+      "name": "O",
+      "element": "O",
+      "position_angstrom": [
+        2.461,
+        -2.104,
+        2.017
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 50,
+        "atom": "O",
+        "altloc": null,
+        "serial": 50
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 23
+    },
+    {
+      "name": "H",
+      "element": "H",
+      "position_angstrom": [
+        5.727,
+        -1.267,
+        1.878
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 51,
+        "atom": "H",
+        "altloc": null,
+        "serial": 51
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 20,
+      "radical_electrons": 0,
+      "qm_index": 24
+    },
+    {
+      "name": "HA2",
+      "element": "H",
+      "position_angstrom": [
+        3.994,
+        -0.288,
+        3.107
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 52,
+        "atom": "HA2",
+        "altloc": null,
+        "serial": 52
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 21,
+      "radical_electrons": 0,
+      "qm_index": 25
+    },
+    {
+      "name": "HA3",
+      "element": "H",
+      "position_angstrom": [
+        3.756,
+        0.909,
+        1.795
+      ],
+      "role": "environment",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 53,
+        "atom": "HA3",
+        "altloc": null,
+        "serial": 53
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": null,
+      "parent_qm_index": 21,
+      "radical_electrons": 0,
+      "qm_index": 26
+    },
+    {
+      "name": "C",
+      "element": "C",
+      "position_angstrom": [
+        -3.784,
+        -1.25,
+        -0.758
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 3,
+        "atom": "C",
+        "altloc": null,
+        "serial": 3
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 27
+    },
+    {
+      "name": "O",
+      "element": "O",
+      "position_angstrom": [
+        -4.707,
+        -1.431,
+        0.081
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 4,
+        "atom": "O",
+        "altloc": null,
+        "serial": 4
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 28
+    },
+    {
+      "name": "CH3",
+      "element": "C",
+      "position_angstrom": [
+        -3.614,
+        -2.22,
+        -1.89
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 2,
+        "atom": "CA",
+        "altloc": null,
+        "serial": 2
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 29
+    },
+    {
+      "name": "N",
+      "element": "N",
+      "position_angstrom": [
+        -3.332,
+        2.753,
+        -1.189
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 30,
+        "atom": "N",
+        "altloc": null,
+        "serial": 30
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 30
+    },
+    {
+      "name": "CH3",
+      "element": "C",
+      "position_angstrom": [
+        -4.096,
+        3.865,
+        -1.747
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 31,
+        "atom": "CA",
+        "altloc": null,
+        "serial": 31
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 31
+    },
+    {
+      "name": "C",
+      "element": "C",
+      "position_angstrom": [
+        5.296,
+        -0.469,
+        -0.066
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 40,
+        "atom": "C",
+        "altloc": null,
+        "serial": 40
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 32
+    },
+    {
+      "name": "O",
+      "element": "O",
+      "position_angstrom": [
+        4.52,
+        0.26,
+        -0.742
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 41,
+        "atom": "O",
+        "altloc": null,
+        "serial": 41
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 33
+    },
+    {
+      "name": "CH3",
+      "element": "C",
+      "position_angstrom": [
+        6.519,
+        -1.045,
+        -0.715
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": {
+        "chain": "B",
+        "residue": "1",
+        "resname": "GLY",
+        "model": 1,
+        "model_atom_index": 39,
+        "atom": "CA",
+        "altloc": null,
+        "serial": 39
+      },
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": null,
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": null,
+      "radical_electrons": 0,
+      "qm_index": 34
+    },
+    {
+      "name": "HH31",
+      "element": "H",
+      "position_angstrom": [
+        -3.4373852566005163,
+        -3.2277429476323487,
+        -1.4859438356970642
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": 29,
+      "radical_electrons": 0,
+      "qm_index": 35
+    },
+    {
+      "name": "HH32",
+      "element": "H",
+      "position_angstrom": [
+        -4.524652448053219,
+        -2.226742252339705,
+        -2.506981896726368
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": 29,
+      "radical_electrons": 0,
+      "qm_index": 36
+    },
+    {
+      "name": "HH33",
+      "element": "H",
+      "position_angstrom": [
+        -2.7553295241841917,
+        -1.9166547295997722,
+        -2.5069818967263675
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:A:2:LYS",
+      "parent_qm_index": 29,
+      "radical_electrons": 0,
+      "qm_index": 37
+    },
+    {
+      "name": "H",
+      "element": "H",
+      "position_angstrom": [
+        -2.4434750260718063,
+        2.486796381775255,
+        -1.6368381452600453
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": 30,
+      "radical_electrons": 0,
+      "qm_index": 38
+    },
+    {
+      "name": "HH31",
+      "element": "H",
+      "position_angstrom": [
+        -4.512323686691786,
+        4.470958036127312,
+        -0.9287766525256744
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": 31,
+      "radical_electrons": 0,
+      "qm_index": 39
+    },
+    {
+      "name": "HH32",
+      "element": "H",
+      "position_angstrom": [
+        -3.4353816027838318,
+        4.489523691558604,
+        -2.3663169559616106
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": 31,
+      "radical_electrons": 0,
+      "qm_index": 40
+    },
+    {
+      "name": "HH33",
+      "element": "H",
+      "position_angstrom": [
+        -4.915910608802081,
+        3.472325705409374,
+        -2.3663169559616106
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "NME"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "NME:A:2:LYS",
+      "parent_qm_index": 31,
+      "radical_electrons": 0,
+      "qm_index": 41
+    },
+    {
+      "name": "HH31",
+      "element": "H",
+      "position_angstrom": [
+        7.224100482769096,
+        -1.3770833017784128,
+        0.06124351197207223
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": 34,
+      "radical_electrons": 0,
+      "qm_index": 42
+    },
+    {
+      "name": "HH32",
+      "element": "H",
+      "position_angstrom": [
+        6.232328664489589,
+        -1.9027570203729849,
+        -1.3411568808194447
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": 34,
+      "radical_electrons": 0,
+      "qm_index": 43
+    },
+    {
+      "name": "HH33",
+      "element": "H",
+      "position_angstrom": [
+        6.997695529694346,
+        -0.27768119373163225,
+        -1.3411568808194447
+      ],
+      "role": "cap",
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "ACE"
+      },
+      "source": null,
+      "formal_charge": 0,
+      "explicit_h_count": 0,
+      "construction": "RDKit valence completion",
+      "cap_group": "ACE:B:2:GLY",
+      "parent_qm_index": 34,
+      "radical_electrons": 0,
+      "qm_index": 44
+    }
+  ],
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        1
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        0,
+        9
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        0,
+        27
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "ACE attachment",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        1,
+        2
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        1,
+        7
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        1,
+        10
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        2,
+        3
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        2,
+        11
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        2,
+        12
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        3,
+        4
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        3,
+        13
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        3,
+        14
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        4,
+        5
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        4,
+        15
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        4,
+        16
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        5,
+        6
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        5,
+        17
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        5,
+        18
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        6,
+        19
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        6,
+        22
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "PDB LINK/SSBOND",
+      "confidence": "annotated",
+      "subtype": "isopeptide"
+    },
+    {
+      "atoms": [
+        7,
+        8
+      ],
+      "order": 2.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        7,
+        30
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "NME attachment",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        20,
+        21
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        20,
+        24
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        20,
+        32
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "ACE attachment",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        21,
+        22
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        21,
+        25
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        21,
+        26
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "observed hydrogen connectivity",
+      "confidence": "observed"
+    },
+    {
+      "atoms": [
+        22,
+        23
+      ],
+      "order": 2.0,
+      "kind": "covalent",
+      "source": "RDKit amino-acid template",
+      "confidence": "template"
+    },
+    {
+      "atoms": [
+        27,
+        28
+      ],
+      "order": 2.0,
+      "kind": "covalent",
+      "source": "ACE template",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        27,
+        29
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "ACE template",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        29,
+        35
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        29,
+        36
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        29,
+        37
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        30,
+        31
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "NME template",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        30,
+        38
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        31,
+        39
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        31,
+        40
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        31,
+        41
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        32,
+        33
+      ],
+      "order": 2.0,
+      "kind": "covalent",
+      "source": "ACE template",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        32,
+        34
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "ACE template",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        34,
+        42
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        34,
+        43
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    },
+    {
+      "atoms": [
+        34,
+        44
+      ],
+      "order": 1.0,
+      "kind": "covalent",
+      "source": "RDKit valence completion",
+      "confidence": "generated"
+    }
+  ],
+  "torsions": [
+    [
+      0,
+      1,
+      7,
+      8
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      4,
+      5,
+      6,
+      22
+    ]
+  ],
+  "fit_targets": {
+    "bonds": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        17
+      ],
+      [
+        5,
+        18
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        6,
+        22
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "angles": [
+      [
+        1,
+        0,
+        9
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        2,
+        1,
+        7
+      ],
+      [
+        2,
+        1,
+        10
+      ],
+      [
+        7,
+        1,
+        10
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        11
+      ],
+      [
+        1,
+        2,
+        12
+      ],
+      [
+        3,
+        2,
+        11
+      ],
+      [
+        3,
+        2,
+        12
+      ],
+      [
+        11,
+        2,
+        12
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        13
+      ],
+      [
+        2,
+        3,
+        14
+      ],
+      [
+        4,
+        3,
+        13
+      ],
+      [
+        4,
+        3,
+        14
+      ],
+      [
+        13,
+        3,
+        14
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        15
+      ],
+      [
+        3,
+        4,
+        16
+      ],
+      [
+        5,
+        4,
+        15
+      ],
+      [
+        5,
+        4,
+        16
+      ],
+      [
+        15,
+        4,
+        16
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        17
+      ],
+      [
+        4,
+        5,
+        18
+      ],
+      [
+        6,
+        5,
+        17
+      ],
+      [
+        6,
+        5,
+        18
+      ],
+      [
+        17,
+        5,
+        18
+      ],
+      [
+        5,
+        6,
+        19
+      ],
+      [
+        5,
+        6,
+        22
+      ],
+      [
+        19,
+        6,
+        22
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        6,
+        22,
+        21
+      ],
+      [
+        6,
+        22,
+        23
+      ]
+    ],
+    "torsions": [
+      [
+        0,
+        1,
+        7,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        6,
+        22
+      ]
+    ],
+    "backbone_anchors": [
+      0,
+      1,
+      7,
+      8,
+      20,
+      21,
+      22,
+      23
+    ],
+    "cmap": [
+      {
+        "phi": [
+          27,
+          0,
+          1,
+          7
+        ],
+        "psi": [
+          0,
+          1,
+          7,
+          30
+        ]
+      }
+    ]
+  },
+  "cap_groups": [
+    {
+      "id": "ACE:A:2:LYS",
+      "type": "ACE",
+      "attachment_qm_index": 0,
+      "cap_anchor_qm_index": 27,
+      "source_residue": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "GLY"
+      },
+      "qm_indices": [
+        27,
+        28,
+        29,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "NME:A:2:LYS",
+      "type": "NME",
+      "attachment_qm_index": 7,
+      "cap_anchor_qm_index": 30,
+      "source_residue": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "GLY"
+      },
+      "qm_indices": [
+        30,
+        31,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "id": "ACE:B:2:GLY",
+      "type": "ACE",
+      "attachment_qm_index": 20,
+      "cap_anchor_qm_index": 32,
+      "source_residue": {
+        "chain": "B",
+        "residue": "1",
+        "resname": "GLY"
+      },
+      "qm_indices": [
+        32,
+        33,
+        34,
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "components": [
+    {
+      "residue": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "LYS"
+      },
+      "component_source": "RDKit amino-acid template",
+      "protonation_rule": "neutral lysine epsilon amide",
+      "fragment": "whole_residue",
+      "indices": {
+        "N": 0,
+        "CA": 1,
+        "CB": 2,
+        "CG": 3,
+        "CD": 4,
+        "CE": 5,
+        "NZ": 6,
+        "C": 7,
+        "O": 8
+      }
+    },
+    {
+      "residue": {
+        "chain": "B",
+        "residue": "2",
+        "resname": "GLY"
+      },
+      "component_source": "RDKit amino-acid template",
+      "protonation_rule": "reference pKa and connectivity",
+      "fragment": "whole_residue",
+      "indices": {
+        "N": 20,
+        "CA": 21,
+        "C": 22,
+        "O": 23
+      }
+    }
+  ],
+  "warnings": [],
+  "atom_map": {
+    "source_to_qm": {
+      "10": 0,
+      "11": 1,
+      "12": 2,
+      "13": 3,
+      "14": 4,
+      "15": 5,
+      "16": 6,
+      "17": 7,
+      "18": 8,
+      "19": 9,
+      "20": 10,
+      "21": 11,
+      "22": 12,
+      "23": 13,
+      "24": 14,
+      "25": 15,
+      "26": 16,
+      "27": 17,
+      "28": 18,
+      "29": 19,
+      "47": 20,
+      "48": 21,
+      "49": 22,
+      "50": 23,
+      "51": 24,
+      "52": 25,
+      "53": 26,
+      "3": 27,
+      "4": 28,
+      "2": 29,
+      "30": 30,
+      "31": 31,
+      "40": 32,
+      "41": 33,
+      "39": 34
+    },
+    "qm_to_source": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      3,
+      4,
+      2,
+      30,
+      31,
+      40,
+      41,
+      39,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "backbone_dihedrals": {
+    "phi": [
+      27,
+      0,
+      1,
+      7
+    ],
+    "psi": [
+      0,
+      1,
+      7,
+      30
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "passed",
+  "report": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc.json",
+  "run": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md",
+  "native_artifacts": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc-co7rdubi",
+  "checks": {
+    "export_inputs": {
+      "status": "verified",
+      "exports": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/exports",
+      "matching_files": 3,
+      "missing_files": [],
+      "changed_files": []
+    },
+    "production_artifacts": {
+      "status": "verified",
+      "elapsed_ns": 10.0,
+      "ten_ns_verified": true,
+      "frames": 1001,
+      "first_time_ps": 0.0,
+      "last_time_ps": 10000.0,
+      "trajectory_stride_steps": 5000,
+      "periodic_box_frames": 1001,
+      "trajectory_atoms": 3644,
+      "previous_verification": null
+    },
+    "dynamics_log": {
+      "status": "verified"
+    },
+    "thermodynamics": {
+      "status": "verified"
+    }
+  },
+  "reasons": [],
+  "geometry": {
+    "status": "verified",
+    "atom_map": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/exports/topology-ir.json",
+    "atom_map_sha256": "019d95b0c4d4ff084d62636a2c2b8d147d8a31f324e35d495f9feb861cbec6d7",
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "model": "modelled heavy-atom covalent bonds and recorded metal coordination contacts",
+    "covalent_distance_bounds": {
+      "lower_ratio": 0.5,
+      "upper_ratio": 2.0,
+      "basis": "gross collapse or rupture relative to the topology equilibrium length"
+    },
+    "nonbonded_contacts": "descriptive minimum-image distances; donor exchange is permitted",
+    "periodic_boundary_treatment": "GROMACS distance -pbc yes -rmpbc yes",
+    "frames": 1001,
+    "pairs": 27,
+    "pair_counts": {
+      "intra_residue_covalent": 24,
+      "inter_residue_covalent": 3,
+      "bonded_coordination": 0,
+      "nonbonded_coordination": 0
+    },
+    "failed_covalent_pairs": 0,
+    "gromacs_log": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc-co7rdubi/geometry-gromacs.log",
+    "atom_pair_selections": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc-co7rdubi/atom-pairs.sel",
+    "special_pair_statistics": [
+      {
+        "kind": "inter_residue_covalent",
+        "atoms": [
+          10,
+          12
+        ],
+        "equilibrium_angstrom": 1.345,
+        "force_constant_kcal_mol_angstrom2": 740.0,
+        "min_angstrom": 1.25,
+        "max_angstrom": 1.45,
+        "mean_angstrom": 1.3506693306693323,
+        "standard_deviation_angstrom": 0.029086174428904193,
+        "passed": true,
+        "peak_harmonic_energy_in_kbt": 6.842543620625685,
+        "atom_identities": [
+          {
+            "index": 10,
+            "name": "C",
+            "residue": 0,
+            "source": {
+              "chain": "A",
+              "residue": "1",
+              "resname": "ALA",
+              "atom": "C",
+              "model": 1,
+              "model_atom_index": 3,
+              "altloc": null,
+              "serial": 3
+            }
+          },
+          {
+            "index": 12,
+            "name": "N",
+            "residue": 1,
+            "source": {
+              "chain": "A",
+              "residue": "2",
+              "resname": "DAL",
+              "atom": "N",
+              "model": 1,
+              "model_atom_index": 6,
+              "altloc": null,
+              "serial": 6
+            }
+          }
+        ]
+      },
+      {
+        "kind": "inter_residue_covalent",
+        "atoms": [
+          20,
+          22
+        ],
+        "equilibrium_angstrom": 1.345,
+        "force_constant_kcal_mol_angstrom2": 740.0,
+        "min_angstrom": 1.25,
+        "max_angstrom": 1.44,
+        "mean_angstrom": 1.3489310689310698,
+        "standard_deviation_angstrom": 0.028561171251420905,
+        "passed": true,
+        "peak_harmonic_energy_in_kbt": 5.601265866317169,
+        "atom_identities": [
+          {
+            "index": 20,
+            "name": "C",
+            "residue": 1,
+            "source": {
+              "chain": "A",
+              "residue": "2",
+              "resname": "DAL",
+              "atom": "C",
+              "model": 1,
+              "model_atom_index": 8,
+              "altloc": null,
+              "serial": 8
+            }
+          },
+          {
+            "index": 22,
+            "name": "N",
+            "residue": 2,
+            "source": {
+              "chain": "A",
+              "residue": "3",
+              "resname": "ALY",
+              "atom": "N",
+              "model": 1,
+              "model_atom_index": 11,
+              "altloc": null,
+              "serial": 11
+            }
+          }
+        ]
+      },
+      {
+        "kind": "inter_residue_covalent",
+        "atoms": [
+          46,
+          48
+        ],
+        "equilibrium_angstrom": 1.345,
+        "force_constant_kcal_mol_angstrom2": 740.0,
+        "min_angstrom": 1.25,
+        "max_angstrom": 1.44,
+        "mean_angstrom": 1.3450949050949064,
+        "standard_deviation_angstrom": 0.028284553523927867,
+        "passed": true,
+        "peak_harmonic_energy_in_kbt": 5.601265866317169,
+        "atom_identities": [
+          {
+            "index": 46,
+            "name": "C",
+            "residue": 2,
+            "source": {
+              "chain": "A",
+              "residue": "3",
+              "resname": "ALY",
+              "atom": "C",
+              "model": 1,
+              "model_atom_index": 13,
+              "altloc": null,
+              "serial": 13
+            }
+          },
+          {
+            "index": 48,
+            "name": "N",
+            "residue": 3,
+            "source": {
+              "chain": "A",
+              "residue": "4",
+              "resname": "ALA",
+              "atom": "N",
+              "model": 1,
+              "model_atom_index": 23,
+              "altloc": null,
+              "serial": 23
+            }
+          }
+        ]
+      }
+    ],
+    "routine_bond_outliers": [],
+    "bonded_coordination_angles": {
+      "status": "no_applicable_terms",
+      "angles": []
+    }
+  },
+  "thermodynamics": {
+    "samples": 1001,
+    "first_time_ps": 0.0,
+    "last_time_ps": 10000.0,
+    "configured_stride_ps": 10.0,
+    "observables": {
+      "Potential": {
+        "unit": "kJ/mol",
+        "min": -52542.210938,
+        "max": -51037.722656,
+        "mean": -51747.509580266735,
+        "standard_deviation": 225.89388852570485,
+        "p05": -52105.140625,
+        "p95": -51370.378906,
+        "first": -51621.238281,
+        "last": -51677.332031
+      },
+      "Temperature": {
+        "unit": "K",
+        "min": 286.999603,
+        "max": 315.055603,
+        "mean": 299.9992978981019,
+        "standard_deviation": 4.742395588906964,
+        "p05": 292.180237,
+        "p95": 307.729553,
+        "first": 298.592255,
+        "last": 301.828857
+      },
+      "Pressure": {
+        "unit": "bar",
+        "min": -1088.955078,
+        "max": 1419.716431,
+        "mean": 9.04883851948052,
+        "standard_deviation": 384.9937078692475,
+        "p05": -631.693298,
+        "p95": 662.549683,
+        "first": -111.913551,
+        "last": 232.286667
+      },
+      "Density": {
+        "unit": "kg/m^3",
+        "min": 991.47937,
+        "max": 1047.401489,
+        "mean": 1018.0534578911089,
+        "standard_deviation": 8.323876744349327,
+        "p05": 1004.990417,
+        "p95": 1031.981323,
+        "first": 1020.626404,
+        "last": 1014.97052
+      }
+    },
+    "target_temperature_kelvin": 300,
+    "target_pressure_bar": 1.0,
+    "pressure_assessment": "instantaneous pressure is summarized without a pressure threshold",
+    "acceptance": "finite series on the sampling schedule with positive absolute temperature and density",
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/thermo.xvg"
+  },
+  "engine": {
+    "executable": "/home/b208/large_data/zb/design/UniProtFF/.local/gromacs-2026.4-cuda/bin/gmx",
+    "version": "2026.4",
+    "version_log": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/native-dal-aly/charmm36m/md/trajectory-qc-co7rdubi/gmx-version.log"
+  },
+  "source_sha256": {
+    "prod.xtc": "491f40c1634f2d59763f5bb03a9f6bc22272e72d06513864587ec32c41a814f5",
+    "prod.cpt": "362594f4a6643e6ae2b0b46e1fcb2ddd4e53453f048b98e7e6f35eebbd545a58",
+    "prod.edr": "aea65be1d284d901b369699dd5b8e6d45cfcbf85dc33184066dedaedae61a0a5",
+    "prod.tpr": "eac48d2026f61cd5704973ee5f58bac7b70bf08db064ce5efaf1765f2bc89643",
+    "prod.log": "2980beeb0d14653c6f6ce71cd31e3bc0b2af5bea82e41da0b9b1c30c56c8d8b3",
+    "plan.json": "7a972e2731553946513376a6600916065d768202de93befff81c4f33b9466481"
+  }
+}

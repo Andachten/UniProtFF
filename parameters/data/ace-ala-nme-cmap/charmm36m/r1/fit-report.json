@@ -1,0 +1,9 @@
+{
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "points": 16,
+  "angle_max_error_degrees": 0.0007926508260140963,
+  "native_cmaps_replaced": 2,
+  "qm_mm_grid_rmse_kcal_mol": 2.6742722084687463e-06,
+  "qm_mm_grid_max_error_kcal_mol": 6.156511039634438e-06
+}

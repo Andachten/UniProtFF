@@ -1,0 +1,4594 @@
+{
+  "schema_version": 1,
+  "forcefield": "amber19sb",
+  "water_model": "opc",
+  "bonds": [
+    {
+      "atoms": [
+        0,
+        5
+      ],
+      "length_angstrom": 2.081944429833786,
+      "k_kcal_mol_angstrom2": 178.80916522346817,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        6
+      ],
+      "length_angstrom": 2.1089518203136324,
+      "k_kcal_mol_angstrom2": 158.7768124843579,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        7
+      ],
+      "length_angstrom": 1.9839338766317158,
+      "k_kcal_mol_angstrom2": 262.1811304355207,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        12
+      ],
+      "length_angstrom": 2.0475868526673615,
+      "k_kcal_mol_angstrom2": 218.05180438240745,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        7
+      ],
+      "length_angstrom": 1.36423896145161,
+      "k_kcal_mol_angstrom2": 692.6299018945434,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        11
+      ],
+      "length_angstrom": 1.3908259775942953,
+      "k_kcal_mol_angstrom2": 621.2310257377717,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        20
+      ],
+      "length_angstrom": 1.4585882871600697,
+      "k_kcal_mol_angstrom2": 502.8555634835727,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        7
+      ],
+      "length_angstrom": 1.3810592758180038,
+      "k_kcal_mol_angstrom2": 596.1197821174537,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        9
+      ],
+      "length_angstrom": 1.4310236128880476,
+      "k_kcal_mol_angstrom2": 505.3148293054858,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        17
+      ],
+      "length_angstrom": 1.395208749618847,
+      "k_kcal_mol_angstrom2": 600.0978355513801,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        9
+      ],
+      "length_angstrom": 1.3364243656994508,
+      "k_kcal_mol_angstrom2": 761.9992590719885,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        25
+      ],
+      "length_angstrom": 1.344688609442775,
+      "k_kcal_mol_angstrom2": 786.3636823708378,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        5
+      ],
+      "length_angstrom": 1.3820749395331273,
+      "k_kcal_mol_angstrom2": 592.8276806008864,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        13
+      ],
+      "length_angstrom": 1.3941930765807797,
+      "k_kcal_mol_angstrom2": 597.5774250056452,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        18
+      ],
+      "length_angstrom": 1.4309021978023344,
+      "k_kcal_mol_angstrom2": 506.14408948367156,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        8
+      ],
+      "length_angstrom": 1.3632007521147151,
+      "k_kcal_mol_angstrom2": 701.3727985360736,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        24
+      ],
+      "length_angstrom": 1.37707192395792,
+      "k_kcal_mol_angstrom2": 609.7826979056085,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        31
+      ],
+      "length_angstrom": 1.3511148182989787,
+      "k_kcal_mol_angstrom2": 770.9297337354227,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        14
+      ],
+      "length_angstrom": 1.3905922421031276,
+      "k_kcal_mol_angstrom2": 616.89167491834,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        22
+      ],
+      "length_angstrom": 1.4587245501390167,
+      "k_kcal_mol_angstrom2": 503.5894672058087,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        9,
+        16
+      ],
+      "length_angstrom": 1.4054733204044756,
+      "k_kcal_mol_angstrom2": 716.260353552077,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        10,
+        18
+      ],
+      "length_angstrom": 1.336723063177876,
+      "k_kcal_mol_angstrom2": 759.5489045428211,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        10,
+        30
+      ],
+      "length_angstrom": 1.3444745021970808,
+      "k_kcal_mol_angstrom2": 787.4651601806868,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        17
+      ],
+      "length_angstrom": 1.3669461901623872,
+      "k_kcal_mol_angstrom2": 986.8154119115331,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        39
+      ],
+      "length_angstrom": 1.0943622867908336,
+      "k_kcal_mol_angstrom2": 792.8674788007818,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        26
+      ],
+      "length_angstrom": 1.437852758886554,
+      "k_kcal_mol_angstrom2": 579.8530076523557,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        29
+      ],
+      "length_angstrom": 1.408619884734098,
+      "k_kcal_mol_angstrom2": 733.6087516649211,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        13,
+        14
+      ],
+      "length_angstrom": 1.3674228597583944,
+      "k_kcal_mol_angstrom2": 983.0092451637254,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        13,
+        40
+      ],
+      "length_angstrom": 1.0939719411926125,
+      "k_kcal_mol_angstrom2": 795.5719929479537,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        14,
+        41
+      ],
+      "length_angstrom": 1.0945251603097221,
+      "k_kcal_mol_angstrom2": 792.022864373072,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        15,
+        18
+      ],
+      "length_angstrom": 1.4060508727488183,
+      "k_kcal_mol_angstrom2": 713.5326755714756,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        15,
+        19
+      ],
+      "length_angstrom": 1.4009817454749454,
+      "k_kcal_mol_angstrom2": 805.4429918703622,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        15,
+        42
+      ],
+      "length_angstrom": 1.0990497184394188,
+      "k_kcal_mol_angstrom2": 748.3508361163555,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        16,
+        21
+      ],
+      "length_angstrom": 1.400922978609569,
+      "k_kcal_mol_angstrom2": 805.8331053401085,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        16,
+        43
+      ],
+      "length_angstrom": 1.0989793052562302,
+      "k_kcal_mol_angstrom2": 748.5236333413991,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        17,
+        44
+      ],
+      "length_angstrom": 1.093828791081338,
+      "k_kcal_mol_angstrom2": 795.7595494589353,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        28
+      ],
+      "length_angstrom": 1.4033328771881668,
+      "k_kcal_mol_angstrom2": 791.1559027028597,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        45
+      ],
+      "length_angstrom": 1.1000913083731532,
+      "k_kcal_mol_angstrom2": 743.8065756941664,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        20,
+        46
+      ],
+      "length_angstrom": 1.1060260673826914,
+      "k_kcal_mol_angstrom2": 705.0976309774653,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        20,
+        47
+      ],
+      "length_angstrom": 1.105584954765397,
+      "k_kcal_mol_angstrom2": 707.5868227473019,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        20,
+        48
+      ],
+      "length_angstrom": 1.1083677535343657,
+      "k_kcal_mol_angstrom2": 691.5762267141295,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        21,
+        23
+      ],
+      "length_angstrom": 1.4033494222220486,
+      "k_kcal_mol_angstrom2": 791.3993835978217,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        21,
+        49
+      ],
+      "length_angstrom": 1.1001308075242235,
+      "k_kcal_mol_angstrom2": 743.435855773143,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        22,
+        50
+      ],
+      "length_angstrom": 1.1058449677803601,
+      "k_kcal_mol_angstrom2": 706.1313306386123,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        22,
+        51
+      ],
+      "length_angstrom": 1.1083881161365456,
+      "k_kcal_mol_angstrom2": 691.3884237131531,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        22,
+        52
+      ],
+      "length_angstrom": 1.1061120901106605,
+      "k_kcal_mol_angstrom2": 705.0055982753602,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        23,
+        25
+      ],
+      "length_angstrom": 1.403163844055163,
+      "k_kcal_mol_angstrom2": 759.3485607323339,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        23,
+        53
+      ],
+      "length_angstrom": 1.099521335143328,
+      "k_kcal_mol_angstrom2": 747.1502396209128,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        26
+      ],
+      "length_angstrom": 1.4683351289716549,
+      "k_kcal_mol_angstrom2": 511.19866922566075,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        33
+      ],
+      "length_angstrom": 1.412011634037182,
+      "k_kcal_mol_angstrom2": 701.0499966479271,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        25,
+        54
+      ],
+      "length_angstrom": 1.1032797410940909,
+      "k_kcal_mol_angstrom2": 722.1097851941063,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        26,
+        35
+      ],
+      "length_angstrom": 1.4139997942041709,
+      "k_kcal_mol_angstrom2": 674.5348698202149,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        27,
+        34
+      ],
+      "length_angstrom": 1.3494227572343251,
+      "k_kcal_mol_angstrom2": 678.9850859066055,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        28,
+        30
+      ],
+      "length_angstrom": 1.4029972810655356,
+      "k_kcal_mol_angstrom2": 760.7928656349713,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        28,
+        55
+      ],
+      "length_angstrom": 1.0994854941904038,
+      "k_kcal_mol_angstrom2": 747.3499992419777,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        29,
+        34
+      ],
+      "length_angstrom": 1.3994304046536534,
+      "k_kcal_mol_angstrom2": 746.4142589940614,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        29,
+        56
+      ],
+      "length_angstrom": 1.0987367045081535,
+      "k_kcal_mol_angstrom2": 734.2613335108462,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        30,
+        57
+      ],
+      "length_angstrom": 1.1033112270380647,
+      "k_kcal_mol_angstrom2": 722.1487146263494,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        31,
+        38
+      ],
+      "length_angstrom": 1.396309085128748,
+      "k_kcal_mol_angstrom2": 796.3167182810869,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        31,
+        58
+      ],
+      "length_angstrom": 1.0979878777370962,
+      "k_kcal_mol_angstrom2": 749.9291921587187,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        32,
+        35
+      ],
+      "length_angstrom": 1.354581427257138,
+      "k_kcal_mol_angstrom2": 648.1485957511932,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        33,
+        37
+      ],
+      "length_angstrom": 1.3983073230261303,
+      "k_kcal_mol_angstrom2": 814.9990020267878,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        33,
+        59
+      ],
+      "length_angstrom": 1.09439687308944,
+      "k_kcal_mol_angstrom2": 770.2355451498908,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        34,
+        36
+      ],
+      "length_angstrom": 1.3984741694260217,
+      "k_kcal_mol_angstrom2": 776.7036366459492,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        35,
+        36
+      ],
+      "length_angstrom": 1.3965457362602778,
+      "k_kcal_mol_angstrom2": 783.1943422162487,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        36,
+        60
+      ],
+      "length_angstrom": 1.097826569556812,
+      "k_kcal_mol_angstrom2": 754.8873397808867,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        37,
+        38
+      ],
+      "length_angstrom": 1.4020737741892808,
+      "k_kcal_mol_angstrom2": 795.363250909661,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        37,
+        61
+      ],
+      "length_angstrom": 1.100203209095899,
+      "k_kcal_mol_angstrom2": 742.6497098528762,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        38,
+        62
+      ],
+      "length_angstrom": 1.0986167841620067,
+      "k_kcal_mol_angstrom2": 751.8821187490304,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [
+    {
+      "atoms": [
+        0,
+        5,
+        4
+      ],
+      "angle_degrees": 126.09811363340997,
+      "k_kcal_mol_rad2": 155.12923857229805,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        8
+      ],
+      "angle_degrees": 129.82564634079824,
+      "k_kcal_mol_rad2": 147.2973894199059,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        6,
+        24
+      ],
+      "angle_degrees": 115.49455286434883,
+      "k_kcal_mol_rad2": 165.1993576312603,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        6,
+        31
+      ],
+      "angle_degrees": 124.50344073079596,
+      "k_kcal_mol_rad2": 167.08234396459122,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        7,
+        1
+      ],
+      "angle_degrees": 128.64539490399497,
+      "k_kcal_mol_rad2": 147.35859841054105,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        7,
+        2
+      ],
+      "angle_degrees": 126.87210627903261,
+      "k_kcal_mol_rad2": 158.90839637855126,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        26
+      ],
+      "angle_degrees": 113.95513636821627,
+      "k_kcal_mol_rad2": 144.53876115809138,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        29
+      ],
+      "angle_degrees": 127.39634403599126,
+      "k_kcal_mol_rad2": 149.34464647450525,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        7,
+        2
+      ],
+      "angle_degrees": 104.47904213881714,
+      "k_kcal_mol_rad2": 135.56419278018302,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        11,
+        17
+      ],
+      "angle_degrees": 107.07779401480366,
+      "k_kcal_mol_rad2": 114.01328646018536,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        11,
+        39
+      ],
+      "angle_degrees": 121.946451439686,
+      "k_kcal_mol_rad2": 62.04499441883774,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        20,
+        46
+      ],
+      "angle_degrees": 109.19362473879788,
+      "k_kcal_mol_rad2": 99.3143838113776,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        20,
+        47
+      ],
+      "angle_degrees": 109.21769360216935,
+      "k_kcal_mol_rad2": 113.16818103048476,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        1,
+        20,
+        48
+      ],
+      "angle_degrees": 109.94020557055481,
+      "k_kcal_mol_rad2": 95.32826359644574,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        9,
+        3
+      ],
+      "angle_degrees": 116.5602498351506,
+      "k_kcal_mol_rad2": 145.38487932051257,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        9,
+        16
+      ],
+      "angle_degrees": 119.3865163979887,
+      "k_kcal_mol_rad2": 167.5846132477956,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        17,
+        11
+      ],
+      "angle_degrees": 106.44444559801431,
+      "k_kcal_mol_rad2": 110.32136598424104,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        2,
+        17,
+        44
+      ],
+      "angle_degrees": 122.18273708022515,
+      "k_kcal_mol_rad2": 60.156131916138655,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        9,
+        16
+      ],
+      "angle_degrees": 124.0531774710061,
+      "k_kcal_mol_rad2": 153.10776230041262,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        25,
+        23
+      ],
+      "angle_degrees": 123.16253185214765,
+      "k_kcal_mol_rad2": 149.48305837027158,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        3,
+        25,
+        54
+      ],
+      "angle_degrees": 116.23618417612744,
+      "k_kcal_mol_rad2": 65.56644050840274,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        5,
+        8
+      ],
+      "angle_degrees": 104.00628838973559,
+      "k_kcal_mol_rad2": 135.57967712470577,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        13,
+        14
+      ],
+      "angle_degrees": 106.25336144923236,
+      "k_kcal_mol_rad2": 110.54689634710606,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        13,
+        40
+      ],
+      "angle_degrees": 122.43105925184477,
+      "k_kcal_mol_rad2": 60.50575129618434,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        18,
+        10
+      ],
+      "angle_degrees": 116.42268808397853,
+      "k_kcal_mol_rad2": 145.40478616098585,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        4,
+        18,
+        15
+      ],
+      "angle_degrees": 119.60043040460367,
+      "k_kcal_mol_rad2": 168.3071536295457,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        6
+      ],
+      "angle_degrees": 96.50422516826302,
+      "k_kcal_mol_rad2": 196.5933483428837,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        7
+      ],
+      "angle_degrees": 89.38842788094327,
+      "k_kcal_mol_rad2": 181.63330483827522,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        12
+      ],
+      "angle_degrees": 173.23754596084336,
+      "k_kcal_mol_rad2": 272.08157759363644,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        13
+      ],
+      "angle_degrees": 111.21149159144348,
+      "k_kcal_mol_rad2": 136.90514436776013,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        18
+      ],
+      "angle_degrees": 124.68906157171784,
+      "k_kcal_mol_rad2": 148.44502246057743,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        8,
+        14
+      ],
+      "angle_degrees": 111.56117954027377,
+      "k_kcal_mol_rad2": 135.5786172821234,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        5,
+        8,
+        22
+      ],
+      "angle_degrees": 125.08522550359919,
+      "k_kcal_mol_rad2": 125.63792062995199,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        0,
+        7
+      ],
+      "angle_degrees": 173.3414430553094,
+      "k_kcal_mol_rad2": 213.80903342002793,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        0,
+        12
+      ],
+      "angle_degrees": 79.95576496071881,
+      "k_kcal_mol_rad2": 198.5806955900254,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        26
+      ],
+      "angle_degrees": 114.18676708528969,
+      "k_kcal_mol_rad2": 132.9039795449954,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        33
+      ],
+      "angle_degrees": 119.44311446452988,
+      "k_kcal_mol_rad2": 159.60562800877267,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        31,
+        38
+      ],
+      "angle_degrees": 122.7833598055515,
+      "k_kcal_mol_rad2": 167.4976804150955,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        31,
+        58
+      ],
+      "angle_degrees": 116.29418509690133,
+      "k_kcal_mol_rad2": 64.12826839942883,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        0,
+        12
+      ],
+      "angle_degrees": 94.48751241983719,
+      "k_kcal_mol_rad2": 181.109700575645,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        1,
+        11
+      ],
+      "angle_degrees": 111.18166390256364,
+      "k_kcal_mol_rad2": 134.13754138475525,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        1,
+        20
+      ],
+      "angle_degrees": 125.09794251628436,
+      "k_kcal_mol_rad2": 126.3826617875431,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        9
+      ],
+      "angle_degrees": 125.31299511314933,
+      "k_kcal_mol_rad2": 147.54629964167788,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        17
+      ],
+      "angle_degrees": 110.81440780317558,
+      "k_kcal_mol_rad2": 137.27776935773636,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        14,
+        13
+      ],
+      "angle_degrees": 106.96421397285397,
+      "k_kcal_mol_rad2": 115.32879495284435,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        14,
+        41
+      ],
+      "angle_degrees": 122.09207264737385,
+      "k_kcal_mol_rad2": 62.16167580757533,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        22,
+        50
+      ],
+      "angle_degrees": 109.27401102401666,
+      "k_kcal_mol_rad2": 114.2278505047546,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        22,
+        51
+      ],
+      "angle_degrees": 109.96494557177496,
+      "k_kcal_mol_rad2": 98.47190173435546,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        8,
+        22,
+        52
+      ],
+      "angle_degrees": 109.35527310215993,
+      "k_kcal_mol_rad2": 102.07034109360451,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        9,
+        2,
+        17
+      ],
+      "angle_degrees": 123.8641417067669,
+      "k_kcal_mol_rad2": 138.72055726032752,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        9,
+        3,
+        25
+      ],
+      "angle_degrees": 117.74510603491775,
+      "k_kcal_mol_rad2": 257.0510748943072,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        9,
+        16,
+        21
+      ],
+      "angle_degrees": 117.64071765844852,
+      "k_kcal_mol_rad2": 178.61850393455484,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        9,
+        16,
+        43
+      ],
+      "angle_degrees": 120.86881228423177,
+      "k_kcal_mol_rad2": 61.82788368310374,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        10,
+        18,
+        15
+      ],
+      "angle_degrees": 123.97182620550056,
+      "k_kcal_mol_rad2": 152.80880142154646,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        10,
+        30,
+        28
+      ],
+      "angle_degrees": 123.15485899735125,
+      "k_kcal_mol_rad2": 148.56910760784086,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        10,
+        30,
+        57
+      ],
+      "angle_degrees": 116.21305646981604,
+      "k_kcal_mol_rad2": 65.82335327685766,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        1,
+        20
+      ],
+      "angle_degrees": 123.70426889568391,
+      "k_kcal_mol_rad2": 132.75449809047734,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        11,
+        17,
+        44
+      ],
+      "angle_degrees": 131.34706480280047,
+      "k_kcal_mol_rad2": 55.49621052055495,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        26,
+        24
+      ],
+      "angle_degrees": 116.34943354722928,
+      "k_kcal_mol_rad2": 123.40195841427327,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        26,
+        35
+      ],
+      "angle_degrees": 118.59763881746774,
+      "k_kcal_mol_rad2": 142.95494514435475,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        29,
+        34
+      ],
+      "angle_degrees": 120.35391799136293,
+      "k_kcal_mol_rad2": 149.28380595858937,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        12,
+        29,
+        56
+      ],
+      "angle_degrees": 122.01135564703951,
+      "k_kcal_mol_rad2": 57.45869713325317,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        13,
+        4,
+        18
+      ],
+      "angle_degrees": 124.07419383938324,
+      "k_kcal_mol_rad2": 138.6875403815098,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        13,
+        14,
+        41
+      ],
+      "angle_degrees": 130.94356210714554,
+      "k_kcal_mol_rad2": 55.94745233914351,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        14,
+        8,
+        22
+      ],
+      "angle_degrees": 123.33965857184481,
+      "k_kcal_mol_rad2": 134.02130653759096,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        14,
+        13,
+        40
+      ],
+      "angle_degrees": 131.2950702382359,
+      "k_kcal_mol_rad2": 55.939794458076584,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        15,
+        19,
+        28
+      ],
+      "angle_degrees": 119.09672566233334,
+      "k_kcal_mol_rad2": 180.5739273661101,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        15,
+        19,
+        45
+      ],
+      "angle_degrees": 120.04699421586194,
+      "k_kcal_mol_rad2": 60.666898080139156,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        16,
+        21,
+        23
+      ],
+      "angle_degrees": 119.05096233101926,
+      "k_kcal_mol_rad2": 180.64926222318712,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        16,
+        21,
+        49
+      ],
+      "angle_degrees": 120.06125599676193,
+      "k_kcal_mol_rad2": 60.65775533082507,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        17,
+        11,
+        39
+      ],
+      "angle_degrees": 130.97522256643376,
+      "k_kcal_mol_rad2": 55.9136333258324,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        18,
+        10,
+        30
+      ],
+      "angle_degrees": 117.8155311111618,
+      "k_kcal_mol_rad2": 256.6556655938402,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        18,
+        15,
+        19
+      ],
+      "angle_degrees": 117.63342297851437,
+      "k_kcal_mol_rad2": 178.71338355811145,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        18,
+        15,
+        42
+      ],
+      "angle_degrees": 120.9358044357436,
+      "k_kcal_mol_rad2": 62.19443096549321,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        15,
+        42
+      ],
+      "angle_degrees": 121.40839517166586,
+      "k_kcal_mol_rad2": 63.05870563927246,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        28,
+        30
+      ],
+      "angle_degrees": 118.30943740726387,
+      "k_kcal_mol_rad2": 185.17690294663103,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        28,
+        55
+      ],
+      "angle_degrees": 121.36452801028925,
+      "k_kcal_mol_rad2": 60.44764367984765,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        21,
+        16,
+        43
+      ],
+      "angle_degrees": 121.47231664170853,
+      "k_kcal_mol_rad2": 62.64726760862953,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        21,
+        23,
+        25
+      ],
+      "angle_degrees": 118.33554970863868,
+      "k_kcal_mol_rad2": 184.96531978616528,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        21,
+        23,
+        53
+      ],
+      "angle_degrees": 121.35738560301067,
+      "k_kcal_mol_rad2": 60.423437338640596,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        23,
+        21,
+        49
+      ],
+      "angle_degrees": 120.8805613847425,
+      "k_kcal_mol_rad2": 61.02472248778002,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        23,
+        25,
+        54
+      ],
+      "angle_degrees": 120.59917166873298,
+      "k_kcal_mol_rad2": 72.56526714038112,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        6,
+        31
+      ],
+      "angle_degrees": 119.98074707248135,
+      "k_kcal_mol_rad2": 153.87352555484352,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        26,
+        35
+      ],
+      "angle_degrees": 125.05291181140288,
+      "k_kcal_mol_rad2": 136.112425892932,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        33,
+        37
+      ],
+      "angle_degrees": 120.19996783505661,
+      "k_kcal_mol_rad2": 172.99964253149182,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        24,
+        33,
+        59
+      ],
+      "angle_degrees": 119.4630398551644,
+      "k_kcal_mol_rad2": 60.291185417387325,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        25,
+        23,
+        53
+      ],
+      "angle_degrees": 120.30693665016679,
+      "k_kcal_mol_rad2": 60.792775962625484,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        26,
+        12,
+        29
+      ],
+      "angle_degrees": 118.53618084468778,
+      "k_kcal_mol_rad2": 132.1331590736039,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        26,
+        24,
+        33
+      ],
+      "angle_degrees": 126.36791187025543,
+      "k_kcal_mol_rad2": 139.4869623791169,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        26,
+        35,
+        32
+      ],
+      "angle_degrees": 120.79123426491327,
+      "k_kcal_mol_rad2": 105.17858423522793,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        26,
+        35,
+        36
+      ],
+      "angle_degrees": 122.87612552773918,
+      "k_kcal_mol_rad2": 161.52986331615782,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        27,
+        34,
+        29
+      ],
+      "angle_degrees": 119.13225176829778,
+      "k_kcal_mol_rad2": 105.71690723071895,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        27,
+        34,
+        36
+      ],
+      "angle_degrees": 118.42570276412354,
+      "k_kcal_mol_rad2": 105.09539923236541,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        28,
+        19,
+        45
+      ],
+      "angle_degrees": 120.84791881385863,
+      "k_kcal_mol_rad2": 61.00266114535171,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        28,
+        30,
+        57
+      ],
+      "angle_degrees": 120.63042436219264,
+      "k_kcal_mol_rad2": 73.01945864033961,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        29,
+        34,
+        36
+      ],
+      "angle_degrees": 122.44203712714464,
+      "k_kcal_mol_rad2": 169.75049920282441,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        30,
+        28,
+        55
+      ],
+      "angle_degrees": 120.32575978009687,
+      "k_kcal_mol_rad2": 60.883063470660886,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        31,
+        38,
+        37
+      ],
+      "angle_degrees": 118.20709916013497,
+      "k_kcal_mol_rad2": 181.21903219018037,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        31,
+        38,
+        62
+      ],
+      "angle_degrees": 119.71731817087193,
+      "k_kcal_mol_rad2": 60.36244955406562,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        32,
+        35,
+        36
+      ],
+      "angle_degrees": 116.33263481707452,
+      "k_kcal_mol_rad2": 105.80098246176406,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        33,
+        37,
+        38
+      ],
+      "angle_degrees": 119.34303802468717,
+      "k_kcal_mol_rad2": 179.8281317821927,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        33,
+        37,
+        61
+      ],
+      "angle_degrees": 119.91419691161488,
+      "k_kcal_mol_rad2": 60.90486151190656,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        34,
+        29,
+        56
+      ],
+      "angle_degrees": 117.63451686727701,
+      "k_kcal_mol_rad2": 60.386666167594406,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        34,
+        36,
+        35
+      ],
+      "angle_degrees": 117.17670538030104,
+      "k_kcal_mol_rad2": 165.8438594700176,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        34,
+        36,
+        60
+      ],
+      "angle_degrees": 121.98411448271719,
+      "k_kcal_mol_rad2": 56.681738986684316,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        35,
+        36,
+        60
+      ],
+      "angle_degrees": 120.83799734573421,
+      "k_kcal_mol_rad2": 56.30588902759702,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        37,
+        33,
+        59
+      ],
+      "angle_degrees": 120.33654517324288,
+      "k_kcal_mol_rad2": 61.11314893704042,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        37,
+        38,
+        62
+      ],
+      "angle_degrees": 122.07558265368365,
+      "k_kcal_mol_rad2": 60.107065592128606,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        38,
+        31,
+        58
+      ],
+      "angle_degrees": 120.92154872021719,
+      "k_kcal_mol_rad2": 66.19764014601573,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        38,
+        37,
+        61
+      ],
+      "angle_degrees": 120.74017420832027,
+      "k_kcal_mol_rad2": 60.92958159121523,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        46,
+        20,
+        47
+      ],
+      "angle_degrees": 110.14579585974438,
+      "k_kcal_mol_rad2": 69.16699118409332,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        46,
+        20,
+        48
+      ],
+      "angle_degrees": 109.1339579362739,
+      "k_kcal_mol_rad2": 68.53265237658972,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        47,
+        20,
+        48
+      ],
+      "angle_degrees": 109.19885458931698,
+      "k_kcal_mol_rad2": 67.33840354714812,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        50,
+        22,
+        51
+      ],
+      "angle_degrees": 109.04310509618439,
+      "k_kcal_mol_rad2": 66.85037575704786,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        50,
+        22,
+        52
+      ],
+      "angle_degrees": 109.94647112957773,
+      "k_kcal_mol_rad2": 70.32678525179132,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        51,
+        22,
+        52
+      ],
+      "angle_degrees": 109.24525138130602,
+      "k_kcal_mol_rad2": 67.57569679326082,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "torsions": [
+    {
+      "atoms": [
+        4,
+        13,
+        14,
+        8
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        4,
+        13,
+        14,
+        41
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        40,
+        13,
+        14,
+        8
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        40,
+        13,
+        14,
+        41
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        8,
+        14,
+        13
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        8,
+        14,
+        41
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        22,
+        8,
+        14,
+        13
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        22,
+        8,
+        14,
+        41
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        13,
+        14
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        13,
+        40
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        4,
+        13,
+        14
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        4,
+        13,
+        40
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        6,
+        31,
+        38,
+        37
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        6,
+        31,
+        38,
+        62
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        58,
+        31,
+        38,
+        37
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        58,
+        31,
+        38,
+        62
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        33,
+        37,
+        38,
+        31
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        33,
+        37,
+        38,
+        62
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        61,
+        37,
+        38,
+        31
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        61,
+        37,
+        38,
+        62
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        15,
+        19,
+        28
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        15,
+        19,
+        45
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        42,
+        15,
+        19,
+        28
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        42,
+        15,
+        19,
+        45
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        19,
+        15,
+        18,
+        4
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        19,
+        15,
+        18,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        42,
+        15,
+        18,
+        4
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        42,
+        15,
+        18,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        8,
+        22,
+        50
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.2157473235676,
+          "phase_degrees": 263.59121776510153
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        8,
+        14
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        5,
+        8,
+        22
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        4,
+        5,
+        8,
+        14
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        4,
+        5,
+        8,
+        22
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        15,
+        19,
+        28,
+        30
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        15,
+        19,
+        28,
+        55
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        45,
+        19,
+        28,
+        30
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        45,
+        19,
+        28,
+        55
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        6,
+        31,
+        38
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        6,
+        31,
+        58
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        6,
+        31,
+        38
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        6,
+        31,
+        58
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        33,
+        37,
+        38
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        33,
+        37,
+        61
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        59,
+        33,
+        37,
+        38
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        59,
+        33,
+        37,
+        61
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        18,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.3,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        4,
+        18,
+        15
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.613,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        13,
+        4,
+        18,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.3,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        13,
+        4,
+        18,
+        15
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.613,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        13,
+        4,
+        5,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        13,
+        4,
+        5,
+        8
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        4,
+        5,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        4,
+        5,
+        8
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        30,
+        10,
+        18,
+        4
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        30,
+        10,
+        18,
+        15
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        6,
+        0,
+        5,
+        4
+      ],
+      "terms": [
+        {
+          "periodicity": 1,
+          "amplitude_kcal_mol": 30.952134419431644,
+          "phase_degrees": 121.01759822886987
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        19,
+        28,
+        30,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        19,
+        28,
+        30,
+        57
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        55,
+        28,
+        30,
+        10
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        55,
+        28,
+        30,
+        57
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        31,
+        6,
+        24,
+        26
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.87,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        31,
+        6,
+        24,
+        33
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.87,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        6,
+        24
+      ],
+      "terms": [
+        {
+          "periodicity": 1,
+          "amplitude_kcal_mol": 19.37803184281766,
+          "phase_degrees": 352.2898511102992
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        33,
+        37
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        33,
+        59
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        24,
+        33,
+        37
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        24,
+        33,
+        59
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        10,
+        30,
+        28
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        18,
+        10,
+        30,
+        57
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        1,
+        20,
+        46
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.284993963342245,
+          "phase_degrees": 142.558637535268
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        26,
+        12
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        6,
+        24,
+        26,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        33,
+        24,
+        26,
+        12
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.765,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        33,
+        24,
+        26,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.765,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        7,
+        1
+      ],
+      "terms": [
+        {
+          "periodicity": 1,
+          "amplitude_kcal_mol": 29.248905835786214,
+          "phase_degrees": 121.79503048139829
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        5,
+        0,
+        12,
+        26
+      ],
+      "terms": [
+        {
+          "periodicity": 1,
+          "amplitude_kcal_mol": 2.144545913649731,
+          "phase_degrees": 123.27655571887982
+        }
+      ],
+      "source": "one local ORCA Hessian curvature about the central bond"
+    },
+    {
+      "atoms": [
+        11,
+        1,
+        7,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        11,
+        1,
+        7,
+        2
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        20,
+        1,
+        7,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        20,
+        1,
+        7,
+        2
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        1,
+        11,
+        17
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        1,
+        11,
+        39
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        20,
+        1,
+        11,
+        17
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        20,
+        1,
+        11,
+        39
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        26,
+        24
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        26,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        29,
+        12,
+        26,
+        24
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        29,
+        12,
+        26,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        12,
+        26,
+        35,
+        32
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        12,
+        26,
+        35,
+        36
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        26,
+        35,
+        32
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        24,
+        26,
+        35,
+        36
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        2,
+        7,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        2,
+        7,
+        1
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        17,
+        2,
+        7,
+        0
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        17,
+        2,
+        7,
+        1
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        29,
+        34
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        0,
+        12,
+        29,
+        56
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        12,
+        29,
+        34
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        12,
+        29,
+        56
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        1,
+        11,
+        17,
+        2
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        1,
+        11,
+        17,
+        44
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        39,
+        11,
+        17,
+        2
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        39,
+        11,
+        17,
+        44
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.0,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        35,
+        36,
+        34
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        26,
+        35,
+        36,
+        60
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        32,
+        35,
+        36,
+        34
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        32,
+        35,
+        36,
+        60
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        17,
+        11
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        17,
+        44
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        2,
+        17,
+        11
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        2,
+        17,
+        44
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 1.7,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        9,
+        3
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.3,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        7,
+        2,
+        9,
+        16
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.613,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        17,
+        2,
+        9,
+        3
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.3,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        17,
+        2,
+        9,
+        16
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 0.3,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        25,
+        3,
+        9,
+        2
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        25,
+        3,
+        9,
+        16
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        3,
+        25,
+        23
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        3,
+        25,
+        54
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 4.8,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        12,
+        29,
+        34,
+        27
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        12,
+        29,
+        34,
+        36
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        56,
+        29,
+        34,
+        27
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        56,
+        29,
+        34,
+        36
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        2,
+        9,
+        16,
+        21
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        2,
+        9,
+        16,
+        43
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        3,
+        9,
+        16,
+        21
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        3,
+        9,
+        16,
+        43
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        27,
+        34,
+        36,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        27,
+        34,
+        36,
+        60
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        29,
+        34,
+        36,
+        35
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        29,
+        34,
+        36,
+        60
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        21,
+        23,
+        25,
+        3
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        21,
+        23,
+        25,
+        54
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        53,
+        23,
+        25,
+        3
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        53,
+        23,
+        25,
+        54
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        16,
+        21,
+        23
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        9,
+        16,
+        21,
+        49
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        43,
+        16,
+        21,
+        23
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        43,
+        16,
+        21,
+        49
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        16,
+        21,
+        23,
+        25
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        16,
+        21,
+        23,
+        53
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        49,
+        21,
+        23,
+        25
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    },
+    {
+      "atoms": [
+        49,
+        21,
+        23,
+        53
+      ],
+      "terms": [
+        {
+          "periodicity": 2,
+          "amplitude_kcal_mol": 3.625,
+          "phase_degrees": 180.0
+        }
+      ],
+      "source": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments"
+    }
+  ],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": -0.6248343000224317,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 1,
+      "charge_e": 0.15648548937412113,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 2,
+      "charge_e": 0.06504541912165532,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 3,
+      "charge_e": -0.27852650646197513,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 4,
+      "charge_e": 0.05664046618279281,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 5,
+      "charge_e": 0.022215794292400327,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 6,
+      "charge_e": 0.1314757154301311,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 7,
+      "charge_e": 0.005257996569496411,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 8,
+      "charge_e": 0.15777677919246788,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 9,
+      "charge_e": 0.27240895338124743,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 10,
+      "charge_e": -0.24224186913925366,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 11,
+      "charge_e": -0.13511011730993921,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 12,
+      "charge_e": -0.060784473921840027,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 13,
+      "charge_e": -0.22634252332938273,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 14,
+      "charge_e": -0.14995163954765134,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 15,
+      "charge_e": -0.090443452468473,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 16,
+      "charge_e": -0.07698311839964465,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 17,
+      "charge_e": -0.219495879654374,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 18,
+      "charge_e": 0.2536216468798098,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 19,
+      "charge_e": -0.15608598831274237,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 20,
+      "charge_e": -0.18944379468519915,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 21,
+      "charge_e": -0.14505955652763503,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 22,
+      "charge_e": -0.1788001944989232,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 23,
+      "charge_e": -0.09016403409267673,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 24,
+      "charge_e": 0.10528465776113967,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 25,
+      "charge_e": -0.020838126305689677,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 26,
+      "charge_e": 0.04705186544639281,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 27,
+      "charge_e": -0.12565777259718505,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 28,
+      "charge_e": -0.0722217097277001,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 29,
+      "charge_e": -0.08401934483745525,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 30,
+      "charge_e": -0.03354879841334227,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 31,
+      "charge_e": -0.03650652092216959,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 32,
+      "charge_e": -0.11158113892035124,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 33,
+      "charge_e": -0.11280992105223467,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 34,
+      "charge_e": 0.05640612223896545,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 35,
+      "charge_e": 0.02223003991672504,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 36,
+      "charge_e": -0.1291929616895516,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 37,
+      "charge_e": -0.12584941749529488,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 38,
+      "charge_e": -0.14693630412418196,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 39,
+      "charge_e": 0.19675770385632996,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 40,
+      "charge_e": 0.21360919223339958,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 41,
+      "charge_e": 0.20044843006276494,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 42,
+      "charge_e": 0.1379068913659039,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 43,
+      "charge_e": 0.13207568292369962,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 44,
+      "charge_e": 0.20638284915357555,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 45,
+      "charge_e": 0.1676971488473753,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 46,
+      "charge_e": 0.11213068386480142,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 47,
+      "charge_e": 0.11213068386480136,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 48,
+      "charge_e": 0.11213068386480142,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 49,
+      "charge_e": 0.1636333703139004,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 50,
+      "charge_e": 0.10692724369570844,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 51,
+      "charge_e": 0.1069272436957085,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 52,
+      "charge_e": 0.10692724369570838,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 53,
+      "charge_e": 0.140759281226312,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 54,
+      "charge_e": 0.13348780540194946,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 55,
+      "charge_e": 0.138527349807539,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 56,
+      "charge_e": 0.12367576796959433,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 57,
+      "charge_e": 0.13097989794852366,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 58,
+      "charge_e": 0.13936313121857552,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 59,
+      "charge_e": 0.13734115812246672,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 60,
+      "charge_e": 0.16758878143085695,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 61,
+      "charge_e": 0.16649048698714283,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 62,
+      "charge_e": 0.1576298071185143,
+      "source": "multi-conformer RESP"
+    }
+  ],
+  "nonbonded": [],
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 69,
+      "requested_angles": 116,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "multi-conformer RESP",
+      "calibration_source": null,
+      "conformers": 1,
+      "free_parameter_rank": 58,
+      "condition_number": 661.9373097371538,
+      "net_charge_e": 1.0000000000000004,
+      "max_constraint_error_e": 4.440892098500626e-16,
+      "cap_groups": [],
+      "anchor_charges_e": {},
+      "resp_restraint": {
+        "strength": 0.0005,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA optimized PBE-D3(BJ) def2-SVP/ECP CPCM final SCF density",
+          "points": 2548,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.0011110419621885982
+        }
+      ]
+    },
+    "native_proper_coordinates": 138,
+    "compliance_projections": [
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          8,
+          22,
+          50
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          6,
+          0,
+          5,
+          4
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          6,
+          24
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          7,
+          1,
+          20,
+          46
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          7,
+          1
+        ]
+      },
+      {
+        "kind": "torsion",
+        "atoms": [
+          5,
+          0,
+          12,
+          26
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "reference": "AmberTools 26 GAFF2 native typed exact proton-capped ligand fragments",
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/7v3t/source/7V3T.cif",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/7v3t/qm/ligand-mpi/model.hess"
+  },
+  "metal_sites": [
+    {
+      "metal": 0,
+      "donors": [
+        5,
+        6,
+        7,
+        12
+      ],
+      "charge_atoms": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "total_charge_e": 1,
+      "provenance": {
+        "method": "orca",
+        "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/7v3t/qm/ligand-mpi/model.hess",
+        "esp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/7v3t/qm/ligand-mpi/esp.json",
+        "chemical_state": "cyclometalated four-coordinate Pt(II) +1 singlet"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<ForceField>
+  <Residues>
+    <Residue name="ZNB">
+      <Atom name="ZN" type="ZN2-ZN" charge="2.0" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+      <ExternalBond atomName="ZN" />
+    </Residue>
+    <Residue name="SMT">
+      <Atom name="S1" type="CYM-SG" charge="-0.89" />
+      <Atom name="C1" type="CYM-CB" charge="-0.38" />
+      <Atom name="H1" type="CYM-HB1" charge="0.09" />
+      <Atom name="H2" type="CYM-HB1" charge="0.09" />
+      <Atom name="H3" type="CYM-HB1" charge="0.09" />
+      <Bond atomName1="C1" atomName2="S1" />
+      <Bond atomName1="C1" atomName2="H1" />
+      <Bond atomName1="C1" atomName2="H2" />
+      <Bond atomName1="C1" atomName2="H3" />
+      <ExternalBond atomName="S1" />
+    </Residue>
+  </Residues>
+</ForceField>

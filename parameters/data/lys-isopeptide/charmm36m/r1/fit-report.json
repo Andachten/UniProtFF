@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "forcefield": "charmm36m",
+  "water_model": "charmm-tip3p",
+  "scope": "single-conformer comparison",
+  "native_capped_bridge": {
+    "length_angstrom": 1.3450000000000002,
+    "k_kcal_mol_angstrom2": 739.9999999999999,
+    "angle_count": 4,
+    "central_proper_dihedral_terms": 5
+  },
+  "production_bridge": {
+    "length_angstrom": 1.3450000000000002,
+    "k_kcal_mol_angstrom2": 739.9999999999999,
+    "angle_count": 4,
+    "central_proper_dihedral_terms": 5
+  },
+  "production_residue_charges_e": {
+    "A:1:GLY": 1.0,
+    "A:2:LYS": -5.551115123125783e-17,
+    "A:3:GLY": -1.0,
+    "B:1:GLY": 1.0,
+    "B:2:GLY": 0.0
+  },
+  "production_cmap_count": 3,
+  "production_assignment": "native ALY/GLY transfer",
+  "esp_scale": 0.8871970118672077,
+  "native_esp_rmse_au": 0.0023768171663992935,
+  "fitted_esp_rmse_au": 0.0020470077668226045,
+  "charge_max_constraint_error_e": 6.661338147750939e-16,
+  "fit_warnings": []
+}

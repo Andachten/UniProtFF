@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "provenance": {
+    "source": "Native CHARMM amide used in verified Lys–Gly 10 ns simulation"
+  }
+}

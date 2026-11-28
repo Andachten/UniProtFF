@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "forcefield": "charmm36m",
+  "water_model": "charmm-tip3p",
+  "bonds": [
+    {
+      "atoms": [
+        6,
+        22
+      ],
+      "length_angstrom": 1.3308850792395515,
+      "k_kcal_mol_angstrom2": 829.371302202857,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [
+    {
+      "atoms": [
+        5,
+        6,
+        22
+      ],
+      "angle_degrees": 124.31476575041174,
+      "k_kcal_mol_rad2": 101.74410393359904,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        22,
+        21
+      ],
+      "angle_degrees": 113.38359044230864,
+      "k_kcal_mol_rad2": 109.36922861333159,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        22,
+        23
+      ],
+      "angle_degrees": 124.63241442741109,
+      "k_kcal_mol_rad2": 83.3560944923601,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        6,
+        22
+      ],
+      "angle_degrees": 117.92916421950763,
+      "k_kcal_mol_rad2": 44.63693226136238,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "torsions": [],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": -0.4700000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 1,
+      "charge_e": 0.06999999999999998,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 2,
+      "charge_e": -0.21318054012574994,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 3,
+      "charge_e": -0.02699643573295721,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 4,
+      "charge_e": -0.3530175655845954,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 5,
+      "charge_e": 0.22394319434208007,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 6,
+      "charge_e": -0.6235788741545033,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 7,
+      "charge_e": 0.5100000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 8,
+      "charge_e": -0.5099999999999997,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 9,
+      "charge_e": 0.30999999999999955,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 10,
+      "charge_e": 0.09000000000000002,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 11,
+      "charge_e": 0.09022134346872232,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 12,
+      "charge_e": 0.09022134346872238,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.04985007632137102,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 14,
+      "charge_e": 0.04985007632137141,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 15,
+      "charge_e": 0.1256404727600581,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 16,
+      "charge_e": 0.1256404727600582,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 17,
+      "charge_e": 0.028658467932340278,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 18,
+      "charge_e": 0.028658467932340104,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.4040895002907415,
+      "source": "CHARMM36m calibrated electrostatics"
+    },
+    {
+      "atom": 20,
+      "charge_e": -0.4699999999999995,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 21,
+      "charge_e": -0.020000000000000386,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 22,
+      "charge_e": 0.5099999999999993,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 23,
+      "charge_e": -0.5099999999999999,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 24,
+      "charge_e": 0.31,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 25,
+      "charge_e": 0.08999999999999982,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 26,
+      "charge_e": 0.09000000000000012,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 27,
+      "charge_e": 0.5100000000000005,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 28,
+      "charge_e": -0.5100000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 29,
+      "charge_e": -0.2700000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 30,
+      "charge_e": -0.47000000000000003,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 31,
+      "charge_e": -0.10999999999999963,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 32,
+      "charge_e": 0.5099999999999993,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 33,
+      "charge_e": -0.5099999999999998,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 34,
+      "charge_e": -0.27000000000000013,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 35,
+      "charge_e": 0.08999999999999989,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 36,
+      "charge_e": 0.09000000000000007,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 37,
+      "charge_e": 0.08999999999999982,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 38,
+      "charge_e": 0.3100000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 39,
+      "charge_e": 0.09000000000000002,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 40,
+      "charge_e": 0.09000000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 41,
+      "charge_e": 0.09000000000000008,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 42,
+      "charge_e": 0.09000000000000019,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 43,
+      "charge_e": 0.09000000000000012,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 44,
+      "charge_e": 0.09000000000000057,
+      "source": "parent force-field anchor"
+    }
+  ],
+  "nonbonded": [
+    {
+      "atom": 0,
+      "type": "native:LYS:NZ:N",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.296325257119256,
+      "epsilon_kcal_mol": 0.20000000000000004,
+      "charge_e": -0.47
+    },
+    {
+      "atom": 1,
+      "type": "native:LYS:NZ:CA",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5635948725613575,
+      "epsilon_kcal_mol": 0.032,
+      "charge_e": 0.07
+    },
+    {
+      "atom": 2,
+      "type": "native:LYS:NZ:CB",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5814128469241635,
+      "epsilon_kcal_mol": 0.05599999999999999,
+      "charge_e": -0.18
+    },
+    {
+      "atom": 3,
+      "type": "native:LYS:NZ:CG",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5814128469241635,
+      "epsilon_kcal_mol": 0.05599999999999999,
+      "charge_e": -0.18
+    },
+    {
+      "atom": 4,
+      "type": "native:LYS:NZ:CD",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5814128469241635,
+      "epsilon_kcal_mol": 0.05599999999999999,
+      "charge_e": -0.18
+    },
+    {
+      "atom": 5,
+      "type": "native:LYS:NZ:CE",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5814128469241635,
+      "epsilon_kcal_mol": 0.05599999999999999,
+      "charge_e": -0.02
+    },
+    {
+      "atom": 6,
+      "type": "native:LYS:NZ:NZ",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.296325257119256,
+      "epsilon_kcal_mol": 0.20000000000000004,
+      "charge_e": -0.47
+    },
+    {
+      "atom": 7,
+      "type": "native:LYS:NZ:C",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5635948725613575,
+      "epsilon_kcal_mol": 0.11000000000000001,
+      "charge_e": 0.51
+    },
+    {
+      "atom": 8,
+      "type": "native:LYS:NZ:O",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.0290556416771537,
+      "epsilon_kcal_mol": 0.11999999999999997,
+      "charge_e": -0.51
+    },
+    {
+      "atom": 9,
+      "type": "native:LYS:NZ:H",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 0.4000135244450125,
+      "epsilon_kcal_mol": 0.046,
+      "charge_e": 0.31
+    },
+    {
+      "atom": 10,
+      "type": "native:LYS:NZ:HA",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.3519726158904963,
+      "epsilon_kcal_mol": 0.021999999999999995,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 11,
+      "type": "native:LYS:NZ:HB2",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 12,
+      "type": "native:LYS:NZ:HB3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 13,
+      "type": "native:LYS:NZ:HG2",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 14,
+      "type": "native:LYS:NZ:HG3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 15,
+      "type": "native:LYS:NZ:HD2",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 16,
+      "type": "native:LYS:NZ:HD3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 17,
+      "type": "native:LYS:NZ:HE2",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 18,
+      "type": "native:LYS:NZ:HE3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.034,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 19,
+      "type": "native:LYS:NZ:HZ1",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 0.4000135244450125,
+      "epsilon_kcal_mol": 0.046,
+      "charge_e": 0.31
+    },
+    {
+      "atom": 20,
+      "type": "native:GLY:C:N",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.296325257119256,
+      "epsilon_kcal_mol": 0.20000000000000004,
+      "charge_e": -0.47
+    },
+    {
+      "atom": 21,
+      "type": "native:GLY:C:CA",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5814128469241635,
+      "epsilon_kcal_mol": 0.05599999999999999,
+      "charge_e": -0.02
+    },
+    {
+      "atom": 22,
+      "type": "native:GLY:C:C",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5635948725613575,
+      "epsilon_kcal_mol": 0.11000000000000001,
+      "charge_e": 0.51
+    },
+    {
+      "atom": 23,
+      "type": "native:GLY:C:O",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.0290556416771537,
+      "epsilon_kcal_mol": 0.11999999999999997,
+      "charge_e": -0.51
+    },
+    {
+      "atom": 24,
+      "type": "native:GLY:C:H",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 0.4000135244450125,
+      "epsilon_kcal_mol": 0.046,
+      "charge_e": 0.31
+    },
+    {
+      "atom": 25,
+      "type": "native:GLY:C:HA2",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.027999999999999997,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 26,
+      "type": "native:GLY:C:HA3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.027999999999999997,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 27,
+      "type": "native:LYS:NZ:C",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5635948725613575,
+      "epsilon_kcal_mol": 0.11000000000000001,
+      "charge_e": 0.51
+    },
+    {
+      "atom": 28,
+      "type": "native:LYS:NZ:O",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.0290556416771537,
+      "epsilon_kcal_mol": 0.11999999999999997,
+      "charge_e": -0.51
+    },
+    {
+      "atom": 29,
+      "type": "native:LYS:NZ:CH3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.634866770012585,
+      "epsilon_kcal_mol": 0.078,
+      "charge_e": -0.27
+    },
+    {
+      "atom": 30,
+      "type": "native:LYS:NZ:N",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.296325257119256,
+      "epsilon_kcal_mol": 0.20000000000000004,
+      "charge_e": -0.47
+    },
+    {
+      "atom": 31,
+      "type": "native:LYS:NZ:CH3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.634866770012585,
+      "epsilon_kcal_mol": 0.078,
+      "charge_e": -0.11
+    },
+    {
+      "atom": 32,
+      "type": "native:GLY:C:C",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.5635948725613575,
+      "epsilon_kcal_mol": 0.11000000000000001,
+      "charge_e": 0.51
+    },
+    {
+      "atom": 33,
+      "type": "native:GLY:C:O",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.0290556416771537,
+      "epsilon_kcal_mol": 0.11999999999999997,
+      "charge_e": -0.51
+    },
+    {
+      "atom": 34,
+      "type": "native:GLY:C:CH3",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 3.634866770012585,
+      "epsilon_kcal_mol": 0.078,
+      "charge_e": -0.27
+    },
+    {
+      "atom": 35,
+      "type": "native:LYS:NZ:HH31",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 36,
+      "type": "native:LYS:NZ:HH32",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 37,
+      "type": "native:LYS:NZ:HH33",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 38,
+      "type": "native:LYS:NZ:H",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 0.4000135244450125,
+      "epsilon_kcal_mol": 0.046,
+      "charge_e": 0.31
+    },
+    {
+      "atom": 39,
+      "type": "native:LYS:NZ:HH31",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 40,
+      "type": "native:LYS:NZ:HH32",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 41,
+      "type": "native:LYS:NZ:HH33",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 42,
+      "type": "native:GLY:C:HH31",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 43,
+      "type": "native:GLY:C:HH32",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    },
+    {
+      "atom": 44,
+      "type": "native:GLY:C:HH33",
+      "source": "charmm36m:charmm36_2024.xml",
+      "sigma_angstrom": 2.38760856461611,
+      "epsilon_kcal_mol": 0.024,
+      "charge_e": 0.09
+    }
+  ],
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 1,
+      "requested_angles": 4,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "CHARMM36m calibrated electrostatics",
+      "calibration_source": "positive least-squares ESP scale matched to native ALY/GLY charge field",
+      "conformers": 1,
+      "free_parameter_rank": 9,
+      "condition_number": 66.0278323441247,
+      "net_charge_e": 1.3877787807814457e-16,
+      "max_constraint_error_e": 6.661338147750939e-16,
+      "cap_groups": [
+        {
+          "atoms": [
+            27,
+            28,
+            29,
+            35,
+            36,
+            37
+          ],
+          "charge_e": 2.7755575615628914e-17
+        },
+        {
+          "atoms": [
+            30,
+            31,
+            38,
+            39,
+            40,
+            41
+          ],
+          "charge_e": 5.967448757360216e-16
+        },
+        {
+          "atoms": [
+            32,
+            33,
+            34,
+            42,
+            43,
+            44
+          ],
+          "charge_e": 3.0531133177191805e-16
+        }
+      ],
+      "anchor_charges_e": {
+        "0": -0.47,
+        "1": 0.07,
+        "7": 0.51,
+        "8": -0.51,
+        "9": 0.31,
+        "10": 0.09,
+        "20": -0.47,
+        "21": -0.02,
+        "22": 0.51,
+        "23": -0.51,
+        "24": 0.31,
+        "25": 0.09,
+        "26": 0.09,
+        "27": 0.51,
+        "28": -0.51,
+        "29": -0.27,
+        "30": -0.47,
+        "31": -0.11,
+        "32": 0.51,
+        "33": -0.51,
+        "34": -0.27,
+        "35": 0.09,
+        "36": 0.09,
+        "37": 0.09,
+        "38": 0.31,
+        "39": 0.09,
+        "40": 0.09,
+        "41": 0.09,
+        "42": 0.09,
+        "43": 0.09,
+        "44": 0.09
+      },
+      "resp_restraint": {
+        "strength": 0.0,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA HF/6-31G(d) gas-phase SCF density",
+          "points": 2090,
+          "scale": 0.8871970118672077,
+          "kind": "esp",
+          "rmse_au": 0.0020470077668226045
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "reference": "Native capped graph using charmm36m-lyn-isopeptide.xml; parent Amber NME or CHARMM ALY retained",
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/source/lys-gly-isopeptide.pdb",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/qm/isopeptide.hess"
+  }
+}

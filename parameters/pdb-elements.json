@@ -1,0 +1,5252 @@
+{
+  "schema_version": 1,
+  "ccd": {
+    "source": "https://files.wwpdb.org/pub/pdb/data/monomers/components.cif.gz",
+    "sha256": "2cd246269e8ab1d48a4e6ba640b6a926a2523f71209fb1667a4724f0192a7396",
+    "component_release_status": {
+      "REL": 51426,
+      "OBS": 829
+    },
+    "path": "downloads/wwpdb/components.cif.gz",
+    "last_modified_utc": "2026-11-21T19:46:54Z"
+  },
+  "isotopes": {
+    "D": {
+      "components": 6,
+      "examples": [
+        "D3O",
+        "D8U",
+        "DOD",
+        "ND4",
+        "SPW",
+        "TSD"
+      ]
+    }
+  },
+  "elements": [
+    {
+      "atomic_number": 1,
+      "symbol": "H",
+      "ccd_component_count": 51121,
+      "ccd_candidates": [
+        {
+          "component": "D8U",
+          "coordinate_entry": "3QZA",
+          "element_count": 1
+        },
+        {
+          "component": "16N",
+          "coordinate_entry": "4HM4",
+          "element_count": 2
+        },
+        {
+          "component": "1PB",
+          "coordinate_entry": "1OJ9",
+          "element_count": 2
+        },
+        {
+          "component": "3GY",
+          "coordinate_entry": "4W56",
+          "element_count": 2
+        },
+        {
+          "component": "3GZ",
+          "coordinate_entry": "4W59",
+          "element_count": 2
+        },
+        {
+          "component": "3H0",
+          "coordinate_entry": "4W55",
+          "element_count": 2
+        },
+        {
+          "component": "3H2",
+          "coordinate_entry": "4W58",
+          "element_count": 2
+        },
+        {
+          "component": "3MV",
+          "coordinate_entry": "4REI",
+          "element_count": 2
+        },
+        {
+          "component": "3V4",
+          "coordinate_entry": "4RRT",
+          "element_count": 2
+        },
+        {
+          "component": "4E6",
+          "coordinate_entry": "3OAX",
+          "element_count": 2
+        },
+        {
+          "component": "61G",
+          "coordinate_entry": "5HC8",
+          "element_count": 2
+        },
+        {
+          "component": "650",
+          "coordinate_entry": "5HSS",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "6GZR": [
+          "A",
+          "C",
+          "FH8",
+          "G",
+          "U"
+        ],
+        "7V3T": [
+          "5L1",
+          "DG",
+          "DT"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6GZR",
+        "residues": [
+          "A",
+          "C",
+          "FH8",
+          "G",
+          "U"
+        ],
+        "source": "https://files.rcsb.org/download/6GZR.cif",
+        "path": "downloads/structures/6GZR.cif",
+        "sha256": "0e6593effb397e98c02fb8dcc04fe378142893304424e5ab98b9ff54f974fcd7"
+      }
+    },
+    {
+      "atomic_number": 2,
+      "symbol": "He",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 3,
+      "symbol": "Li",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "LI",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1E5K": [
+          "LI"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1E5K",
+        "residues": [
+          "LI"
+        ],
+        "source": "https://files.rcsb.org/download/1E5K.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1e5k.cif.gz",
+        "sha256": "5a7a297d183d08c4789eec3839eecc2455faa9bf33f360dd319f31b091d10e7e"
+      }
+    },
+    {
+      "atomic_number": 4,
+      "symbol": "Be",
+      "ccd_component_count": 11,
+      "ccd_candidates": [
+        {
+          "component": "0BE",
+          "coordinate_entry": "4P4K",
+          "element_count": 1
+        },
+        {
+          "component": "BEF",
+          "coordinate_entry": "1LVK",
+          "element_count": 2
+        },
+        {
+          "component": "BF2",
+          "coordinate_entry": "4UKD",
+          "element_count": 2
+        },
+        {
+          "component": "BF4",
+          "coordinate_entry": "1L5Y",
+          "element_count": 2
+        },
+        {
+          "component": "08T",
+          "coordinate_entry": "3U5Z",
+          "element_count": 7
+        },
+        {
+          "component": "DAE",
+          "coordinate_entry": "1D1A",
+          "element_count": 7
+        },
+        {
+          "component": "DAQ",
+          "coordinate_entry": "1D1B",
+          "element_count": 7
+        },
+        {
+          "component": "MNQ",
+          "coordinate_entry": "1D0X",
+          "element_count": 7
+        },
+        {
+          "component": "NMQ",
+          "coordinate_entry": "1D1C",
+          "element_count": 7
+        },
+        {
+          "component": "ONP",
+          "coordinate_entry": "1D0Y",
+          "element_count": 7
+        },
+        {
+          "component": "PNQ",
+          "coordinate_entry": "1D0Z",
+          "element_count": 7
+        }
+      ],
+      "observed_examples": {
+        "4P4K": [
+          "0BE"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4P4K",
+        "residues": [
+          "0BE"
+        ],
+        "source": "https://files.rcsb.org/download/4P4K.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4p4k.cif.gz",
+        "sha256": "fa5b14bf7377f55b0d08b727a785a9f00449cbb56fcfc87a7b7e8684a5711762"
+      }
+    },
+    {
+      "atomic_number": 5,
+      "symbol": "B",
+      "ccd_component_count": 493,
+      "ccd_candidates": [
+        {
+          "component": "1KW",
+          "coordinate_entry": "7R6H",
+          "element_count": 2
+        },
+        {
+          "component": "BO3",
+          "coordinate_entry": "1A95",
+          "element_count": 3
+        },
+        {
+          "component": "BO4",
+          "coordinate_entry": "1B33",
+          "element_count": 3
+        },
+        {
+          "component": "NOB",
+          "coordinate_entry": "2YZE",
+          "element_count": 3
+        },
+        {
+          "component": "10R",
+          "coordinate_entry": "3VJT",
+          "element_count": 4
+        },
+        {
+          "component": "10S",
+          "coordinate_entry": "3VJS",
+          "element_count": 4
+        },
+        {
+          "component": "25N",
+          "coordinate_entry": "4LV3",
+          "element_count": 4
+        },
+        {
+          "component": "2DB",
+          "coordinate_entry": "2ID8",
+          "element_count": 4
+        },
+        {
+          "component": "34B",
+          "coordinate_entry": "?",
+          "element_count": 4
+        },
+        {
+          "component": "39B",
+          "coordinate_entry": "2C2T",
+          "element_count": 4
+        },
+        {
+          "component": "3QD",
+          "coordinate_entry": "4WKS",
+          "element_count": 4
+        },
+        {
+          "component": "3QJ",
+          "coordinate_entry": "4WKU",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1JX6": [
+          "AI2"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1JX6",
+        "residues": [
+          "AI2"
+        ],
+        "source": "https://files.rcsb.org/download/1JX6.cif",
+        "path": "downloads/structures/1jx6.cif",
+        "sha256": "27409c3ca8650a40219a864a480e63d29106c885505527f59c8ed8b03354e485"
+      }
+    },
+    {
+      "atomic_number": 6,
+      "symbol": "C",
+      "ccd_component_count": 51046,
+      "ccd_candidates": [
+        {
+          "component": "60C",
+          "coordinate_entry": "5ET3",
+          "element_count": 1
+        },
+        {
+          "component": "16N",
+          "coordinate_entry": "4HM4",
+          "element_count": 2
+        },
+        {
+          "component": "1KW",
+          "coordinate_entry": "7R6H",
+          "element_count": 2
+        },
+        {
+          "component": "1PB",
+          "coordinate_entry": "1OJ9",
+          "element_count": 2
+        },
+        {
+          "component": "3GY",
+          "coordinate_entry": "4W56",
+          "element_count": 2
+        },
+        {
+          "component": "3GZ",
+          "coordinate_entry": "4W59",
+          "element_count": 2
+        },
+        {
+          "component": "3H0",
+          "coordinate_entry": "4W55",
+          "element_count": 2
+        },
+        {
+          "component": "3H2",
+          "coordinate_entry": "4W58",
+          "element_count": 2
+        },
+        {
+          "component": "3MV",
+          "coordinate_entry": "4REI",
+          "element_count": 2
+        },
+        {
+          "component": "3V4",
+          "coordinate_entry": "4RRT",
+          "element_count": 2
+        },
+        {
+          "component": "4E6",
+          "coordinate_entry": "3OAX",
+          "element_count": 2
+        },
+        {
+          "component": "61G",
+          "coordinate_entry": "5HC8",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1AAR": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "1BNA": [
+          "DA",
+          "DC",
+          "DG",
+          "DT"
+        ],
+        "1CKT": [
+          "5IU",
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "DA",
+          "DC",
+          "DG",
+          "DT",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1MBN": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HEM",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1JX6": [
+          "AI2",
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "2I6Z": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "DMS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "6GZR": [
+          "A",
+          "C",
+          "FH8",
+          "G",
+          "U"
+        ],
+        "7V3T": [
+          "5L1",
+          "DG",
+          "DT"
+        ],
+        "8FNS": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "ILE",
+          "LEU",
+          "LYS",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1AAR",
+        "residues": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "source": "https://files.rcsb.org/download/1AAR.cif",
+        "path": "downloads/structures/1AAR.cif",
+        "sha256": "4d4f0d4df05f7819ec6b691463e055cb5013299290938339fc7829e506567b92"
+      }
+    },
+    {
+      "atomic_number": 7,
+      "symbol": "N",
+      "ccd_component_count": 44846,
+      "ccd_candidates": [
+        {
+          "component": "AZI",
+          "coordinate_entry": "1YAZ",
+          "element_count": 1
+        },
+        {
+          "component": "HDZ",
+          "coordinate_entry": "1MAE",
+          "element_count": 1
+        },
+        {
+          "component": "2NO",
+          "coordinate_entry": "1AOQ",
+          "element_count": 2
+        },
+        {
+          "component": "CYN",
+          "coordinate_entry": "1B0B",
+          "element_count": 2
+        },
+        {
+          "component": "HZN",
+          "coordinate_entry": "4N4L",
+          "element_count": 2
+        },
+        {
+          "component": "N2O",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "ND4",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "NH2",
+          "coordinate_entry": "2FLY",
+          "element_count": 2
+        },
+        {
+          "component": "NH3",
+          "coordinate_entry": "1U7G",
+          "element_count": 2
+        },
+        {
+          "component": "NH4",
+          "coordinate_entry": "1SY2",
+          "element_count": 2
+        },
+        {
+          "component": "NO",
+          "coordinate_entry": "1AOQ",
+          "element_count": 2
+        },
+        {
+          "component": "NO2",
+          "coordinate_entry": "1AS6",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1AAR": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "1BNA": [
+          "DA",
+          "DC",
+          "DG",
+          "DT"
+        ],
+        "1CKT": [
+          "5IU",
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CPT",
+          "CYS",
+          "DA",
+          "DC",
+          "DG",
+          "DT",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1MBN": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HEM",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1JX6": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "2I6Z": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CPT",
+          "CYS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "6GZR": [
+          "A",
+          "C",
+          "FH8",
+          "G",
+          "U"
+        ],
+        "7V3T": [
+          "5L1",
+          "DG",
+          "DT"
+        ],
+        "8FNS": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "ILE",
+          "LEU",
+          "LYS",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1AAR",
+        "residues": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "source": "https://files.rcsb.org/download/1AAR.cif",
+        "path": "downloads/structures/1AAR.cif",
+        "sha256": "4d4f0d4df05f7819ec6b691463e055cb5013299290938339fc7829e506567b92"
+      }
+    },
+    {
+      "atomic_number": 8,
+      "symbol": "O",
+      "ccd_component_count": 47394,
+      "ccd_candidates": [
+        {
+          "component": "2FK",
+          "coordinate_entry": "4L2Q",
+          "element_count": 1
+        },
+        {
+          "component": "O",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "OXY",
+          "coordinate_entry": "1HMO",
+          "element_count": 1
+        },
+        {
+          "component": "PER",
+          "coordinate_entry": "2OCC",
+          "element_count": 1
+        },
+        {
+          "component": "2NO",
+          "coordinate_entry": "1AOQ",
+          "element_count": 2
+        },
+        {
+          "component": "6LL",
+          "coordinate_entry": "4BVP",
+          "element_count": 2
+        },
+        {
+          "component": "6M0",
+          "coordinate_entry": "4F6T",
+          "element_count": 2
+        },
+        {
+          "component": "8M0",
+          "coordinate_entry": "4F6T",
+          "element_count": 2
+        },
+        {
+          "component": "A1H8D",
+          "coordinate_entry": "9EX2",
+          "element_count": 2
+        },
+        {
+          "component": "A1I0E",
+          "coordinate_entry": "9I3B",
+          "element_count": 2
+        },
+        {
+          "component": "A1ICR",
+          "coordinate_entry": "9EX0",
+          "element_count": 2
+        },
+        {
+          "component": "A1JGJ",
+          "coordinate_entry": "9RGH",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1AAR": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "HOH",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "1BNA": [
+          "DA",
+          "DC",
+          "DG",
+          "DT",
+          "HOH"
+        ],
+        "1CKT": [
+          "5IU",
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "DA",
+          "DC",
+          "DG",
+          "DT",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "HOH",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1MBN": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HEM",
+          "HIS",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "OH",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "1JX6": [
+          "AI2",
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "HOH",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "2I6Z": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "CYS",
+          "DMS",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "HOH",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "6GZR": [
+          "A",
+          "C",
+          "FH8",
+          "G",
+          "U"
+        ],
+        "7V3T": [
+          "DG",
+          "DT"
+        ],
+        "8FNS": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HOH",
+          "ILE",
+          "LEU",
+          "LYS",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1AAR",
+        "residues": [
+          "ALA",
+          "ARG",
+          "ASN",
+          "ASP",
+          "GLN",
+          "GLU",
+          "GLY",
+          "HIS",
+          "HOH",
+          "ILE",
+          "LEU",
+          "LYS",
+          "MET",
+          "PHE",
+          "PRO",
+          "SER",
+          "THR",
+          "TYR",
+          "VAL"
+        ],
+        "source": "https://files.rcsb.org/download/1AAR.cif",
+        "path": "downloads/structures/1AAR.cif",
+        "sha256": "4d4f0d4df05f7819ec6b691463e055cb5013299290938339fc7829e506567b92"
+      }
+    },
+    {
+      "atomic_number": 9,
+      "symbol": "F",
+      "ccd_component_count": 8418,
+      "ccd_candidates": [
+        {
+          "component": "F",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A9J",
+          "coordinate_entry": "5W8B",
+          "element_count": 2
+        },
+        {
+          "component": "AF3",
+          "coordinate_entry": "5UKD",
+          "element_count": 2
+        },
+        {
+          "component": "ALF",
+          "coordinate_entry": "1TAD",
+          "element_count": 2
+        },
+        {
+          "component": "BEF",
+          "coordinate_entry": "1LVK",
+          "element_count": 2
+        },
+        {
+          "component": "BF2",
+          "coordinate_entry": "4UKD",
+          "element_count": 2
+        },
+        {
+          "component": "BF4",
+          "coordinate_entry": "1L5Y",
+          "element_count": 2
+        },
+        {
+          "component": "HFB",
+          "coordinate_entry": "3DMZ",
+          "element_count": 2
+        },
+        {
+          "component": "MF4",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "MGF",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "SFL",
+          "coordinate_entry": "3ZI4",
+          "element_count": 2
+        },
+        {
+          "component": "8FS",
+          "coordinate_entry": "5UOS",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "7V3T": [
+          "5L1"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "7V3T",
+        "residues": [
+          "5L1"
+        ],
+        "source": "https://files.rcsb.org/download/7V3T.cif",
+        "path": "downloads/structures/7V3T.cif",
+        "sha256": "524a02df7ba92cfbfec8556e04a1cbb53bd8451512a63ed97d9bb112ce3cfb88"
+      }
+    },
+    {
+      "atomic_number": 10,
+      "symbol": "Ne",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 11,
+      "symbol": "Na",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "NA",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "10DA": [
+          "NA"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "10DA",
+        "residues": [
+          "NA"
+        ],
+        "source": "https://files.rcsb.org/download/10DA.cif.gz",
+        "path": "downloads/wwpdb/element-examples/10da.cif.gz",
+        "sha256": "d01395021c4840175f78e4cb31c242c25ed7d792bc436fcbd6d7e70fa265bed0"
+      }
+    },
+    {
+      "atomic_number": 12,
+      "symbol": "Mg",
+      "ccd_component_count": 28,
+      "ccd_candidates": [
+        {
+          "component": "MG",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "MF4",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "MGF",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "KQB",
+          "coordinate_entry": "6S0J",
+          "element_count": 4
+        },
+        {
+          "component": "07D",
+          "coordinate_entry": "7EQD",
+          "element_count": 5
+        },
+        {
+          "component": "68G",
+          "coordinate_entry": "5HPZ",
+          "element_count": 5
+        },
+        {
+          "component": "A1ECV",
+          "coordinate_entry": "9JJ8",
+          "element_count": 5
+        },
+        {
+          "component": "A1JWG",
+          "coordinate_entry": "9TL8",
+          "element_count": 5
+        },
+        {
+          "component": "A1L0F",
+          "coordinate_entry": "8YHY",
+          "element_count": 5
+        },
+        {
+          "component": "A1LZM",
+          "coordinate_entry": "8K5O",
+          "element_count": 5
+        },
+        {
+          "component": "A1LZQ",
+          "coordinate_entry": "8K5O",
+          "element_count": 5
+        },
+        {
+          "component": "AOH",
+          "coordinate_entry": "5V8K",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "6S0J": [
+          "KQB",
+          "MG"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6S0J",
+        "residues": [
+          "KQB",
+          "MG"
+        ],
+        "source": "https://files.rcsb.org/download/6S0J.cif.gz",
+        "path": "downloads/wwpdb/element-examples/6s0j.cif.gz",
+        "sha256": "908f382220628480a94136bf651749c7caf5befc794bf2f66c9f178ea63a5280"
+      }
+    },
+    {
+      "atomic_number": 13,
+      "symbol": "Al",
+      "ccd_component_count": 5,
+      "ccd_candidates": [
+        {
+          "component": "AL",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "AF3",
+          "coordinate_entry": "5UKD",
+          "element_count": 2
+        },
+        {
+          "component": "ALF",
+          "coordinate_entry": "1TAD",
+          "element_count": 2
+        },
+        {
+          "component": "DAA",
+          "coordinate_entry": "1BS1",
+          "element_count": 6
+        },
+        {
+          "component": "M6O",
+          "coordinate_entry": "6XV0",
+          "element_count": 6
+        }
+      ],
+      "observed_examples": {
+        "5UKD": [
+          "AF3"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "5UKD",
+        "residues": [
+          "AF3"
+        ],
+        "source": "https://files.rcsb.org/download/5UKD.cif.gz",
+        "path": "downloads/wwpdb/element-examples/5ukd.cif.gz",
+        "sha256": "4fef6993f86d74377e2e7d6bc0c32ec58361f01f2f738bb9db65922adbdfa735"
+      }
+    },
+    {
+      "atomic_number": 14,
+      "symbol": "Si",
+      "ccd_component_count": 57,
+      "ccd_candidates": [
+        {
+          "component": "CEQ",
+          "coordinate_entry": "1FV2",
+          "element_count": 3
+        },
+        {
+          "component": "S5T",
+          "coordinate_entry": "7AX2",
+          "element_count": 3
+        },
+        {
+          "component": "SIW",
+          "coordinate_entry": "6QSF",
+          "element_count": 3
+        },
+        {
+          "component": "21P",
+          "coordinate_entry": "2ZY0",
+          "element_count": 4
+        },
+        {
+          "component": "A1IQM",
+          "coordinate_entry": "9GY8",
+          "element_count": 4
+        },
+        {
+          "component": "A1IQN",
+          "coordinate_entry": "9GYJ",
+          "element_count": 4
+        },
+        {
+          "component": "A1IQO",
+          "coordinate_entry": "9GYK",
+          "element_count": 4
+        },
+        {
+          "component": "A1IQP",
+          "coordinate_entry": "9GYC",
+          "element_count": 4
+        },
+        {
+          "component": "A1IQQ",
+          "coordinate_entry": "9GYA",
+          "element_count": 4
+        },
+        {
+          "component": "A1L70",
+          "coordinate_entry": "9M13",
+          "element_count": 4
+        },
+        {
+          "component": "A1L71",
+          "coordinate_entry": "9M14",
+          "element_count": 4
+        },
+        {
+          "component": "A1L73",
+          "coordinate_entry": "9M15",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1FV2": [
+          "CEQ"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1FV2",
+        "residues": [
+          "CEQ"
+        ],
+        "source": "https://files.rcsb.org/download/1FV2.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1fv2.cif.gz",
+        "sha256": "bbacd547715cf3c7f61b8a6bb071e2899f482bd4671b3f1456e522f099a1247c"
+      }
+    },
+    {
+      "atomic_number": 15,
+      "symbol": "P",
+      "ccd_component_count": 4962,
+      "ccd_candidates": [
+        {
+          "component": "A9J",
+          "coordinate_entry": "5W8B",
+          "element_count": 2
+        },
+        {
+          "component": "DPO",
+          "coordinate_entry": "1QFG",
+          "element_count": 2
+        },
+        {
+          "component": "PO2",
+          "coordinate_entry": "1H4K",
+          "element_count": 2
+        },
+        {
+          "component": "PO3",
+          "coordinate_entry": "1SHD",
+          "element_count": 2
+        },
+        {
+          "component": "PO4",
+          "coordinate_entry": "1IXG",
+          "element_count": 2
+        },
+        {
+          "component": "2HP",
+          "coordinate_entry": "1A54",
+          "element_count": 3
+        },
+        {
+          "component": "2I2",
+          "coordinate_entry": "7OVS",
+          "element_count": 3
+        },
+        {
+          "component": "2PO",
+          "coordinate_entry": "?",
+          "element_count": 3
+        },
+        {
+          "component": "3EP",
+          "coordinate_entry": "1E3B",
+          "element_count": 3
+        },
+        {
+          "component": "3JE",
+          "coordinate_entry": "4R5G",
+          "element_count": 3
+        },
+        {
+          "component": "3PO",
+          "coordinate_entry": "1F5A",
+          "element_count": 3
+        },
+        {
+          "component": "4NE",
+          "coordinate_entry": "4NEY",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "1BNA": [
+          "DA",
+          "DC",
+          "DG",
+          "DT"
+        ],
+        "1CKT": [
+          "5IU",
+          "DA",
+          "DC",
+          "DG",
+          "DT"
+        ],
+        "6GZR": [
+          "A",
+          "C",
+          "G",
+          "U"
+        ],
+        "7V3T": [
+          "DG",
+          "DT"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1BNA",
+        "residues": [
+          "DA",
+          "DC",
+          "DG",
+          "DT"
+        ],
+        "source": "https://files.rcsb.org/download/1BNA.cif",
+        "path": "downloads/structures/1BNA.cif",
+        "sha256": "76d550f32963de46f4f3c63caacb530f91a24f333fbc4312766d240b14e8cf30"
+      }
+    },
+    {
+      "atomic_number": 16,
+      "symbol": "S",
+      "ccd_component_count": 13177,
+      "ccd_candidates": [
+        {
+          "component": "PS5",
+          "coordinate_entry": "1QXN",
+          "element_count": 1
+        },
+        {
+          "component": "PS9",
+          "coordinate_entry": "3H27",
+          "element_count": 1
+        },
+        {
+          "component": "1CL",
+          "coordinate_entry": "3U7Q",
+          "element_count": 2
+        },
+        {
+          "component": "35L",
+          "coordinate_entry": "8POZ",
+          "element_count": 2
+        },
+        {
+          "component": "3TM",
+          "coordinate_entry": "6B6W",
+          "element_count": 2
+        },
+        {
+          "component": "9S8",
+          "coordinate_entry": "5ODC",
+          "element_count": 2
+        },
+        {
+          "component": "A1CBX",
+          "coordinate_entry": "9OJN",
+          "element_count": 2
+        },
+        {
+          "component": "A1JPW",
+          "coordinate_entry": "9SQ3",
+          "element_count": 2
+        },
+        {
+          "component": "A1JPX",
+          "coordinate_entry": "9SQ3",
+          "element_count": 2
+        },
+        {
+          "component": "BJ8",
+          "coordinate_entry": "6ENO",
+          "element_count": 2
+        },
+        {
+          "component": "CLF",
+          "coordinate_entry": "1QGU",
+          "element_count": 2
+        },
+        {
+          "component": "CLP",
+          "coordinate_entry": "1MIO",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1AAR": [
+          "MET"
+        ],
+        "1CKT": [
+          "CYS",
+          "MET"
+        ],
+        "1MBN": [
+          "MET"
+        ],
+        "1JX6": [
+          "CYS",
+          "MET"
+        ],
+        "2I6Z": [
+          "CYS",
+          "DMS",
+          "MET"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1AAR",
+        "residues": [
+          "MET"
+        ],
+        "source": "https://files.rcsb.org/download/1AAR.cif",
+        "path": "downloads/structures/1AAR.cif",
+        "sha256": "4d4f0d4df05f7819ec6b691463e055cb5013299290938339fc7829e506567b92"
+      }
+    },
+    {
+      "atomic_number": 17,
+      "symbol": "Cl",
+      "ccd_component_count": 7126,
+      "ccd_candidates": [
+        {
+          "component": "CL",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "2ES",
+          "coordinate_entry": "7PV5",
+          "element_count": 2
+        },
+        {
+          "component": "C2C",
+          "coordinate_entry": "1N68",
+          "element_count": 2
+        },
+        {
+          "component": "CUL",
+          "coordinate_entry": "1D40",
+          "element_count": 2
+        },
+        {
+          "component": "LCO",
+          "coordinate_entry": "1JEE",
+          "element_count": 2
+        },
+        {
+          "component": "LCP",
+          "coordinate_entry": "1JFV",
+          "element_count": 2
+        },
+        {
+          "component": "PC4",
+          "coordinate_entry": "2FYF",
+          "element_count": 2
+        },
+        {
+          "component": "RHE",
+          "coordinate_entry": "3LYA",
+          "element_count": 2
+        },
+        {
+          "component": "0CL",
+          "coordinate_entry": "3G4U",
+          "element_count": 3
+        },
+        {
+          "component": "0QE",
+          "coordinate_entry": "1a0h",
+          "element_count": 3
+        },
+        {
+          "component": "15O",
+          "coordinate_entry": "4HJL",
+          "element_count": 3
+        },
+        {
+          "component": "27E",
+          "coordinate_entry": "4MG5",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "2I6Z": [
+          "CL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "2I6Z",
+        "residues": [
+          "CL"
+        ],
+        "source": "https://files.rcsb.org/download/2I6Z.cif",
+        "path": "downloads/structures/2I6Z.cif",
+        "sha256": "59435bdbd5f700e164b91d8f7216f7f50dbf13a0347746d5d29728f09a2f32f9"
+      }
+    },
+    {
+      "atomic_number": 18,
+      "symbol": "Ar",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "AR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1C66": [
+          "AR"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1C66",
+        "residues": [
+          "AR"
+        ],
+        "source": "https://files.rcsb.org/download/1C66.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1c66.cif.gz",
+        "sha256": "86f20a97b96f7b9ca61fd48791d80ea3460e3e5d140fc3cc7454a51a00f8b578"
+      }
+    },
+    {
+      "atomic_number": 19,
+      "symbol": "K",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "K",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "10AH": [
+          "K"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "10AH",
+        "residues": [
+          "K"
+        ],
+        "source": "https://files.rcsb.org/download/10AH.cif.gz",
+        "path": "downloads/wwpdb/element-examples/10ah.cif.gz",
+        "sha256": "6adf8c8b2e1272d23905874abf1959663983d2def0c4bfa43b8dd14469521179"
+      }
+    },
+    {
+      "atomic_number": 20,
+      "symbol": "Ca",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "CA",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "OEC",
+          "coordinate_entry": "1S5L",
+          "element_count": 3
+        },
+        {
+          "component": "OEX",
+          "coordinate_entry": "3ARC",
+          "element_count": 3
+        },
+        {
+          "component": "OEY",
+          "coordinate_entry": "5WS6",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "1JX6": [
+          "CA"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1JX6",
+        "residues": [
+          "CA"
+        ],
+        "source": "https://files.rcsb.org/download/1JX6.cif",
+        "path": "downloads/structures/1jx6.cif",
+        "sha256": "27409c3ca8650a40219a864a480e63d29106c885505527f59c8ed8b03354e485"
+      }
+    },
+    {
+      "atomic_number": 21,
+      "symbol": "Sc",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "SFL",
+          "coordinate_entry": "3ZI4",
+          "element_count": 2
+        },
+        {
+          "component": "A1DSC",
+          "coordinate_entry": "9YVJ",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "3ZI4": [
+          "SFL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "3ZI4",
+        "residues": [
+          "SFL"
+        ],
+        "source": "https://files.rcsb.org/download/3ZI4.cif.gz",
+        "path": "downloads/wwpdb/element-examples/3zi4.cif.gz",
+        "sha256": "6aa0fd6cfe3f21eed94b8e3c655b64174bb432c6311cdc30248f2019be49a4cf"
+      }
+    },
+    {
+      "atomic_number": 22,
+      "symbol": "Ti",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "4TI",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "R3H",
+          "coordinate_entry": "7A70",
+          "element_count": 3
+        },
+        {
+          "component": "UW8",
+          "coordinate_entry": "7NYP",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "7A70": [
+          "R3H"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "7A70",
+        "residues": [
+          "R3H"
+        ],
+        "source": "https://files.rcsb.org/download/7A70.cif.gz",
+        "path": "downloads/wwpdb/element-examples/7a70.cif.gz",
+        "sha256": "aed67efa05a4c5ae3a2db31d40758ca0fa7465807c1a7cfd2312e9196e1d25a6"
+      }
+    },
+    {
+      "atomic_number": 23,
+      "symbol": "V",
+      "ccd_component_count": 59,
+      "ccd_candidates": [
+        {
+          "component": "V",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1H8D",
+          "coordinate_entry": "9EX2",
+          "element_count": 2
+        },
+        {
+          "component": "A1ICR",
+          "coordinate_entry": "9EX0",
+          "element_count": 2
+        },
+        {
+          "component": "A1JGJ",
+          "coordinate_entry": "9RGH",
+          "element_count": 2
+        },
+        {
+          "component": "DVT",
+          "coordinate_entry": "2D1G",
+          "element_count": 2
+        },
+        {
+          "component": "H1T",
+          "coordinate_entry": "6HWR",
+          "element_count": 2
+        },
+        {
+          "component": "JQJ",
+          "coordinate_entry": "8PTE",
+          "element_count": 2
+        },
+        {
+          "component": "V4O",
+          "coordinate_entry": "1L7V",
+          "element_count": 2
+        },
+        {
+          "component": "V7O",
+          "coordinate_entry": "1DKT",
+          "element_count": 2
+        },
+        {
+          "component": "VA3",
+          "coordinate_entry": "1H2F",
+          "element_count": 2
+        },
+        {
+          "component": "VN3",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "VN4",
+          "coordinate_entry": "2RAR",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "9EX2": [
+          "A1H8D",
+          "VO4"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9EX2",
+        "residues": [
+          "A1H8D",
+          "VO4"
+        ],
+        "source": "https://files.rcsb.org/download/9EX2.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9ex2.cif.gz",
+        "sha256": "ba1c55094b1d4a38de421b7297e0cdcf5d1935a0a037d8c63d0d73c7b1c1909a"
+      }
+    },
+    {
+      "atomic_number": 24,
+      "symbol": "Cr",
+      "ccd_component_count": 6,
+      "ccd_candidates": [
+        {
+          "component": "CR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "CQ4",
+          "coordinate_entry": "4XXU",
+          "element_count": 2
+        },
+        {
+          "component": "AC9",
+          "coordinate_entry": "2A01",
+          "element_count": 4
+        },
+        {
+          "component": "J7U",
+          "coordinate_entry": "7EMP",
+          "element_count": 4
+        },
+        {
+          "component": "BW9",
+          "coordinate_entry": "6JMW",
+          "element_count": 5
+        },
+        {
+          "component": "TIL",
+          "coordinate_entry": "2Z68",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "4XXU": [
+          "CQ4"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4XXU",
+        "residues": [
+          "CQ4"
+        ],
+        "source": "https://files.rcsb.org/download/4XXU.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4xxu.cif.gz",
+        "sha256": "efb3344e9e4a384d9e29d46867f3a5483a9d9c0ec4e4483a0a712b24726e2901"
+      }
+    },
+    {
+      "atomic_number": 25,
+      "symbol": "Mn",
+      "ccd_component_count": 19,
+      "ccd_candidates": [
+        {
+          "component": "MN",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "MN3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "OEC",
+          "coordinate_entry": "1S5L",
+          "element_count": 3
+        },
+        {
+          "component": "OER",
+          "coordinate_entry": "4IL6",
+          "element_count": 3
+        },
+        {
+          "component": "OEX",
+          "coordinate_entry": "3ARC",
+          "element_count": 3
+        },
+        {
+          "component": "OEY",
+          "coordinate_entry": "5WS6",
+          "element_count": 3
+        },
+        {
+          "component": "XTX",
+          "coordinate_entry": "8WZF",
+          "element_count": 3
+        },
+        {
+          "component": "A1JAD",
+          "coordinate_entry": "9QSQ",
+          "element_count": 4
+        },
+        {
+          "component": "J7X",
+          "coordinate_entry": "7EMQ",
+          "element_count": 4
+        },
+        {
+          "component": "SMU",
+          "coordinate_entry": "7JRQ",
+          "element_count": 4
+        },
+        {
+          "component": "76R",
+          "coordinate_entry": "5T2K",
+          "element_count": 5
+        },
+        {
+          "component": "A1EQF",
+          "coordinate_entry": "9UV6",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "1S5L": [
+          "OEC"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1S5L",
+        "residues": [
+          "OEC"
+        ],
+        "source": "https://files.rcsb.org/download/1S5L.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1s5l.cif.gz",
+        "sha256": "307fb905b8521727a7329e935725b78261372739bdd139094489693631f98215"
+      }
+    },
+    {
+      "atomic_number": 26,
+      "symbol": "Fe",
+      "ccd_component_count": 196,
+      "ccd_candidates": [
+        {
+          "component": "FE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "FE2",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "1CL",
+          "coordinate_entry": "3U7Q",
+          "element_count": 2
+        },
+        {
+          "component": "35L",
+          "coordinate_entry": "8POZ",
+          "element_count": 2
+        },
+        {
+          "component": "3TM",
+          "coordinate_entry": "6B6W",
+          "element_count": 2
+        },
+        {
+          "component": "9S8",
+          "coordinate_entry": "5ODC",
+          "element_count": 2
+        },
+        {
+          "component": "A1CBX",
+          "coordinate_entry": "9OJN",
+          "element_count": 2
+        },
+        {
+          "component": "A1I0E",
+          "coordinate_entry": "9I3B",
+          "element_count": 2
+        },
+        {
+          "component": "A1JPW",
+          "coordinate_entry": "9SQ3",
+          "element_count": 2
+        },
+        {
+          "component": "A1JPX",
+          "coordinate_entry": "9SQ3",
+          "element_count": 2
+        },
+        {
+          "component": "BJ8",
+          "coordinate_entry": "6ENO",
+          "element_count": 2
+        },
+        {
+          "component": "CLF",
+          "coordinate_entry": "1QGU",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1MBN": [
+          "HEM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1MBN",
+        "residues": [
+          "HEM"
+        ],
+        "source": "https://files.rcsb.org/download/1MBN.cif",
+        "path": "downloads/structures/1MBN.cif",
+        "sha256": "91c8a5754c748c7cc1c1508ee92bc1df4c332be2383c8ae93fd084292ec8722e"
+      }
+    },
+    {
+      "atomic_number": 27,
+      "symbol": "Co",
+      "ccd_component_count": 67,
+      "ccd_candidates": [
+        {
+          "component": "3CO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "CO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "CON",
+          "coordinate_entry": "1TUM",
+          "element_count": 3
+        },
+        {
+          "component": "NCO",
+          "coordinate_entry": "1D8X",
+          "element_count": 3
+        },
+        {
+          "component": "6KI",
+          "coordinate_entry": "7VF7",
+          "element_count": 4
+        },
+        {
+          "component": "A1L9L",
+          "coordinate_entry": "9US7",
+          "element_count": 4
+        },
+        {
+          "component": "BWU",
+          "coordinate_entry": "6JLG",
+          "element_count": 4
+        },
+        {
+          "component": "CB5",
+          "coordinate_entry": "1ZTZ",
+          "element_count": 4
+        },
+        {
+          "component": "CWO",
+          "coordinate_entry": "6HY4",
+          "element_count": 4
+        },
+        {
+          "component": "J83",
+          "coordinate_entry": "7EMR",
+          "element_count": 4
+        },
+        {
+          "component": "WCO",
+          "coordinate_entry": "6RUN",
+          "element_count": 4
+        },
+        {
+          "component": "XCO",
+          "coordinate_entry": "6RVG",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1TUM": [
+          "CON"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1TUM",
+        "residues": [
+          "CON"
+        ],
+        "source": "https://files.rcsb.org/download/1TUM.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1tum.cif.gz",
+        "sha256": "311c199443d84dd8eaa0f810ae29b7f1e8dd1d4a154013c44df372c9ba89455f"
+      }
+    },
+    {
+      "atomic_number": 28,
+      "symbol": "Ni",
+      "ccd_component_count": 28,
+      "ccd_candidates": [
+        {
+          "component": "3NI",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "NI",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "NFS",
+          "coordinate_entry": "?",
+          "element_count": 3
+        },
+        {
+          "component": "TCN",
+          "coordinate_entry": "1PLF",
+          "element_count": 3
+        },
+        {
+          "component": "WCC",
+          "coordinate_entry": "1JQK",
+          "element_count": 3
+        },
+        {
+          "component": "XCC",
+          "coordinate_entry": "1MJG",
+          "element_count": 3
+        },
+        {
+          "component": "BF8",
+          "coordinate_entry": "6ELQ",
+          "element_count": 4
+        },
+        {
+          "component": "GXZ",
+          "coordinate_entry": "6HY6",
+          "element_count": 4
+        },
+        {
+          "component": "MM5",
+          "coordinate_entry": "?",
+          "element_count": 4
+        },
+        {
+          "component": "MM6",
+          "coordinate_entry": "?",
+          "element_count": 4
+        },
+        {
+          "component": "PNI",
+          "coordinate_entry": "1EM0",
+          "element_count": 4
+        },
+        {
+          "component": "R5N",
+          "coordinate_entry": "7A9M",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1PLF": [
+          "TCN"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1PLF",
+        "residues": [
+          "TCN"
+        ],
+        "source": "https://files.rcsb.org/download/1PLF.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1plf.cif.gz",
+        "sha256": "ad021ef9c234fa7ee537045465408fc322ec7837f114b20d91e2804e0117a6c3"
+      }
+    },
+    {
+      "atomic_number": 29,
+      "symbol": "Cu",
+      "ccd_component_count": 47,
+      "ccd_candidates": [
+        {
+          "component": "CU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "CU1",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "CU3",
+          "coordinate_entry": "2VDS",
+          "element_count": 1
+        },
+        {
+          "component": "CUA",
+          "coordinate_entry": "2CUA",
+          "element_count": 1
+        },
+        {
+          "component": "C2C",
+          "coordinate_entry": "1N68",
+          "element_count": 2
+        },
+        {
+          "component": "C2O",
+          "coordinate_entry": "1AOZ",
+          "element_count": 2
+        },
+        {
+          "component": "CUK",
+          "coordinate_entry": "3SBP",
+          "element_count": 2
+        },
+        {
+          "component": "CUL",
+          "coordinate_entry": "1D40",
+          "element_count": 2
+        },
+        {
+          "component": "CUO",
+          "coordinate_entry": "1JS8",
+          "element_count": 2
+        },
+        {
+          "component": "CUZ",
+          "coordinate_entry": "1QNI",
+          "element_count": 2
+        },
+        {
+          "component": "DB2",
+          "coordinate_entry": "3K7R",
+          "element_count": 3
+        },
+        {
+          "component": "RUQ",
+          "coordinate_entry": "7AQA",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "2VDS": [
+          "CU",
+          "CU1",
+          "CU3"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "2VDS",
+        "residues": [
+          "CU",
+          "CU1",
+          "CU3"
+        ],
+        "source": "https://files.rcsb.org/download/2VDS.cif.gz",
+        "path": "downloads/wwpdb/element-examples/2vds.cif.gz",
+        "sha256": "ce5b8eff65e1197157604c044ff57e71ef33fc5fce81a0fa700f4619b8a47f8d"
+      }
+    },
+    {
+      "atomic_number": 30,
+      "symbol": "Zn",
+      "ccd_component_count": 18,
+      "ccd_candidates": [
+        {
+          "component": "ZN",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "UTZ",
+          "coordinate_entry": "4OMF",
+          "element_count": 2
+        },
+        {
+          "component": "DAZ",
+          "coordinate_entry": "2Z9L",
+          "element_count": 3
+        },
+        {
+          "component": "DTZ",
+          "coordinate_entry": "2Z9J",
+          "element_count": 3
+        },
+        {
+          "component": "BAZ",
+          "coordinate_entry": "?",
+          "element_count": 4
+        },
+        {
+          "component": "KK5",
+          "coordinate_entry": "6RUW",
+          "element_count": 4
+        },
+        {
+          "component": "2GO",
+          "coordinate_entry": "4N7K",
+          "element_count": 5
+        },
+        {
+          "component": "7BU",
+          "coordinate_entry": "5TGY",
+          "element_count": 5
+        },
+        {
+          "component": "9D7",
+          "coordinate_entry": "5VJS",
+          "element_count": 5
+        },
+        {
+          "component": "BOZ",
+          "coordinate_entry": "1XUJ",
+          "element_count": 5
+        },
+        {
+          "component": "DOZ",
+          "coordinate_entry": "2Z9K",
+          "element_count": 5
+        },
+        {
+          "component": "HE5",
+          "coordinate_entry": "2IN4",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "4OMF": [
+          "UTZ"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4OMF",
+        "residues": [
+          "UTZ"
+        ],
+        "source": "https://files.rcsb.org/download/4OMF.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4omf.cif.gz",
+        "sha256": "50da4ab25155c3dcc5d315ee88fe6053ca60d0102c20884054efd1e7015d455b"
+      }
+    },
+    {
+      "atomic_number": 31,
+      "symbol": "Ga",
+      "ccd_component_count": 5,
+      "ccd_candidates": [
+        {
+          "component": "GA",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "GAK",
+          "coordinate_entry": "5AUK",
+          "element_count": 2
+        },
+        {
+          "component": "VPC",
+          "coordinate_entry": "5XHL",
+          "element_count": 4
+        },
+        {
+          "component": "GCR",
+          "coordinate_entry": "1EFD",
+          "element_count": 5
+        },
+        {
+          "component": "GIX",
+          "coordinate_entry": "3QUG",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "5AUK": [
+          "GAK"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "5AUK",
+        "residues": [
+          "GAK"
+        ],
+        "source": "https://files.rcsb.org/download/5AUK.cif.gz",
+        "path": "downloads/wwpdb/element-examples/5auk.cif.gz",
+        "sha256": "5525f3bec23d50d06b3d249d7d26fa43e5b86cc3f0fb28f0b55be6913ecf14ea"
+      }
+    },
+    {
+      "atomic_number": 32,
+      "symbol": "Ge",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 33,
+      "symbol": "As",
+      "ccd_component_count": 33,
+      "ccd_candidates": [
+        {
+          "component": "ARS",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "ART",
+          "coordinate_entry": "1TA4",
+          "element_count": 2
+        },
+        {
+          "component": "AST",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "8AR",
+          "coordinate_entry": "4F19",
+          "element_count": 3
+        },
+        {
+          "component": "T1A",
+          "coordinate_entry": "2BOC",
+          "element_count": 3
+        },
+        {
+          "component": "TAS",
+          "coordinate_entry": "1J9B",
+          "element_count": 3
+        },
+        {
+          "component": "TTA",
+          "coordinate_entry": "1HYV",
+          "element_count": 3
+        },
+        {
+          "component": "1KH",
+          "coordinate_entry": "4JD0",
+          "element_count": 4
+        },
+        {
+          "component": "1Y8",
+          "coordinate_entry": "4LLH",
+          "element_count": 4
+        },
+        {
+          "component": "3Q7",
+          "coordinate_entry": "4WKD",
+          "element_count": 4
+        },
+        {
+          "component": "6OL",
+          "coordinate_entry": "5JWN",
+          "element_count": 4
+        },
+        {
+          "component": "CAC",
+          "coordinate_entry": "1QQJ",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1TA4": [
+          "ART"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1TA4",
+        "residues": [
+          "ART"
+        ],
+        "source": "https://files.rcsb.org/download/1TA4.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1ta4.cif.gz",
+        "sha256": "cf612b89bbc3b805edc9ca7bf1341968fa19f736bffa1475a70dbed830a84e65"
+      }
+    },
+    {
+      "atomic_number": 34,
+      "symbol": "Se",
+      "ccd_component_count": 144,
+      "ccd_candidates": [
+        {
+          "component": "SE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "6SE",
+          "coordinate_entry": "3SZ0",
+          "element_count": 2
+        },
+        {
+          "component": "SE4",
+          "coordinate_entry": "1FGA",
+          "element_count": 2
+        },
+        {
+          "component": "SFS",
+          "coordinate_entry": "4WG9",
+          "element_count": 2
+        },
+        {
+          "component": "AIW",
+          "coordinate_entry": "7QBH",
+          "element_count": 3
+        },
+        {
+          "component": "BSY",
+          "coordinate_entry": "4CLY",
+          "element_count": 3
+        },
+        {
+          "component": "GXE",
+          "coordinate_entry": "6HWZ",
+          "element_count": 3
+        },
+        {
+          "component": "SEK",
+          "coordinate_entry": "2H2S",
+          "element_count": 3
+        },
+        {
+          "component": "05L",
+          "coordinate_entry": "3USP",
+          "element_count": 4
+        },
+        {
+          "component": "4IW",
+          "coordinate_entry": "7RDO",
+          "element_count": 4
+        },
+        {
+          "component": "4IZ",
+          "coordinate_entry": "7RDP",
+          "element_count": 4
+        },
+        {
+          "component": "6YR",
+          "coordinate_entry": "5FSB",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "3SZ0": [
+          "6SE",
+          "SE"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "3SZ0",
+        "residues": [
+          "6SE",
+          "SE"
+        ],
+        "source": "https://files.rcsb.org/download/3SZ0.cif.gz",
+        "path": "downloads/wwpdb/element-examples/3sz0.cif.gz",
+        "sha256": "1b031cd87bea180dbfc972d50d9bf20330dc2fe7b79a9f8656cc42faef00c20f"
+      }
+    },
+    {
+      "atomic_number": 35,
+      "symbol": "Br",
+      "ccd_component_count": 1601,
+      "ccd_candidates": [
+        {
+          "component": "BR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "6BP",
+          "coordinate_entry": "2XTH",
+          "element_count": 2
+        },
+        {
+          "component": "HG2",
+          "coordinate_entry": "1T83",
+          "element_count": 2
+        },
+        {
+          "component": "TBR",
+          "coordinate_entry": "1DD4",
+          "element_count": 2
+        },
+        {
+          "component": "202",
+          "coordinate_entry": "2D6B",
+          "element_count": 3
+        },
+        {
+          "component": "2BM",
+          "coordinate_entry": "1FZ8",
+          "element_count": 3
+        },
+        {
+          "component": "3BR",
+          "coordinate_entry": "1XVB",
+          "element_count": 3
+        },
+        {
+          "component": "4BP",
+          "coordinate_entry": "4G35",
+          "element_count": 3
+        },
+        {
+          "component": "5BR",
+          "coordinate_entry": "1XVC",
+          "element_count": 3
+        },
+        {
+          "component": "82S",
+          "coordinate_entry": "5UAP",
+          "element_count": 3
+        },
+        {
+          "component": "85D",
+          "coordinate_entry": "5UEC",
+          "element_count": 3
+        },
+        {
+          "component": "8VY",
+          "coordinate_entry": "5V2P",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "2XTH": [
+          "6BP"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "2XTH",
+        "residues": [
+          "6BP"
+        ],
+        "source": "https://files.rcsb.org/download/2XTH.cif.gz",
+        "path": "downloads/wwpdb/element-examples/2xth.cif.gz",
+        "sha256": "9ed2c38d4b24408a66754542a8b2545318aef5bcac405bc10cc873c4afe8bb5a"
+      }
+    },
+    {
+      "atomic_number": 36,
+      "symbol": "Kr",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "KR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1C61": [
+          "KR"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1C61",
+        "residues": [
+          "KR"
+        ],
+        "source": "https://files.rcsb.org/download/1C61.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1c61.cif.gz",
+        "sha256": "4459fa96acaf569ac334c55775774d5ddce1ede849a132e95768e5d8f56d70f6"
+      }
+    },
+    {
+      "atomic_number": 37,
+      "symbol": "Rb",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "RB",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1DGE": [
+          "RB"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1DGE",
+        "residues": [
+          "RB"
+        ],
+        "source": "https://files.rcsb.org/download/1DGE.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1dge.cif.gz",
+        "sha256": "716f22c7e95ba2c2b3a030ee99e8e9327db8adebc6580a37a847b3d5042a5558"
+      }
+    },
+    {
+      "atomic_number": 38,
+      "symbol": "Sr",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "SR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "OER",
+          "coordinate_entry": "4IL6",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "4IL6": [
+          "OER"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4IL6",
+        "residues": [
+          "OER"
+        ],
+        "source": "https://files.rcsb.org/download/4IL6.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4il6.cif.gz",
+        "sha256": "ea5c94e9bc48bd1ed24b0b436860b0fbd9456b317f291bd855050d39ccd4315f"
+      }
+    },
+    {
+      "atomic_number": 39,
+      "symbol": "Y",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "Y1",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "YT3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DYY",
+          "coordinate_entry": "9YW1",
+          "element_count": 5
+        },
+        {
+          "component": "YBT",
+          "coordinate_entry": "?",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YW1": [
+          "A1DYY"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YW1",
+        "residues": [
+          "A1DYY"
+        ],
+        "source": "https://files.rcsb.org/download/9YW1.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yw1.cif.gz",
+        "sha256": "2c75420f2628f30d0dbc17da2509ddeaa58a9a7e1cbbcb17374b3cb8becfc918"
+      }
+    },
+    {
+      "atomic_number": 40,
+      "symbol": "Zr",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "ZR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "ZRC",
+          "coordinate_entry": "1XC1",
+          "element_count": 3
+        },
+        {
+          "component": "ZKG",
+          "coordinate_entry": "4XYY",
+          "element_count": 4
+        },
+        {
+          "component": "ZRW",
+          "coordinate_entry": "6HYB",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "1XC1": [
+          "ZRC"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1XC1",
+        "residues": [
+          "ZRC"
+        ],
+        "source": "https://files.rcsb.org/download/1XC1.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1xc1.cif.gz",
+        "sha256": "afb6ed5525f9f0cc13b167cb04af3f204727370f57849dea617e60b2c10e7865"
+      }
+    },
+    {
+      "atomic_number": 41,
+      "symbol": "Nb",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 42,
+      "symbol": "Mo",
+      "ccd_component_count": 63,
+      "ccd_candidates": [
+        {
+          "component": "4MO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "6MO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "MO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "6LL",
+          "coordinate_entry": "4BVP",
+          "element_count": 2
+        },
+        {
+          "component": "6M0",
+          "coordinate_entry": "4F6T",
+          "element_count": 2
+        },
+        {
+          "component": "8M0",
+          "coordinate_entry": "4F6T",
+          "element_count": 2
+        },
+        {
+          "component": "FUQ",
+          "coordinate_entry": "6GX4",
+          "element_count": 2
+        },
+        {
+          "component": "FV2",
+          "coordinate_entry": "6GX4",
+          "element_count": 2
+        },
+        {
+          "component": "GUH",
+          "coordinate_entry": "6H73",
+          "element_count": 2
+        },
+        {
+          "component": "GWN",
+          "coordinate_entry": "6H74",
+          "element_count": 2
+        },
+        {
+          "component": "GX2",
+          "coordinate_entry": "6H8H",
+          "element_count": 2
+        },
+        {
+          "component": "J7Q",
+          "coordinate_entry": "6H8B",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "4BVP": [
+          "6LL",
+          "8M0",
+          "M27",
+          "MO7",
+          "MOO"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4BVP",
+        "residues": [
+          "6LL",
+          "8M0",
+          "M27",
+          "MO7",
+          "MOO"
+        ],
+        "source": "https://files.rcsb.org/download/4BVP.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4bvp.cif.gz",
+        "sha256": "df57229595a1695f0866542641bf710bbcdc0535bfd4258c572d77c5fa1439a3"
+      }
+    },
+    {
+      "atomic_number": 43,
+      "symbol": "Tc",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 44,
+      "symbol": "Ru",
+      "ccd_component_count": 137,
+      "ccd_candidates": [
+        {
+          "component": "RU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "RUO",
+          "coordinate_entry": "3ASE",
+          "element_count": 2
+        },
+        {
+          "component": "3UQ",
+          "coordinate_entry": "2MW6",
+          "element_count": 3
+        },
+        {
+          "component": "4A6",
+          "coordinate_entry": "4XUJ",
+          "element_count": 3
+        },
+        {
+          "component": "7G4",
+          "coordinate_entry": "5TOP",
+          "element_count": 3
+        },
+        {
+          "component": "NRU",
+          "coordinate_entry": "?",
+          "element_count": 3
+        },
+        {
+          "component": "R2U",
+          "coordinate_entry": "8BPU",
+          "element_count": 3
+        },
+        {
+          "component": "R3D",
+          "coordinate_entry": "8BPH",
+          "element_count": 3
+        },
+        {
+          "component": "RU1",
+          "coordinate_entry": "3WVW",
+          "element_count": 3
+        },
+        {
+          "component": "RUC",
+          "coordinate_entry": "3DD3",
+          "element_count": 3
+        },
+        {
+          "component": "0TN",
+          "coordinate_entry": "4E87",
+          "element_count": 4
+        },
+        {
+          "component": "2FJ",
+          "coordinate_entry": "2MCO",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "3ASE": [
+          "RUO"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "3ASE",
+        "residues": [
+          "RUO"
+        ],
+        "source": "https://files.rcsb.org/download/3ASE.cif.gz",
+        "path": "downloads/wwpdb/element-examples/3ase.cif.gz",
+        "sha256": "fcabbeaecfa31c62b5d0421188d805cc457321823978b65de3f33224f372ef88"
+      }
+    },
+    {
+      "atomic_number": 45,
+      "symbol": "Rh",
+      "ccd_component_count": 30,
+      "ccd_candidates": [
+        {
+          "component": "RH",
+          "coordinate_entry": "2ZUR",
+          "element_count": 1
+        },
+        {
+          "component": "RH3",
+          "coordinate_entry": "3A91",
+          "element_count": 1
+        },
+        {
+          "component": "RHF",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "1D3",
+          "coordinate_entry": "2ZUR",
+          "element_count": 3
+        },
+        {
+          "component": "D3I",
+          "coordinate_entry": "7QHR",
+          "element_count": 3
+        },
+        {
+          "component": "RHD",
+          "coordinate_entry": "165D",
+          "element_count": 3
+        },
+        {
+          "component": "VW5",
+          "coordinate_entry": "8OQG",
+          "element_count": 3
+        },
+        {
+          "component": "A1JTN",
+          "coordinate_entry": "9T05",
+          "element_count": 4
+        },
+        {
+          "component": "A1JZ3",
+          "coordinate_entry": "28MS",
+          "element_count": 4
+        },
+        {
+          "component": "D1O",
+          "coordinate_entry": "7QHR",
+          "element_count": 4
+        },
+        {
+          "component": "F3I",
+          "coordinate_entry": "7QPW",
+          "element_count": 4
+        },
+        {
+          "component": "F5I",
+          "coordinate_entry": "7QPW",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "2ZUR": [
+          "1D3",
+          "RH"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "2ZUR",
+        "residues": [
+          "1D3",
+          "RH"
+        ],
+        "source": "https://files.rcsb.org/download/2ZUR.cif.gz",
+        "path": "downloads/wwpdb/element-examples/2zur.cif.gz",
+        "sha256": "567ec9e9ff66fc9ed2ee87149eea4f382c5f5715fee282951132e276014eec73"
+      }
+    },
+    {
+      "atomic_number": 46,
+      "symbol": "Pd",
+      "ccd_component_count": 7,
+      "ccd_candidates": [
+        {
+          "component": "PD",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1J8L",
+          "coordinate_entry": "30UG",
+          "element_count": 3
+        },
+        {
+          "component": "PLL",
+          "coordinate_entry": "2ZG7",
+          "element_count": 3
+        },
+        {
+          "component": "U5U",
+          "coordinate_entry": "8J8E",
+          "element_count": 6
+        },
+        {
+          "component": "F6Q",
+          "coordinate_entry": "6GOB",
+          "element_count": 7
+        },
+        {
+          "component": "SVP",
+          "coordinate_entry": "5CSE",
+          "element_count": 8
+        },
+        {
+          "component": "SXC",
+          "coordinate_entry": "3ESC",
+          "element_count": 8
+        }
+      ],
+      "observed_examples": {
+        "30UG": [
+          "A1J8L",
+          "PD"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "30UG",
+        "residues": [
+          "A1J8L",
+          "PD"
+        ],
+        "source": "https://files.rcsb.org/download/30UG.cif.gz",
+        "path": "downloads/wwpdb/element-examples/30ug.cif.gz",
+        "sha256": "dcc78b70941932c0bf0f5bc95eb944fca143cd1e4f3e965a466b11c67f3d1ba7"
+      }
+    },
+    {
+      "atomic_number": 47,
+      "symbol": "Ag",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "AG",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "0KA",
+          "coordinate_entry": "4DHV",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "4DHV": [
+          "0KA"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4DHV",
+        "residues": [
+          "0KA"
+        ],
+        "source": "https://files.rcsb.org/download/4DHV.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4dhv.cif.gz",
+        "sha256": "cb5033fbd9c9a9eeea7666d4d642e32e6b96c6f03950bcde1cbe156c147bfed5"
+      }
+    },
+    {
+      "atomic_number": 48,
+      "symbol": "Cd",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "CD",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "10QF": [
+          "CD"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "10QF",
+        "residues": [
+          "CD"
+        ],
+        "source": "https://files.rcsb.org/download/10QF.cif.gz",
+        "path": "downloads/wwpdb/element-examples/10qf.cif.gz",
+        "sha256": "bcd0f75e40a23210786e32b4e3a534639d06261e73b82839135e016a68f2d149"
+      }
+    },
+    {
+      "atomic_number": 49,
+      "symbol": "In",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "IN",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "3ZZ",
+          "coordinate_entry": "3VTM",
+          "element_count": 5
+        },
+        {
+          "component": "7Q8",
+          "coordinate_entry": "7WZ9",
+          "element_count": 6
+        }
+      ],
+      "observed_examples": {
+        "3VTM": [
+          "3ZZ"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "3VTM",
+        "residues": [
+          "3ZZ"
+        ],
+        "source": "https://files.rcsb.org/download/3VTM.cif.gz",
+        "path": "downloads/wwpdb/element-examples/3vtm.cif.gz",
+        "sha256": "11cd6bb28311634dc0b21abdf33d3d966eb89051a64df92a5f64d64e8be77c5c"
+      }
+    },
+    {
+      "atomic_number": 50,
+      "symbol": "Sn",
+      "ccd_component_count": 8,
+      "ccd_candidates": [
+        {
+          "component": "QLT",
+          "coordinate_entry": "6ZJC",
+          "element_count": 4
+        },
+        {
+          "component": "T9T",
+          "coordinate_entry": "3KWY",
+          "element_count": 4
+        },
+        {
+          "component": "TBY",
+          "coordinate_entry": "3E94",
+          "element_count": 4
+        },
+        {
+          "component": "ZN0",
+          "coordinate_entry": "5U82",
+          "element_count": 4
+        },
+        {
+          "component": "ZN5",
+          "coordinate_entry": "5U79",
+          "element_count": 4
+        },
+        {
+          "component": "ZN6",
+          "coordinate_entry": "5U7B",
+          "element_count": 4
+        },
+        {
+          "component": "ZN8",
+          "coordinate_entry": "5U83",
+          "element_count": 4
+        },
+        {
+          "component": "HGT",
+          "coordinate_entry": "?",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "6ZJC": [
+          "QLT"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6ZJC",
+        "residues": [
+          "QLT"
+        ],
+        "source": "https://files.rcsb.org/download/6ZJC.cif.gz",
+        "path": "downloads/wwpdb/element-examples/6zjc.cif.gz",
+        "sha256": "bfdf12476addec2e09e7b4e3050bde48cf3ba310f45f97fa580b44e26cdb483c"
+      }
+    },
+    {
+      "atomic_number": 51,
+      "symbol": "Sb",
+      "ccd_component_count": 5,
+      "ccd_candidates": [
+        {
+          "component": "SB",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "118",
+          "coordinate_entry": "1EXI",
+          "element_count": 3
+        },
+        {
+          "component": "SBO",
+          "coordinate_entry": "1F48",
+          "element_count": 3
+        },
+        {
+          "component": "UJI",
+          "coordinate_entry": "8CGS",
+          "element_count": 3
+        },
+        {
+          "component": "3CG",
+          "coordinate_entry": "4U5T",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1EXI": [
+          "118"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1EXI",
+        "residues": [
+          "118"
+        ],
+        "source": "https://files.rcsb.org/download/1EXI.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1exi.cif.gz",
+        "sha256": "88b7a16bde66370d16cd7ff0300be073ad0bb71912797ef6e539835b40b94467"
+      }
+    },
+    {
+      "atomic_number": 52,
+      "symbol": "Te",
+      "ccd_component_count": 9,
+      "ccd_candidates": [
+        {
+          "component": "TE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "TE6",
+          "coordinate_entry": "3LK8",
+          "element_count": 3
+        },
+        {
+          "component": "TEW",
+          "coordinate_entry": "4OUA",
+          "element_count": 3
+        },
+        {
+          "component": "MTD",
+          "coordinate_entry": "1EL7",
+          "element_count": 4
+        },
+        {
+          "component": "A1JWF",
+          "coordinate_entry": "9S78",
+          "element_count": 5
+        },
+        {
+          "component": "OJ4",
+          "coordinate_entry": "6PGX",
+          "element_count": 6
+        },
+        {
+          "component": "TTI",
+          "coordinate_entry": "3FA1",
+          "element_count": 6
+        },
+        {
+          "component": "0I6",
+          "coordinate_entry": "7ORP",
+          "element_count": 7
+        },
+        {
+          "component": "0IC",
+          "coordinate_entry": "7ORP",
+          "element_count": 7
+        }
+      ],
+      "observed_examples": {
+        "4OUA": [
+          "TEW"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4OUA",
+        "residues": [
+          "TEW"
+        ],
+        "source": "https://files.rcsb.org/download/4OUA.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4oua.cif.gz",
+        "sha256": "85e34cfa09dc548d8be29a836e5646da56c439da2d6028cb5c507ed4a7b1b2ff"
+      }
+    },
+    {
+      "atomic_number": 53,
+      "symbol": "I",
+      "ccd_component_count": 355,
+      "ccd_candidates": [
+        {
+          "component": "I2I",
+          "coordinate_entry": "4R1T",
+          "element_count": 1
+        },
+        {
+          "component": "I3M",
+          "coordinate_entry": "3NTE",
+          "element_count": 1
+        },
+        {
+          "component": "IOD",
+          "coordinate_entry": "1QK0",
+          "element_count": 1
+        },
+        {
+          "component": "72I",
+          "coordinate_entry": "7WWN",
+          "element_count": 2
+        },
+        {
+          "component": "HGI",
+          "coordinate_entry": "1J99",
+          "element_count": 2
+        },
+        {
+          "component": "PEJ",
+          "coordinate_entry": "1TB4",
+          "element_count": 2
+        },
+        {
+          "component": "06C",
+          "coordinate_entry": "3POT",
+          "element_count": 3
+        },
+        {
+          "component": "2IB",
+          "coordinate_entry": "1GUL",
+          "element_count": 3
+        },
+        {
+          "component": "61D",
+          "coordinate_entry": "7VE3",
+          "element_count": 3
+        },
+        {
+          "component": "ETI",
+          "coordinate_entry": "1FZ9",
+          "element_count": 3
+        },
+        {
+          "component": "IBF",
+          "coordinate_entry": "3DN3",
+          "element_count": 3
+        },
+        {
+          "component": "IHD",
+          "coordinate_entry": "?",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "1CKT": [
+          "5IU"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1CKT",
+        "residues": [
+          "5IU"
+        ],
+        "source": "https://files.rcsb.org/download/1CKT.cif",
+        "path": "downloads/structures/1CKT.cif",
+        "sha256": "879537637132614c890ca5ec865f798440cda2b5d5286d44416b133e90370187"
+      }
+    },
+    {
+      "atomic_number": 54,
+      "symbol": "Xe",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "XE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1C10": [
+          "XE"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1C10",
+        "residues": [
+          "XE"
+        ],
+        "source": "https://files.rcsb.org/download/1C10.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1c10.cif.gz",
+        "sha256": "52346bcf4bb382091cf3357ea500b6c01a2a80999c9cfc1e5cbf1099b0ee140d"
+      }
+    },
+    {
+      "atomic_number": 55,
+      "symbol": "Cs",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "CS",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1AV2": [
+          "CS"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1AV2",
+        "residues": [
+          "CS"
+        ],
+        "source": "https://files.rcsb.org/download/1AV2.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1av2.cif.gz",
+        "sha256": "05125a45cb4efe91ee897b4c4e59603fe643bd5cfe3a76dfd66fc145aba776a9"
+      }
+    },
+    {
+      "atomic_number": 56,
+      "symbol": "Ba",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "BA",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1DJH": [
+          "BA"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1DJH",
+        "residues": [
+          "BA"
+        ],
+        "source": "https://files.rcsb.org/download/1DJH.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1djh.cif.gz",
+        "sha256": "8634b9f850ff32722acf1d1911cf8505d65a58be8897a90f0a9232f7e6b2c07a"
+      }
+    },
+    {
+      "atomic_number": 57,
+      "symbol": "La",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "LA",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DLA",
+          "coordinate_entry": "9YUL",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUL": [
+          "A1DLA"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUL",
+        "residues": [
+          "A1DLA"
+        ],
+        "source": "https://files.rcsb.org/download/9YUL.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yul.cif.gz",
+        "sha256": "126c340213e01f289077a8284ef25921b6e6406dbd0c5d1e641eb338f82cc85c"
+      }
+    },
+    {
+      "atomic_number": 58,
+      "symbol": "Ce",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "CE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "JGH",
+          "coordinate_entry": "6QSH",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "6QSH": [
+          "JGH"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6QSH",
+        "residues": [
+          "JGH"
+        ],
+        "source": "https://files.rcsb.org/download/6QSH.cif.gz",
+        "path": "downloads/wwpdb/element-examples/6qsh.cif.gz",
+        "sha256": "783eec1d30ff00c4503132def2bd657028fd717b3b87a3926415cf8f4f104da8"
+      }
+    },
+    {
+      "atomic_number": 59,
+      "symbol": "Pr",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "PR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "7PR",
+          "coordinate_entry": "6B41",
+          "element_count": 4
+        },
+        {
+          "component": "A1DPR",
+          "coordinate_entry": "9YUO",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "6B41": [
+          "7PR"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6B41",
+        "residues": [
+          "7PR"
+        ],
+        "source": "https://files.rcsb.org/download/6B41.cif.gz",
+        "path": "downloads/wwpdb/element-examples/6b41.cif.gz",
+        "sha256": "51a7655b0502b5b7e93d50895ea626fe7904cf4f324019af0c0ce19a90dceb2b"
+      }
+    },
+    {
+      "atomic_number": 60,
+      "symbol": "Nd",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "ND",
+          "coordinate_entry": "7O6Z",
+          "element_count": 1
+        },
+        {
+          "component": "A1DND",
+          "coordinate_entry": "9YUN",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "8FNS": [
+          "ND"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "8FNS",
+        "residues": [
+          "ND"
+        ],
+        "source": "https://files.rcsb.org/download/8FNS.cif",
+        "path": "downloads/structures/8FNS.cif",
+        "sha256": "bb593dc407de9f1d00138ea19c417a503b88bae3a2926967d53595da312b2d9f"
+      }
+    },
+    {
+      "atomic_number": 61,
+      "symbol": "Pm",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 62,
+      "symbol": "Sm",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "SM",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1A3C": [
+          "SM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1A3C",
+        "residues": [
+          "SM"
+        ],
+        "source": "https://files.rcsb.org/download/1A3C.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1a3c.cif.gz",
+        "sha256": "4c4a8b70276aec8ed6b44aeff9509def1792f1a790a65831e392b27079b4c9dd"
+      }
+    },
+    {
+      "atomic_number": 63,
+      "symbol": "Eu",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "EU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "EU3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DEU",
+          "coordinate_entry": "9YUI",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUI": [
+          "A1DEU"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUI",
+        "residues": [
+          "A1DEU"
+        ],
+        "source": "https://files.rcsb.org/download/9YUI.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yui.cif.gz",
+        "sha256": "bbca017e0160762d48f85702221e39b758d5b077bcf0788547a802c18e97e034"
+      }
+    },
+    {
+      "atomic_number": 64,
+      "symbol": "Gd",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "GD",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "GD3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DGD",
+          "coordinate_entry": "9YUJ",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUJ": [
+          "A1DGD"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUJ",
+        "residues": [
+          "A1DGD"
+        ],
+        "source": "https://files.rcsb.org/download/9YUJ.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yuj.cif.gz",
+        "sha256": "372b91a05fbe748d86a4f6605f1f538dde46393a9470e3f1b5d9d9cac67fb621"
+      }
+    },
+    {
+      "atomic_number": 65,
+      "symbol": "Tb",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "TB",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "7MT",
+          "coordinate_entry": "5MF2",
+          "element_count": 5
+        },
+        {
+          "component": "A1DTB",
+          "coordinate_entry": "9YVU",
+          "element_count": 5
+        },
+        {
+          "component": "WRT",
+          "coordinate_entry": "8P2Q",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "5MF2": [
+          "7MT",
+          "TB"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "5MF2",
+        "residues": [
+          "7MT",
+          "TB"
+        ],
+        "source": "https://files.rcsb.org/download/5MF2.cif.gz",
+        "path": "downloads/wwpdb/element-examples/5mf2.cif.gz",
+        "sha256": "74d346138c286297b2ea3dc159da914c020c87c83005dcc27de12b50355965a9"
+      }
+    },
+    {
+      "atomic_number": 66,
+      "symbol": "Dy",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "DY",
+          "coordinate_entry": "4LL7",
+          "element_count": 1
+        },
+        {
+          "component": "A1DDY",
+          "coordinate_entry": "9YUG",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "4LL7": [
+          "DY"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4LL7",
+        "residues": [
+          "DY"
+        ],
+        "source": "https://files.rcsb.org/download/4LL7.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4ll7.cif.gz",
+        "sha256": "266daec33437fb3880bc10a02e2301f80c901b9b6244033e2df4f5768d4185eb"
+      }
+    },
+    {
+      "atomic_number": 67,
+      "symbol": "Ho",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "HO",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "HO3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DHO",
+          "coordinate_entry": "9YUK",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUK": [
+          "A1DHO"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUK",
+        "residues": [
+          "A1DHO"
+        ],
+        "source": "https://files.rcsb.org/download/9YUK.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yuk.cif.gz",
+        "sha256": "04d5c7cb8bae943de2a7e7ea283e4b75453de7a9c885de78a7fd049564e85723"
+      }
+    },
+    {
+      "atomic_number": 68,
+      "symbol": "Er",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "ER3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DER",
+          "coordinate_entry": "9YUH",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUH": [
+          "A1DER",
+          "ER3"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUH",
+        "residues": [
+          "A1DER",
+          "ER3"
+        ],
+        "source": "https://files.rcsb.org/download/9YUH.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yuh.cif.gz",
+        "sha256": "d6b2936d60d3988cfd810adcd57662cec0ec8fc7d221525aeaf15c427bf4b570"
+      }
+    },
+    {
+      "atomic_number": 69,
+      "symbol": "Tm",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "A1DTM",
+          "coordinate_entry": "9YVQ",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YVQ": [
+          "A1DTM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YVQ",
+        "residues": [
+          "A1DTM"
+        ],
+        "source": "https://files.rcsb.org/download/9YVQ.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yvq.cif.gz",
+        "sha256": "a2006683a45cfbeff549caa0add009eddd018f8a614d0f5ca32287e557201fcc"
+      }
+    },
+    {
+      "atomic_number": 70,
+      "symbol": "Yb",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "YB",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "YB2",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "T7K",
+          "coordinate_entry": "7BAY",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "7BAY": [
+          "T7K"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "7BAY",
+        "residues": [
+          "T7K"
+        ],
+        "source": "https://files.rcsb.org/download/7BAY.cif.gz",
+        "path": "downloads/wwpdb/element-examples/7bay.cif.gz",
+        "sha256": "10ae83fbb4668a1bf8b7e92322150cde8c75c434ebbaa692b8967f0cfb105e3e"
+      }
+    },
+    {
+      "atomic_number": 71,
+      "symbol": "Lu",
+      "ccd_component_count": 3,
+      "ccd_candidates": [
+        {
+          "component": "LU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "A1DLU",
+          "coordinate_entry": "9YUM",
+          "element_count": 5
+        },
+        {
+          "component": "K93",
+          "coordinate_entry": "7ZU8",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "9YUM": [
+          "A1DLU"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "9YUM",
+        "residues": [
+          "A1DLU"
+        ],
+        "source": "https://files.rcsb.org/download/9YUM.cif.gz",
+        "path": "downloads/wwpdb/element-examples/9yum.cif.gz",
+        "sha256": "53d5bccbb43bbea16dde6d7f37ad7c7086e5ca5a50c0201dc09eeef98ec47742"
+      }
+    },
+    {
+      "atomic_number": 72,
+      "symbol": "Hf",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "HF5",
+          "coordinate_entry": "1O7T",
+          "element_count": 3
+        },
+        {
+          "component": "HF3",
+          "coordinate_entry": "1O7T",
+          "element_count": 4
+        },
+        {
+          "component": "HFW",
+          "coordinate_entry": "5FHW",
+          "element_count": 4
+        },
+        {
+          "component": "PHF",
+          "coordinate_entry": "1O7T",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1O7T": [
+          "HF3",
+          "HF5",
+          "PHF"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1O7T",
+        "residues": [
+          "HF3",
+          "HF5",
+          "PHF"
+        ],
+        "source": "https://files.rcsb.org/download/1O7T.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1o7t.cif.gz",
+        "sha256": "d03166f470c914a7416ffcdf8e676319d0397e876b1012f0ea588f9ea65b7ffc"
+      }
+    },
+    {
+      "atomic_number": 73,
+      "symbol": "Ta",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "TA0",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "TBR",
+          "coordinate_entry": "1DD4",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "1DD4": [
+          "TBR"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1DD4",
+        "residues": [
+          "TBR"
+        ],
+        "source": "https://files.rcsb.org/download/1DD4.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1dd4.cif.gz",
+        "sha256": "ea706a176d0321a2fac11b4f5b4c08ec3a6c193cf612b2ecc53ecbcb859690c7"
+      }
+    },
+    {
+      "atomic_number": 74,
+      "symbol": "W",
+      "ccd_component_count": 38,
+      "ccd_candidates": [
+        {
+          "component": "W",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "E43",
+          "coordinate_entry": "4BVO",
+          "element_count": 2
+        },
+        {
+          "component": "IHW",
+          "coordinate_entry": "7Z5J",
+          "element_count": 2
+        },
+        {
+          "component": "IV9",
+          "coordinate_entry": "7Z5J",
+          "element_count": 2
+        },
+        {
+          "component": "IWL",
+          "coordinate_entry": "7Z5J",
+          "element_count": 2
+        },
+        {
+          "component": "IWO",
+          "coordinate_entry": "7Z5J",
+          "element_count": 2
+        },
+        {
+          "component": "IWZ",
+          "coordinate_entry": "7Z5J",
+          "element_count": 2
+        },
+        {
+          "component": "WO3",
+          "coordinate_entry": "?",
+          "element_count": 2
+        },
+        {
+          "component": "WO4",
+          "coordinate_entry": "1ATG",
+          "element_count": 2
+        },
+        {
+          "component": "2I2",
+          "coordinate_entry": "7OVS",
+          "element_count": 3
+        },
+        {
+          "component": "IR0",
+          "coordinate_entry": "8PRO",
+          "element_count": 3
+        },
+        {
+          "component": "KEG",
+          "coordinate_entry": "1N7D",
+          "element_count": 3
+        }
+      ],
+      "observed_examples": {
+        "4BVO": [
+          "E43"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4BVO",
+        "residues": [
+          "E43"
+        ],
+        "source": "https://files.rcsb.org/download/4BVO.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4bvo.cif.gz",
+        "sha256": "47ce325993313f0f945baa358ca512334c94b2c6c5fd8ac30631dddf1bd00135"
+      }
+    },
+    {
+      "atomic_number": 75,
+      "symbol": "Re",
+      "ccd_component_count": 13,
+      "ccd_candidates": [
+        {
+          "component": "RE",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "REO",
+          "coordinate_entry": "1HNU",
+          "element_count": 2
+        },
+        {
+          "component": "RHE",
+          "coordinate_entry": "3LYA",
+          "element_count": 2
+        },
+        {
+          "component": "QEB",
+          "coordinate_entry": "6RO5",
+          "element_count": 3
+        },
+        {
+          "component": "KBW",
+          "coordinate_entry": "6RO3",
+          "element_count": 4
+        },
+        {
+          "component": "RRE",
+          "coordinate_entry": "6RO3",
+          "element_count": 4
+        },
+        {
+          "component": "FYT",
+          "coordinate_entry": "1I53",
+          "element_count": 5
+        },
+        {
+          "component": "REI",
+          "coordinate_entry": "3QE8",
+          "element_count": 5
+        },
+        {
+          "component": "REJ",
+          "coordinate_entry": "3QNG",
+          "element_count": 5
+        },
+        {
+          "component": "REP",
+          "coordinate_entry": "1JZI",
+          "element_count": 5
+        },
+        {
+          "component": "REQ",
+          "coordinate_entry": "4K9J",
+          "element_count": 5
+        },
+        {
+          "component": "VHL",
+          "coordinate_entry": "8QCU",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "1HNU": [
+          "REO"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1HNU",
+        "residues": [
+          "REO"
+        ],
+        "source": "https://files.rcsb.org/download/1HNU.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1hnu.cif.gz",
+        "sha256": "99b054acd3f1daec71defbbe5ad9d2f715eb3f7cb26b79caf14c2d9c3d747e76"
+      }
+    },
+    {
+      "atomic_number": 76,
+      "symbol": "Os",
+      "ccd_component_count": 10,
+      "ccd_candidates": [
+        {
+          "component": "OS",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "OS4",
+          "coordinate_entry": "1Z2M",
+          "element_count": 1
+        },
+        {
+          "component": "OHX",
+          "coordinate_entry": "3O2Z",
+          "element_count": 3
+        },
+        {
+          "component": "8WV",
+          "coordinate_entry": "5V4I",
+          "element_count": 4
+        },
+        {
+          "component": "DOS",
+          "coordinate_entry": "1JZJ",
+          "element_count": 4
+        },
+        {
+          "component": "LOS",
+          "coordinate_entry": "1JZJ",
+          "element_count": 4
+        },
+        {
+          "component": "DWC",
+          "coordinate_entry": "3BWF",
+          "element_count": 5
+        },
+        {
+          "component": "O1N",
+          "coordinate_entry": "6PLA",
+          "element_count": 5
+        },
+        {
+          "component": "ELJ",
+          "coordinate_entry": "4J8U",
+          "element_count": 6
+        },
+        {
+          "component": "1MK",
+          "coordinate_entry": "4J8W",
+          "element_count": 7
+        }
+      ],
+      "observed_examples": {
+        "1Z2M": [
+          "OS4"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1Z2M",
+        "residues": [
+          "OS4"
+        ],
+        "source": "https://files.rcsb.org/download/1Z2M.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1z2m.cif.gz",
+        "sha256": "7ef3419c17c841b0d42a3bec50a9340f87186442daea98f270949307be12744e"
+      }
+    },
+    {
+      "atomic_number": 77,
+      "symbol": "Ir",
+      "ccd_component_count": 29,
+      "ccd_candidates": [
+        {
+          "component": "IR",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "IR3",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "IRI",
+          "coordinate_entry": "1ICG",
+          "element_count": 3
+        },
+        {
+          "component": "RIR",
+          "coordinate_entry": "5E1U",
+          "element_count": 3
+        },
+        {
+          "component": "2T8",
+          "coordinate_entry": "4N9R",
+          "element_count": 5
+        },
+        {
+          "component": "HIR",
+          "coordinate_entry": "7UOR",
+          "element_count": 5
+        },
+        {
+          "component": "OT1",
+          "coordinate_entry": "6PLB",
+          "element_count": 5
+        },
+        {
+          "component": "WZN",
+          "coordinate_entry": "8EWD",
+          "element_count": 5
+        },
+        {
+          "component": "X0E",
+          "coordinate_entry": "8EWE",
+          "element_count": 5
+        },
+        {
+          "component": "X1C",
+          "coordinate_entry": "8EWL",
+          "element_count": 5
+        },
+        {
+          "component": "X2B",
+          "coordinate_entry": "8EWQ",
+          "element_count": 5
+        },
+        {
+          "component": "IRQ",
+          "coordinate_entry": "7YLK",
+          "element_count": 6
+        }
+      ],
+      "observed_examples": {
+        "1ICG": [
+          "IRI"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1ICG",
+        "residues": [
+          "IRI"
+        ],
+        "source": "https://files.rcsb.org/download/1ICG.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1icg.cif.gz",
+        "sha256": "b2ddc017a4c583458ed778625dace9a10062e7baed8ce724ec879e1895fee045"
+      }
+    },
+    {
+      "atomic_number": 78,
+      "symbol": "Pt",
+      "ccd_component_count": 50,
+      "ccd_candidates": [
+        {
+          "component": "PT",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "PT4",
+          "coordinate_entry": "1Y73",
+          "element_count": 1
+        },
+        {
+          "component": "6BP",
+          "coordinate_entry": "2XTH",
+          "element_count": 2
+        },
+        {
+          "component": "PC4",
+          "coordinate_entry": "2FYF",
+          "element_count": 2
+        },
+        {
+          "component": "3G0",
+          "coordinate_entry": "4QZQ",
+          "element_count": 3
+        },
+        {
+          "component": "1PT",
+          "coordinate_entry": "1PG9",
+          "element_count": 4
+        },
+        {
+          "component": "9F0",
+          "coordinate_entry": "5Z8F",
+          "element_count": 4
+        },
+        {
+          "component": "A71",
+          "coordinate_entry": "2DYW",
+          "element_count": 4
+        },
+        {
+          "component": "CPT",
+          "coordinate_entry": "1A2E",
+          "element_count": 4
+        },
+        {
+          "component": "DLO",
+          "coordinate_entry": "2DYW",
+          "element_count": 4
+        },
+        {
+          "component": "DW5",
+          "coordinate_entry": "6F60",
+          "element_count": 4
+        },
+        {
+          "component": "H9C",
+          "coordinate_entry": "7DJU",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1CKT": [
+          "CPT"
+        ],
+        "2I6Z": [
+          "CPT"
+        ],
+        "7V3T": [
+          "5L1"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1CKT",
+        "residues": [
+          "CPT"
+        ],
+        "source": "https://files.rcsb.org/download/1CKT.cif",
+        "path": "downloads/structures/1CKT.cif",
+        "sha256": "879537637132614c890ca5ec865f798440cda2b5d5286d44416b133e90370187"
+      }
+    },
+    {
+      "atomic_number": 79,
+      "symbol": "Au",
+      "ccd_component_count": 14,
+      "ccd_candidates": [
+        {
+          "component": "AU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "AU3",
+          "coordinate_entry": "1N8N",
+          "element_count": 1
+        },
+        {
+          "component": "2ES",
+          "coordinate_entry": "7PV5",
+          "element_count": 2
+        },
+        {
+          "component": "AUC",
+          "coordinate_entry": "1HUG",
+          "element_count": 3
+        },
+        {
+          "component": "AUF",
+          "coordinate_entry": "5DNN",
+          "element_count": 4
+        },
+        {
+          "component": "FTQ",
+          "coordinate_entry": "6H5R",
+          "element_count": 4
+        },
+        {
+          "component": "51O",
+          "coordinate_entry": "5CCW",
+          "element_count": 5
+        },
+        {
+          "component": "6O0",
+          "coordinate_entry": "5JVX",
+          "element_count": 5
+        },
+        {
+          "component": "AUZ",
+          "coordinate_entry": "5MVB",
+          "element_count": 5
+        },
+        {
+          "component": "I6K",
+          "coordinate_entry": "7QVQ",
+          "element_count": 5
+        },
+        {
+          "component": "MYQ",
+          "coordinate_entry": "2ATO",
+          "element_count": 5
+        },
+        {
+          "component": "A1IRM",
+          "coordinate_entry": "9H10",
+          "element_count": 7
+        }
+      ],
+      "observed_examples": {
+        "1N8N": [
+          "AU3"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1N8N",
+        "residues": [
+          "AU3"
+        ],
+        "source": "https://files.rcsb.org/download/1N8N.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1n8n.cif.gz",
+        "sha256": "c1ca17b237d811c6fa2c11e416b8380e6150b262d26d598e06fd8115a0982ff4"
+      }
+    },
+    {
+      "atomic_number": 80,
+      "symbol": "Hg",
+      "ccd_component_count": 18,
+      "ccd_candidates": [
+        {
+          "component": "HG",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "HGN",
+          "coordinate_entry": "6BRI",
+          "element_count": 1
+        },
+        {
+          "component": "72I",
+          "coordinate_entry": "7WWN",
+          "element_count": 2
+        },
+        {
+          "component": "HG2",
+          "coordinate_entry": "1T83",
+          "element_count": 2
+        },
+        {
+          "component": "HGI",
+          "coordinate_entry": "1J99",
+          "element_count": 2
+        },
+        {
+          "component": "EMC",
+          "coordinate_entry": "1CJX",
+          "element_count": 3
+        },
+        {
+          "component": "MMC",
+          "coordinate_entry": "1BIC",
+          "element_count": 3
+        },
+        {
+          "component": "PHG",
+          "coordinate_entry": "1CZS",
+          "element_count": 3
+        },
+        {
+          "component": "HGB",
+          "coordinate_entry": "2AW1",
+          "element_count": 4
+        },
+        {
+          "component": "MAC",
+          "coordinate_entry": "1XZB",
+          "element_count": 4
+        },
+        {
+          "component": "MBO",
+          "coordinate_entry": "1DR6",
+          "element_count": 4
+        },
+        {
+          "component": "BE7",
+          "coordinate_entry": "?",
+          "element_count": 5
+        }
+      ],
+      "observed_examples": {
+        "6BRI": [
+          "HG",
+          "HGI",
+          "HGN"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "6BRI",
+        "residues": [
+          "HG",
+          "HGI",
+          "HGN"
+        ],
+        "source": "https://files.rcsb.org/download/6BRI.cif.gz",
+        "path": "downloads/wwpdb/element-examples/6bri.cif.gz",
+        "sha256": "5095f8732f73e9e859675216dab2b52cd47972584375adddd979fc47123cdc32"
+      }
+    },
+    {
+      "atomic_number": 81,
+      "symbol": "Tl",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "TL",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "1F1H": [
+          "TL"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1F1H",
+        "residues": [
+          "TL"
+        ],
+        "source": "https://files.rcsb.org/download/1F1H.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1f1h.cif.gz",
+        "sha256": "451d473809c4dbdba34ab0ec6815e175bd5042737ec909e43108595ac63c328d"
+      }
+    },
+    {
+      "atomic_number": 82,
+      "symbol": "Pb",
+      "ccd_component_count": 4,
+      "ccd_candidates": [
+        {
+          "component": "PB",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "PBM",
+          "coordinate_entry": "1TIF",
+          "element_count": 3
+        },
+        {
+          "component": "ZN7",
+          "coordinate_entry": "5U7C",
+          "element_count": 4
+        },
+        {
+          "component": "ZN9",
+          "coordinate_entry": "5U88",
+          "element_count": 4
+        }
+      ],
+      "observed_examples": {
+        "1TIF": [
+          "PBM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "1TIF",
+        "residues": [
+          "PBM"
+        ],
+        "source": "https://files.rcsb.org/download/1TIF.cif.gz",
+        "path": "downloads/wwpdb/element-examples/1tif.cif.gz",
+        "sha256": "387abde7b048ef57cc2c747f6c7b0f535de57d305bd8453966eda98276d4a18f"
+      }
+    },
+    {
+      "atomic_number": 83,
+      "symbol": "Bi",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "BS3",
+          "coordinate_entry": "3TPH",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "4H0W": [
+          "BS3"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4H0W",
+        "residues": [
+          "BS3"
+        ],
+        "source": "https://files.rcsb.org/download/4H0W.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4h0w.cif.gz",
+        "sha256": "0913c0b5d91da379941d0f9a56a9161419cfa2949dcacb9bee9c31b984980951"
+      }
+    },
+    {
+      "atomic_number": 84,
+      "symbol": "Po",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 85,
+      "symbol": "At",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 86,
+      "symbol": "Rn",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 87,
+      "symbol": "Fr",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 88,
+      "symbol": "Ra",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 89,
+      "symbol": "Ac",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "ZTM",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "8UZ9": [
+          "ZTM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "8UZ9",
+        "residues": [
+          "ZTM"
+        ],
+        "source": "https://files.rcsb.org/download/8UZ9.cif.gz",
+        "path": "downloads/wwpdb/element-examples/8uz9.cif.gz",
+        "sha256": "d120d91c5a89a76b8e1ca831cec501fa8f7c13282daf327c2ac7c43291768464"
+      }
+    },
+    {
+      "atomic_number": 90,
+      "symbol": "Th",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "TH",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "4ZFX": [
+          "TH"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4ZFX",
+        "residues": [
+          "TH"
+        ],
+        "source": "https://files.rcsb.org/download/4ZFX.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4zfx.cif.gz",
+        "sha256": "85ba49c2a0b1b8e6ab64d4d23b21ed752c69fa0e80085bb7cc0a9ae46417cd64"
+      }
+    },
+    {
+      "atomic_number": 91,
+      "symbol": "Pa",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 92,
+      "symbol": "U",
+      "ccd_component_count": 2,
+      "ccd_candidates": [
+        {
+          "component": "U1",
+          "coordinate_entry": "?",
+          "element_count": 1
+        },
+        {
+          "component": "IUM",
+          "coordinate_entry": "2OLB",
+          "element_count": 2
+        }
+      ],
+      "observed_examples": {
+        "2OLB": [
+          "IUM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "2OLB",
+        "residues": [
+          "IUM"
+        ],
+        "source": "https://files.rcsb.org/download/2OLB.cif.gz",
+        "path": "downloads/wwpdb/element-examples/2olb.cif.gz",
+        "sha256": "0241c2d22790d24bf2a71e78c651217b25330c07209ddcc3b96730436de529e5"
+      }
+    },
+    {
+      "atomic_number": 93,
+      "symbol": "Np",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 94,
+      "symbol": "Pu",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "4PU",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "4ZHD": [
+          "4PU"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4ZHD",
+        "residues": [
+          "4PU"
+        ],
+        "source": "https://files.rcsb.org/download/4ZHD.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4zhd.cif.gz",
+        "sha256": "014c25dce5209092a9a32772e3aa64492ef0a74b3beb5be611e1d75669afdba2"
+      }
+    },
+    {
+      "atomic_number": 95,
+      "symbol": "Am",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "AM",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "4ZHG": [
+          "AM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4ZHG",
+        "residues": [
+          "AM"
+        ],
+        "source": "https://files.rcsb.org/download/4ZHG.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4zhg.cif.gz",
+        "sha256": "60a6f88262ef460984204b6735fd122ce2053563febfe86bebae21a9cc18e84c"
+      }
+    },
+    {
+      "atomic_number": 96,
+      "symbol": "Cm",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "ZCM",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "4ZHF": [
+          "ZCM"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "4ZHF",
+        "residues": [
+          "ZCM"
+        ],
+        "source": "https://files.rcsb.org/download/4ZHF.cif.gz",
+        "path": "downloads/wwpdb/element-examples/4zhf.cif.gz",
+        "sha256": "69638ff85b518d109324fbeee1af388f4f99fda4a82d0ffbb8100bfa9a47a9a8"
+      }
+    },
+    {
+      "atomic_number": 97,
+      "symbol": "Bk",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 98,
+      "symbol": "Cf",
+      "ccd_component_count": 1,
+      "ccd_candidates": [
+        {
+          "component": "CF",
+          "coordinate_entry": "?",
+          "element_count": 1
+        }
+      ],
+      "observed_examples": {
+        "5KIC": [
+          "CF"
+        ]
+      },
+      "coordinate_evidence": {
+        "entry": "5KIC",
+        "residues": [
+          "CF"
+        ],
+        "source": "https://files.rcsb.org/download/5KIC.cif.gz",
+        "path": "downloads/wwpdb/element-examples/5kic.cif.gz",
+        "sha256": "a829efec978dfa5afba3539e60532ef056b9b1887e7d93f0d09d57c683b3ce55"
+      }
+    },
+    {
+      "atomic_number": 99,
+      "symbol": "Es",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 100,
+      "symbol": "Fm",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 101,
+      "symbol": "Md",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 102,
+      "symbol": "No",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 103,
+      "symbol": "Lr",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 104,
+      "symbol": "Rf",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 105,
+      "symbol": "Db",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 106,
+      "symbol": "Sg",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 107,
+      "symbol": "Bh",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 108,
+      "symbol": "Hs",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 109,
+      "symbol": "Mt",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 110,
+      "symbol": "Ds",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 111,
+      "symbol": "Rg",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 112,
+      "symbol": "Cn",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 113,
+      "symbol": "Nh",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 114,
+      "symbol": "Fl",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 115,
+      "symbol": "Mc",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 116,
+      "symbol": "Lv",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 117,
+      "symbol": "Ts",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    },
+    {
+      "atomic_number": 118,
+      "symbol": "Og",
+      "ccd_component_count": 0,
+      "ccd_candidates": [],
+      "observed_examples": {}
+    }
+  ],
+  "coordinate_search": {
+    "service": "https://search.rcsb.org/rcsbsearch/v2/query",
+    "minimum_occupancy": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 1859,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "4a8589d25ddae0a47855979675bf909db62617a586dd5efff3cf76a77233b281",
+  "checkpoint_sha256": "dc58f7d260ded2c56dbc67d3b55377fd7648c4b65ea2fdd77300667a45fe0aad",
+  "energy_sha256": "e75562eac9794802ac6da6cc280341f9fd730791bc5eb37bf3461bca61d1e8f1",
+  "topology_sha256": "9bbcffc8e900e4c7613eb362d079d814a4a845e1d3ca68c1ad4c9722b71023f8",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -26963.254214534474,
+    "Temperature": 300.149408582418,
+    "Pressure": 8.943028841158853,
+    "Density": 1015.9570036823176
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/proposal-p0-9xEHbE/dms-charmm-native/md/trajectory-qc.json"
+  }
+}

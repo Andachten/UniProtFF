@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "molecule": "neutral ethanol (RCSB CCD EOH; native CHARMM residue ETOH)",
+  "quantum": "ORCA 6.1.1 HF/6-31G* gas-phase ESP, B3LYP/def2-SVP optimized geometries",
+  "metric_scope": "fixed point-charge predictions on identical exposed ORCA grids per geometry",
+  "guessed_equivalent_name_groups": [
+    [
+      "H11",
+      "H12",
+      "H13"
+    ],
+    [
+      "H21",
+      "H22"
+    ]
+  ],
+  "frames": {
+    "0001": {
+      "source": {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/qm/conformers/0001/esp/attempts/0001/esp.json",
+        "sha256": "72546ad86013d104184a10b0b99ae88125f34da5ee23c477b4c5f8ecf10aac5d"
+      },
+      "grid_points": 677,
+      "C_C_O_H_dihedral_degrees": -61.514485569157806
+    },
+    "0002": {
+      "source": {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/qm/conformers/0002/esp/attempts/0001/esp.json",
+        "sha256": "77af0c24a793a1f1d3172d792b9ea22197083321953f6aa65f96dce8aa047a67"
+      },
+      "grid_points": 682,
+      "C_C_O_H_dihedral_degrees": -61.68903273932263
+    },
+    "trans": {
+      "source": {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/esp-comparison/trans-esp/attempts/0001/esp.json",
+        "sha256": "bb61770f1f643af1836428bf6ca5e2f653bc27e47739720b3825b490b239f635"
+      },
+      "grid_points": 676,
+      "C_C_O_H_dihedral_degrees": -179.29756848434417,
+      "optimization": {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/esp-comparison/trans-opt-freq/result.json",
+        "sha256": "12d79ede30463ec3fdcb2281101e9aefbf4df4b4ac6765ec0526ae449abd7847"
+      },
+      "B3LYP_def2_SVP_energy_hartree": -154.82817266897888
+    }
+  },
+  "models": {
+    "CGenFF_5_official_ETOH": {
+      "charges_e": {
+        "C1": -0.27,
+        "C2": 0.05,
+        "O1": -0.65,
+        "H11": 0.09,
+        "H12": 0.09,
+        "H13": 0.09,
+        "H21": 0.09,
+        "H22": 0.09,
+        "H1": 0.42
+      },
+      "fitted_grids": [],
+      "sources": [
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf",
+          "sha256": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069"
+        },
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/eoh-cgenff.xml",
+          "sha256": "c55844ca756d336cd771b8333daeac3004505931c0939cc776edd0ff4e2f6f37"
+        },
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/charmm36m/case-report.json",
+          "sha256": "7a9ab20c15b8ddb0bd52f7f4d3f4b6a3235943b13a90dc01fce9f86d05163ed1"
+        }
+      ],
+      "RESP_diagnostics": null,
+      "ESP_errors": {
+        "0001": {
+          "rmse_au": 0.003732420698757855,
+          "mae_au": 0.002981876706149553,
+          "relative_rmse_pct": 26.11033325011537
+        },
+        "0002": {
+          "rmse_au": 0.003806513682039417,
+          "mae_au": 0.002978274498378569,
+          "relative_rmse_pct": 26.653661969680098
+        },
+        "trans": {
+          "rmse_au": 0.004231050970244789,
+          "mae_au": 0.003271850737426928,
+          "relative_rmse_pct": 31.361236376512487
+        }
+      }
+    },
+    "RESP_one_grid_0001": {
+      "charges_e": {
+        "C1": -0.14696443574594872,
+        "C2": 0.33869607147884534,
+        "O1": -0.6401967614306987,
+        "H11": 0.033816070236888804,
+        "H12": 0.03381607023688886,
+        "H13": 0.033816070236888957,
+        "H21": -0.015315510905958105,
+        "H22": -0.015315510905958087,
+        "H1": 0.3776479367990517
+      },
+      "fitted_grids": [
+        "0001"
+      ],
+      "sources": [
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/qm/conformers/0001/esp/attempts/0001/esp.json",
+          "sha256": "72546ad86013d104184a10b0b99ae88125f34da5ee23c477b4c5f8ecf10aac5d"
+        }
+      ],
+      "RESP_diagnostics": {
+        "method": "multi-conformer RESP",
+        "calibration_source": null,
+        "conformers": 1,
+        "free_parameter_rank": 5,
+        "condition_number": 37.65654724607758,
+        "net_charge_e": 5.551115123125783e-17,
+        "max_constraint_error_e": 1.5265566588595902e-16,
+        "cap_groups": [],
+        "anchor_charges_e": {},
+        "resp_restraint": {
+          "strength": 0.0005,
+          "tightness_e": 0.1,
+          "include_hydrogen": false
+        },
+        "datasets": [
+          {
+            "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+            "points": 677,
+            "scale": 1.0,
+            "kind": "esp",
+            "rmse_au": 0.0027200092713078154
+          }
+        ]
+      },
+      "ESP_errors": {
+        "0001": {
+          "rmse_au": 0.0027200092713078154,
+          "mae_au": 0.0020961685971671437,
+          "relative_rmse_pct": 19.02795913142535
+        },
+        "0002": {
+          "rmse_au": 0.0027233042185582745,
+          "mae_au": 0.0020737265069855695,
+          "relative_rmse_pct": 19.06890034956255
+        },
+        "trans": {
+          "rmse_au": 0.0027582824173811547,
+          "mae_au": 0.002107834100083184,
+          "relative_rmse_pct": 20.444836872211916
+        }
+      }
+    },
+    "RESP_one_grid_0002": {
+      "charges_e": {
+        "C1": -0.15421151397742688,
+        "C2": 0.35265097043883936,
+        "O1": -0.6402757969916649,
+        "H11": 0.03478680414109574,
+        "H12": 0.03478680414109579,
+        "H13": 0.03478680414109589,
+        "H21": -0.019079993518967532,
+        "H22": -0.019079993518967518,
+        "H1": 0.37563591514490013
+      },
+      "fitted_grids": [
+        "0002"
+      ],
+      "sources": [
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/qm/conformers/0002/esp/attempts/0001/esp.json",
+          "sha256": "77af0c24a793a1f1d3172d792b9ea22197083321953f6aa65f96dce8aa047a67"
+        }
+      ],
+      "RESP_diagnostics": {
+        "method": "multi-conformer RESP",
+        "calibration_source": null,
+        "conformers": 1,
+        "free_parameter_rank": 5,
+        "condition_number": 38.01687010518723,
+        "net_charge_e": 0.0,
+        "max_constraint_error_e": 1.5265566588595902e-16,
+        "cap_groups": [],
+        "anchor_charges_e": {},
+        "resp_restraint": {
+          "strength": 0.0005,
+          "tightness_e": 0.1,
+          "include_hydrogen": false
+        },
+        "datasets": [
+          {
+            "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+            "points": 682,
+            "scale": 1.0,
+            "kind": "esp",
+            "rmse_au": 0.0027166565306202903
+          }
+        ]
+      },
+      "ESP_errors": {
+        "0001": {
+          "rmse_au": 0.0027160186705244395,
+          "mae_au": 0.002095345226533799,
+          "relative_rmse_pct": 19.000042686648165
+        },
+        "0002": {
+          "rmse_au": 0.0027166565306202903,
+          "mae_au": 0.002072023203766856,
+          "relative_rmse_pct": 19.022352447209023
+        },
+        "trans": {
+          "rmse_au": 0.002741575552857864,
+          "mae_au": 0.0021036491376985895,
+          "relative_rmse_pct": 20.32100288129335
+        }
+      }
+    },
+    "RESP_existing_two_grids": {
+      "charges_e": {
+        "C1": -0.20868294308406526,
+        "C2": 0.4004231281560924,
+        "O1": -0.6511733258733443,
+        "H11": 0.04684342095491241,
+        "H12": 0.04684342095491249,
+        "H13": 0.04684342095491256,
+        "H21": -0.028929671247328703,
+        "H22": -0.028929671247328696,
+        "H1": 0.3767622204312373
+      },
+      "fitted_grids": [
+        "0001",
+        "0002"
+      ],
+      "sources": [
+        {
+          "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/inputs/ff19sb-qm-fit.json",
+          "sha256": "1712eaefab61e098245cfb3f296107ab9f28f87d297090dd6d2a69b3f27dce50"
+        }
+      ],
+      "RESP_diagnostics": {
+        "method": "multi-conformer RESP",
+        "calibration_source": null,
+        "conformers": 2,
+        "free_parameter_rank": 5,
+        "condition_number": 37.82648835186703,
+        "net_charge_e": 2.220446049250313e-16,
+        "max_constraint_error_e": 1.6653345369377348e-16,
+        "cap_groups": [],
+        "anchor_charges_e": {},
+        "resp_restraint": {
+          "strength": 0.0005,
+          "tightness_e": 0.1,
+          "include_hydrogen": false
+        },
+        "datasets": [
+          {
+            "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+            "points": 677,
+            "scale": 1.0,
+            "kind": "esp",
+            "rmse_au": 0.0026958679889526604
+          },
+          {
+            "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
+            "points": 682,
+            "scale": 1.0,
+            "kind": "esp",
+            "rmse_au": 0.0026952244071464064
+          }
+        ]
+      },
+      "ESP_errors": {
+        "0001": {
+          "rmse_au": 0.0026958679889526604,
+          "mae_au": 0.0020513785622614665,
+          "relative_rmse_pct": 18.859077598968952
+        },
+        "0002": {
+          "rmse_au": 0.0026952244071464064,
+          "mae_au": 0.002028892079733638,
+          "relative_rmse_pct": 18.872282167136028
+        },
+        "trans": {
+          "rmse_au": 0.0027276429390284576,
+          "mae_au": 0.0020832505303303344,
+          "relative_rmse_pct": 20.217732086703656
+        }
+      }
+    }
+  },
+  "source_cluster": {
+    "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-10ns/ligand/qm/cluster.json",
+    "sha256": "a7a936cab0aefb61b1524daa5ad837f170a65a34d0f8aa18450c7e204e0da8b1"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "cofactor": "nadh",
+  "native_solute_charge_e": -1.999999989024437,
+  "native_input": {
+    "water_model": "OPC",
+    "water_molecules": 2211,
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nadh/ff19sb/native/solvated.inpcrd",
+    "model": 1,
+    "forcefield_xml": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nadh/ff19sb/native/solvated.prmtop",
+    "native_format": "Amber prmtop/inpcrd",
+    "inputs_sha256": {
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nadh/ff19sb/native/solvated.prmtop": "eb9666cfae55d80c04d988174baef7339b9e829b4d36dba696c78f9ff264b45a",
+      "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nadh/ff19sb/native/solvated.inpcrd": "4ad3dda1a528be527266a3203e9ae255a26e9cb6d6644bbcad7583b5245aa682"
+    }
+  },
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "amber19sb",
+      "water_model": "OPC",
+      "num_atoms": 8917,
+      "total_charge_e": 1.214446010676818e-05,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  }
+}

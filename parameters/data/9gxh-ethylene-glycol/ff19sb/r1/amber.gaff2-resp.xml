@@ -1,0 +1,67 @@
+<ForceField>
+  <Info>
+    <DateGenerated>2026-11-27</DateGenerated>
+  </Info>
+  <AtomTypes>
+    <Type name="EDO-O1" class="oh" mass="16.0" element="O"/>
+    <Type name="EDO-C1" class="c3" mass="12.01" element="C"/>
+    <Type name="EDO-C2" class="c3" mass="12.01" element="C"/>
+    <Type name="EDO-O2" class="oh" mass="16.0" element="O"/>
+    <Type name="EDO-HO1" class="ho" mass="1.008" element="H"/>
+    <Type name="EDO-H11" class="h1" mass="1.008" element="H"/>
+    <Type name="EDO-H12" class="h1" mass="1.008" element="H"/>
+    <Type name="EDO-H21" class="h1" mass="1.008" element="H"/>
+    <Type name="EDO-H22" class="h1" mass="1.008" element="H"/>
+    <Type name="EDO-HO2" class="ho" mass="1.008" element="H"/>
+  </AtomTypes>
+  <Residues>
+    <Residue name="EDO">
+      <Atom name="O1" type="EDO-O1" charge="-0.589363642350307"/>
+      <Atom name="C1" type="EDO-C1" charge="0.0978290824978186"/>
+      <Atom name="C2" type="EDO-C2" charge="0.0978290824978186"/>
+      <Atom name="O2" type="EDO-O2" charge="-0.589363642350307"/>
+      <Atom name="HO1" type="EDO-HO1" charge="0.36153756990061625"/>
+      <Atom name="H11" type="EDO-H11" charge="0.06499849525032515"/>
+      <Atom name="H12" type="EDO-H12" charge="0.06499849525032515"/>
+      <Atom name="H21" type="EDO-H21" charge="0.06499849525032515"/>
+      <Atom name="H22" type="EDO-H22" charge="0.06499849525032515"/>
+      <Atom name="HO2" type="EDO-HO2" charge="0.36153756990061625"/>
+      <Bond atomName1="O1" atomName2="C1"/>
+      <Bond atomName1="O1" atomName2="HO1"/>
+      <Bond atomName1="C1" atomName2="C2"/>
+      <Bond atomName1="C1" atomName2="H11"/>
+      <Bond atomName1="C1" atomName2="H12"/>
+      <Bond atomName1="C2" atomName2="O2"/>
+      <Bond atomName1="C2" atomName2="H21"/>
+      <Bond atomName1="C2" atomName2="H22"/>
+      <Bond atomName1="O2" atomName2="HO2"/>
+    </Residue>
+  </Residues>
+  <HarmonicBondForce>
+    <Bond class1="oh" class2="c3" length="0.14242" k="238613.51999999993"/>
+    <Bond class1="c3" class2="c3" length="0.15354" k="191535.15199999994"/>
+    <Bond class1="oh" class2="ho" length="0.09725" k="448114.7679999999"/>
+    <Bond class1="c3" class2="h1" length="0.10969000000000001" k="288043.296"/>
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle class1="oh" class2="c3" class3="c3" angle="1.91392888" k="642.5787200000001"/>
+    <Angle class1="oh" class2="c3" class3="h1" angle="1.92649525" k="471.03472"/>
+    <Angle class1="c3" class2="oh" class3="ho" angle="1.8743098900000001" k="545.00784"/>
+    <Angle class1="c3" class2="c3" class3="h1" angle="1.9127071500000001" k="362.16704000000004"/>
+    <Angle class1="h1" class2="c3" class3="h1" angle="1.89455572" k="298.23552"/>
+  </HarmonicAngleForce>
+  <PeriodicTorsionForce>
+    <Proper class1="oh" class2="c3" class3="c3" class4="oh" periodicity1="1" phase1="0.0" k1="4.184" periodicity2="3" phase2="0.0" k2="6.02496"/>
+    <Proper class1="oh" class2="c3" class3="c3" class4="h1" periodicity1="1" phase1="0.0" k1="1.046" periodicity2="3" phase2="0.0" k2="0.0"/>
+    <Proper class1="c3" class2="c3" class3="oh" class4="ho" periodicity1="3" phase1="0.0" k1="0.25104"/>
+    <Proper class1="ho" class2="oh" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="0.514632"/>
+    <Proper class1="h1" class2="c3" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="0.6508444463040001"/>
+  </PeriodicTorsionForce>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge"/>
+    <Atom class="oh" sigma="0.3242871333503238" epsilon="0.3891120004851147"/>
+    <Atom class="c3" sigma="0.33977095312572575" epsilon="0.4510352003144314"/>
+    <Atom class="ho" sigma="0.05379246460854296" epsilon="0.019664799991173057"/>
+    <Atom class="h1" sigma="0.2421997255202334" epsilon="0.08702720008258066"/>
+  </NonbondedForce>
+</ForceField>

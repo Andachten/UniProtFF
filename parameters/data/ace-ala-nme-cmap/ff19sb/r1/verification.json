@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 2734,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "9f362fb46247621e5525177446da8338cc96ad6652b12d6cb61ef3955f556a7e",
+  "checkpoint_sha256": "be1a321462463bfb62cfd6dbfeb0d44090f0caee0817a5c6b34de8ae334f631b",
+  "energy_sha256": "ca700a812e50df7dc231b681897c1d6dcfd04fd3865aadc5fc42dff7cf47fc0f",
+  "topology_sha256": "1b925a0752891a2ead83df4d5e63cd509b8f3701ab6828d3fc58f0b9628bdbc2",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -35035.02256337361,
+    "Temperature": 300.02968964235754,
+    "Pressure": -14.743795103896092,
+    "Density": 998.0296285734272
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/ff19sb/production/trajectory-qc.json"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 3610,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "0f9991d9e8a2e47b52aae37bf4b8a21a6c082da217530173c3df256aaaadf68f",
+  "checkpoint_sha256": "270b3879a0966d392afb7b4cd0d1a110e681fe95d151b6647aae1975ff21013b",
+  "energy_sha256": "f8efdf2f230660acddaa877ed0bc307e596c2517f26288ff4d6c39e3ccd2ed99",
+  "topology_sha256": "4a98a16809a40b3b4118d3ac28cd4bb292edd78afd655f39537f9235bec1386c",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -48030.73415646854,
+    "Temperature": 299.98390767132827,
+    "Pressure": 6.322067990009982,
+    "Density": 1010.1134810609386
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/ff19sb-solvated/md-10ns/trajectory-qc.json"
+  }
+}

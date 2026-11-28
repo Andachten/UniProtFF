@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "release": "CHARMM additive toppar Feb26 with CHARMM36m protein parameters",
+  "forcefield_sources_sha256": {
+    "top_all36_prot.rtf": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199",
+    "par_all36m_prot.prm": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984",
+    "toppar_water_ions.str": "54d5acdc55fd0b0b5f1969caca0cc178a5478968e3e510d01038bebf2be05804",
+    "top_all36_cgenff.rtf": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069",
+    "par_all36_cgenff.prm": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183",
+    "stream/prot/toppar_all36_prot_modify_res.str": "a7c615cfe823063444254333df12a07b6e8649d9a21c8af683f4ef1a81852843",
+    "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str": "1213b7ad85e440fece95eb8333c9d781a86eda5196c5e1ceab59a9a3c980e1c8"
+  },
+  "matched": {
+    "ALY": {
+      "parent": "LYS",
+      "native_residue": "ALY",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "Nε-acetyl amide",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6060395789999995
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/ALY.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "2b51dcd1dc065fb46df3a05ea166b61271aa5d6d60341dc792df1e1b53ff92c2",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 12,
+      "heavy_bonds": 11,
+      "native_residue_states": [
+        {
+          "template": "ALY",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DAL": {
+      "parent": "ALA",
+      "native_residue": "DALA",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.611042722
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DAL.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "f29d3359f7a31a3a3a0298e04ae698f06a0002642a2c73075f6511801d75a824",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 5,
+      "heavy_bonds": 4,
+      "native_residue_states": [
+        {
+          "template": "DALA",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DAR": {
+      "parent": "ARG",
+      "native_residue": "DARG",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "guanidinium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.60857633
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DAR.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "029e043bd7fa8aacf4e3b66c0506b1a28ebc91091c5eadba1259279e86890cfa",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 11,
+      "heavy_bonds": 10,
+      "native_residue_states": [
+        {
+          "template": "DARG",
+          "charge_e": 1
+        }
+      ]
+    },
+    "DAS": {
+      "parent": "ASP",
+      "native_residue": "DASP",
+      "patches": [],
+      "charge_e": -1,
+      "chemical_state": "carboxylate",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6053288990000003
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DAS.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "c2ea3c2dac4d47cd51a85e4d045086889d42fd9561b0097aab514479a45e48b3",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DASP",
+          "charge_e": -1
+        }
+      ]
+    },
+    "DCY": {
+      "parent": "CYS",
+      "native_residue": "DCYS",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "thiol",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.603163744
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DCY.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "c0fb630e40f660f669cd273fe42f47b88e5979e55410b7235d50df103857c58c",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 6,
+      "heavy_bonds": 5,
+      "native_residue_states": [
+        {
+          "template": "DCYS",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DGL": {
+      "parent": "GLU",
+      "native_residue": "DGLU",
+      "patches": [],
+      "charge_e": -1,
+      "chemical_state": "carboxylate",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6100336809999996
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DGL.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "3f7252a57e487712eadf6a829e556fe9a3e1b2acac339cf910124c5ca837a73f",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 9,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "DGLU",
+          "charge_e": -1
+        }
+      ]
+    },
+    "DGN": {
+      "parent": "GLN",
+      "native_residue": "DGLN",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6018399460000006
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DGN.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "3bd523cbb266f225824feaa83a7b1d2229f50a548506c198a0372ce81368e29a",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 9,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "DGLN",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DHI": {
+      "parent": "HIS",
+      "native_residue": "DHSP",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "imidazolium from CCD with resolved neutral variants for explicitly named ring hydrogen",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.609403276
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DHI.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "variants": [
+        {
+          "native_residue": "DHSD",
+          "charge_e": 0,
+          "observed_ring_hydrogens": [
+            "HD1"
+          ]
+        },
+        {
+          "native_residue": "DHSE",
+          "charge_e": 0,
+          "observed_ring_hydrogens": [
+            "HE2"
+          ]
+        },
+        {
+          "native_residue": "DHSP",
+          "charge_e": 1,
+          "observed_ring_hydrogens": [
+            "HD1",
+            "HE2"
+          ]
+        }
+      ],
+      "ccd_sha256": "7b8a6c394cb922a04f403665416667803b455cd4f3bca30d27a84dbb537ba48d",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 10,
+      "heavy_bonds": 10,
+      "native_residue_states": [
+        {
+          "template": "DHSD",
+          "charge_e": 0
+        },
+        {
+          "template": "DHSE",
+          "charge_e": 0
+        },
+        {
+          "template": "DHSP",
+          "charge_e": 1
+        }
+      ]
+    },
+    "DIL": {
+      "parent": "ILE",
+      "native_residue": "DILE",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.604120533
+        },
+        {
+          "atom": "CB",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.7530521059999993
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DIL.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {
+        "CD1": "CD"
+      },
+      "ccd_sha256": "e7d22b833dac31fa6e459fd659df2d057d29a206083267fb62494cbbd0ab552d",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DILE",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DLE": {
+      "parent": "LEU",
+      "native_residue": "DLEU",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6024037609999997
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DLE.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "72846f8b753f82a298e9ebc10c91f32aae744b0c3ba74f815cbc306c150c579b",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DLEU",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DLY": {
+      "parent": "LYS",
+      "native_residue": "DLYS",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "side-chain ammonium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.603570933
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DLY.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "04e0a7d65750d25f94476811d9ead41fbff05f562d8ced3645aaaf06749d16e1",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 9,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "DLYS",
+          "charge_e": 1
+        }
+      ]
+    },
+    "DPN": {
+      "parent": "PHE",
+      "native_residue": "DPHE",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6072884070000004
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DPN.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "8ed51ea4277412b73e74e478ad7f5d06c4d7ab3e32b0096432566fb1fdedac05",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 11,
+      "heavy_bonds": 11,
+      "native_residue_states": [
+        {
+          "template": "DPHE",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DPR": {
+      "parent": "PRO",
+      "native_residue": "DPRO",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.683799808
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DPR.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "d121e02fc1a43e370b87658bbeac8ac8632f7f4ce816b9d3815dc12c16e959fc",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 7,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DPRO",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DSG": {
+      "parent": "ASN",
+      "native_residue": "DASN",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.4006774859999997
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DSG.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "e27b9269f1e05455cb843aaa3b6145ff5b133d9551172d9e2265c1b1aabfded4",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DASN",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DSN": {
+      "parent": "SER",
+      "native_residue": "DSER",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.524878766
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DSN.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "a1de0d8310404a88d7ecac6856140518712e2dce3c05664dc7cd95d6bbee0d47",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 6,
+      "heavy_bonds": 5,
+      "native_residue_states": [
+        {
+          "template": "DSER",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DTH": {
+      "parent": "THR",
+      "native_residue": "DTHR",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6082050199999998
+        },
+        {
+          "atom": "CB",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.577386497
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DTH.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "9be74da35e2f3e5895452030a29c8569928100b9834949017473ad684bf376f4",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 7,
+      "heavy_bonds": 6,
+      "native_residue_states": [
+        {
+          "template": "DTHR",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DTR": {
+      "parent": "TRP",
+      "native_residue": "DTRP",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.451585193999998
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DTR.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "786165ea0c3e4455d3d21e1f344c748ee3a89d76dbf5d7cea78ecad9ce49c7fe",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 14,
+      "heavy_bonds": 15,
+      "native_residue_states": [
+        {
+          "template": "DTRP",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DTY": {
+      "parent": "TYR",
+      "native_residue": "DTYR",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.458641532
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DTY.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "dc2f707ce5e6d6ea562cd99d7c35086abdf00333bc47c4c376ed675343f4a1e3",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 12,
+      "heavy_bonds": 12,
+      "native_residue_states": [
+        {
+          "template": "DTYR",
+          "charge_e": 0
+        }
+      ]
+    },
+    "DVA": {
+      "parent": "VAL",
+      "native_residue": "DVAL",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.600654824
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/DVA.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "6ba2f061e81d0c98d25db79fa416d15e759083e7991a14bee41ead7beb5a8cc9",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 7,
+      "heavy_bonds": 6,
+      "native_residue_states": [
+        {
+          "template": "DVAL",
+          "charge_e": 0
+        }
+      ]
+    },
+    "F2F": {
+      "parent": "PHE",
+      "native_residue": "F2F",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6090199199999997
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/F2F.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {
+        "CD1": "CD2",
+        "CD2": "CD1",
+        "CE1": "CE2",
+        "CE2": "CE1",
+        "F1": "FZ",
+        "F2": "FE1",
+        "HD1": "HD2",
+        "HD2": "HD1",
+        "HE1": "HE2"
+      },
+      "ccd_sha256": "678aaf216b172a87c7db788ea24ef8906dcc79f4a75a55b1f64c5f465f654577",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 13,
+      "heavy_bonds": 13,
+      "native_residue_states": [
+        {
+          "template": "F2F",
+          "charge_e": 0
+        }
+      ]
+    },
+    "HYP": {
+      "parent": "PRO",
+      "native_residue": "HYP",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "trans-4-hydroxy-L-proline",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.747278674
+        },
+        {
+          "atom": "CG",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "CB",
+            "CD",
+            "OD1"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6980813359999996
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/HYP.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {
+        "OD1": "OE"
+      },
+      "ccd_sha256": "4150e8042bfe6d386eec2ca80ff0dfbeea3c67284d84b84c19c2aa90257d912d",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "HYP",
+          "charge_e": 0
+        }
+      ]
+    },
+    "HZP": {
+      "parent": "PRO",
+      "native_residue": "HZP",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "cis-4-hydroxy-L-proline",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.776411841999999
+        },
+        {
+          "atom": "CG",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "CB",
+            "CD",
+            "OD1"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.6990061170000006
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/HZP.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 0,
+      "atom_aliases": {
+        "OD1": "OG"
+      },
+      "ccd_sha256": "b333aef46a7f092b53134a3eedcb89a45b3833f8573ea5295211f735f8cee321",
+      "ccd_type": "\"L-peptide linking\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "HZP",
+          "charge_e": 0
+        }
+      ]
+    },
+    "M3L": {
+      "parent": "LYS",
+      "native_residue": "M3L",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "Nε trimethyl quaternary ammonium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.606957688
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/M3L.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "efb4dd79d847754858ab04e901ffdb73031fdffacebd29699501f7ea4f6f2b34",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 12,
+      "heavy_bonds": 11,
+      "native_residue_states": [
+        {
+          "template": "M3L",
+          "charge_e": 1
+        }
+      ]
+    },
+    "MED": {
+      "parent": "MET",
+      "native_residue": "DMET",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": -1,
+          "ccd_ideal_signed_volume_angstrom3": -2.606727252
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/MED.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_c36m_d_aminoacids.str"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "f879bd6bf7f3962110873f81ce3c04b779152958c6b9f202cfc1387d8007f1fb",
+      "ccd_type": "\"D-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "DMET",
+          "charge_e": 0
+        }
+      ]
+    },
+    "MLY": {
+      "parent": "LYS",
+      "native_residue": "MLY",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "Nε,Nε-dimethyl side-chain ammonium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6035093000000007
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/MLY.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "5f6c3878bc50a166a1571237131c262e293eaac0027112d91a885f486e39afc2",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 11,
+      "heavy_bonds": 10,
+      "native_residue_states": [
+        {
+          "template": "MLY",
+          "charge_e": 1
+        }
+      ]
+    },
+    "MLZ": {
+      "parent": "LYS",
+      "native_residue": "MLZ",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "Nε-methyl side-chain ammonium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.5431455319999996
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/MLZ.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "2ba0d81a7870db5d40bea4ed54d8ed5fb526251b6a56f6afe5407742c9f0c00d",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 10,
+      "heavy_bonds": 9,
+      "native_residue_states": [
+        {
+          "template": "MLZ",
+          "charge_e": 1
+        }
+      ]
+    },
+    "NLE": {
+      "parent": "LEU",
+      "native_residue": "NLE",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "standard native peptide state",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6072963839999996
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/NLE.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "c7b812bb64b0c170b35d02a802488c051ed1b6d2de7584ee6df6e338fd7005ea",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "NLE",
+          "charge_e": 0
+        }
+      ]
+    },
+    "OCS": {
+      "parent": "CYS",
+      "native_residue": "OCS",
+      "patches": [],
+      "charge_e": -1,
+      "chemical_state": "cysteate",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.6092707610000017
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/OCS.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "a4da313d4e4fcf01ef8edbf7ee14ead24d0edca5c15957dea2d05631134202bc",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 9,
+      "heavy_bonds": 8,
+      "native_residue_states": [
+        {
+          "template": "OCS",
+          "charge_e": -1
+        }
+      ]
+    },
+    "ORN": {
+      "parent": "ALA",
+      "native_residue": "ORN",
+      "patches": [],
+      "charge_e": 1,
+      "chemical_state": "side-chain ammonium",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "S",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.602727896
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/ORN.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "949edefa14a631681d9483109f4e3387fbc1e827fb349608515e5b8b53738a75",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 8,
+      "heavy_bonds": 7,
+      "native_residue_states": [
+        {
+          "template": "ORN",
+          "charge_e": 1
+        }
+      ]
+    },
+    "SMC": {
+      "parent": "CYS",
+      "native_residue": "SMC",
+      "patches": [],
+      "charge_e": 0,
+      "chemical_state": "S-methyl thioether",
+      "stereocenters": [
+        {
+          "atom": "CA",
+          "ccd_cip": "R",
+          "ordered_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "signed_volume_sign": 1,
+          "ccd_ideal_signed_volume_angstrom3": 2.602748524
+        }
+      ],
+      "ccd_url": "https://files.rcsb.org/ligands/download/SMC.cif",
+      "topology_sources": [
+        "top_all36_prot.rtf",
+        "par_all36m_prot.prm",
+        "toppar_water_ions.str",
+        "stream/prot/toppar_all36_prot_modify_res.str",
+        "top_all36_cgenff.rtf",
+        "par_all36_cgenff.prm"
+      ],
+      "supported_placement": "internal peptide",
+      "residue_backbone_cmap_terms": 1,
+      "atom_aliases": {},
+      "ccd_sha256": "c5df99171bbea978e28076a8c5be40b3b3c7068c43a80039eb1ea583772c3245",
+      "ccd_type": "\"L-PEPTIDE LINKING\"",
+      "heavy_atoms": 7,
+      "heavy_bonds": 6,
+      "native_residue_states": [
+        {
+          "template": "SMC",
+          "charge_e": 0
+        }
+      ]
+    }
+  }
+}

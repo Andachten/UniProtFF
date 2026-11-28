@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "system": "1C4F CHARMM36m neutral phenol CRO",
+  "trajectory_sha256": "099acb6df220e6528a247bc3f8f3ab55be7c74d31bc05588fe7f050e64480686",
+  "duration_ns": 10.0,
+  "frames": 1001,
+  "reference": "initial production TPR with periodic reconstruction",
+  "alignment_atoms": "observed C-alpha positions in the protein",
+  "rmsd": {
+    "Protein_CA": {
+      "atoms": 224,
+      "max_angstrom": 1.5931799999999998,
+      "mean_angstrom": 1.1878662557442559,
+      "final_angstrom": 1.454403,
+      "series": "/home/b208/large_data/zb/design/UniProtFF/runs/gfp-full-1C4F-charmm36m-v2/geometry-evidence/Protein_CA-rmsd.xvg",
+      "series_sha256": "4e3e91cc6be8926dbb46384f2f44feb80bd9b737042eea207d7ba1e0ce05e15f"
+    },
+    "CRO_heavy": {
+      "atoms": 22,
+      "max_angstrom": 1.392546,
+      "mean_angstrom": 0.8817192227772228,
+      "final_angstrom": 0.9539960000000001,
+      "series": "/home/b208/large_data/zb/design/UniProtFF/runs/gfp-full-1C4F-charmm36m-v2/geometry-evidence/CRO_heavy-rmsd.xvg",
+      "series_sha256": "f1eaa9df46e4cbb32756cc381bab1a5bb729f8117cc57de696bb4ce7c6655dd9"
+    }
+  },
+  "covalent_cro_attachments": [
+    {
+      "kind": "inter_residue_covalent",
+      "atoms": [
+        934,
+        936
+      ],
+      "equilibrium_angstrom": 1.345,
+      "force_constant_kcal_mol_angstrom2": 740.0,
+      "min_angstrom": 1.25,
+      "max_angstrom": 1.44,
+      "mean_angstrom": 1.342997002997004,
+      "standard_deviation_angstrom": 0.02830561398778989,
+      "passed": true,
+      "peak_harmonic_energy_in_kbt": 5.5996125289638226,
+      "atom_identities": [
+        {
+          "index": 934,
+          "name": "C",
+          "residue": 61,
+          "source": {
+            "chain": "A",
+            "residue": "64",
+            "resname": "PHE",
+            "atom": "C",
+            "model": 1,
+            "model_atom_index": 442,
+            "altloc": null,
+            "serial": 442
+          }
+        },
+        {
+          "index": 936,
+          "name": "N",
+          "residue": 62,
+          "source": {
+            "chain": "A",
+            "residue": "66",
+            "resname": "CRO",
+            "atom": "N1",
+            "model": 1,
+            "model_atom_index": 451,
+            "altloc": null,
+            "serial": 451
+          }
+        }
+      ]
+    },
+    {
+      "kind": "inter_residue_covalent",
+      "atoms": [
+        971,
+        973
+      ],
+      "equilibrium_angstrom": 1.345,
+      "force_constant_kcal_mol_angstrom2": 740.0,
+      "min_angstrom": 1.27,
+      "max_angstrom": 1.44,
+      "mean_angstrom": 1.3449550449550431,
+      "standard_deviation_angstrom": 0.028047038001940562,
+      "passed": true,
+      "peak_harmonic_energy_in_kbt": 5.5996125289638226,
+      "atom_identities": [
+        {
+          "index": 971,
+          "name": "C",
+          "residue": 62,
+          "source": {
+            "chain": "A",
+            "residue": "66",
+            "resname": "CRO",
+            "atom": "C3",
+            "model": 1,
+            "model_atom_index": 463,
+            "altloc": null,
+            "serial": 463
+          }
+        },
+        {
+          "index": 973,
+          "name": "N",
+          "residue": 63,
+          "source": {
+            "chain": "A",
+            "residue": "68",
+            "resname": "VAL",
+            "atom": "N",
+            "model": 1,
+            "model_atom_index": 473,
+            "altloc": null,
+            "serial": 473
+          }
+        }
+      ]
+    }
+  ],
+  "trajectory_qc": "/home/b208/large_data/zb/design/UniProtFF/runs/gfp-full-1C4F-charmm36m-v2/md/trajectory-qc.json"
+}

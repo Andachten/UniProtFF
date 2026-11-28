@@ -1,0 +1,62 @@
+<ForceField>
+  <Info>
+    <DateGenerated>2026-11-28</DateGenerated>
+  </Info>
+  <AtomTypes>
+    <Type name="DMS-S" class="s4" mass="32.06" element="S"/>
+    <Type name="DMS-O" class="o" mass="16.0" element="O"/>
+    <Type name="DMS-C1" class="c3" mass="12.01" element="C"/>
+    <Type name="DMS-C2" class="c3" mass="12.01" element="C"/>
+    <Type name="DMS-H11" class="h1" mass="1.008" element="H"/>
+    <Type name="DMS-H12" class="h1" mass="1.008" element="H"/>
+    <Type name="DMS-H13" class="h1" mass="1.008" element="H"/>
+    <Type name="DMS-H21" class="h1" mass="1.008" element="H"/>
+    <Type name="DMS-H22" class="h1" mass="1.008" element="H"/>
+    <Type name="DMS-H23" class="h1" mass="1.008" element="H"/>
+  </AtomTypes>
+  <Residues>
+    <Residue name="DMS">
+      <Atom name="S" type="DMS-S" charge="0.4067169451715755"/>
+      <Atom name="O" type="DMS-O" charge="-0.4893401557432377"/>
+      <Atom name="C1" type="DMS-C1" charge="-0.6464818217239316"/>
+      <Atom name="C2" type="DMS-C2" charge="-0.6464818217239316"/>
+      <Atom name="H11" type="DMS-H11" charge="0.22926447539553185"/>
+      <Atom name="H12" type="DMS-H12" charge="0.22926447539553185"/>
+      <Atom name="H13" type="DMS-H13" charge="0.22926447539553185"/>
+      <Atom name="H21" type="DMS-H21" charge="0.22926447539553185"/>
+      <Atom name="H22" type="DMS-H22" charge="0.22926447539553185"/>
+      <Atom name="H23" type="DMS-H23" charge="0.22926447539553185"/>
+      <Bond atomName1="S" atomName2="O"/>
+      <Bond atomName1="S" atomName2="C1"/>
+      <Bond atomName1="S" atomName2="C2"/>
+      <Bond atomName1="C1" atomName2="H11"/>
+      <Bond atomName1="C1" atomName2="H12"/>
+      <Bond atomName1="C1" atomName2="H13"/>
+      <Bond atomName1="C2" atomName2="H21"/>
+      <Bond atomName1="C2" atomName2="H22"/>
+      <Bond atomName1="C2" atomName2="H23"/>
+    </Residue>
+  </Residues>
+  <HarmonicBondForce>
+    <Bond class1="s4" class2="o" length="0.15086" k="449261.1839999999"/>
+    <Bond class1="s4" class2="c3" length="0.18442000000000003" k="153218.07999999996"/>
+    <Bond class1="c3" class2="h1" length="0.10969000000000001" k="288043.296"/>
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle class1="o" class2="s4" class3="c3" angle="1.8654087" k="985.5830400000001"/>
+    <Angle class1="c3" class2="s4" class3="c3" angle="1.67429507" k="788.85136"/>
+    <Angle class1="s4" class2="c3" class3="h1" angle="1.87832415" k="352.96224"/>
+    <Angle class1="h1" class2="c3" class3="h1" angle="1.89455572" k="298.23552"/>
+  </HarmonicAngleForce>
+  <PeriodicTorsionForce>
+    <Proper class1="o" class2="s4" class3="c3" class4="h1" periodicity1="3" phase1="0.0" k1="0.8368000000000001"/>
+    <Proper class1="c3" class2="s4" class3="c3" class4="h1" periodicity1="1" phase1="0.0" k1="0.0"/>
+  </PeriodicTorsionForce>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge"/>
+    <Atom class="s4" sigma="0.353241341803475" epsilon="1.1815615967990405"/>
+    <Atom class="o" sigma="0.3048120873800651" epsilon="0.6121192008473053"/>
+    <Atom class="c3" sigma="0.33977095312572575" epsilon="0.4510352003144314"/>
+    <Atom class="h1" sigma="0.2421997255202334" epsilon="0.08702720008258066"/>
+  </NonbondedForce>
+</ForceField>

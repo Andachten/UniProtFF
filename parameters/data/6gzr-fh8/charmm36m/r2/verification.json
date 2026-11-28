@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "1ac76450d6493e4aea0ccf906e66769c75ea899cea592f1d84e967b2cf308894",
+  "checkpoint_sha256": "33683e3c38a1c8e228009bb0cabe36fbf75240df11859a6397792716fc7d1647",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -644190.2163461539,
+    "Temperature": 300.110894105894,
+    "Pressure": -8.071578955044954,
+    "Density": 1050.0875434295701
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 22795,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "eb78e898fa18b2e53155f581dc23ad3b3c002c52798d3f873c2c6944bccfa91e",
+  "checkpoint_sha256": "c45af4d143789414396fdbb944221e65e6ae9091822b1f5950b9ec93ff4c3baf",
+  "energy_sha256": "9af2c34bb0d3c86ad1cacd005c36d5e681949798d389ebe093bc7e4822ebaa20",
+  "topology_sha256": "f62ab3901a43e4d9914df7e59da216528f71833089d5720867d1edcdf0a7301b",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -291997.239729021,
+    "Temperature": 300.1491248341658,
+    "Pressure": 12.429203421578416,
+    "Density": 1029.455721969031
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/structure-preparation/cys-covalent-heme/2ldo/ff19sb/md/trajectory-qc.json"
+  }
+}

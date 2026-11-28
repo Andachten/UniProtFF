@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ForceField>
+  <AtomTypes>
+    <Type name="upff_AI2_O1" class="upff_AI2_O1" element="O" mass="15.99943" />
+    <Type name="upff_AI2_B2" class="upff_AI2_B2" element="B" mass="10.8117" />
+    <Type name="upff_AI2_O9" class="upff_AI2_O9" element="O" mass="15.99943" />
+    <Type name="upff_AI2_O10" class="upff_AI2_O10" element="O" mass="15.99943" />
+    <Type name="upff_AI2_O3" class="upff_AI2_O3" element="O" mass="15.99943" />
+    <Type name="upff_AI2_C4" class="upff_AI2_C4" element="C" mass="12.01078" />
+    <Type name="upff_AI2_C11" class="upff_AI2_C11" element="C" mass="12.01078" />
+    <Type name="upff_AI2_O5" class="upff_AI2_O5" element="O" mass="15.99943" />
+    <Type name="upff_AI2_C6" class="upff_AI2_C6" element="C" mass="12.01078" />
+    <Type name="upff_AI2_C7" class="upff_AI2_C7" element="C" mass="12.01078" />
+    <Type name="upff_AI2_O12" class="upff_AI2_O12" element="O" mass="15.99943" />
+    <Type name="upff_AI2_C8" class="upff_AI2_C8" element="C" mass="12.01078" />
+    <Type name="upff_AI2_O13" class="upff_AI2_O13" element="O" mass="15.99943" />
+    <Type name="upff_AI2_H9" class="upff_AI2_H9" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H10" class="upff_AI2_H10" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H111" class="upff_AI2_H111" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H112" class="upff_AI2_H112" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H113" class="upff_AI2_H113" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H61" class="upff_AI2_H61" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H62" class="upff_AI2_H62" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H7" class="upff_AI2_H7" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H12" class="upff_AI2_H12" element="H" mass="1.007947" />
+    <Type name="upff_AI2_H13" class="upff_AI2_H13" element="H" mass="1.007947" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="AI2">
+      <Atom name="O1" type="upff_AI2_O1" charge="-0.47236445695790585" />
+      <Atom name="B2" type="upff_AI2_B2" charge="0.679791463436424" />
+      <Atom name="O9" type="upff_AI2_O9" charge="-0.8016275440471977" />
+      <Atom name="O10" type="upff_AI2_O10" charge="-0.8305079581638292" />
+      <Atom name="O3" type="upff_AI2_O3" charge="-0.45992890221937316" />
+      <Atom name="C4" type="upff_AI2_C4" charge="0.14579657412801264" />
+      <Atom name="C11" type="upff_AI2_C11" charge="-0.27000000000000063" />
+      <Atom name="O5" type="upff_AI2_O5" charge="-0.40000000000000013" />
+      <Atom name="C6" type="upff_AI2_C6" charge="0.02000000000000026" />
+      <Atom name="C7" type="upff_AI2_C7" charge="-0.13110292446469834" />
+      <Atom name="O12" type="upff_AI2_O12" charge="-0.6701051542184967" />
+      <Atom name="C8" type="upff_AI2_C8" charge="0.5831341257148539" />
+      <Atom name="O13" type="upff_AI2_O13" charge="-0.6426100075100163" />
+      <Atom name="H9" type="upff_AI2_H9" charge="0.3878735666873082" />
+      <Atom name="H10" type="upff_AI2_H10" charge="0.37940099418451334" />
+      <Atom name="H111" type="upff_AI2_H111" charge="0.09000000000000022" />
+      <Atom name="H112" type="upff_AI2_H112" charge="0.09000000000000001" />
+      <Atom name="H113" type="upff_AI2_H113" charge="0.09000000000000008" />
+      <Atom name="H61" type="upff_AI2_H61" charge="0.08999999999999976" />
+      <Atom name="H62" type="upff_AI2_H62" charge="0.09000000000000018" />
+      <Atom name="H7" type="upff_AI2_H7" charge="0.1618537821357515" />
+      <Atom name="H12" type="upff_AI2_H12" charge="0.42604337408489595" />
+      <Atom name="H13" type="upff_AI2_H13" charge="0.44435306720975815" />
+      <Bond atomName1="O1" atomName2="B2" />
+      <Bond atomName1="O1" atomName2="C8" />
+      <Bond atomName1="B2" atomName2="O9" />
+      <Bond atomName1="B2" atomName2="O10" />
+      <Bond atomName1="B2" atomName2="O3" />
+      <Bond atomName1="O9" atomName2="H9" />
+      <Bond atomName1="O10" atomName2="H10" />
+      <Bond atomName1="O3" atomName2="C4" />
+      <Bond atomName1="C4" atomName2="C11" />
+      <Bond atomName1="C4" atomName2="O5" />
+      <Bond atomName1="C4" atomName2="C8" />
+      <Bond atomName1="C11" atomName2="H111" />
+      <Bond atomName1="C11" atomName2="H112" />
+      <Bond atomName1="C11" atomName2="H113" />
+      <Bond atomName1="O5" atomName2="C6" />
+      <Bond atomName1="C6" atomName2="C7" />
+      <Bond atomName1="C6" atomName2="H61" />
+      <Bond atomName1="C6" atomName2="H62" />
+      <Bond atomName1="C7" atomName2="O12" />
+      <Bond atomName1="C7" atomName2="C8" />
+      <Bond atomName1="C7" atomName2="H7" />
+      <Bond atomName1="O12" atomName2="H12" />
+      <Bond atomName1="C8" atomName2="O13" />
+      <Bond atomName1="O13" atomName2="H13" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="1.0" lj14scale="1.0">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="upff_AI2_O1" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_B2" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O9" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O10" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O3" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_C4" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_C11" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O5" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_C6" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_C7" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O12" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_C8" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_O13" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H9" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H10" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H111" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H112" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H113" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H61" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H62" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H7" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H12" sigma="1" epsilon="0" />
+    <Atom type="upff_AI2_H13" sigma="1" epsilon="0" />
+  </NonbondedForce>
+  <LennardJonesForce lj14scale="1.0">
+    <Atom type="upff_AI2_O1" sigma="0.293996576986312" epsilon="0.41840000000000005" sigma14="0.293996576986312" epsilon14="0.41840000000000005" />
+    <Atom type="upff_AI2_B2" sigma="0.3637539466167006" epsilon="0.75312" />
+    <Atom type="upff_AI2_O9" sigma="0.31448724750353974" epsilon="0.8037464" sigma14="0.31448724750353974" epsilon14="0.8037464" />
+    <Atom type="upff_AI2_O10" sigma="0.31448724750353974" epsilon="0.8037464" sigma14="0.31448724750353974" epsilon14="0.8037464" />
+    <Atom type="upff_AI2_O3" sigma="0.293996576986312" epsilon="0.41840000000000005" sigma14="0.293996576986312" epsilon14="0.41840000000000005" />
+    <Atom type="upff_AI2_C4" sigma="0.35635948725613575" epsilon="0.133888" sigma14="0.33854151289332896" epsilon14="0.04184" />
+    <Atom type="upff_AI2_C11" sigma="0.36526847443753907" epsilon="0.32635200000000003" sigma14="0.33854151289332896" epsilon14="0.04184" />
+    <Atom type="upff_AI2_O5" sigma="0.293996576986312" epsilon="0.41840000000000005" sigma14="0.293996576986312" epsilon14="0.41840000000000005" />
+    <Atom type="upff_AI2_C6" sigma="0.3599230821286971" epsilon="0.25104" sigma14="0.33854151289332896" epsilon14="0.04184" />
+    <Atom type="upff_AI2_C7" sigma="0.35814128469241635" epsilon="0.150624" sigma14="0.33854151289332896" epsilon14="0.04184" />
+    <Atom type="upff_AI2_O12" sigma="0.31448724750353974" epsilon="0.8037464" sigma14="0.31448724750353974" epsilon14="0.8037464" />
+    <Atom type="upff_AI2_C8" sigma="0.35635948725613575" epsilon="0.133888" sigma14="0.33854151289332896" epsilon14="0.04184" />
+    <Atom type="upff_AI2_O13" sigma="0.31448724750353974" epsilon="0.8037464" sigma14="0.31448724750353974" epsilon14="0.8037464" />
+    <Atom type="upff_AI2_H9" sigma="0.04000135244450124" epsilon="0.192464" sigma14="0.04000135244450124" epsilon14="0.192464" />
+    <Atom type="upff_AI2_H10" sigma="0.04000135244450124" epsilon="0.192464" sigma14="0.04000135244450124" epsilon14="0.192464" />
+    <Atom type="upff_AI2_H111" sigma="0.23876085646161094" epsilon="0.100416" sigma14="0.23876085646161094" epsilon14="0.100416" />
+    <Atom type="upff_AI2_H112" sigma="0.23876085646161094" epsilon="0.100416" sigma14="0.23876085646161094" epsilon14="0.100416" />
+    <Atom type="upff_AI2_H113" sigma="0.23876085646161094" epsilon="0.100416" sigma14="0.23876085646161094" epsilon14="0.100416" />
+    <Atom type="upff_AI2_H61" sigma="0.23876085646161094" epsilon="0.14644000000000001" sigma14="0.23876085646161094" epsilon14="0.14644000000000001" />
+    <Atom type="upff_AI2_H62" sigma="0.23876085646161094" epsilon="0.14644000000000001" sigma14="0.23876085646161094" epsilon14="0.14644000000000001" />
+    <Atom type="upff_AI2_H7" sigma="0.23876085646161094" epsilon="0.18828" sigma14="0.23876085646161094" epsilon14="0.18828" />
+    <Atom type="upff_AI2_H12" sigma="0.04000135244450124" epsilon="0.192464" sigma14="0.04000135244450124" epsilon14="0.192464" />
+    <Atom type="upff_AI2_H13" sigma="0.04000135244450124" epsilon="0.192464" sigma14="0.04000135244450124" epsilon14="0.192464" />
+  </LennardJonesForce>
+  <HarmonicBondForce>
+    <Bond type1="upff_AI2_O1" type2="upff_AI2_B2" length="0.15021983290743463" k="105934.03795985472" />
+    <Bond type1="upff_AI2_O1" type2="upff_AI2_C8" length="0.13731425721639914" k="239469.0029283646" />
+    <Bond type1="upff_AI2_B2" type2="upff_AI2_O9" length="0.14486246506357325" k="172230.51673400725" />
+    <Bond type1="upff_AI2_B2" type2="upff_AI2_O10" length="0.14601085764042046" k="157512.10141542298" />
+    <Bond type1="upff_AI2_B2" type2="upff_AI2_O3" length="0.15291018970173728" k="96171.93115873344" />
+    <Bond type1="upff_AI2_O9" type2="upff_AI2_H9" length="0.0961100374608003" k="494910.3477883582" />
+    <Bond type1="upff_AI2_O10" type2="upff_AI2_H10" length="0.09605845415422429" k="497527.7817187258" />
+    <Bond type1="upff_AI2_O3" type2="upff_AI2_C4" length="0.13668002989489578" k="241741.04261337678" />
+    <Bond type1="upff_AI2_C4" type2="upff_AI2_C11" length="0.15250767941101728" k="182752.04214336802" />
+    <Bond type1="upff_AI2_C4" type2="upff_AI2_O5" length="0.14678603305193264" k="132589.75712071656" />
+    <Bond type1="upff_AI2_C4" type2="upff_AI2_C8" length="0.15683518032336852" k="135687.35661701334" />
+    <Bond type1="upff_AI2_C11" type2="upff_AI2_H111" length="0.10990725347549862" k="291375.81352907565" />
+    <Bond type1="upff_AI2_C11" type2="upff_AI2_H112" length="0.10974898673019447" k="294220.3552476772" />
+    <Bond type1="upff_AI2_C11" type2="upff_AI2_H113" length="0.10986529436050872" k="292923.59806697554" />
+    <Bond type1="upff_AI2_O5" type2="upff_AI2_C6" length="0.1415902304526789" k="205590.6456075264" />
+    <Bond type1="upff_AI2_C6" type2="upff_AI2_C7" length="0.15208769246138545" k="197211.4497035229" />
+    <Bond type1="upff_AI2_C6" type2="upff_AI2_H61" length="0.11087158432695998" k="266309.5838800428" />
+    <Bond type1="upff_AI2_C6" type2="upff_AI2_H62" length="0.11006687072764323" k="287361.8213614433" />
+    <Bond type1="upff_AI2_C7" type2="upff_AI2_O12" length="0.14328475824287384" k="207155.7225279212" />
+    <Bond type1="upff_AI2_C7" type2="upff_AI2_C8" length="0.15554583880580164" k="133493.77190207856" />
+    <Bond type1="upff_AI2_C7" type2="upff_AI2_H7" length="0.1097163628921337" k="301728.05944949563" />
+    <Bond type1="upff_AI2_O12" type2="upff_AI2_H12" length="0.09638805141517764" k="487790.8158872337" />
+    <Bond type1="upff_AI2_C8" type2="upff_AI2_O13" length="0.14119578946805583" k="199915.20636972974" />
+    <Bond type1="upff_AI2_O13" type2="upff_AI2_H13" length="0.09677625766256545" k="463431.2383445638" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_B2" type3="upff_AI2_O9" angle="1.9937018184711481" k="734.9796186321464" />
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_B2" type3="upff_AI2_O10" angle="1.9048625373968984" k="657.5671997962701" />
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_B2" type3="upff_AI2_O3" angle="1.7632394845634263" k="862.098509081139" />
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_C8" type3="upff_AI2_C4" angle="1.8582887514337365" k="654.3444395195058" />
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_C8" type3="upff_AI2_C7" angle="1.972687273827824" k="828.5382902662424" />
+    <Angle type1="upff_AI2_O1" type2="upff_AI2_C8" type3="upff_AI2_O13" angle="1.9671809201023203" k="868.5181536833994" />
+    <Angle type1="upff_AI2_B2" type2="upff_AI2_O1" type3="upff_AI2_C8" angle="1.8970313182367016" k="1077.6308518285703" />
+    <Angle type1="upff_AI2_B2" type2="upff_AI2_O9" type3="upff_AI2_H9" angle="1.901833425724267" k="382.89515164098236" />
+    <Angle type1="upff_AI2_B2" type2="upff_AI2_O10" type3="upff_AI2_H10" angle="1.8972199337066624" k="387.08257799536875" />
+    <Angle type1="upff_AI2_B2" type2="upff_AI2_O3" type3="upff_AI2_C4" angle="1.9528989076811945" k="1167.722521476786" />
+    <Angle type1="upff_AI2_O9" type2="upff_AI2_B2" type3="upff_AI2_O10" angle="1.90660080880988" k="800.4202166849345" />
+    <Angle type1="upff_AI2_O9" type2="upff_AI2_B2" type3="upff_AI2_O3" angle="1.9197883768776336" k="790.7254540084031" />
+    <Angle type1="upff_AI2_O10" type2="upff_AI2_B2" type3="upff_AI2_O3" angle="1.9739303605338137" k="555.8197433757706" />
+    <Angle type1="upff_AI2_O3" type2="upff_AI2_C4" type3="upff_AI2_C11" angle="1.9471177088912595" k="907.8827435587233" />
+    <Angle type1="upff_AI2_O3" type2="upff_AI2_C4" type3="upff_AI2_O5" angle="1.9556849867143564" k="826.8349037195029" />
+    <Angle type1="upff_AI2_O3" type2="upff_AI2_C4" type3="upff_AI2_C8" angle="1.8276619789259159" k="781.550445877529" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_C11" type3="upff_AI2_H111" angle="1.887244785345383" k="384.6644808874702" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_C11" type3="upff_AI2_H112" angle="1.943988399058331" k="432.1739868496442" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_C11" type3="upff_AI2_H113" angle="1.915769059585108" k="425.2838594941709" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_O5" type3="upff_AI2_C6" angle="1.9421050141850638" k="1257.988794905233" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_C8" type3="upff_AI2_C7" angle="1.7927941981478925" k="1118.5488741714628" />
+    <Angle type1="upff_AI2_C4" type2="upff_AI2_C8" type3="upff_AI2_O13" angle="1.9550402494826733" k="1101.0711138739732" />
+    <Angle type1="upff_AI2_C11" type2="upff_AI2_C4" type3="upff_AI2_O5" angle="1.8686437353779632" k="796.7834845730372" />
+    <Angle type1="upff_AI2_C11" type2="upff_AI2_C4" type3="upff_AI2_C8" angle="2.030509306386822" k="986.4749983599734" />
+    <Angle type1="upff_AI2_O5" type2="upff_AI2_C4" type3="upff_AI2_C8" angle="1.8330762077200686" k="1030.8897698656733" />
+    <Angle type1="upff_AI2_O5" type2="upff_AI2_C6" type3="upff_AI2_C7" angle="1.834658820997851" k="956.0110242973753" />
+    <Angle type1="upff_AI2_O5" type2="upff_AI2_C6" type3="upff_AI2_H61" angle="1.9517217588737017" k="408.1549230072172" />
+    <Angle type1="upff_AI2_O5" type2="upff_AI2_C6" type3="upff_AI2_H62" angle="1.8957544580867622" k="466.98334938013977" />
+    <Angle type1="upff_AI2_C6" type2="upff_AI2_C7" type3="upff_AI2_O12" angle="1.9604045018399958" k="1046.618292811037" />
+    <Angle type1="upff_AI2_C6" type2="upff_AI2_C7" type3="upff_AI2_C8" angle="1.790767957383631" k="1077.4993836919068" />
+    <Angle type1="upff_AI2_C6" type2="upff_AI2_C7" type3="upff_AI2_H7" angle="1.9298666402457956" k="537.6982943724446" />
+    <Angle type1="upff_AI2_C7" type2="upff_AI2_C6" type3="upff_AI2_H61" angle="1.9143271407678077" k="542.9794020836212" />
+    <Angle type1="upff_AI2_C7" type2="upff_AI2_C6" type3="upff_AI2_H62" angle="1.977167397660079" k="460.14800706380396" />
+    <Angle type1="upff_AI2_C7" type2="upff_AI2_O12" type3="upff_AI2_H12" angle="1.8708920895798529" k="485.1524948737152" />
+    <Angle type1="upff_AI2_C7" type2="upff_AI2_C8" type3="upff_AI2_O13" angle="1.9104117265026066" k="1007.6528448760538" />
+    <Angle type1="upff_AI2_O12" type2="upff_AI2_C7" type3="upff_AI2_C8" angle="1.9743394145595918" k="731.9086320256894" />
+    <Angle type1="upff_AI2_O12" type2="upff_AI2_C7" type3="upff_AI2_H7" angle="1.9290308412736916" k="510.49868427013774" />
+    <Angle type1="upff_AI2_C8" type2="upff_AI2_C7" type3="upff_AI2_H7" angle="1.8736689348977167" k="496.73226253395967" />
+    <Angle type1="upff_AI2_C8" type2="upff_AI2_O13" type3="upff_AI2_H13" angle="1.8581683708089494" k="492.1821942184525" />
+    <Angle type1="upff_AI2_H111" type2="upff_AI2_C11" type3="upff_AI2_H112" angle="1.9128429152923399" k="270.66751315887774" />
+    <Angle type1="upff_AI2_H111" type2="upff_AI2_C11" type3="upff_AI2_H113" angle="1.9037007279376317" k="288.0399388309517" />
+    <Angle type1="upff_AI2_H112" type2="upff_AI2_C11" type3="upff_AI2_H113" angle="1.8999451660887772" k="288.60521219566374" />
+    <Angle type1="upff_AI2_H61" type2="upff_AI2_C6" type3="upff_AI2_H62" angle="1.8909062286330742" k="357.5633150944855" />
+  </HarmonicAngleForce>
+</ForceField>

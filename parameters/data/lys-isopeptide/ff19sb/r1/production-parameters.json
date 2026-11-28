@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "forcefield": "amber19sb",
+  "water_model": "opc",
+  "bonds": [
+    {
+      "atoms": [
+        6,
+        22
+      ],
+      "length_angstrom": 1.3308850792395515,
+      "k_kcal_mol_angstrom2": 829.371302202857,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [],
+  "torsions": [],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 2,
+      "charge_e": -0.40790495560205586,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 3,
+      "charge_e": 0.1127951189020685,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 4,
+      "charge_e": -0.1011399313518659,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 5,
+      "charge_e": -0.20465296038042363,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 6,
+      "charge_e": -0.5273778905740929,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 11,
+      "charge_e": 0.14469116089573106,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 12,
+      "charge_e": 0.14469116089573106,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.02518998435091783,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 14,
+      "charge_e": 0.025189984350918387,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 15,
+      "charge_e": 0.07021111140292635,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 16,
+      "charge_e": 0.07021111140292632,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 17,
+      "charge_e": 0.13887939480844408,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 18,
+      "charge_e": 0.1388793948084441,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.39623731609033047,
+      "source": "multi-conformer RESP"
+    }
+  ],
+  "nonbonded": [],
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 1,
+      "requested_angles": 4,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "multi-conformer RESP",
+      "calibration_source": null,
+      "conformers": 1,
+      "free_parameter_rank": 9,
+      "condition_number": 66.0278323441247,
+      "net_charge_e": 4.85722573273506e-16,
+      "max_constraint_error_e": 9.020562075079397e-16,
+      "cap_groups": [
+        {
+          "atoms": [
+            27,
+            28,
+            29,
+            35,
+            36,
+            37
+          ],
+          "charge_e": 1.249000902703301e-16
+        },
+        {
+          "atoms": [
+            30,
+            31,
+            38,
+            39,
+            40,
+            41
+          ],
+          "charge_e": 1.1102230246251565e-16
+        },
+        {
+          "atoms": [
+            32,
+            33,
+            34,
+            42,
+            43,
+            44
+          ],
+          "charge_e": 3.7470027081099033e-16
+        }
+      ],
+      "anchor_charges_e": {
+        "0": -0.3479,
+        "1": -0.24,
+        "7": 0.7341,
+        "8": -0.5894,
+        "9": 0.2747,
+        "10": 0.1426,
+        "20": -0.4157,
+        "21": -0.0252,
+        "22": 0.5973,
+        "23": -0.5679,
+        "24": 0.2719,
+        "25": 0.0698,
+        "26": 0.0698,
+        "27": 0.5972,
+        "28": -0.5679,
+        "29": -0.3662,
+        "30": -0.4157,
+        "31": -0.149,
+        "32": 0.5972,
+        "33": -0.5679,
+        "34": -0.3662,
+        "35": 0.1123,
+        "36": 0.1123,
+        "37": 0.1123,
+        "38": 0.2719,
+        "39": 0.0976,
+        "40": 0.0976,
+        "41": 0.0976,
+        "42": 0.1123,
+        "43": 0.1123,
+        "44": 0.1123
+      },
+      "resp_restraint": {
+        "strength": 0.0005,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA HF/6-31G(d) gas-phase SCF density",
+          "points": 2090,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.002898867243578506
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "reference": "Native capped graph using amber19sb-lyn-isopeptide.xml; parent Amber NME or CHARMM ALY retained",
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/source/lys-gly-isopeptide.pdb",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/qm/isopeptide.hess"
+  }
+}

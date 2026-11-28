@@ -1,0 +1,235 @@
+<ForceField>
+  <AtomTypes>
+    <Type class="UPFF_MBN_FE" element="Fe" mass="55.847" name="UPFF_MBN_FE" />
+    <Type name="UPFF_MBN_HYDROXO_O" class="UPFF_MBN_HYDROXO_O" element="O" mass="15.9994" />
+    <Type name="UPFF_MBN_HYDROXO_H" class="UPFF_MBN_HYDROXO_H" element="H" mass="1.008" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="UPFF_MBN_HEM">
+      <Atom charge="1.24" name="FE" type="UPFF_MBN_FE" />
+      <Atom charge="-0.18" name="NA" type="HEME-NA" />
+      <Atom charge="-0.18" name="NB" type="HEME-NB" />
+      <Atom charge="-0.18" name="NC" type="HEME-NC" />
+      <Atom charge="-0.18" name="ND" type="HEME-ND" />
+      <Atom charge="0.12" name="C1A" type="HEME-C1A" />
+      <Atom charge="-0.06" name="C2A" type="HEME-C2A" />
+      <Atom charge="-0.06" name="C3A" type="HEME-C3A" />
+      <Atom charge="0.12" name="C4A" type="HEME-C4A" />
+      <Atom charge="0.12" name="C1B" type="HEME-C1B" />
+      <Atom charge="-0.06" name="C2B" type="HEME-C2B" />
+      <Atom charge="-0.06" name="C3B" type="HEME-C3B" />
+      <Atom charge="0.12" name="C4B" type="HEME-C4B" />
+      <Atom charge="0.12" name="C1C" type="HEME-C1C" />
+      <Atom charge="-0.06" name="C2C" type="HEME-C2C" />
+      <Atom charge="-0.06" name="C3C" type="HEME-C3C" />
+      <Atom charge="0.12" name="C4C" type="HEME-C4C" />
+      <Atom charge="0.12" name="C1D" type="HEME-C1D" />
+      <Atom charge="-0.06" name="C2D" type="HEME-C2D" />
+      <Atom charge="-0.06" name="C3D" type="HEME-C3D" />
+      <Atom charge="0.12" name="C4D" type="HEME-C4D" />
+      <Atom charge="-0.1" name="CHA" type="HEME-CHA" />
+      <Atom charge="0.1" name="HA" type="HEME-HA" />
+      <Atom charge="-0.1" name="CHB" type="HEME-CHB" />
+      <Atom charge="0.1" name="HB" type="HEME-HB" />
+      <Atom charge="-0.1" name="CHC" type="HEME-CHC" />
+      <Atom charge="0.1" name="HC" type="HEME-HC" />
+      <Atom charge="-0.1" name="CHD" type="HEME-CHD" />
+      <Atom charge="0.1" name="HD" type="HEME-HD" />
+      <Atom charge="-0.27" name="CMA" type="HEME-CMA" />
+      <Atom charge="0.09" name="HMA1" type="HEME-HMA1" />
+      <Atom charge="0.09" name="HMA2" type="HEME-HMA2" />
+      <Atom charge="0.09" name="HMA3" type="HEME-HMA3" />
+      <Atom charge="-0.18" name="CAA" type="HEME-CAA" />
+      <Atom charge="0.09" name="HAA1" type="HEME-HAA1" />
+      <Atom charge="0.09" name="HAA2" type="HEME-HAA2" />
+      <Atom charge="-0.28" name="CBA" type="HEME-CBA" />
+      <Atom charge="0.09" name="HBA1" type="HEME-HBA1" />
+      <Atom charge="0.09" name="HBA2" type="HEME-HBA2" />
+      <Atom charge="0.62" name="CGA" type="HEME-CGA" />
+      <Atom charge="-0.76" name="O1A" type="HEME-O1A" />
+      <Atom charge="-0.76" name="O2A" type="HEME-O2A" />
+      <Atom charge="-0.27" name="CMB" type="HEME-CMB" />
+      <Atom charge="0.09" name="HMB1" type="HEME-HMB1" />
+      <Atom charge="0.09" name="HMB2" type="HEME-HMB2" />
+      <Atom charge="0.09" name="HMB3" type="HEME-HMB3" />
+      <Atom charge="-0.15" name="CAB" type="HEME-CAB" />
+      <Atom charge="0.15" name="HAB" type="HEME-HAB" />
+      <Atom charge="-0.42" name="CBB" type="HEME-CBB" />
+      <Atom charge="0.21" name="HBB1" type="HEME-HBB1" />
+      <Atom charge="0.21" name="HBB2" type="HEME-HBB2" />
+      <Atom charge="-0.27" name="CMC" type="HEME-CMC" />
+      <Atom charge="0.09" name="HMC1" type="HEME-HMC1" />
+      <Atom charge="0.09" name="HMC2" type="HEME-HMC2" />
+      <Atom charge="0.09" name="HMC3" type="HEME-HMC3" />
+      <Atom charge="-0.15" name="CAC" type="HEME-CAC" />
+      <Atom charge="0.15" name="HAC" type="HEME-HAC" />
+      <Atom charge="-0.42" name="CBC" type="HEME-CBC" />
+      <Atom charge="0.21" name="HBC1" type="HEME-HBC1" />
+      <Atom charge="0.21" name="HBC2" type="HEME-HBC2" />
+      <Atom charge="-0.27" name="CMD" type="HEME-CMD" />
+      <Atom charge="0.09" name="HMD1" type="HEME-HMD1" />
+      <Atom charge="0.09" name="HMD2" type="HEME-HMD2" />
+      <Atom charge="0.09" name="HMD3" type="HEME-HMD3" />
+      <Atom charge="-0.18" name="CAD" type="HEME-CAD" />
+      <Atom charge="0.09" name="HAD1" type="HEME-HAD1" />
+      <Atom charge="0.09" name="HAD2" type="HEME-HAD2" />
+      <Atom charge="-0.28" name="CBD" type="HEME-CBD" />
+      <Atom charge="0.09" name="HBD1" type="HEME-HBD1" />
+      <Atom charge="0.09" name="HBD2" type="HEME-HBD2" />
+      <Atom charge="0.62" name="CGD" type="HEME-CGD" />
+      <Atom charge="-0.76" name="O1D" type="HEME-O1D" />
+      <Atom charge="-0.76" name="O2D" type="HEME-O2D" />
+      <Bond atomName1="FE" atomName2="NA" />
+      <Bond atomName1="FE" atomName2="NB" />
+      <Bond atomName1="FE" atomName2="NC" />
+      <Bond atomName1="FE" atomName2="ND" />
+      <Bond atomName1="NA" atomName2="C1A" />
+      <Bond atomName1="C1A" atomName2="C2A" />
+      <Bond atomName1="C2A" atomName2="C3A" />
+      <Bond atomName1="C3A" atomName2="C4A" />
+      <Bond atomName1="NA" atomName2="C4A" />
+      <Bond atomName1="C2A" atomName2="CAA" />
+      <Bond atomName1="CAA" atomName2="CBA" />
+      <Bond atomName1="CBA" atomName2="CGA" />
+      <Bond atomName1="CGA" atomName2="O1A" />
+      <Bond atomName1="CGA" atomName2="O2A" />
+      <Bond atomName1="C3A" atomName2="CMA" />
+      <Bond atomName1="CHB" atomName2="C4A" />
+      <Bond atomName1="CHB" atomName2="C1B" />
+      <Bond atomName1="NB" atomName2="C1B" />
+      <Bond atomName1="C1B" atomName2="C2B" />
+      <Bond atomName1="C2B" atomName2="C3B" />
+      <Bond atomName1="C3B" atomName2="C4B" />
+      <Bond atomName1="NB" atomName2="C4B" />
+      <Bond atomName1="C2B" atomName2="CMB" />
+      <Bond atomName1="C3B" atomName2="CAB" />
+      <Bond atomName1="CAB" atomName2="CBB" />
+      <Bond atomName1="CHC" atomName2="C4B" />
+      <Bond atomName1="CHC" atomName2="C1C" />
+      <Bond atomName1="NC" atomName2="C1C" />
+      <Bond atomName1="C1C" atomName2="C2C" />
+      <Bond atomName1="C2C" atomName2="C3C" />
+      <Bond atomName1="C3C" atomName2="C4C" />
+      <Bond atomName1="NC" atomName2="C4C" />
+      <Bond atomName1="C2C" atomName2="CMC" />
+      <Bond atomName1="C3C" atomName2="CAC" />
+      <Bond atomName1="CAC" atomName2="CBC" />
+      <Bond atomName1="CHD" atomName2="C4C" />
+      <Bond atomName1="CHD" atomName2="C1D" />
+      <Bond atomName1="ND" atomName2="C1D" />
+      <Bond atomName1="C1D" atomName2="C2D" />
+      <Bond atomName1="C2D" atomName2="C3D" />
+      <Bond atomName1="C3D" atomName2="C4D" />
+      <Bond atomName1="ND" atomName2="C4D" />
+      <Bond atomName1="C2D" atomName2="CMD" />
+      <Bond atomName1="C3D" atomName2="CAD" />
+      <Bond atomName1="CAD" atomName2="CBD" />
+      <Bond atomName1="CBD" atomName2="CGD" />
+      <Bond atomName1="CGD" atomName2="O1D" />
+      <Bond atomName1="CGD" atomName2="O2D" />
+      <Bond atomName1="CHA" atomName2="C4D" />
+      <Bond atomName1="CHA" atomName2="C1A" />
+      <Bond atomName1="CHA" atomName2="HA" />
+      <Bond atomName1="CHB" atomName2="HB" />
+      <Bond atomName1="CHC" atomName2="HC" />
+      <Bond atomName1="CHD" atomName2="HD" />
+      <Bond atomName1="CAA" atomName2="HAA1" />
+      <Bond atomName1="CAA" atomName2="HAA2" />
+      <Bond atomName1="CBA" atomName2="HBA1" />
+      <Bond atomName1="CBA" atomName2="HBA2" />
+      <Bond atomName1="CMA" atomName2="HMA1" />
+      <Bond atomName1="CMA" atomName2="HMA2" />
+      <Bond atomName1="CMA" atomName2="HMA3" />
+      <Bond atomName1="CMB" atomName2="HMB1" />
+      <Bond atomName1="CMB" atomName2="HMB2" />
+      <Bond atomName1="CMB" atomName2="HMB3" />
+      <Bond atomName1="CAB" atomName2="HAB" />
+      <Bond atomName1="CBB" atomName2="HBB1" />
+      <Bond atomName1="CBB" atomName2="HBB2" />
+      <Bond atomName1="CMC" atomName2="HMC1" />
+      <Bond atomName1="CMC" atomName2="HMC2" />
+      <Bond atomName1="CMC" atomName2="HMC3" />
+      <Bond atomName1="CAC" atomName2="HAC" />
+      <Bond atomName1="CBC" atomName2="HBC1" />
+      <Bond atomName1="CBC" atomName2="HBC2" />
+      <Bond atomName1="CMD" atomName2="HMD1" />
+      <Bond atomName1="CMD" atomName2="HMD2" />
+      <Bond atomName1="CMD" atomName2="HMD3" />
+      <Bond atomName1="CAD" atomName2="HAD1" />
+      <Bond atomName1="CAD" atomName2="HAD2" />
+      <Bond atomName1="CBD" atomName2="HBD1" />
+      <Bond atomName1="CBD" atomName2="HBD2" />
+      <ExternalBond atomName="FE" />
+      <ExternalBond atomName="FE" />
+    </Residue>
+    <Residue name="UPFF_MBN_HIS93">
+      <Atom charge="-0.47" name="N" type="HSD-N" />
+      <Atom charge="0.31" name="HN" type="HSD-HN" />
+      <Atom charge="0.07" name="CA" type="HSD-CA" />
+      <Atom charge="0.09" name="HA" type="HSD-HA" />
+      <Atom charge="-0.09" name="CB" type="HSD-CB" />
+      <Atom charge="0.09" name="HB1" type="HSD-HB1" />
+      <Atom charge="0.09" name="HB2" type="HSD-HB2" />
+      <Atom charge="-0.36" name="ND1" type="HSD-ND1" />
+      <Atom charge="0.32" name="HD1" type="HSD-HD1" />
+      <Atom charge="-0.05" name="CG" type="HSD-CG" />
+      <Atom charge="0.25" name="CE1" type="HSD-CE1" />
+      <Atom charge="0.13" name="HE1" type="HSD-HE1" />
+      <Atom charge="-0.7" name="NE2" type="HSD-NE2" />
+      <Atom charge="0.22" name="CD2" type="HSD-CD2" />
+      <Atom charge="0.1" name="HD2" type="HSD-HD2" />
+      <Atom charge="0.51" name="C" type="HSD-C" />
+      <Atom charge="-0.51" name="O" type="HSD-O" />
+      <Bond atomName1="CB" atomName2="CA" />
+      <Bond atomName1="CG" atomName2="CB" />
+      <Bond atomName1="ND1" atomName2="CG" />
+      <Bond atomName1="CE1" atomName2="ND1" />
+      <Bond atomName1="NE2" atomName2="CD2" />
+      <Bond atomName1="N" atomName2="HN" />
+      <Bond atomName1="N" atomName2="CA" />
+      <Bond atomName1="C" atomName2="CA" />
+      <Bond atomName1="CA" atomName2="HA" />
+      <Bond atomName1="CB" atomName2="HB1" />
+      <Bond atomName1="CB" atomName2="HB2" />
+      <Bond atomName1="ND1" atomName2="HD1" />
+      <Bond atomName1="CD2" atomName2="HD2" />
+      <Bond atomName1="CE1" atomName2="HE1" />
+      <Bond atomName1="O" atomName2="C" />
+      <Bond atomName1="CG" atomName2="CD2" />
+      <Bond atomName1="CE1" atomName2="NE2" />
+      <ExternalBond atomName="N" />
+      <ExternalBond atomName="C" />
+      <AllowPatch name="NTER_1" />
+      <AllowPatch name="ACE_1" />
+      <AllowPatch name="NNEU_1" />
+      <AllowPatch name="CTER_2" />
+      <AllowPatch name="CNEU_2" />
+      <AllowPatch name="PCTE_2" />
+      <AllowPatch name="CT1_0" />
+      <AllowPatch name="CT2_1" />
+      <AllowPatch name="CT3_1" />
+      <AllowPatch name="HS2_0" />
+      <ExternalBond atomName="NE2" />
+    </Residue>
+    <Residue name="UPFF_MBN_HYDROXO">
+      <Bond atomName1="O" atomName2="H" />
+      <ExternalBond atomName="O" />
+      <Atom name="O" type="UPFF_MBN_HYDROXO_O" charge="-1.0" />
+      <Atom name="H" type="UPFF_MBN_HYDROXO_H" charge="0.0" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="1.0" lj14scale="1.0">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="UPFF_MBN_FE" sigma="1.0" epsilon="0.0" />
+    <Atom type="UPFF_MBN_HYDROXO_O" sigma="1.0" epsilon="0.0" />
+    <Atom type="UPFF_MBN_HYDROXO_H" sigma="1.0" epsilon="0.0" />
+  </NonbondedForce>
+  <LennardJonesForce lj14scale="1.0">
+    <Atom type="UPFF_MBN_FE" sigma="0.11581683335824411" epsilon="0.0" />
+    <Atom type="UPFF_MBN_HYDROXO_O" sigma="0.30290556416771536" epsilon="0.50208" />
+    <Atom type="UPFF_MBN_HYDROXO_H" sigma="0.04000135244450124" epsilon="0.192464" />
+  </LennardJonesForce>
+  <HarmonicBondForce>
+    <Bond type1="UPFF_MBN_HYDROXO_O" type2="UPFF_MBN_HYDROXO_H" length="0.09804345485403225" k="434897.5891946704" />
+  </HarmonicBondForce>
+</ForceField>

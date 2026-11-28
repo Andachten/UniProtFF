@@ -1,0 +1,3259 @@
+{
+  "schema_version": 1,
+  "forcefield": "ff19SB",
+  "water_model": "OPC",
+  "cases": [
+    {
+      "component": "DAL",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DAL-1.pdb",
+      "source_sha256": "07e9ce474797825af289944078efdbad0dc4025f3ef728206d1cdb5ad7cae39a",
+      "charge_e": -4.163336342344337e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DAL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "ALA",
+      "parent_template": "NALA",
+      "chiral_volume_angstrom3": -2.5378728220000006,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5378728220000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 26,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAL"
+    },
+    {
+      "component": "DAL",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DAL-2.pdb",
+      "source_sha256": "dff2e334aca43fc3376a813af1949677a7b552e7d0e2e18760e66da4163cdede",
+      "charge_e": 3.642919299551295e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DAL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "ALA",
+      "parent_template": "ALA",
+      "chiral_volume_angstrom3": -2.562695045,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.562695045
+        }
+      ],
+      "independent_torsions": {
+        "proper": 21,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "d2604bfe605cdfa7ae451a821dd0db15342218cdfbfb9d32c4a8cc031f215941",
+          "parent_grid_sha256": "52348af640d86dd80c71d2ecb4d79e92bf71241fba422dae38704508d5ca964d",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              19
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "d2604bfe605cdfa7ae451a821dd0db15342218cdfbfb9d32c4a8cc031f215941",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          19
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DAL"
+    },
+    {
+      "component": "DAL",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DAL-3.pdb",
+      "source_sha256": "fe5db65aca4853f1021a9b8fa859f290d374bbd792f31969eadbc220059a87ec",
+      "charge_e": 2.2551405187698492e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DAL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "ALA",
+      "parent_template": "CALA",
+      "chiral_volume_angstrom3": -2.5491350370000014,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5491350370000014
+        }
+      ],
+      "independent_torsions": {
+        "proper": 19,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAL"
+    },
+    {
+      "component": "DAR",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DAR-1.pdb",
+      "source_sha256": "577036e1730a69910c25a9e82b46591d17d46db23af9485e132b7e69ace92f18",
+      "charge_e": 1.0000000000000004,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DAR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "ARG",
+      "parent_template": "NARG",
+      "chiral_volume_angstrom3": -2.580517422,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.580517422
+        }
+      ],
+      "independent_torsions": {
+        "proper": 58,
+        "improper": 6,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAR"
+    },
+    {
+      "component": "DAR",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DAR-2.pdb",
+      "source_sha256": "8ee5da6303d4dda8da3df75406f48384ef65e18be8803e75a31c259ad2f55cdb",
+      "charge_e": 0.9999999999999998,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DAR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "ARG",
+      "parent_template": "ARG",
+      "chiral_volume_angstrom3": -2.6630181200000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6630181200000003
+        }
+      ],
+      "independent_torsions": {
+        "proper": 53,
+        "improper": 8,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "868e2e4bcd432fd4474b74410f7dc10570b8d5c4575a198c8a16e1c99fd9699c",
+          "parent_grid_sha256": "33e7f7d08d547e964e437316efb99328e407d7692429e2481c11eb9268aac443",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              33
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "868e2e4bcd432fd4474b74410f7dc10570b8d5c4575a198c8a16e1c99fd9699c",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          33
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DAR"
+    },
+    {
+      "component": "DAR",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DAR-3.pdb",
+      "source_sha256": "e0b3ac2c72e88a34f2860bb7011b71ac465566f82dd769072eac1365afe67b0c",
+      "charge_e": 0.9999999999999998,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DAR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "ARG",
+      "parent_template": "CARG",
+      "chiral_volume_angstrom3": -2.4882902079999996,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.4882902079999996
+        }
+      ],
+      "independent_torsions": {
+        "proper": 51,
+        "improper": 7,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAR"
+    },
+    {
+      "component": "DSG",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DSG-1.pdb",
+      "source_sha256": "de05f5bde5659fa54ebd4f33ecd367589235d9af1e942c2d9d00ec7e5847fc22",
+      "charge_e": 7.632783294297951e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DSG",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "ASN",
+      "parent_template": "NASN",
+      "chiral_volume_angstrom3": -2.542248954,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.542248954
+        }
+      ],
+      "independent_torsions": {
+        "proper": 46,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DSG"
+    },
+    {
+      "component": "DSG",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DSG-2.pdb",
+      "source_sha256": "29febda51f541e99519628ee991ebd7db5937b929fd13302b2de54cc00f71d0f",
+      "charge_e": -5.377642775528102e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DSG",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "ASN",
+      "parent_template": "ASN",
+      "chiral_volume_angstrom3": -2.3665531830000006,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.3665531830000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 41,
+        "improper": 6,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "20ed6097caa999593f2317f148e55257c9fa4e969a9eb50ac57351f5bfd5a79d",
+          "parent_grid_sha256": "6d3f4b1fb94c9d9c51fa9f8a4bb935d7880239004758c62ccc9e834f1f9212a9",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              23
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "20ed6097caa999593f2317f148e55257c9fa4e969a9eb50ac57351f5bfd5a79d",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          23
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DSG"
+    },
+    {
+      "component": "DSG",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DSG-3.pdb",
+      "source_sha256": "afd2004e57f9415241dc1b6c9719e47bd586bd264d9a3dbecbb4a3f8ac83545c",
+      "charge_e": 1.7520707107365752e-16,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DSG",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "ASN",
+      "parent_template": "CASN",
+      "chiral_volume_angstrom3": -2.4141742880000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.4141742880000003
+        }
+      ],
+      "independent_torsions": {
+        "proper": 39,
+        "improper": 5,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DSG"
+    },
+    {
+      "component": "DAS",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DAS-1.pdb",
+      "source_sha256": "0e355824a39071be09ee6f5549735f2ec05fa1807da977684eb31258457c7649",
+      "charge_e": -0.9999999999999999,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DAS",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "ASP",
+      "parent_template": "NASP",
+      "chiral_volume_angstrom3": -2.734456566,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.734456566
+        }
+      ],
+      "independent_torsions": {
+        "proper": 36,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAS"
+    },
+    {
+      "component": "DAS",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DAS-2.pdb",
+      "source_sha256": "626e30b8f9f2a2f3efbece2080076021a235134cad66564945c4734d834b338d",
+      "charge_e": -1.0,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DAS",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "ASP",
+      "parent_template": "ASP",
+      "chiral_volume_angstrom3": -2.6008179659999993,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6008179659999993
+        }
+      ],
+      "independent_torsions": {
+        "proper": 31,
+        "improper": 5,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "74d4edaa555a7535b147dd539635cffdf3cf634664e5c86a58c4357accdffeaf",
+          "parent_grid_sha256": "83dd04533abc3678e56c6fb8b150ba7a64bf48ab3841cfaad3ef88fe163e6d90",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              21
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "74d4edaa555a7535b147dd539635cffdf3cf634664e5c86a58c4357accdffeaf",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          21
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DAS"
+    },
+    {
+      "component": "DAS",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DAS-3.pdb",
+      "source_sha256": "f165ce724379af211be3f7395a1ecbfe70fbf29bf90e6b4e9f98acf3114f863e",
+      "charge_e": -1.0,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DAS",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "ASP",
+      "parent_template": "CASP",
+      "chiral_volume_angstrom3": -2.3094313080000015,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.3094313080000015
+        }
+      ],
+      "independent_torsions": {
+        "proper": 29,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DAS"
+    },
+    {
+      "component": "DCY",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DCY-1.pdb",
+      "source_sha256": "fae5f8b403292c74b8abc43c37cf071a9479477568e17483f923e043e35005cf",
+      "charge_e": 8.326672684688674e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DCY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "CYS",
+      "parent_template": "NCYS",
+      "chiral_volume_angstrom3": -2.6949884639999993,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.6949884639999993
+        }
+      ],
+      "independent_torsions": {
+        "proper": 38,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DCY"
+    },
+    {
+      "component": "DCY",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DCY-2.pdb",
+      "source_sha256": "52e7f42fe852989ce8cd8e592cc849e78cd3b7798ad4b7f6e95ad56989cca854",
+      "charge_e": 8.673617379884035e-18,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DCY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "CYS",
+      "parent_template": "CYS",
+      "chiral_volume_angstrom3": -2.5702645399999997,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.5702645399999997
+        }
+      ],
+      "independent_torsions": {
+        "proper": 33,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "dd4180b79b391f32b241bb52db3a54ac1f73ed881c1cc3c787e3a5f45f450761",
+          "parent_grid_sha256": "f34fcff738c345799431864ec56423916767d4f4dbae4fe07fe56056ff11224c",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              20
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "dd4180b79b391f32b241bb52db3a54ac1f73ed881c1cc3c787e3a5f45f450761",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          20
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DCY"
+    },
+    {
+      "component": "DCY",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DCY-3.pdb",
+      "source_sha256": "ba9b6142b22945f97d567c345f1048d7a1901b52404652ad1bd2ca1aff2cfe62",
+      "charge_e": 8.673617379884035e-18,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DCY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "CYS",
+      "parent_template": "CCYS",
+      "chiral_volume_angstrom3": -2.454967736,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.454967736
+        }
+      ],
+      "independent_torsions": {
+        "proper": 31,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DCY"
+    },
+    {
+      "component": "DGN",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DGN-1.pdb",
+      "source_sha256": "92be6207a9eb8553d6a4d90b885c41d3ad88306914ae2104fc03f1e15da15b0c",
+      "charge_e": 2.6020852139652106e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DGN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "GLN",
+      "parent_template": "NGLN",
+      "chiral_volume_angstrom3": -2.675597703000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.675597703000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 58,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DGN"
+    },
+    {
+      "component": "DGN",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DGN-2.pdb",
+      "source_sha256": "0fe4a8594e905672ba770db46c5bafc118e877a5fb0dd0f84f7c7bfce418472d",
+      "charge_e": 4.119968255444917e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DGN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "GLN",
+      "parent_template": "GLN",
+      "chiral_volume_angstrom3": -2.588030640000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.588030640000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 53,
+        "improper": 6,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "4d4172a65900f8b84bdbbbbe52d26f72a2a136431c073e38ddf49e28999664eb",
+          "parent_grid_sha256": "9aff9129bc7b22153c2f009053bf6679e97d1ad5ff84ca8b8bc4da1d1887bf63",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              26
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "4d4172a65900f8b84bdbbbbe52d26f72a2a136431c073e38ddf49e28999664eb",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          26
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DGN"
+    },
+    {
+      "component": "DGN",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DGN-3.pdb",
+      "source_sha256": "b29bf53116c7ba046f46c21b2992218f5e4e2c4b1bb54c14ae20ce9ec621ba8e",
+      "charge_e": -5.724587470723463e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DGN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "GLN",
+      "parent_template": "CGLN",
+      "chiral_volume_angstrom3": -2.6111891970000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6111891970000003
+        }
+      ],
+      "independent_torsions": {
+        "proper": 51,
+        "improper": 5,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DGN"
+    },
+    {
+      "component": "DGL",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DGL-1.pdb",
+      "source_sha256": "35057d1e67c11c83e4cf68a7d1d2dcd4652abff945920bb16074c607ecf20eb6",
+      "charge_e": -0.9999999999999998,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DGL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "GLU",
+      "parent_template": "NGLU",
+      "chiral_volume_angstrom3": -2.444683551000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.444683551000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 48,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DGL"
+    },
+    {
+      "component": "DGL",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DGL-2.pdb",
+      "source_sha256": "34f26a242726003aabbbd6ccc2318e3149999c64fb8171ddc81490feeb83b03e",
+      "charge_e": -0.9999999999999999,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DGL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "GLU",
+      "parent_template": "GLU",
+      "chiral_volume_angstrom3": -2.5853444240000005,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5853444240000005
+        }
+      ],
+      "independent_torsions": {
+        "proper": 43,
+        "improper": 5,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "8f8df6da7546a13045cac70442b1a670b9b61b81c562f2c73969abc1fd1b6544",
+          "parent_grid_sha256": "dbdc6d768342b13dfcdd4547b59bfb484ea8b00fcffa355a8734f981e01a7ec9",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              24
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "8f8df6da7546a13045cac70442b1a670b9b61b81c562f2c73969abc1fd1b6544",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          24
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DGL"
+    },
+    {
+      "component": "DGL",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DGL-3.pdb",
+      "source_sha256": "36775cb483a6d01e3a0074faedd81413f1ce557342c41a596678fc1b625d392b",
+      "charge_e": -1.0,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DGL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "GLU",
+      "parent_template": "CGLU",
+      "chiral_volume_angstrom3": -2.590324803000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.590324803000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 41,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DGL"
+    },
+    {
+      "component": "DHI",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DHI-1.pdb",
+      "source_sha256": "64339746656514e0de98d00314bb80f9ada463d81659dab8dd30264ab6e9c0f4",
+      "charge_e": 1.734723475976807e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DHI",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "HIS",
+      "parent_template": "NHIE",
+      "chiral_volume_angstrom3": -2.6698341699999997,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6698341699999997
+        }
+      ],
+      "independent_torsions": {
+        "proper": 52,
+        "improper": 6,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DHI"
+    },
+    {
+      "component": "DHI",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DHI-2.pdb",
+      "source_sha256": "cb0c29f4251a0366556ab4304120215917dc0f76477bea0785cb61c7b550cc6c",
+      "charge_e": -2.949029909160572e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DHI",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "HIS",
+      "parent_template": "HIE",
+      "chiral_volume_angstrom3": -2.5993957380000006,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5993957380000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 47,
+        "improper": 8,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              26
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          26
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DHI"
+    },
+    {
+      "component": "DHI",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DHI-3.pdb",
+      "source_sha256": "1220bd3d0ec9a5e5782f44403bf2bbe557e92b9fbb7cb608d2a6e1606e0f68d1",
+      "charge_e": 3.642919299551295e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DHI",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "HIS",
+      "parent_template": "CHIE",
+      "chiral_volume_angstrom3": -2.6120927600000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6120927600000003
+        }
+      ],
+      "independent_torsions": {
+        "proper": 45,
+        "improper": 7,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DHI"
+    },
+    {
+      "component": "DIL",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DIL-1.pdb",
+      "source_sha256": "8dd9fbe1c6a4260787d3b365d294977b94579288bf8ce9db20a3dc2753836382",
+      "charge_e": 6.938893903907228e-18,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DIL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "ILE",
+      "parent_template": "NILE",
+      "chiral_volume_angstrom3": -2.475199664,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.475199664
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.522144606
+        }
+      ],
+      "independent_torsions": {
+        "proper": 71,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DIL"
+    },
+    {
+      "component": "DIL",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DIL-2.pdb",
+      "source_sha256": "52708d3113062f53d0145b3da7c0e6416b34e6f8985338dfc0e099ab09549c20",
+      "charge_e": 1.5612511283791264e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DIL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "ILE",
+      "parent_template": "ILE",
+      "chiral_volume_angstrom3": -2.3835526739999997,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.3835526739999997
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.7146318040000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 66,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "d62a75ac5926c408a971160551514af2ce9b5315d03e77848ca4e5f360b50189",
+          "parent_grid_sha256": "a5350ccaa0a3b8b0caec93e641ac8b5777527b619f11bf64d5f72082d36df788",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              28
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "d62a75ac5926c408a971160551514af2ce9b5315d03e77848ca4e5f360b50189",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          28
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DIL"
+    },
+    {
+      "component": "DIL",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DIL-3.pdb",
+      "source_sha256": "2aa0b13d930dc4c0a4128bfeeaa24e4a088c85208655000ce054c633ffa19843",
+      "charge_e": 1.474514954580286e-16,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DIL",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "ILE",
+      "parent_template": "CILE",
+      "chiral_volume_angstrom3": -2.6487221700000005,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6487221700000005
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "CG1",
+            "CG2"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6894554149999994
+        }
+      ],
+      "independent_torsions": {
+        "proper": 64,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DIL"
+    },
+    {
+      "component": "DLE",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DLE-1.pdb",
+      "source_sha256": "4c6edbbcf6710648b2b09faa1c24ab7dfd460fb95c94a4c2dd1e627fcdcf371d",
+      "charge_e": 2.42861286636753e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DLE",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "LEU",
+      "parent_template": "NLEU",
+      "chiral_volume_angstrom3": -2.6328612670000004,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6328612670000004
+        }
+      ],
+      "independent_torsions": {
+        "proper": 65,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DLE"
+    },
+    {
+      "component": "DLE",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DLE-2.pdb",
+      "source_sha256": "19c98c1bd5a2c6bbcebab2eee2d39b6bec798d87974b9e2554921a23ffd9a465",
+      "charge_e": 4.336808689942018e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DLE",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "LEU",
+      "parent_template": "LEU",
+      "chiral_volume_angstrom3": -2.647505998,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.647505998
+        }
+      ],
+      "independent_torsions": {
+        "proper": 60,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              28
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          28
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DLE"
+    },
+    {
+      "component": "DLE",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DLE-3.pdb",
+      "source_sha256": "6361fb287be6aeaeaecef51bf771952b5ec5d868471b09b185d901716809e443",
+      "charge_e": 7.806255641895632e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DLE",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "LEU",
+      "parent_template": "CLEU",
+      "chiral_volume_angstrom3": -2.328402836999999,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.328402836999999
+        }
+      ],
+      "independent_torsions": {
+        "proper": 58,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DLE"
+    },
+    {
+      "component": "DLY",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DLY-1.pdb",
+      "source_sha256": "5f11b22e7c9240b873892dbbd61da085d18170c8a2d19ee6bc4eb7072626acf5",
+      "charge_e": 1.0000000000000002,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DLY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "LYS",
+      "parent_template": "NLYS",
+      "chiral_volume_angstrom3": -2.5608923460000006,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5608923460000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 66,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DLY"
+    },
+    {
+      "component": "DLY",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DLY-2.pdb",
+      "source_sha256": "2b33698310949e2302165f60c4ad183784848ab58ebe46cc1571fee19b564580",
+      "charge_e": 1.0,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DLY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "LYS",
+      "parent_template": "LYS",
+      "chiral_volume_angstrom3": -2.564828098000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.564828098000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 61,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "df99251a7ec3d027db5b467926c7fe876d7885bbcf520413312d98b741c8d0a0",
+          "parent_grid_sha256": "34287f8b747c200f19114d00d68460b186bc8103990c0535845a3828a88a08f0",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              31
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "df99251a7ec3d027db5b467926c7fe876d7885bbcf520413312d98b741c8d0a0",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          31
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DLY"
+    },
+    {
+      "component": "DLY",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DLY-3.pdb",
+      "source_sha256": "53af7a07fcf28fddd244dff8abbf0cc7cf337562a781a157f6a3f84788babe4d",
+      "charge_e": 0.9999999999999999,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DLY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "LYS",
+      "parent_template": "CLYS",
+      "chiral_volume_angstrom3": -2.3600606990000013,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.3600606990000013
+        }
+      ],
+      "independent_torsions": {
+        "proper": 59,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DLY"
+    },
+    {
+      "component": "MED",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/MED-1.pdb",
+      "source_sha256": "1f77423a2d4bd2d81e9cd82dacac3d950b01cdd5ebf67b8885fb78c3705473bc",
+      "charge_e": 2.7755575615628914e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "MED",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "MET",
+      "parent_template": "NMET",
+      "chiral_volume_angstrom3": -2.640112018,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.640112018
+        }
+      ],
+      "independent_torsions": {
+        "proper": 53,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/MED"
+    },
+    {
+      "component": "MED",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/MED-2.pdb",
+      "source_sha256": "73676c15f2b1117b0ecf9357b8424ae512d2e9c262aaab8a42a6d067b0133f34",
+      "charge_e": 3.3393426912553537e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "MED",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "MET",
+      "parent_template": "MET",
+      "chiral_volume_angstrom3": -2.613277488,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.613277488
+        }
+      ],
+      "independent_torsions": {
+        "proper": 48,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              26
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          26
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/MED"
+    },
+    {
+      "component": "MED",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/MED-3.pdb",
+      "source_sha256": "6f0f97f32a2653f96e252a09a5e46af5d46f86c29863a3dfec88386159676e1b",
+      "charge_e": 6.071532165918825e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "MED",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "MET",
+      "parent_template": "CMET",
+      "chiral_volume_angstrom3": -2.5654432240000005,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5654432240000005
+        }
+      ],
+      "independent_torsions": {
+        "proper": 46,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/MED"
+    },
+    {
+      "component": "DPN",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DPN-1.pdb",
+      "source_sha256": "0f6e311a0a819dd9ad35920177819024db32a633295220455b147d459379b2ca",
+      "charge_e": -1.951563910473908e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DPN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "PHE",
+      "parent_template": "NPHE",
+      "chiral_volume_angstrom3": -2.6848222979999994,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6848222979999994
+        }
+      ],
+      "independent_torsions": {
+        "proper": 60,
+        "improper": 8,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DPN"
+    },
+    {
+      "component": "DPN",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DPN-2.pdb",
+      "source_sha256": "e55b0129aae61c15ca43792d1e9a919dcbd99b87d319573d21c4a2a3a6d84669",
+      "charge_e": 5.854691731421724e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DPN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "PHE",
+      "parent_template": "PHE",
+      "chiral_volume_angstrom3": -2.650643811,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.650643811
+        }
+      ],
+      "independent_torsions": {
+        "proper": 55,
+        "improper": 10,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              29
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          29
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DPN"
+    },
+    {
+      "component": "DPN",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DPN-3.pdb",
+      "source_sha256": "989edf7480ea4ddffd328b13da603ed9cf5d273770305d92b8af6addfc00f074",
+      "charge_e": 9.194034422677078e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DPN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "PHE",
+      "parent_template": "CPHE",
+      "chiral_volume_angstrom3": -2.642737200000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.642737200000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 53,
+        "improper": 9,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DPN"
+    },
+    {
+      "component": "DPR",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DPR-1.pdb",
+      "source_sha256": "881d2049c93a2485db03b97f64f8100559adec1666e0aa1297d0c416a83dbf32",
+      "charge_e": 1.3530843112619095e-16,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DPR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "PRO",
+      "parent_template": "NPRO",
+      "chiral_volume_angstrom3": -2.7062374559999993,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.7062374559999993
+        }
+      ],
+      "independent_torsions": {
+        "proper": 55,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DPR"
+    },
+    {
+      "component": "DPR",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DPR-2.pdb",
+      "source_sha256": "d7ec63be865144c60bf3f289eccb6f1903452079709047fd26a852a5ee528cf2",
+      "charge_e": -2.6020852139652106e-18,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DPR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "PRO",
+      "parent_template": "PRO",
+      "chiral_volume_angstrom3": -2.6962979119999995,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6962979119999995
+        }
+      ],
+      "independent_torsions": {
+        "proper": 43,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "949131074030a6e898d2b41e0a4ace30dc741a92e385901663fca29b41c3b9e6",
+          "parent_grid_sha256": "4499a651171d7f50c3ee99d3c5a5a40e782e55a2e3dd726b2b3426d006f5d929",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              10,
+              12
+            ],
+            [
+              9,
+              10,
+              12,
+              23
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "949131074030a6e898d2b41e0a4ace30dc741a92e385901663fca29b41c3b9e6",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          10,
+          12
+        ],
+        [
+          9,
+          10,
+          12,
+          23
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DPR"
+    },
+    {
+      "component": "DPR",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DPR-3.pdb",
+      "source_sha256": "7e37c024278d55d0f3942333f9d62a910e7d4fe69aa97051385204869a0d9525",
+      "charge_e": -6.765421556309548e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DPR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "PRO",
+      "parent_template": "CPRO",
+      "chiral_volume_angstrom3": -2.653627276000002,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.653627276000002
+        }
+      ],
+      "independent_torsions": {
+        "proper": 41,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DPR"
+    },
+    {
+      "component": "DSN",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DSN-1.pdb",
+      "source_sha256": "a04c07c36e216016611f510e146d9486afce242f038087b0d02960e99e55385a",
+      "charge_e": 6.938893903907228e-18,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DSN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "SER",
+      "parent_template": "NSER",
+      "chiral_volume_angstrom3": -2.619411729999999,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.619411729999999
+        }
+      ],
+      "independent_torsions": {
+        "proper": 38,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DSN"
+    },
+    {
+      "component": "DSN",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DSN-2.pdb",
+      "source_sha256": "b371fe6ab691bcd3986cd1fc69b6d14648182d195ac345fd3f4d603d721c6806",
+      "charge_e": 7.112366251504909e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DSN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "SER",
+      "parent_template": "SER",
+      "chiral_volume_angstrom3": -2.528972154,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.528972154
+        }
+      ],
+      "independent_torsions": {
+        "proper": 33,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "b9db037404018ac1f698a3190efaf708da7d992bc52f4bf5664275bdbb22a2f1",
+          "parent_grid_sha256": "42e833a667d0094d53845b9f5cd9319524a9000d2ac2ceec74e6ba942ea822fe",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              20
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "b9db037404018ac1f698a3190efaf708da7d992bc52f4bf5664275bdbb22a2f1",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          20
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DSN"
+    },
+    {
+      "component": "DSN",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DSN-3.pdb",
+      "source_sha256": "6c4949f6003f583145db865a6b6fe203524362a34f98099556565748de34e571",
+      "charge_e": -5.204170427930421e-18,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DSN",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "SER",
+      "parent_template": "CSER",
+      "chiral_volume_angstrom3": -2.624441738999999,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.624441738999999
+        }
+      ],
+      "independent_torsions": {
+        "proper": 31,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DSN"
+    },
+    {
+      "component": "DTH",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DTH-1.pdb",
+      "source_sha256": "597d4a8f5eebb5728e463324aaf0d9ef9170328690ff2e701bd8b82a53b55eab",
+      "charge_e": -3.5128150388530344e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DTH",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "THR",
+      "parent_template": "NTHR",
+      "chiral_volume_angstrom3": -2.4703017979999995,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.4703017979999995
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.3672647000000007
+        }
+      ],
+      "independent_torsions": {
+        "proper": 56,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTH"
+    },
+    {
+      "component": "DTH",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DTH-2.pdb",
+      "source_sha256": "822e4d076e147356bb3ccd66a581204211b8224741ca2f73ca8d0e1d5bed2f18",
+      "charge_e": 3.469446951953614e-18,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DTH",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "THR",
+      "parent_template": "THR",
+      "chiral_volume_angstrom3": -2.5766004940000005,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5766004940000005
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.5500109130000004
+        }
+      ],
+      "independent_torsions": {
+        "proper": 51,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "b5fbc5c58858e1c175c0980c5ef0d5976a79f57008a4bd9ddb3f2115b03d37f7",
+          "parent_grid_sha256": "fe701a9496fe12a1e2425dc57ab0034c391aecfbdeb6601077e4c625a77080ab",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              23
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "b5fbc5c58858e1c175c0980c5ef0d5976a79f57008a4bd9ddb3f2115b03d37f7",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          23
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DTH"
+    },
+    {
+      "component": "DTH",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DTH-3.pdb",
+      "source_sha256": "23f49f16704a5bb387f944d7ab3ef0c881faf798bc54cb6ca4ec21e960286ac9",
+      "charge_e": 7.632783294297951e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DTH",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "THR",
+      "parent_template": "CTHR",
+      "chiral_volume_angstrom3": -2.5657986850000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5657986850000003
+        },
+        {
+          "center": "CB",
+          "ordered_heavy_neighbors": [
+            "CA",
+            "OG1",
+            "CG2"
+          ],
+          "ccd_cip": "S",
+          "signed_volume_angstrom3": -2.5068292920000017
+        }
+      ],
+      "independent_torsions": {
+        "proper": 49,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTH"
+    },
+    {
+      "component": "DTR",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DTR-1.pdb",
+      "source_sha256": "c2600083c081ed741ff150f373085e20151a7886f439631b892ded5a2c686fa7",
+      "charge_e": 3.469446951953614e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DTR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "TRP",
+      "parent_template": "NTRP",
+      "chiral_volume_angstrom3": -2.6274112880000007,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6274112880000007
+        }
+      ],
+      "independent_torsions": {
+        "proper": 76,
+        "improper": 9,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTR"
+    },
+    {
+      "component": "DTR",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DTR-2.pdb",
+      "source_sha256": "b1385be7b9b0af5ccee10a37ea44d8d2b5cce87c30c14b760b29907cf899c58a",
+      "charge_e": 7.892991815694472e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DTR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "TRP",
+      "parent_template": "TRP",
+      "chiral_volume_angstrom3": -2.614684315000001,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.614684315000001
+        }
+      ],
+      "independent_torsions": {
+        "proper": 71,
+        "improper": 11,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              33
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          33
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DTR"
+    },
+    {
+      "component": "DTR",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DTR-3.pdb",
+      "source_sha256": "f3f242eeec98747e8fe8872736d2ba34e16598849cfe2adfe2e3d58dc09fba4d",
+      "charge_e": 2.2551405187698492e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DTR",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "TRP",
+      "parent_template": "CTRP",
+      "chiral_volume_angstrom3": -2.6571529840000006,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6571529840000006
+        }
+      ],
+      "independent_torsions": {
+        "proper": 69,
+        "improper": 10,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTR"
+    },
+    {
+      "component": "DTY",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DTY-1.pdb",
+      "source_sha256": "0d03e9873046966c30673c64c56fa683016bb1c05b9e485b0d04ba47899ac2bb",
+      "charge_e": 9.367506770274758e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DTY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "TYR",
+      "parent_template": "NTYR",
+      "chiral_volume_angstrom3": -2.6125698980000003,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6125698980000003
+        }
+      ],
+      "independent_torsions": {
+        "proper": 64,
+        "improper": 8,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTY"
+    },
+    {
+      "component": "DTY",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DTY-2.pdb",
+      "source_sha256": "c6b1c112fef1daaa231fe3dc26ec9d064dbf4472e35b49a705b71c84696cdf23",
+      "charge_e": 7.155734338404329e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DTY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "TYR",
+      "parent_template": "TYR",
+      "chiral_volume_angstrom3": -2.5639878230000015,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.5639878230000015
+        }
+      ],
+      "independent_torsions": {
+        "proper": 59,
+        "improper": 10,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+          "parent_grid_sha256": "d6a8650f86a96870ed4fa5f247fe56c035247cf1a142951ca89368e51593d151",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              30
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "1a8405f3a04912c896ed65d60c22388d766feb811820791c0ddd475f8c0b44fe",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          30
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DTY"
+    },
+    {
+      "component": "DTY",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DTY-3.pdb",
+      "source_sha256": "b8cd9a89b00d62c68aa8aa756ffbad85845d7e00d6515e16dffbc81256b5141c",
+      "charge_e": -1.474514954580286e-16,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DTY",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "TYR",
+      "parent_template": "CTYR",
+      "chiral_volume_angstrom3": -2.657314192,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.657314192
+        }
+      ],
+      "independent_torsions": {
+        "proper": 57,
+        "improper": 9,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DTY"
+    },
+    {
+      "component": "DVA",
+      "position": 1,
+      "status": "passed",
+      "source": "template-coverage/DVA-1.pdb",
+      "source_sha256": "418188309a57038e3cad8340d6bca397ea01458ef65eeaf7726898db52bebd4d",
+      "charge_e": -1.9081958235744878e-17,
+      "site": {
+        "chain": "A",
+        "residue": "1",
+        "resname": "DVA",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 2,
+        "altloc": null,
+        "serial": 2
+      },
+      "peptide_position": "n_terminal",
+      "parent_residue": "VAL",
+      "parent_template": "NVAL",
+      "chiral_volume_angstrom3": -2.6447394680000005,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6447394680000005
+        }
+      ],
+      "independent_torsions": {
+        "proper": 56,
+        "improper": 2,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DVA"
+    },
+    {
+      "component": "DVA",
+      "position": 2,
+      "status": "passed",
+      "source": "template-coverage/DVA-2.pdb",
+      "source_sha256": "8aee3b58c0fcd5c612718b4e93553655c60bb75b80d313d366baeef1f7f5ccf6",
+      "charge_e": 8.153200337090993e-17,
+      "site": {
+        "chain": "A",
+        "residue": "2",
+        "resname": "DVA",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 6,
+        "altloc": null,
+        "serial": 6
+      },
+      "peptide_position": "internal",
+      "parent_residue": "VAL",
+      "parent_template": "VAL",
+      "chiral_volume_angstrom3": -2.6565471059999997,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6565471059999997
+        }
+      ],
+      "independent_torsions": {
+        "proper": 51,
+        "improper": 4,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [
+        {
+          "grid_size": 24,
+          "grid_sha256": "d62a75ac5926c408a971160551514af2ce9b5315d03e77848ca4e5f360b50189",
+          "parent_grid_sha256": "a5350ccaa0a3b8b0caec93e641ac8b5777527b619f11bf64d5f72082d36df788",
+          "torsions_zero_based": [
+            [
+              7,
+              9,
+              11,
+              13
+            ],
+            [
+              9,
+              11,
+              13,
+              25
+            ]
+          ]
+        }
+      ],
+      "cmap_grid_size": 24,
+      "cmap_grid_sha256": "d62a75ac5926c408a971160551514af2ce9b5315d03e77848ca4e5f360b50189",
+      "cmap_torsions_zero_based": [
+        [
+          7,
+          9,
+          11,
+          13
+        ],
+        [
+          9,
+          11,
+          13,
+          25
+        ]
+      ],
+      "transform": "E_D(phi,psi)=E_L(-phi,-psi)",
+      "ccd_url": "https://www.rcsb.org/ligand/DVA"
+    },
+    {
+      "component": "DVA",
+      "position": 3,
+      "status": "passed",
+      "source": "template-coverage/DVA-3.pdb",
+      "source_sha256": "6fd47cdfe3d5927eb7c23961d5b30fe6226f22971dc0ed9be5c82f359e3da9d4",
+      "charge_e": -9.540979117872439e-17,
+      "site": {
+        "chain": "A",
+        "residue": "3",
+        "resname": "DVA",
+        "atom": "CA",
+        "model": 1,
+        "model_atom_index": 10,
+        "altloc": null,
+        "serial": 10
+      },
+      "peptide_position": "c_terminal",
+      "parent_residue": "VAL",
+      "parent_template": "CVAL",
+      "chiral_volume_angstrom3": -2.6528210220000004,
+      "stereocenters": [
+        {
+          "center": "CA",
+          "ordered_heavy_neighbors": [
+            "N",
+            "C",
+            "CB"
+          ],
+          "ccd_cip": "R",
+          "signed_volume_angstrom3": -2.6528210220000004
+        }
+      ],
+      "independent_torsions": {
+        "proper": 49,
+        "improper": 3,
+        "parity": "even under angle reflection"
+      },
+      "cmap_terms": [],
+      "cmap_grid_size": null,
+      "cmap_grid_sha256": null,
+      "cmap_torsions_zero_based": null,
+      "transform": null,
+      "ccd_url": "https://www.rcsb.org/ligand/DVA"
+    }
+  ]
+}

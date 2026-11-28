@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "frame_count": 1001,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "eb78e898fa18b2e53155f581dc23ad3b3c002c52798d3f873c2c6944bccfa91e",
+  "production_TPR_sha256": "f62ab3901a43e4d9914df7e59da216528f71833089d5720867d1edcdf0a7301b",
+  "native_atom_mapping_sha256": "703a64ff421ea4045634ccc4a883e29bfd260969f483760b37ece4e57021cc99",
+  "geometry": "GROMACS trajectory with orthorhombic minimum image at each saved frame",
+  "max_fractional_bond_deviation": 0.25,
+  "links": [
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "HEC",
+          "atom": "CAB"
+        },
+        {
+          "chain": "A",
+          "residue": "27",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1055,
+        1078
+      ],
+      "deposited_distance_angstrom": 1.8506879801846665,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.7040246477090673,
+        "median": 1.8119878586789715,
+        "max": 1.9483582832733772
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "HEC",
+          "atom": "CAC"
+        },
+        {
+          "chain": "A",
+          "residue": "30",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1059,
+        1086
+      ],
+      "deposited_distance_angstrom": 1.81012541001998,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.675768480429204,
+        "median": 1.8153236626012417,
+        "max": 1.9267589366602182
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "17",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        258,
+        1053
+      ],
+      "deposited_distance_angstrom": 1.8879131335948702,
+      "equilibrium_angstrom": 2.0427,
+      "production_distance_angstrom": {
+        "min": 1.8660385848100773,
+        "median": 2.121909517392292,
+        "max": 2.3744683615495954
+      },
+      "continuity_window_angstrom": [
+        1.532025,
+        2.553375
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "31",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        471,
+        1053
+      ],
+      "deposited_distance_angstrom": 1.9857235457132485,
+      "equilibrium_angstrom": 2.0443,
+      "production_distance_angstrom": {
+        "min": 1.8552627846210943,
+        "median": 2.0725829295832794,
+        "max": 2.3230583290137146
+      },
+      "continuity_window_angstrom": [
+        1.5332249999999998,
+        2.5553749999999997
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "154",
+          "resname": "HEC",
+          "atom": "CAB"
+        },
+        {
+          "chain": "A",
+          "residue": "51",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1146,
+        1169
+      ],
+      "deposited_distance_angstrom": 1.8353890595729285,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.6985287751463034,
+        "median": 1.8142491559871297,
+        "max": 1.9356135978030333
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "154",
+          "resname": "HEC",
+          "atom": "CAC"
+        },
+        {
+          "chain": "A",
+          "residue": "54",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1150,
+        1177
+      ],
+      "deposited_distance_angstrom": 1.8103582518385695,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.7152842330063007,
+        "median": 1.8198351573700267,
+        "max": 1.935613597803033
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "154",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "20",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        307,
+        1144
+      ],
+      "deposited_distance_angstrom": 1.9237538823872458,
+      "equilibrium_angstrom": 2.0427,
+      "production_distance_angstrom": {
+        "min": 1.8588706248687659,
+        "median": 2.1054690688775293,
+        "max": 2.3365144981360593
+      },
+      "continuity_window_angstrom": [
+        1.532025,
+        2.553375
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "154",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "55",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        801,
+        1144
+      ],
+      "deposited_distance_angstrom": 1.9864073096925512,
+      "equilibrium_angstrom": 2.0443,
+      "production_distance_angstrom": {
+        "min": 1.861665920620564,
+        "median": 2.078485025204657,
+        "max": 2.3241772737895916
+      },
+      "continuity_window_angstrom": [
+        1.5332249999999998,
+        2.5553749999999997
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "HEC",
+          "atom": "CAB"
+        },
+        {
+          "chain": "A",
+          "residue": "65",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1237,
+        1260
+      ],
+      "deposited_distance_angstrom": 1.8724182225133363,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.7006175348972459,
+        "median": 1.810276222016961,
+        "max": 1.9252012881774208
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "thioether",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "HEC",
+          "atom": "CAC"
+        },
+        {
+          "chain": "A",
+          "residue": "68",
+          "resname": "CYS",
+          "atom": "SG"
+        }
+      ],
+      "particles_zero_based": [
+        1241,
+        1268
+      ],
+      "deposited_distance_angstrom": 1.8104350305934755,
+      "equilibrium_angstrom": 1.8100000000000003,
+      "production_distance_angstrom": {
+        "min": 1.7164498244924036,
+        "median": 1.81738823590338,
+        "max": 1.942652825391095
+      },
+      "continuity_window_angstrom": [
+        1.3575000000000002,
+        2.2625
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "47",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        707,
+        1235
+      ],
+      "deposited_distance_angstrom": 1.8873256210839715,
+      "equilibrium_angstrom": 2.0427,
+      "production_distance_angstrom": {
+        "min": 1.8158744449988808,
+        "median": 2.1063238117630436,
+        "max": 2.3469128658729557
+      },
+      "continuity_window_angstrom": [
+        1.532025,
+        2.553375
+      ],
+      "outside_window_frames": 0
+    },
+    {
+      "kind": "axial_coordination",
+      "site": [
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "HEC",
+          "atom": "FE"
+        },
+        {
+          "chain": "A",
+          "residue": "69",
+          "resname": "HIS",
+          "atom": "NE2"
+        }
+      ],
+      "particles_zero_based": [
+        1000,
+        1235
+      ],
+      "deposited_distance_angstrom": 1.9863962343903092,
+      "equilibrium_angstrom": 2.0443,
+      "production_distance_angstrom": {
+        "min": 1.890819927967764,
+        "median": 2.096544776531142,
+        "max": 2.3266714422109533
+      },
+      "continuity_window_angstrom": [
+        1.5332249999999998,
+        2.5553749999999997
+      ],
+      "outside_window_frames": 0
+    }
+  ],
+  "bis_His_axial_angles_degree_by_HEC_residue": {
+    "130": {
+      "min": 170.9203218700882,
+      "median": 177.63619445262773,
+      "max": 179.87450973064352
+    },
+    "154": {
+      "min": 171.51713440275972,
+      "median": 177.47705201733038,
+      "max": 179.91191197907008
+    },
+    "168": {
+      "min": 172.01038734858597,
+      "median": 177.64987539271863,
+      "max": 179.92342891923403
+    }
+  }
+}

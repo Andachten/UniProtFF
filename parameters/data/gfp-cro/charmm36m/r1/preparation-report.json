@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "CRO_state": "neutral phenol",
+  "CRO_formal_charge_e": 0,
+  "CRO_atoms": 37,
+  "total_atoms": 2681,
+  "total_charge_e": -1.6653345369377348e-16,
+  "geometry": {
+    "maximum_crystal_heavy_atom_deviation_after_rigid_alignment_angstrom": 1.0593325505033816e-14,
+    "conjugated_bridge_atoms_one_based": [
+      32,
+      35,
+      36,
+      46
+    ],
+    "peptide_connections_one_based": [
+      [
+        18,
+        23
+      ],
+      [
+        58,
+        60
+      ]
+    ],
+    "peptide_bond_lengths_angstrom": [
+      1.331868236726142,
+      1.3320923391417026
+    ],
+    "box_lengths_nm": [
+      3.05,
+      3.05,
+      3.05
+    ],
+    "phenolic_oxygen_index_one_based": 56,
+    "family_atom_name_map": {
+      "N": "N1",
+      "C": "C3",
+      "O": "O3"
+    }
+  },
+  "topology_exports": {
+    "schema_version": 1,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "num_atoms": 2681,
+    "total_charge_e": -1.6653345369377348e-16,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    }
+  },
+  "provenance": {
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/1EMA.cif",
+    "source_model": 1,
+    "model": 1,
+    "system_scope": "solvated_local_PHE64-CRO66-VAL68_from_1EMA",
+    "forcefield_xml": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/charmm36m_tip3p/native/native.xml",
+    "expected_charge_e": 0.0,
+    "water_model": "CHARMM-modified TIP3P",
+    "CRO_state": "neutral phenol",
+    "CRO_formal_charge_e": 0,
+    "source_files": [
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/1EMA.cif",
+        "sha256": "b7d583424b6f960a7421fd4c88cdb6bbb10025667cd863d8cd14f70bc775aceb"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/ccd/CRO.cif",
+        "sha256": "628869490a8e0855e57e12f229676095237afbd77124a470cc74f9729dd2a4b2"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/source/local-heavy-atom-map.json",
+        "sha256": "ee788f648108789756597357f47eeb1c8a0cda8ffc95d9990b973a283d89ed0b"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_prot.rtf",
+        "sha256": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36m_prot.prm",
+        "sha256": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf",
+        "sha256": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+        "sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/prot/toppar_all36_prot_modify_res.str",
+        "sha256": "a7c615cfe823063444254333df12a07b6e8649d9a21c8af683f4ef1a81852843"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/toppar_water_ions.str",
+        "sha256": "54d5acdc55fd0b0b5f1969caca0cc178a5478968e3e510d01038bebf2be05804"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/chromophore/charmm36m_tip3p/native/explicit-impropers.json",
+        "sha256": "98ff880cff844cc127784e9ece88da42b90b4cfff31fbe64239ff3547cf8fbaa"
+      }
+    ],
+    "boundary": "Native N-terminal PHE NH3+ and C-terminal VAL COO\u2212, with both deposited CRO peptide bonds retained",
+    "conformation": "Deposited 1EMA model 1 heavy-atom geometry; modeled terminal and hydrogen coordinates"
+  },
+  "post_QC_peptide_bond_lengths_angstrom": [
+    1.3587249684906773,
+    1.3650304318951993
+  ],
+  "water_oxygen_and_hydrogen_LJ": [
+    {
+      "name": "O",
+      "charge_e": -0.834,
+      "sigma_nm": 0.3150574226831496,
+      "epsilon_kj_mol": 0.6363864000000001
+    },
+    {
+      "name": "H1",
+      "charge_e": 0.417,
+      "sigma_nm": 0.040001352444501245,
+      "epsilon_kj_mol": 0.192464
+    },
+    {
+      "name": "H2",
+      "charge_e": 0.417,
+      "sigma_nm": 0.040001352444501245,
+      "epsilon_kj_mol": 0.192464
+    }
+  ]
+}

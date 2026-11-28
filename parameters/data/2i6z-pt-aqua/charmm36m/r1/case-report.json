@@ -1,0 +1,432 @@
+{
+  "case": "2i6z",
+  "forcefield": "charmm36m",
+  "water_model": "CHARMM-modified TIP3P",
+  "deposited_structure": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/source/2i6z.cif",
+  "deposited_structure_sha256": "59435bdbd5f700e164b91d8f7216f7f50dbf13a0347746d5d29728f09a2f32f9",
+  "protein_residues": 129,
+  "selected_platinum_occupancy": 0.30000001192092896,
+  "model_state": "[Pt(NH3)2(His-ND1)(OH2)]2+ singlet, modeled occupied bound state",
+  "selected_crystal_chloride": 1,
+  "displaced_crystal_water_ids": [],
+  "crystal_cosolvent_omitted": [
+    "DMS"
+  ],
+  "histidine_protonation": "HIE / HSE (HE2, neutral ring donor ND1)",
+  "structure_reference": "https://doi.org/10.2210/pdb2I6Z/pdb",
+  "bound_aqua_reference": "https://doi.org/10.1016/j.jinorgbio.2012.09.020",
+  "ligand_geometry": "ORCA optimized ring-superposed coordinates with deposited protein geometry",
+  "metal": {
+    "atom_index": 2369,
+    "source": {
+      "chain": "L",
+      "residue": "300",
+      "resname": "CPT",
+      "atom": "PT1",
+      "model": 1,
+      "model_atom_index": 2370,
+      "altloc": null,
+      "serial": 2371
+    },
+    "element": "Pt",
+    "requested_model": "bonded",
+    "model": "bonded",
+    "contacts": [
+      238,
+      2370,
+      2374,
+      2378
+    ],
+    "donors": [
+      238,
+      2370,
+      2374,
+      2378
+    ],
+    "parameter_provenance": {
+      "method": "orca",
+      "level": "! PBE D4 def2-SVPD def2/J RI CPCM(Water) TightSCF Opt Freq KeepDens",
+      "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/site.hess",
+      "hessian_sha256": "0351fff052b04b1aa7a747205bc7438eba12a2c16adf20b08322143c614e1563",
+      "esp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/esp.json",
+      "esp_sha256": "bb6139755925d69aa6ece8478859650015fe70fa45436ea66c2586175faf85c4",
+      "relative_ecp": "def2-ECP, 60 core electrons removed on Pt",
+      "aqua_reference": "https://doi.org/10.1016/j.jinorgbio.2012.09.020"
+    },
+    "explicit_covalent_contacts": 0,
+    "template": "native:CPT:PT1",
+    "charge_e": 0.20893485067678746,
+    "sigma_nm": 0.3659,
+    "epsilon_kj_mol": 4.41412
+  },
+  "pt_atom_one_based": 1961,
+  "donors_one_based": {
+    "ND1": 239,
+    "N1": 1962,
+    "N2": 1966,
+    "OA": 1970
+  },
+  "index_file": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/monitoring.ndx",
+  "n_atoms": 29959,
+  "charge_e": -2.5673907444456745e-16,
+  "grompp": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/format-check/grompp.log",
+  "qm_smallest_vibrational_frequency_cm-1": 33.19408887048161,
+  "external_lj_provenance": {
+    "pt_ammines": "Lopes et al. 2006, cisplatin-conditioned 12–6 fit",
+    "reference": "https://doi.org/10.1021/jp057448c",
+    "aqua": "Parent water oxygen/hydrogen LJ carried into a separate aqua type"
+  },
+  "local_qm": {
+    "engine": "ORCA 6.1.1",
+    "xc": "PBE-D4",
+    "basis": "def2-SVPD",
+    "auxiliary_basis": "def2/J",
+    "solvent_model": "CPCM(Water)",
+    "charge_e": 2,
+    "multiplicity": 1,
+    "heavy_element": {
+      "symbol": "Pt",
+      "atomic_number": 78,
+      "oxidation_state": 2,
+      "relativistic_treatment": "scalar-relativistic def2-ECP",
+      "core_electrons_replaced": 60
+    },
+    "orca_log": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/site.out",
+    "orca_log_sha256": "268e9832f5980447d1982ec8085c817cdd077d47aea2e1a93bec8c296f2e7321",
+    "orca_input": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/site.inp",
+    "orca_input_sha256": "b4a78cd1d3a04c2d5269d0b607b4ad87dbdc878ab69ac0dc7b0afd6598d2df02",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/site.hess",
+    "hessian_sha256": "0351fff052b04b1aa7a747205bc7438eba12a2c16adf20b08322143c614e1563",
+    "final_xyz": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/orca/aqua-minus/site.xyz",
+    "hess_xyz_max_distance_difference_angstrom": 3.3293813039847464e-08
+  },
+  "fit": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/parameters.json",
+  "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/qc/qc-report.json",
+  "export_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/exports",
+  "geometry": {
+    "bond_error_angstrom": {
+      "count": 20614,
+      "rms": 0.008228495643907721,
+      "max": 0.09861741816166791,
+      "worst": [
+        {
+          "atoms": [
+            358,
+            359
+          ],
+          "deviation": 0.09861741816166791
+        },
+        {
+          "atoms": [
+            221,
+            225
+          ],
+          "deviation": -0.0974138912694964
+        },
+        {
+          "atoms": [
+            561,
+            565
+          ],
+          "deviation": 0.0960246646067533
+        },
+        {
+          "atoms": [
+            2369,
+            2370
+          ],
+          "deviation": -0.09428735760692764
+        },
+        {
+          "atoms": [
+            548,
+            550
+          ],
+          "deviation": 0.09296879179291917
+        }
+      ]
+    },
+    "bond_drift_angstrom": {
+      "count": 20614,
+      "rms": 0.02826082829166044,
+      "max": 0.2574547904004545,
+      "worst": [
+        {
+          "atoms": [
+            294,
+            296
+          ],
+          "deviation": -0.2574547904004545
+        },
+        {
+          "atoms": [
+            342,
+            343
+          ],
+          "deviation": -0.25053547610706606
+        },
+        {
+          "atoms": [
+            222,
+            223
+          ],
+          "deviation": -0.24224574519710063
+        },
+        {
+          "atoms": [
+            1819,
+            1821
+          ],
+          "deviation": -0.24104916738175297
+        },
+        {
+          "atoms": [
+            1819,
+            1820
+          ],
+          "deviation": -0.2404356389822322
+        }
+      ]
+    },
+    "angle_error_degrees": {
+      "count": 12879,
+      "rms": 1.992611409682493,
+      "max": 15.048321474994381,
+      "worst": [
+        {
+          "atoms": [
+            805,
+            807,
+            810
+          ],
+          "deviation": 15.048321474994381
+        },
+        {
+          "atoms": [
+            947,
+            950,
+            953
+          ],
+          "deviation": 15.040094985233125
+        },
+        {
+          "atoms": [
+            1891,
+            1890,
+            1892
+          ],
+          "deviation": -13.709381040251102
+        },
+        {
+          "atoms": [
+            1085,
+            1087,
+            1089
+          ],
+          "deviation": 13.64973571048749
+        },
+        {
+          "atoms": [
+            624,
+            623,
+            627
+          ],
+          "deviation": -13.6406484024359
+        }
+      ]
+    },
+    "angle_drift_degrees": {
+      "count": 12879,
+      "rms": 4.416663754153466,
+      "max": 57.99299242445197,
+      "worst": [
+        {
+          "atoms": [
+            93,
+            97,
+            99
+          ],
+          "deviation": -57.99299242445197
+        },
+        {
+          "atoms": [
+            60,
+            62,
+            64
+          ],
+          "deviation": -54.54653733137879
+        },
+        {
+          "atoms": [
+            1233,
+            1237,
+            1238
+          ],
+          "deviation": -49.878471514047376
+        },
+        {
+          "atoms": [
+            1239,
+            1237,
+            1240
+          ],
+          "deviation": -49.45375288050003
+        },
+        {
+          "atoms": [
+            63,
+            62,
+            65
+          ],
+          "deviation": -47.3996557058032
+        }
+      ]
+    },
+    "metal_distance_drift_angstrom": {
+      "count": 4,
+      "rms": 0.07750956273327719,
+      "max": 0.09433530324754624,
+      "worst": [
+        {
+          "atoms": [
+            2369,
+            2370
+          ],
+          "deviation": -0.09433530324754624
+        },
+        {
+          "atoms": [
+            2369,
+            2378
+          ],
+          "deviation": -0.08606841934669918
+        },
+        {
+          "atoms": [
+            2369,
+            2374
+          ],
+          "deviation": -0.08281156099385889
+        },
+        {
+          "atoms": [
+            238,
+            2369
+          ],
+          "deviation": -0.029432165712532044
+        }
+      ]
+    },
+    "metal_angle_drift_degrees": {
+      "count": 6,
+      "rms": 6.092886268697267,
+      "max": 9.357063875306181,
+      "worst": [
+        {
+          "atoms": [
+            2370,
+            2369,
+            2378
+          ],
+          "deviation": -9.357063875306181
+        },
+        {
+          "atoms": [
+            238,
+            2369,
+            2374
+          ],
+          "deviation": -7.2390147699173895
+        },
+        {
+          "atoms": [
+            2374,
+            2369,
+            2378
+          ],
+          "deviation": -7.014702921131686
+        },
+        {
+          "atoms": [
+            238,
+            2369,
+            2378
+          ],
+          "deviation": 4.6712464832140626
+        },
+        {
+          "atoms": [
+            238,
+            2369,
+            2370
+          ],
+          "deviation": 3.1103642818425357
+        }
+      ]
+    },
+    "observed_protein_angle_drift_degrees": {
+      "count": 1389,
+      "rms": 2.886240951820417,
+      "max": 10.027727595080265,
+      "worst": [
+        {
+          "atoms": [
+            920,
+            923,
+            926
+          ],
+          "deviation": -10.027727595080265
+        },
+        {
+          "atoms": [
+            174,
+            177,
+            178
+          ],
+          "deviation": -9.71561878922796
+        },
+        {
+          "atoms": [
+            1085,
+            1087,
+            1089
+          ],
+          "deviation": 8.920212921369114
+        },
+        {
+          "atoms": [
+            234,
+            237,
+            239
+          ],
+          "deviation": -8.58050849500772
+        },
+        {
+          "atoms": [
+            213,
+            216,
+            219
+          ],
+          "deviation": -8.294297595923993
+        }
+      ]
+    }
+  },
+  "openmm_site_indices": {
+    "pt": 2370,
+    "donors": {
+      "ND1": 239,
+      "N1": 2371,
+      "N2": 2375,
+      "OA": 2379
+    }
+  },
+  "monitoring_index_basis": "one-based GROMACS TOP/GRO order",
+  "amber26_verification": {
+    "passed": true,
+    "verification": "one native steepest-descent minimization step",
+    "summary": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/format-check/amber26/minimization-report.json",
+    "native_output": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/2i6z/charmm36m/format-check/amber26/pmemd.out",
+    "reported_energy_kcal_mol": -109340.0
+  }
+}

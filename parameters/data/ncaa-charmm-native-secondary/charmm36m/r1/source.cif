@@ -1,0 +1,135 @@
+data_model
+_entry.id model
+
+_cell.entry_id model
+_cell.length_a 1
+_cell.length_b 1
+_cell.length_c 1
+_cell.angle_alpha 90
+_cell.angle_beta 90
+_cell.angle_gamma 90
+
+_symmetry.entry_id model
+_symmetry.space_group_name_H-M ''
+
+loop_
+_entity.id
+_entity.type
+A polymer
+
+loop_
+_entity_poly.entity_id
+_entity_poly.type
+_entity_poly.pdbx_strand_id
+_entity_poly.pdbx_seq_one_letter_code
+A polypeptide(L) A ?
+
+
+
+loop_
+_chem_comp.id
+_chem_comp.type
+ALA .
+F2F .
+HZP .
+OCS .
+ORN .
+SMC .
+
+loop_
+_struct_asym.id
+_struct_asym.entity_id
+Axp A
+
+
+
+loop_
+_atom_type.symbol
+C
+N
+O
+F
+S
+
+
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1 N N . ALA Axp A . ? 8.718 -2.35 1.537 1 0 ? 1 A 1
+ATOM 2 C CA . ALA Axp A . ? 7.31 -2.252 1.952 1 0 ? 1 A 1
+ATOM 3 C C . ALA Axp A . ? 6.62 -0.983 1.402 1 0 ? 1 A 1
+ATOM 4 O O . ALA Axp A . ? 5.513 -1.089 0.853 1 0 ? 1 A 1
+ATOM 5 C CB . ALA Axp A . ? 7.17 -2.353 3.464 1 0 ? 1 A 1
+ATOM 6 N N . HZP Axp A . ? 7.194 0.26 1.546 1 0 ? 2 A 1
+ATOM 7 C CA . HZP Axp A . ? 6.479 1.474 1.152 1 0 ? 2 A 1
+ATOM 8 C C . HZP Axp A . ? 6.599 1.674 -0.374 1 0 ? 2 A 1
+ATOM 9 O O . HZP Axp A . ? 7.381 2.472 -0.885 1 0 ? 2 A 1
+ATOM 10 C CB . HZP Axp A . ? 7.167 2.589 1.943 1 0 ? 2 A 1
+ATOM 11 C CG . HZP Axp A . ? 8.614 2.116 2.058 1 0 ? 2 A 1
+ATOM 12 C CD . HZP Axp A . ? 8.508 0.586 2.101 1 0 ? 2 A 1
+ATOM 13 O OD1 . HZP Axp A . ? 9.405 2.557 0.959 1 0 ? 2 A 1
+ATOM 14 N N . ALA Axp A . ? 5.788 0.841 -1.112 1 0 ? 3 A 1
+ATOM 15 C CA . ALA Axp A . ? 5.88 0.755 -2.57 1 0 ? 3 A 1
+ATOM 16 C C . ALA Axp A . ? 4.556 0.206 -3.14 1 0 ? 3 A 1
+ATOM 17 O O . ALA Axp A . ? 4.468 -0.418 -4.193 1 0 ? 3 A 1
+ATOM 18 C CB . ALA Axp A . ? 7.06 -0.11 -2.997 1 0 ? 3 A 1
+ATOM 19 N N . ORN Axp A . ? 3.451 0.575 -2.407 1 0 ? 4 A 1
+ATOM 20 C CA . ORN Axp A . ? 2.098 0.145 -2.714 1 0 ? 4 A 1
+ATOM 21 C CB . ORN Axp A . ? 1.877 -1.356 -2.456 1 0 ? 4 A 1
+ATOM 22 C CG . ORN Axp A . ? 2.532 -1.946 -1.197 1 0 ? 4 A 1
+ATOM 23 C CD . ORN Axp A . ? 2.116 -1.266 0.103 1 0 ? 4 A 1
+ATOM 24 N NE . ORN Axp A . ? 2.652 -1.999 1.243 1 0 ? 4 A 1
+ATOM 25 C C . ORN Axp A . ? 1.114 1.044 -1.931 1 0 ? 4 A 1
+ATOM 26 O O . ORN Axp A . ? 1.499 1.862 -1.096 1 0 ? 4 A 1
+ATOM 27 N N . OCS Axp A . ? -0.216 0.876 -2.242 1 0 ? 5 A 1
+ATOM 28 C CA . OCS Axp A . ? -1.278 1.713 -1.659 1 0 ? 5 A 1
+ATOM 29 C CB . OCS Axp A . ? -2.22 2.282 -2.716 1 0 ? 5 A 1
+ATOM 30 S SG . OCS Axp A . ? -3.09 1.022 -3.627 1 0 ? 5 A 1
+ATOM 31 C C . OCS Axp A . ? -2.074 1.025 -0.53 1 0 ? 5 A 1
+ATOM 32 O O . OCS Axp A . ? -2.864 1.658 0.166 1 0 ? 5 A 1
+ATOM 33 O OD1 . OCS Axp A . ? -2.18 -0.07 -3.905 1 0 ? 5 A 1
+ATOM 34 O OD2 . OCS Axp A . ? -4.103 0.537 -2.478 1 0 ? 5 A 1
+ATOM 35 O OD3 . OCS Axp A . ? -3.892 1.638 -4.657 1 0 ? 5 A 1
+ATOM 36 N N . SMC Axp A . ? -1.964 -0.348 -0.478 1 0 ? 6 A 1
+ATOM 37 C CA . SMC Axp A . ? -2.478 -1.161 0.639 1 0 ? 6 A 1
+ATOM 38 C CB . SMC Axp A . ? -1.548 -1.269 1.866 1 0 ? 6 A 1
+ATOM 39 S SG . SMC Axp A . ? -0.841 0.272 2.549 1 0 ? 6 A 1
+ATOM 40 C CS . SMC Axp A . ? -2.284 0.868 3.461 1 0 ? 6 A 1
+ATOM 41 C C . SMC Axp A . ? -3.977 -1.014 1.013 1 0 ? 6 A 1
+ATOM 42 O O . SMC Axp A . ? -4.429 -1.373 2.099 1 0 ? 6 A 1
+ATOM 43 O O . F2F Axp A . ? -6.315 -0.618 -2.349 1 0 ? 7 A 1
+ATOM 44 C C . F2F Axp A . ? -6.874 -0.846 -1.273 1 0 ? 7 A 1
+ATOM 45 C CA . F2F Axp A . ? -6.24 -0.504 0.092 1 0 ? 7 A 1
+ATOM 46 N N . F2F Axp A . ? -4.794 -0.648 -0.031 1 0 ? 7 A 1
+ATOM 47 C CB . F2F Axp A . ? -6.676 0.929 0.453 1 0 ? 7 A 1
+ATOM 48 C CG . F2F Axp A . ? -6.421 1.36 1.878 1 0 ? 7 A 1
+ATOM 49 C CD2 . F2F Axp A . ? -7.026 0.692 2.954 1 0 ? 7 A 1
+ATOM 50 C CE2 . F2F Axp A . ? -6.804 1.127 4.259 1 0 ? 7 A 1
+ATOM 51 F F2 . F2F Axp A . ? -7.392 0.478 5.274 1 0 ? 7 A 1
+ATOM 52 C CZ . F2F Axp A . ? -5.995 2.226 4.508 1 0 ? 7 A 1
+ATOM 53 F F1 . F2F Axp A . ? -5.787 2.643 5.764 1 0 ? 7 A 1
+ATOM 54 C CE1 . F2F Axp A . ? -5.395 2.907 3.455 1 0 ? 7 A 1
+ATOM 55 C CD1 . F2F Axp A . ? -5.607 2.474 2.143 1 0 ? 7 A 1
+ATOM 56 N N . ALA Axp A . ? -8.146 -1.359 -1.199 1 0 ? 8 A 1
+ATOM 57 C CA . ALA Axp A . ? -8.944 -1.687 -2.381 1 0 ? 8 A 1
+ATOM 58 C C . ALA Axp A . ? -10.428 -1.775 -2.012 1 0 ? 8 A 1
+ATOM 59 O O . ALA Axp A . ? -11.353 -2.007 -2.773 1 0 ? 8 A 1
+ATOM 60 C CB . ALA Axp A . ? -8.495 -3.006 -2.996 1 0 ? 8 A 1
+ATOM 61 O OXT . ALA Axp A . ? -10.668 -1.586 -0.692 1 0 ? 8 A 1

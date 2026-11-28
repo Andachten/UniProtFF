@@ -1,0 +1,175 @@
+{
+  "charge_e": -2.0,
+  "component": "FMN",
+  "native_forcefield": "CHARMM February 2026",
+  "reference_structure": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/extended/ccd/FMN.cif",
+  "reference_sha256": "f9033e720b9347d244aeb910ded984d2cc6de144384c1d935fe81fa0c6b37f6a",
+  "atom_names_to_ccd": {
+    "N1": "N1",
+    "C2": "C2",
+    "O2": "O2",
+    "N3": "N3",
+    "C4": "C4",
+    "O4": "O4",
+    "C4A": "C4A",
+    "N5": "N5",
+    "C5A": "C5A",
+    "C6": "C6",
+    "C7": "C7",
+    "C7M": "C7M",
+    "C8": "C8",
+    "C8M": "C8M",
+    "C9": "C9",
+    "C9A": "C9A",
+    "N10": "N10",
+    "C10": "C10",
+    "C1'": "C1'",
+    "C2'": "C2'",
+    "O2'": "O2'",
+    "C3'": "C3'",
+    "O3'": "O3'",
+    "C4'": "C4'",
+    "O4'": "O4'",
+    "C5'": "C5'",
+    "O5'": "O5'",
+    "P": "P",
+    "O1P": "O1P",
+    "O2P": "O2P",
+    "O3P": "O3P",
+    "H3": "HN3",
+    "H6": "H6",
+    "H71": "HM71",
+    "H72": "HM72",
+    "H73": "HM73",
+    "H81": "HM81",
+    "H82": "HM82",
+    "H83": "HM83",
+    "H9": "H9",
+    "H1'": "H1'1",
+    "H1''": "H1'2",
+    "H2'": "H2'",
+    "HO2'": "HO2'",
+    "H3'": "H3'",
+    "HO3'": "HO3'",
+    "H4'": "H4'",
+    "HO4'": "HO4'",
+    "H5'": "H5'1",
+    "H5''": "H5'2"
+  },
+  "native_parameters": {
+    "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/fmn/charmm36m/native-cofactor.xml",
+    "residue_names": [
+      "FMN"
+    ],
+    "source_files": [
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_prot.rtf",
+        "sha256": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_na.rtf",
+        "sha256": "57fed4acc6bc755f2f422b136a385f0c1b1b0a9958e79ea6c6e392b90227ee49"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf",
+        "sha256": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36m_prot.prm",
+        "sha256": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_na.prm",
+        "sha256": "1ada57015c112529aa985ee60163f11a94e991a334cc9928e030d2236899df05"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+        "sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/prot/toppar_all36_prot_cofactors.str",
+        "sha256": "98a0090bbb9952d846099f70e5f04e0896c4b4bd14261d72268c37a0a9f99b7b"
+      }
+    ],
+    "required_parent_classes": [
+      "BRGR1"
+    ],
+    "nbfix": [
+      {
+        "types": [
+          "BRGR1",
+          "NG2S1"
+        ],
+        "sigma_angstrom": 3.5814128469241635,
+        "epsilon_kcal_mol": 0.3,
+        "sigma_14_angstrom": 3.5814128469241635,
+        "epsilon_14_kcal_mol": 0.3,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "BRGR1",
+          "OG2D1"
+        ],
+        "sigma_angstrom": 3.1359634878539944,
+        "epsilon_kcal_mol": 0.27,
+        "sigma_14_angstrom": 3.1359634878539944,
+        "epsilon_14_kcal_mol": 0.27,
+        "source": "native CHARMM NBFIX"
+      }
+    ],
+    "out_of_scope_nbfix": [
+      {
+        "types": [
+          "CLGR1",
+          "NG2S1"
+        ],
+        "sigma_angstrom": 3.4566870263845164,
+        "epsilon_kcal_mol": 0.4,
+        "sigma_14_angstrom": 3.4566870263845164,
+        "epsilon_14_kcal_mol": 0.4,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "CLGR1",
+          "OG2D1"
+        ],
+        "sigma_angstrom": 3.0290556416771532,
+        "epsilon_kcal_mol": 0.2,
+        "sigma_14_angstrom": 3.0290556416771532,
+        "epsilon_14_kcal_mol": 0.2,
+        "source": "native CHARMM NBFIX"
+      }
+    ]
+  },
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "num_atoms": 2297,
+      "total_charge_e": -1.249000902703301e-16,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  },
+  "starting_coordinates": "native-minimized.cif"
+}

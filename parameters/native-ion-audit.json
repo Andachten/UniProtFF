@@ -1,0 +1,1423 @@
+{
+  "schema_version": 1,
+  "test": "Native monatomic template with one water; finite potential and ion force",
+  "methods": "OpenMM Reference single point, native family LJ and water, ion–O distance 0.55 nm",
+  "forcefield_files": {
+    "amber19sb": [
+      {
+        "name": "amber19-all.xml",
+        "sha256": "f9d8b9fd73d1e195d2d8eb04a08a3ddcb5bbaa8d701c8a537c197098c290e788"
+      },
+      {
+        "name": "amber19/opc.xml",
+        "sha256": "39d6fec3c760b79e36c1e1b8fa53b1c3ff10c343ebcd0729a629e548f792d101"
+      }
+    ],
+    "charmm36m": [
+      {
+        "name": "charmm36_2024.xml",
+        "sha256": "8c004a18f6d4721634fdafdf8642fb735a0b3b6a249c37d751da6635daea35be"
+      },
+      {
+        "name": "charmm36_2024/water.xml",
+        "sha256": "0ba7d58e5f23550bc98197c4f8e3c1ba0507cf9b8863f7631200f4088aeefe98"
+      }
+    ]
+  },
+  "elements": {
+    "Ag": [
+      {
+        "forcefield": "amber19sb",
+        "template": "AG1",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.23448454261453733,
+        "epsilon_kj_mol": 0.025210566480000002,
+        "one_water_probe_energy_kj_mol": 18.200825968797044,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "Ag",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.23252456543462854,
+        "epsilon_kj_mol": 0.0218984284,
+        "one_water_probe_energy_kj_mol": 36.41179833090994,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "AG1P",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.21636366268756282,
+        "epsilon_kj_mol": 1.2008079999999999,
+        "one_water_probe_energy_kj_mol": 16.456230815359913,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "AG2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.18691055106584323,
+        "epsilon_kj_mol": 0.7752952,
+        "one_water_probe_energy_kj_mol": 32.97702246102694,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Al": [
+      {
+        "forcefield": "amber19sb",
+        "template": "AL",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.22272467953508485,
+        "epsilon_kj_mol": 0.010193772080000002,
+        "one_water_probe_energy_kj_mol": 54.62524721335897,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "AL3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.039377723341803006,
+        "epsilon_kj_mol": 0.4460144,
+        "one_water_probe_energy_kj_mol": 49.50155539167855,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Au": [
+      {
+        "forcefield": "charmm36m",
+        "template": "AU1P",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.11250269012676206,
+        "epsilon_kj_mol": 1.4907592000000003,
+        "one_water_probe_energy_kj_mol": 16.487864830172185,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "AU3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.06510687832169601,
+        "epsilon_kj_mol": 0.5564720000000001,
+        "one_water_probe_energy_kj_mol": 49.49988511384814,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ba": [
+      {
+        "forcefield": "amber19sb",
+        "template": "BA",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.349232297511013,
+        "epsilon_kj_mol": 1.47731805816,
+        "one_water_probe_energy_kj_mol": 36.20567271971138,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "BAR",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.33675971545704825,
+        "epsilon_kj_mol": 0.6276,
+        "one_water_probe_energy_kj_mol": 32.88928786111102,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Be": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Be",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.16410354388145051,
+        "epsilon_kj_mol": 5.35552e-06,
+        "one_water_probe_energy_kj_mol": 36.42025320306639,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "BE2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.007127189745122716,
+        "epsilon_kj_mol": 0.42509439999999993,
+        "one_water_probe_energy_kj_mol": 33.001312753820926,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Bi": [
+      {
+        "forcefield": "charmm36m",
+        "template": "BI3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.24378552523192248,
+        "epsilon_kj_mol": 0.7740400000000001,
+        "one_water_probe_energy_kj_mol": 49.45473895404047,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Br": [
+      {
+        "forcefield": "amber19sb",
+        "template": "BR",
+        "passed": true,
+        "charge_e": -1.0,
+        "sigma_nm": 0.4452711793265416,
+        "epsilon_kj_mol": 3.17863094952,
+        "one_water_probe_energy_kj_mol": -18.87124521106377,
+        "water_model": "OPC"
+      }
+    ],
+    "Ca": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CA",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2865130277539331,
+        "epsilon_kj_mol": 0.34886028824000004,
+        "one_water_probe_energy_kj_mol": 36.36136500922951,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CAL",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2435717095395688,
+        "epsilon_kj_mol": 0.50208,
+        "one_water_probe_energy_kj_mol": 32.963093503384776,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Cd": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CD",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.24749166389938626,
+        "epsilon_kj_mol": 0.05861307024,
+        "one_water_probe_energy_kj_mol": 36.403988390025894,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CD2",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2417899121032881,
+        "epsilon_kj_mol": 0.50208,
+        "one_water_probe_energy_kj_mol": 32.96385716406965,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ce": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CE",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.30736005775841707,
+        "epsilon_kj_mol": 0.65093680392,
+        "one_water_probe_energy_kj_mol": 54.532362319489245,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "Ce",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.2998765085260382,
+        "epsilon_kj_mol": 0.5310938643199999,
+        "one_water_probe_energy_kj_mol": 72.75799935718145,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CE3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.30495463121943817,
+        "epsilon_kj_mol": 0.7702744000000002,
+        "one_water_probe_energy_kj_mol": 49.41136711173801,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Cl": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CL",
+        "passed": true,
+        "charge_e": -1.0,
+        "sigma_nm": 0.4205041949622401,
+        "epsilon_kj_mol": 2.8400519208,
+        "one_water_probe_energy_kj_mol": -18.734099361322382,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CLA",
+        "passed": true,
+        "charge_e": -1.0,
+        "sigma_nm": 0.4044680180357141,
+        "epsilon_kj_mol": 0.6275999999999999,
+        "one_water_probe_energy_kj_mol": -16.70692591239351,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Co": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CO",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2250410162022497,
+        "epsilon_kj_mol": 0.012329536720000001,
+        "one_water_probe_energy_kj_mol": 36.41442175689074,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CO2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.16527953018939578,
+        "epsilon_kj_mol": 0.6439176000000001,
+        "one_water_probe_energy_kj_mol": 32.98476628628201,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CO3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.04598819183040432,
+        "epsilon_kj_mol": 0.4983144,
+        "one_water_probe_energy_kj_mol": 49.501124270116776,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Cr": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CR",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2380481374870987,
+        "epsilon_kj_mol": 0.032257342960000004,
+        "one_water_probe_energy_kj_mol": 54.61950662049819,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "Cr",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.23448454261453733,
+        "epsilon_kj_mol": 0.025210566480000002,
+        "one_water_probe_energy_kj_mol": 36.410982796421855,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CR2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.1887279844508495,
+        "epsilon_kj_mol": 0.6974728000000001,
+        "one_water_probe_energy_kj_mol": 32.97780212488359,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CR3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.15022334185282404,
+        "epsilon_kj_mol": 0.5045904,
+        "one_water_probe_energy_kj_mol": 49.490902188758405,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Cs": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CS",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.349232297511013,
+        "epsilon_kj_mol": 1.47731805816,
+        "one_water_probe_energy_kj_mol": 17.99551589208657,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CES",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.37417746161894255,
+        "epsilon_kj_mol": 0.79496,
+        "one_water_probe_energy_kj_mol": 16.322464358826252,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Cu": [
+      {
+        "forcefield": "amber19sb",
+        "template": "CU",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.20989573799386393,
+        "epsilon_kj_mol": 0.0031585016,
+        "one_water_probe_energy_kj_mol": 36.41779242835671,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "CU1",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.21025209748112006,
+        "epsilon_kj_mol": 0.0032724319200000004,
+        "one_water_probe_energy_kj_mol": 18.207580221024028,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CU1P",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.15359093900739454,
+        "epsilon_kj_mol": 0.7748768,
+        "one_water_probe_energy_kj_mol": 16.484437538262352,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "CU2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.12919813210471204,
+        "epsilon_kj_mol": 0.629692,
+        "one_water_probe_energy_kj_mol": 32.99161367909622,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Dy": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Dy",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2820585341632314,
+        "epsilon_kj_mol": 0.29778189072,
+        "one_water_probe_energy_kj_mol": 54.57831387498593,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "DY3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2573628216963812,
+        "epsilon_kj_mol": 0.6999832000000001,
+        "one_water_probe_energy_kj_mol": 49.44976322811609,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Er": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Er",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2806330962142069,
+        "epsilon_kj_mol": 0.28247819944,
+        "one_water_probe_energy_kj_mol": 54.58037414751855,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "ER3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2436251634626572,
+        "epsilon_kj_mol": 0.6845023999999998,
+        "one_water_probe_energy_kj_mol": 49.457752966402026,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Eu": [
+      {
+        "forcefield": "amber19sb",
+        "template": "EU",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.312349090580003,
+        "epsilon_kj_mol": 0.73715046696,
+        "one_water_probe_energy_kj_mol": 36.310985809016394,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "EU3",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2932838580117997,
+        "epsilon_kj_mol": 0.43586389048,
+        "one_water_probe_energy_kj_mol": 54.56015191076242,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "EU2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.3279220001730961,
+        "epsilon_kj_mol": 0.9907712000000002,
+        "one_water_probe_energy_kj_mol": 32.871571921945495,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "EU3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2713677495455473,
+        "epsilon_kj_mol": 0.7280160000000001,
+        "one_water_probe_energy_kj_mol": 49.43989537783774,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "F": [
+      {
+        "forcefield": "amber19sb",
+        "template": "F",
+        "passed": true,
+        "charge_e": -1.0,
+        "sigma_nm": 0.3278507282756449,
+        "epsilon_kj_mol": 1.0313754556,
+        "one_water_probe_energy_kj_mol": -18.35896246732968,
+        "water_model": "OPC"
+      }
+    ],
+    "Fe": [
+      {
+        "forcefield": "amber19sb",
+        "template": "FE",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.249451641079295,
+        "epsilon_kj_mol": 0.06572013816000001,
+        "one_water_probe_energy_kj_mol": 54.61282716307594,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "FE2",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.23573180081993375,
+        "epsilon_kj_mol": 0.027520218160000002,
+        "one_water_probe_energy_kj_mol": 36.41043378507661,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "FE2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.19245194109267613,
+        "epsilon_kj_mol": 0.667348,
+        "one_water_probe_energy_kj_mol": 32.977232258866465,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "FE3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.10090318881657485,
+        "epsilon_kj_mol": 0.5238367999999999,
+        "one_water_probe_energy_kj_mol": 49.49718358619886,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ga": [
+      {
+        "forcefield": "charmm36m",
+        "template": "GA3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.0404289838292086,
+        "epsilon_kj_mol": 0.5045904,
+        "one_water_probe_energy_kj_mol": 49.50135831614617,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Gd": [
+      {
+        "forcefield": "amber19sb",
+        "template": "GD3",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2850875898049086,
+        "epsilon_kj_mol": 0.33197918711999996,
+        "one_water_probe_energy_kj_mol": 54.57375401952047,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "GD3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2681605141602421,
+        "epsilon_kj_mol": 0.7209032000000001,
+        "one_water_probe_energy_kj_mol": 49.44230935848691,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "He": [
+      {
+        "forcefield": "charmm36m",
+        "template": "HE1",
+        "passed": true,
+        "charge_e": 0.0,
+        "sigma_nm": 0.26370602056954046,
+        "epsilon_kj_mol": 0.08899368,
+        "one_water_probe_energy_kj_mol": -0.02066226660588442,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Hf": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Hf",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.26032060544060714,
+        "epsilon_kj_mol": 0.11751709584,
+        "one_water_probe_energy_kj_mol": 72.81424323422537,
+        "water_model": "OPC"
+      }
+    ],
+    "Hg": [
+      {
+        "forcefield": "amber19sb",
+        "template": "HG",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2460662259503617,
+        "epsilon_kj_mol": 0.053825486400000004,
+        "one_water_probe_energy_kj_mol": 36.404900701499606,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "HG2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21057282101965064,
+        "epsilon_kj_mol": 0.8593936,
+        "one_water_probe_energy_kj_mol": 32.96695014221418,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ho": [
+      {
+        "forcefield": "charmm36m",
+        "template": "HO3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.24779456946355402,
+        "epsilon_kj_mol": 0.6928704,
+        "one_water_probe_energy_kj_mol": 49.45531302618311,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "I": [
+      {
+        "forcefield": "amber19sb",
+        "template": "IOD",
+        "passed": true,
+        "charge_e": -1.0,
+        "sigma_nm": 0.5167212565213968,
+        "epsilon_kj_mol": 3.77817463544,
+        "one_water_probe_energy_kj_mol": -19.335128137855197,
+        "water_model": "OPC"
+      }
+    ],
+    "In": [
+      {
+        "forcefield": "amber19sb",
+        "template": "IN",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2565788308244177,
+        "epsilon_kj_mol": 0.09715545064,
+        "one_water_probe_energy_kj_mol": 54.6073804465784,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "IN3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.1543571119049952,
+        "epsilon_kj_mol": 0.6163031999999998,
+        "one_water_probe_energy_kj_mol": 49.488738863892436,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "K": [
+      {
+        "forcefield": "amber19sb",
+        "template": "K",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.3032619236549715,
+        "epsilon_kj_mol": 0.58382766144,
+        "one_water_probe_energy_kj_mol": 18.120725714998155,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "POT",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.3142645228240047,
+        "epsilon_kj_mol": 0.36400799999999994,
+        "one_water_probe_energy_kj_mol": 16.431618105279238,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "La": [
+      {
+        "forcefield": "amber19sb",
+        "template": "LA",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.30290556416771536,
+        "epsilon_kj_mol": 0.5781589690400001,
+        "one_water_probe_energy_kj_mol": 54.541771001636086,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "LA3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.3158592315294759,
+        "epsilon_kj_mol": 0.7932864,
+        "one_water_probe_energy_kj_mol": 49.39945145583387,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Li": [
+      {
+        "forcefield": "amber19sb",
+        "template": "LI",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.2212992415860603,
+        "epsilon_kj_mol": 0.009039866720000001,
+        "one_water_probe_energy_kj_mol": 18.205314469083174,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "LIT",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.2311882173574181,
+        "epsilon_kj_mol": 0.00974872,
+        "one_water_probe_energy_kj_mol": 16.49650866684553,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Lu": [
+      {
+        "forcefield": "amber19sb",
+        "template": "LU",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.27760404057252974,
+        "epsilon_kj_mol": 0.25163082264000003,
+        "one_water_probe_energy_kj_mol": 54.58457286673045,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "LU3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.24075646959024533,
+        "epsilon_kj_mol": 0.6644191999999999,
+        "one_water_probe_energy_kj_mol": 49.459843558217024,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Mg": [
+      {
+        "forcefield": "amber19sb",
+        "template": "MG",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.23697905902533029,
+        "epsilon_kj_mol": 0.0299963512,
+        "one_water_probe_energy_kj_mol": 36.409860675413235,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "MG",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21114299619926044,
+        "epsilon_kj_mol": 0.06276,
+        "one_water_probe_energy_kj_mol": 32.99292078047534,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Mn": [
+      {
+        "forcefield": "amber19sb",
+        "template": "MN",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2460662259503617,
+        "epsilon_kj_mol": 0.053825486400000004,
+        "one_water_probe_energy_kj_mol": 36.404900701499606,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "MN2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21447495740510533,
+        "epsilon_kj_mol": 0.7050040000000001,
+        "one_water_probe_energy_kj_mol": 32.96882379390209,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "MN3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.0684922934506293,
+        "epsilon_kj_mol": 0.5238367999999999,
+        "one_water_probe_energy_kj_mol": 49.49979071970755,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Na": [
+      {
+        "forcefield": "amber19sb",
+        "template": "NA",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.2613896839023756,
+        "epsilon_kj_mol": 0.12386075112,
+        "one_water_probe_energy_kj_mol": 18.182773967696658,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "SOD",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.2513670733232967,
+        "epsilon_kj_mol": 0.19622960000000003,
+        "one_water_probe_energy_kj_mol": 16.47441591548347,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Nd": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Nd",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.29613473390984874,
+        "epsilon_kj_mol": 0.47580293192,
+        "one_water_probe_energy_kj_mol": 54.5549803492713,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "ND3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2886333667031071,
+        "epsilon_kj_mol": 0.7497728000000001,
+        "one_water_probe_energy_kj_mol": 49.426337168025555,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ne": [
+      {
+        "forcefield": "charmm36m",
+        "template": "NE1",
+        "passed": true,
+        "charge_e": 0.0,
+        "sigma_nm": 0.2726150077509438,
+        "epsilon_kj_mol": 0.35752280000000003,
+        "one_water_probe_energy_kj_mol": -0.04546639511704005,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ni": [
+      {
+        "forcefield": "amber19sb",
+        "template": "NI",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21328115312279727,
+        "epsilon_kj_mol": 0.00439211216,
+        "one_water_probe_energy_kj_mol": 36.41722548910568,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "NI2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.1390336539529814,
+        "epsilon_kj_mol": 0.5999856,
+        "one_water_probe_energy_kj_mol": 32.99035646108592,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pb": [
+      {
+        "forcefield": "amber19sb",
+        "template": "PB",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.30415282237311186,
+        "epsilon_kj_mol": 0.59811815528,
+        "one_water_probe_energy_kj_mol": 36.329037463282226,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "PB2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.3132399892981433,
+        "epsilon_kj_mol": 1.0016496000000001,
+        "one_water_probe_energy_kj_mol": 32.888156908570735,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pd": [
+      {
+        "forcefield": "amber19sb",
+        "template": "PD",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2261100946640181,
+        "epsilon_kj_mol": 0.013433485120000001,
+        "one_water_probe_energy_kj_mol": 36.414091525743494,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "PD2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.16519044031758176,
+        "epsilon_kj_mol": 0.7288528,
+        "one_water_probe_energy_kj_mol": 32.98364626484523,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pm": [
+      {
+        "forcefield": "charmm36m",
+        "template": "PM3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.29527947114043407,
+        "epsilon_kj_mol": 0.74266,
+        "one_water_probe_energy_kj_mol": 49.421364216718416,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pr": [
+      {
+        "forcefield": "amber19sb",
+        "template": "PR",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.30593461980939257,
+        "epsilon_kj_mol": 0.62720034432,
+        "one_water_probe_energy_kj_mol": 54.53543545199566,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "PR3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2956180126533274,
+        "epsilon_kj_mol": 0.7627432,
+        "one_water_probe_energy_kj_mol": 49.419971283666555,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pt": [
+      {
+        "forcefield": "amber19sb",
+        "template": "PT",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21720110748261476,
+        "epsilon_kj_mol": 0.00631378152,
+        "one_water_probe_energy_kj_mol": 36.41644585482798,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "PT2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.14202707364593292,
+        "epsilon_kj_mol": 0.6824104,
+        "one_water_probe_energy_kj_mol": 32.98901068218626,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Pu": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Pu",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.29542201493533654,
+        "epsilon_kj_mol": 0.46563832232,
+        "one_water_probe_energy_kj_mol": 72.76645161440841,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "PU3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.29750671793578487,
+        "epsilon_kj_mol": 0.7702744000000001,
+        "one_water_probe_energy_kj_mol": 49.41795137262899,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Ra": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Ra",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.349232297511013,
+        "epsilon_kj_mol": 1.47731805816,
+        "one_water_probe_energy_kj_mol": 36.20567271971138,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "RA2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.37237784620829906,
+        "epsilon_kj_mol": 1.2631496,
+        "one_water_probe_energy_kj_mol": 32.78070481173346,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Rb": [
+      {
+        "forcefield": "amber19sb",
+        "template": "RB",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.3239307739158274,
+        "epsilon_kj_mol": 0.9537620464000001,
+        "one_water_probe_energy_kj_mol": 18.071993836713812,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "RUB",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.3385415128933289,
+        "epsilon_kj_mol": 0.6276,
+        "one_water_probe_energy_kj_mol": 16.386078724157162,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Rh": [
+      {
+        "forcefield": "charmm36m",
+        "template": "RH3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.08219431573562772,
+        "epsilon_kj_mol": 0.537644,
+        "one_water_probe_energy_kj_mol": 49.498749901852,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Sc": [
+      {
+        "forcefield": "charmm36m",
+        "template": "SC3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.19544536078562766,
+        "epsilon_kj_mol": 0.5899439999999999,
+        "one_water_probe_energy_kj_mol": 49.47919366092488,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Sm": [
+      {
+        "forcefield": "amber19sb",
+        "template": "SM",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2918584200627751,
+        "epsilon_kj_mol": 0.41662062848000003,
+        "one_water_probe_energy_kj_mol": 54.56265180370949,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "Sm",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.31466542724716784,
+        "epsilon_kj_mol": 0.77874118424,
+        "one_water_probe_energy_kj_mol": 36.30553092676471,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "SM2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.330790694045508,
+        "epsilon_kj_mol": 1.0242432,
+        "one_water_probe_energy_kj_mol": 32.86571660237808,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "SM3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2791542043420939,
+        "epsilon_kj_mol": 0.7351288,
+        "one_water_probe_energy_kj_mol": 49.434181186116774,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Sn": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Sn",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2895420833956103,
+        "epsilon_kj_mol": 0.38639884336,
+        "one_water_probe_energy_kj_mol": 36.35643603375386,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "SN2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.29542201493533654,
+        "epsilon_kj_mol": 0.7861736,
+        "one_water_probe_energy_kj_mol": 32.91754559118985,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Sr": [
+      {
+        "forcefield": "amber19sb",
+        "template": "SR",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.31466542724716784,
+        "epsilon_kj_mol": 0.77874118424,
+        "one_water_probe_energy_kj_mol": 36.30553092676471,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "SR2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.3306837861993312,
+        "epsilon_kj_mol": 0.9572991999999999,
+        "one_water_probe_energy_kj_mol": 32.870399623859726,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Tb": [
+      {
+        "forcefield": "amber19sb",
+        "template": "TB",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2865130277539331,
+        "epsilon_kj_mol": 0.34886028824000004,
+        "one_water_probe_energy_kj_mol": 54.571521836854096,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "TB3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2628151218514001,
+        "epsilon_kj_mol": 0.7083512000000001,
+        "one_water_probe_energy_kj_mol": 49.446190511748206,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Th": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Th",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.3036182831422276,
+        "epsilon_kj_mol": 0.58952354984,
+        "one_water_probe_energy_kj_mol": 72.75046091182388,
+        "water_model": "OPC"
+      }
+    ],
+    "Ti": [
+      {
+        "forcefield": "charmm36m",
+        "template": "TI1P",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.34401163102271065,
+        "epsilon_kj_mol": 1.7016327999999998,
+        "one_water_probe_energy_kj_mol": 16.301713129916934,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "TI3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.14769318949330545,
+        "epsilon_kj_mol": 0.5376440000000001,
+        "one_water_probe_energy_kj_mol": 49.490918706029966,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Tl": [
+      {
+        "forcefield": "amber19sb",
+        "template": "TL1",
+        "passed": true,
+        "charge_e": 1.0,
+        "sigma_nm": 0.29577837442259264,
+        "epsilon_kj_mol": 0.47070573208000005,
+        "one_water_probe_energy_kj_mol": 18.1353257137698,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "amber19sb",
+        "template": "Tl",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.26424055980042466,
+        "epsilon_kj_mol": 0.14196839183999999,
+        "one_water_probe_energy_kj_mol": 54.60029545472751,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "TL3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.1548916511358794,
+        "epsilon_kj_mol": 0.6815736,
+        "one_water_probe_energy_kj_mol": 49.48784374081202,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Tm": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Tm",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2806330962142069,
+        "epsilon_kj_mol": 0.28247819944,
+        "one_water_probe_energy_kj_mol": 54.58037414751855,
+        "water_model": "OPC"
+      }
+    ],
+    "U": [
+      {
+        "forcefield": "amber19sb",
+        "template": "U4+",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.2998765085260382,
+        "epsilon_kj_mol": 0.5310938643199999,
+        "one_water_probe_energy_kj_mol": 72.75799935718145,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "U3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.3031193798600691,
+        "epsilon_kj_mol": 0.7932864,
+        "one_water_probe_energy_kj_mol": 49.41167910832866,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "V": [
+      {
+        "forcefield": "amber19sb",
+        "template": "V2+",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.23769177799984254,
+        "epsilon_kj_mol": 0.03148911872,
+        "one_water_probe_energy_kj_mol": 36.40952212810519,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "V2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.1966569830422985,
+        "epsilon_kj_mol": 0.6732056,
+        "one_water_probe_energy_kj_mol": 32.97580845603793,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "V3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.10943799853635928,
+        "epsilon_kj_mol": 0.5171424,
+        "one_water_probe_energy_kj_mol": 49.49635364273282,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Y": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Y",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2806330962142069,
+        "epsilon_kj_mol": 0.28247819944,
+        "one_water_probe_energy_kj_mol": 54.58037414751855,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "Y3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.25183924964391113,
+        "epsilon_kj_mol": 0.6928704,
+        "one_water_probe_energy_kj_mol": 49.45313920089581,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Yb": [
+      {
+        "forcefield": "amber19sb",
+        "template": "YB2",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.2854439492921647,
+        "epsilon_kj_mol": 0.33615222504000003,
+        "one_water_probe_energy_kj_mol": 36.36304435710597,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "YB2P",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.28669120749756116,
+        "epsilon_kj_mol": 0.8593935999999999,
+        "one_water_probe_energy_kj_mol": 32.921164600016915,
+        "water_model": "CHARMM-modified TIP3P"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "YB3P",
+        "passed": true,
+        "charge_e": 3.0,
+        "sigma_nm": 0.2307784039470735,
+        "epsilon_kj_mol": 0.6711135999999999,
+        "one_water_probe_energy_kj_mol": 49.46426068070383,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Zn": [
+      {
+        "forcefield": "amber19sb",
+        "template": "ZN",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.21720110748261476,
+        "epsilon_kj_mol": 0.00631378152,
+        "one_water_probe_energy_kj_mol": 36.41644585482798,
+        "water_model": "OPC"
+      },
+      {
+        "forcefield": "charmm36m",
+        "template": "ZN2",
+        "passed": true,
+        "charge_e": 2.0,
+        "sigma_nm": 0.19421592055459402,
+        "epsilon_kj_mol": 1.046,
+        "one_water_probe_energy_kj_mol": 32.97015632231343,
+        "water_model": "CHARMM-modified TIP3P"
+      }
+    ],
+    "Zr": [
+      {
+        "forcefield": "amber19sb",
+        "template": "Zr",
+        "passed": true,
+        "charge_e": 4.0,
+        "sigma_nm": 0.265131458518565,
+        "epsilon_kj_mol": 0.14799067408,
+        "one_water_probe_energy_kj_mol": 72.80954069881521,
+        "water_model": "OPC"
+      }
+    ]
+  }
+}

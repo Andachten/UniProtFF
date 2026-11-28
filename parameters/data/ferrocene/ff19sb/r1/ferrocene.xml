@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ForceField>
+  <AtomTypes>
+    <Type name="upff_FRC_FE" class="upff_FRC_FE" element="Fe" mass="55.8452" />
+    <Type name="upff_FRC_C11" class="upff_FRC_C11" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H11" class="upff_FRC_H11" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C12" class="upff_FRC_C12" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H12" class="upff_FRC_H12" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C13" class="upff_FRC_C13" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H13" class="upff_FRC_H13" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C14" class="upff_FRC_C14" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H14" class="upff_FRC_H14" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C15" class="upff_FRC_C15" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H15" class="upff_FRC_H15" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C21" class="upff_FRC_C21" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H21" class="upff_FRC_H21" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C22" class="upff_FRC_C22" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H22" class="upff_FRC_H22" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C23" class="upff_FRC_C23" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H23" class="upff_FRC_H23" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C24" class="upff_FRC_C24" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H24" class="upff_FRC_H24" element="H" mass="1.007947" />
+    <Type name="upff_FRC_C25" class="upff_FRC_C25" element="C" mass="12.01078" />
+    <Type name="upff_FRC_H25" class="upff_FRC_H25" element="H" mass="1.007947" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="FRC">
+      <Atom name="FE" type="upff_FRC_FE" charge="-0.11463514980332981" />
+      <Atom name="C11" type="upff_FRC_C11" charge="-0.13383060526497936" />
+      <Atom name="H11" type="upff_FRC_H11" charge="0.1452941202453124" />
+      <Atom name="C12" type="upff_FRC_C12" charge="-0.13383060526497936" />
+      <Atom name="H12" type="upff_FRC_H12" charge="0.14529412024531238" />
+      <Atom name="C13" type="upff_FRC_C13" charge="-0.13383060526497928" />
+      <Atom name="H13" type="upff_FRC_H13" charge="0.14529412024531238" />
+      <Atom name="C14" type="upff_FRC_C14" charge="-0.1338306052649793" />
+      <Atom name="H14" type="upff_FRC_H14" charge="0.14529412024531238" />
+      <Atom name="C15" type="upff_FRC_C15" charge="-0.13383060526497936" />
+      <Atom name="H15" type="upff_FRC_H15" charge="0.14529412024531235" />
+      <Atom name="C21" type="upff_FRC_C21" charge="-0.13383060526497928" />
+      <Atom name="H21" type="upff_FRC_H21" charge="0.14529412024531238" />
+      <Atom name="C22" type="upff_FRC_C22" charge="-0.13383060526497945" />
+      <Atom name="H22" type="upff_FRC_H22" charge="0.1452941202453123" />
+      <Atom name="C23" type="upff_FRC_C23" charge="-0.1338306052649793" />
+      <Atom name="H23" type="upff_FRC_H23" charge="0.1452941202453123" />
+      <Atom name="C24" type="upff_FRC_C24" charge="-0.1338306052649794" />
+      <Atom name="H24" type="upff_FRC_H24" charge="0.14529412024531238" />
+      <Atom name="C25" type="upff_FRC_C25" charge="-0.13383060526497936" />
+      <Atom name="H25" type="upff_FRC_H25" charge="0.14529412024531235" />
+      <Bond atomName1="FE" atomName2="C11" />
+      <Bond atomName1="FE" atomName2="C12" />
+      <Bond atomName1="FE" atomName2="C13" />
+      <Bond atomName1="FE" atomName2="C14" />
+      <Bond atomName1="FE" atomName2="C15" />
+      <Bond atomName1="FE" atomName2="C21" />
+      <Bond atomName1="FE" atomName2="C22" />
+      <Bond atomName1="FE" atomName2="C23" />
+      <Bond atomName1="FE" atomName2="C24" />
+      <Bond atomName1="FE" atomName2="C25" />
+      <Bond atomName1="C11" atomName2="H11" />
+      <Bond atomName1="C11" atomName2="C12" />
+      <Bond atomName1="C11" atomName2="C15" />
+      <Bond atomName1="C12" atomName2="H12" />
+      <Bond atomName1="C12" atomName2="C13" />
+      <Bond atomName1="C13" atomName2="H13" />
+      <Bond atomName1="C13" atomName2="C14" />
+      <Bond atomName1="C14" atomName2="H14" />
+      <Bond atomName1="C14" atomName2="C15" />
+      <Bond atomName1="C15" atomName2="H15" />
+      <Bond atomName1="C21" atomName2="H21" />
+      <Bond atomName1="C21" atomName2="C22" />
+      <Bond atomName1="C21" atomName2="C25" />
+      <Bond atomName1="C22" atomName2="H22" />
+      <Bond atomName1="C22" atomName2="C23" />
+      <Bond atomName1="C23" atomName2="H23" />
+      <Bond atomName1="C23" atomName2="C24" />
+      <Bond atomName1="C24" atomName2="H24" />
+      <Bond atomName1="C24" atomName2="C25" />
+      <Bond atomName1="C25" atomName2="H25" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="upff_FRC_FE" sigma="0.311" epsilon="2.016" />
+    <Atom type="upff_FRC_C11" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H11" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C12" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H12" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C13" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H13" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C14" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H14" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C15" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H15" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C21" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H21" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C22" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H22" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C23" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H23" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C24" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H24" sigma="0.242" epsilon="0.126" />
+    <Atom type="upff_FRC_C25" sigma="0.355" epsilon="0.293" />
+    <Atom type="upff_FRC_H25" sigma="0.242" epsilon="0.126" />
+  </NonbondedForce>
+  <HarmonicBondForce>
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C11" length="0.20389088985063863" k="72210.09697842604" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C12" length="0.20392986180392106" k="72170.33092331687" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C13" length="0.20392362534618919" k="72145.68956759355" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C14" length="0.20391984746400138" k="72151.21823015151" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C15" length="0.20393149938336763" k="72166.20378272005" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C21" length="0.2038898353793338" k="72213.34859149603" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C22" length="0.20392889097835343" k="72174.36472454201" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C23" length="0.20392248775483673" k="72148.118147833" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C24" length="0.2039188985320296" k="72155.01336531102" />
+    <Bond type1="upff_FRC_FE" type2="upff_FRC_C25" length="0.20393045625642095" k="72169.16273887198" />
+    <Bond type1="upff_FRC_C11" type2="upff_FRC_H11" length="0.10891794371630059" k="337599.324990819" />
+    <Bond type1="upff_FRC_C11" type2="upff_FRC_C12" length="0.14262921864509565" k="302946.83572376403" />
+    <Bond type1="upff_FRC_C11" type2="upff_FRC_C15" length="0.14262786653003423" k="302972.8063296781" />
+    <Bond type1="upff_FRC_C12" type2="upff_FRC_H12" length="0.10891689689925164" k="337694.11754913244" />
+    <Bond type1="upff_FRC_C12" type2="upff_FRC_C13" length="0.14263057349889982" k="302980.7748169622" />
+    <Bond type1="upff_FRC_C13" type2="upff_FRC_H13" length="0.10891949731102597" k="337666.66008434107" />
+    <Bond type1="upff_FRC_C13" type2="upff_FRC_C14" length="0.14262478052143673" k="303038.47952506394" />
+    <Bond type1="upff_FRC_C14" type2="upff_FRC_H14" length="0.10891880185622907" k="337684.8165211879" />
+    <Bond type1="upff_FRC_C14" type2="upff_FRC_C15" length="0.14263060339575492" k="302984.12058106123" />
+    <Bond type1="upff_FRC_C15" type2="upff_FRC_H15" length="0.10891703642026745" k="337688.2819351548" />
+    <Bond type1="upff_FRC_C21" type2="upff_FRC_H21" length="0.10891790914095095" k="337599.73886670155" />
+    <Bond type1="upff_FRC_C21" type2="upff_FRC_C22" length="0.14262885452755628" k="302954.0291286324" />
+    <Bond type1="upff_FRC_C21" type2="upff_FRC_C25" length="0.14262774132598996" k="302974.5089655758" />
+    <Bond type1="upff_FRC_C22" type2="upff_FRC_H22" length="0.10891687761360076" k="337694.5154502788" />
+    <Bond type1="upff_FRC_C22" type2="upff_FRC_C23" length="0.1426302662963748" k="302986.8572912875" />
+    <Bond type1="upff_FRC_C23" type2="upff_FRC_H23" length="0.10891941986303876" k="337668.2320598009" />
+    <Bond type1="upff_FRC_C23" type2="upff_FRC_C24" length="0.1426246164463184" k="303041.45572210115" />
+    <Bond type1="upff_FRC_C24" type2="upff_FRC_H24" length="0.10891878589914761" k="337684.70344012853" />
+    <Bond type1="upff_FRC_C24" type2="upff_FRC_C25" length="0.14263008511959974" k="302993.5552552321" />
+    <Bond type1="upff_FRC_C25" type2="upff_FRC_H25" length="0.10891702111942048" k="337688.498466403" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C11" type3="upff_FRC_H11" angle="2.1809806041156596" k="253.25894342523964" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C11" type3="upff_FRC_C12" angle="1.21376402422061" k="547.110125942692" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C11" type3="upff_FRC_C15" angle="1.2137798225439553" k="547.1749206805972" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C12" type3="upff_FRC_C11" angle="1.2132520558806532" k="547.0935090771509" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C12" type3="upff_FRC_H12" angle="2.181475194572302" k="253.31039342497837" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C12" type3="upff_FRC_C13" angle="1.2134934814195493" k="548.2808183526296" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C13" type3="upff_FRC_C12" angle="1.2135754087994128" k="546.3798943967436" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C13" type3="upff_FRC_H13" angle="2.1808299903910657" k="253.4912014705794" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C13" type3="upff_FRC_C14" angle="1.2135156246944803" k="544.4685977669582" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C14" type3="upff_FRC_C13" angle="1.2135652562748496" k="544.6044534789244" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C14" type3="upff_FRC_H14" angle="2.1808532938224405" k="253.44391146724396" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C14" type3="upff_FRC_C15" angle="1.2136089434204238" k="546.5281604106083" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C15" type3="upff_FRC_C11" angle="1.2132463355223173" k="547.0315188202984" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C15" type3="upff_FRC_C14" angle="1.213455874107676" k="548.1504001755304" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C15" type3="upff_FRC_H15" angle="2.1815902216801457" k="253.30335510287054" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C21" type3="upff_FRC_H21" angle="2.180985093734662" k="253.25857315714305" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C21" type3="upff_FRC_C22" angle="1.2137636733674395" k="547.1051941213564" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C21" type3="upff_FRC_C25" angle="1.2137783047763413" k="547.1729077051664" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C22" type3="upff_FRC_C21" angle="1.2132506050494694" k="547.090914548478" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C22" type3="upff_FRC_H22" angle="2.1814732829807335" k="253.307518069063" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C22" type3="upff_FRC_C23" angle="1.2134912602646613" k="548.2742370840739" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C23" type3="upff_FRC_C22" angle="1.2135753785666579" k="546.3857090690876" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C23" type3="upff_FRC_H23" angle="2.1808368336873025" k="253.49179967823432" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C23" type3="upff_FRC_C24" angle="1.2135153836591674" k="544.4592602465652" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C24" type3="upff_FRC_C23" angle="1.2135625367724354" k="544.6104765388478" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C24" type3="upff_FRC_H24" angle="2.1808539960428615" k="253.44676592935505" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C24" type3="upff_FRC_C25" angle="1.2136078581313152" k="546.5190590347721" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C25" type3="upff_FRC_C21" angle="1.2132446685727474" k="547.0193472446415" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C25" type3="upff_FRC_C24" angle="1.2134560257169205" k="548.1341194324077" />
+    <Angle type1="upff_FRC_FE" type2="upff_FRC_C25" type3="upff_FRC_H25" angle="2.181588066107951" k="253.30184067486368" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C12" angle="0.7145765734885302" k="359.57298854205413" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C13" angle="1.2029318002054201" k="517.413588014237" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C14" angle="1.2029674341656214" k="517.4521277802369" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C15" angle="0.7145664955235205" k="359.5743399206776" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C21" angle="1.8677141889901114" k="509.83997960648765" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="2.137679153056815" k="458.81267845988293" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="2.7719622603136678" k="242.97656613103018" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="2.7719152720478224" k="243.0040221523111" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="2.1376747003584784" k="458.7566227488827" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_C12" type3="upff_FRC_H12" angle="2.1989743803767587" k="318.77868310379677" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_C12" type3="upff_FRC_C13" angle="1.8847472135796786" k="648.3977344134144" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_C15" type3="upff_FRC_C14" angle="1.8848059207384817" k="648.390334460704" />
+    <Angle type1="upff_FRC_C11" type2="upff_FRC_C15" type3="upff_FRC_H15" angle="2.198946947378406" k="318.77917770157563" />
+    <Angle type1="upff_FRC_H11" type2="upff_FRC_C11" type3="upff_FRC_C12" angle="2.198757726098842" k="318.6970528516366" />
+    <Angle type1="upff_FRC_H11" type2="upff_FRC_C11" type3="upff_FRC_C15" angle="2.1987455212025258" k="318.7086593677092" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C13" angle="0.7145237633708311" k="360.11827425934746" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C14" angle="1.2029538495041905" k="518.4695420581742" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C15" angle="1.2029696575868725" k="519.3087381668905" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C21" angle="2.137674370897769" k="458.81709271166966" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="1.8672936915353089" k="512.4605130282946" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="2.1370545934530716" k="457.59550242653074" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="2.7713343515001165" k="243.57044100380332" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="2.772324755232383" k="245.1535270012538" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_C11" type3="upff_FRC_C15" angle="1.8851654344907975" k="648.8299026390905" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_C13" type3="upff_FRC_H13" angle="2.1988014685843136" k="318.9965184402955" />
+    <Angle type1="upff_FRC_C12" type2="upff_FRC_C13" type3="upff_FRC_C14" angle="1.8850717800897785" k="647.7657051710686" />
+    <Angle type1="upff_FRC_H12" type2="upff_FRC_C12" type3="upff_FRC_C13" angle="2.198943604293034" k="318.72324184547927" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C14" angle="0.7145117726204632" k="357.583550587979" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C15" angle="1.2028937450837855" k="518.4135648375651" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C21" angle="2.7719548858634417" k="242.98668820047112" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="2.1370494979214483" k="457.60093029924997" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="1.8666840106268718" k="510.5398444675151" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="2.1366447494133016" k="457.547000492263" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="2.77132764390455" k="243.49825847072202" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_C14" type3="upff_FRC_H14" angle="2.198815439339722" k="318.9609117271671" />
+    <Angle type1="upff_FRC_C13" type2="upff_FRC_C14" type3="upff_FRC_C15" angle="1.884987492851091" k="647.815604759285" />
+    <Angle type1="upff_FRC_H13" type2="upff_FRC_C13" type3="upff_FRC_C14" angle="2.198773781266065" k="318.99294179144664" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C15" angle="0.714527836061693" k="360.12046323486317" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C21" angle="2.771923826711261" k="242.9978391396867" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="2.771325999802393" k="243.57471813359388" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="2.1366388145986983" k="457.5537541509878" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="1.866585502534063" k="510.5711029580582" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="2.137009130944647" k="457.6117345060911" />
+    <Angle type1="upff_FRC_C14" type2="upff_FRC_C15" type3="upff_FRC_H15" angle="2.1989139993283193" k="318.7152759855611" />
+    <Angle type1="upff_FRC_H14" type2="upff_FRC_C14" type3="upff_FRC_C15" angle="2.1988499143340925" k="318.96637201567285" />
+    <Angle type1="upff_FRC_C15" type2="upff_FRC_FE" type3="upff_FRC_C21" angle="2.137680328142217" k="458.7618461263194" />
+    <Angle type1="upff_FRC_C15" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="2.7723314904463354" k="245.15034374798162" />
+    <Angle type1="upff_FRC_C15" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="2.771321264750419" k="243.5100106785284" />
+    <Angle type1="upff_FRC_C15" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="2.1370046535595515" k="457.6196034282157" />
+    <Angle type1="upff_FRC_C15" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="1.8673078795638536" k="512.4374934878346" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_FE" type3="upff_FRC_C22" angle="0.7145783751728847" k="359.5760547185355" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="1.202935330019021" k="517.4206252297656" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="1.2029705010183716" k="517.4528903724454" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="0.7145696802407044" k="359.57112364973386" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_C22" type3="upff_FRC_H22" angle="2.19899119216598" k="318.7742383620997" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_C22" type3="upff_FRC_C23" angle="1.884745974627777" k="648.3842944850608" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_C25" type3="upff_FRC_C24" angle="1.8848047579158662" k="648.3758702826607" />
+    <Angle type1="upff_FRC_C21" type2="upff_FRC_C25" type3="upff_FRC_H25" angle="2.198949258933683" k="318.7781244544523" />
+    <Angle type1="upff_FRC_H21" type2="upff_FRC_C21" type3="upff_FRC_C22" angle="2.1987572957593473" k="318.6933891597754" />
+    <Angle type1="upff_FRC_H21" type2="upff_FRC_C21" type3="upff_FRC_C25" angle="2.198744648541917" k="318.70776661249505" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_FE" type3="upff_FRC_C23" angle="0.7145260147584741" k="360.11959194413566" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="1.202958117597162" k="518.4725926739713" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="1.2029747682129246" k="519.3090277623196" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_C21" type3="upff_FRC_C25" angle="1.8851668131866557" k="648.8141801664435" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_C23" type3="upff_FRC_H23" angle="2.1988071572498398" k="318.99438163213773" />
+    <Angle type1="upff_FRC_C22" type2="upff_FRC_C23" type3="upff_FRC_C24" angle="1.88507193027618" k="647.7594236550884" />
+    <Angle type1="upff_FRC_H22" type2="upff_FRC_C22" type3="upff_FRC_C23" angle="2.198927839365438" k="318.7210461278865" />
+    <Angle type1="upff_FRC_C23" type2="upff_FRC_FE" type3="upff_FRC_C24" angle="0.7145147331581903" k="357.5825138793027" />
+    <Angle type1="upff_FRC_C23" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="1.2028982362208498" k="518.4106562404689" />
+    <Angle type1="upff_FRC_C23" type2="upff_FRC_C24" type3="upff_FRC_H24" angle="2.198804126602555" k="318.9613517651839" />
+    <Angle type1="upff_FRC_C23" type2="upff_FRC_C24" type3="upff_FRC_C25" angle="1.8849883667386376" k="647.8035016090964" />
+    <Angle type1="upff_FRC_H23" type2="upff_FRC_C23" type3="upff_FRC_C24" angle="2.1987681994004955" k="318.9918676155177" />
+    <Angle type1="upff_FRC_C24" type2="upff_FRC_FE" type3="upff_FRC_C25" angle="0.7145287697415575" k="360.11568798169014" />
+    <Angle type1="upff_FRC_C24" type2="upff_FRC_C25" type3="upff_FRC_H25" angle="2.1989127309750907" k="318.7150051264171" />
+    <Angle type1="upff_FRC_H24" type2="upff_FRC_C24" type3="upff_FRC_C25" angle="2.198860215436632" k="318.96510670198677" />
+  </HarmonicAngleForce>
+</ForceField>

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "production": {
+    "MSE/ff19sb-solvated": {
+      "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/MSE/ff19sb-solvated/md/trajectory-qc.json",
+      "frames": 3,
+      "elapsed_ns": 0.02,
+      "trajectory_sha256": "8671e0e2dd3664712765861afd75d6b33cd479b350a7e85af9c79fbc4669b6ba",
+      "rebuilt_atom_bonds": {
+        "MSE-CG-SE": {
+          "unit": "nm",
+          "min": 0.193,
+          "max": 0.199,
+          "mean": 0.19633333333333333
+        },
+        "MSE-SE-CE": {
+          "unit": "nm",
+          "min": 0.191,
+          "max": 0.195,
+          "mean": 0.19266666666666668
+        }
+      },
+      "signed_dihedrals": {
+        "MSE-N-CA-C-CB": {
+          "unit": "degrees",
+          "min": -137.831,
+          "max": -115.28,
+          "mean": -127.36200000000001,
+          "sign_preserved": true
+        }
+      }
+    },
+    "DAL-ALY/charmm36m-solvated": {
+      "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/DAL-ALY/charmm36m-solvated/md-10ns/trajectory-qc.json",
+      "frames": 1001,
+      "elapsed_ns": 10.0,
+      "trajectory_sha256": "e1c67064ee8d446eba5424492a9e560fde176552a87f77e7264571f1f84d7e6c",
+      "rebuilt_atom_bonds": {
+        "DALA-CA-CB": {
+          "unit": "nm",
+          "min": 0.144,
+          "max": 0.164,
+          "mean": 0.1542977022977023
+        },
+        "ALY-CH-CH3": {
+          "unit": "nm",
+          "min": 0.137,
+          "max": 0.157,
+          "mean": 0.14784815184815184
+        },
+        "ALY-CH-OH": {
+          "unit": "nm",
+          "min": 0.116,
+          "max": 0.13,
+          "mean": 0.12279020979020977
+        }
+      },
+      "signed_dihedrals": {
+        "DALA-N-CA-C-CB": {
+          "unit": "degrees",
+          "min": 111.016,
+          "max": 144.318,
+          "mean": 123.11806493506492,
+          "sign_preserved": true
+        },
+        "ALY-N-CA-C-CB": {
+          "unit": "degrees",
+          "min": -148.278,
+          "max": -110.847,
+          "mean": -128.02143056943058,
+          "sign_preserved": true
+        }
+      }
+    },
+    "HYP-linked/ff19sb-solvated": {
+      "qc": "/home/b208/large_data/zb/design/UniProtFF/runs/ncaa-heavy-repair-GyJSMp/HYP-linked/ff19sb-solvated/md-10ns/trajectory-qc.json",
+      "frames": 1001,
+      "elapsed_ns": 10.0,
+      "trajectory_sha256": "0f9991d9e8a2e47b52aae37bf4b8a21a6c082da217530173c3df256aaaadf68f",
+      "rebuilt_atom_bonds": {
+        "HYP-CG-OD1": {
+          "unit": "nm",
+          "min": 0.13,
+          "max": 0.152,
+          "mean": 0.14163936063936064
+        }
+      },
+      "signed_dihedrals": {
+        "HYP-N-CA-C-CB": {
+          "unit": "degrees",
+          "min": -134.119,
+          "max": -106.579,
+          "mean": -119.57110889110888,
+          "sign_preserved": true
+        },
+        "HYP-CB-CG-CD-OD1": {
+          "unit": "degrees",
+          "min": -132.709,
+          "max": -102.735,
+          "mean": -118.8277942057942,
+          "sign_preserved": true
+        }
+      }
+    }
+  }
+}

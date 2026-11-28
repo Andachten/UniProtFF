@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "solution_ph": 7.1,
+  "ionize_modeled_acids": true,
+  "oxidation_evidence": "Fully reduced in the 2LDO NMR experiment, Morgado et al. 2012 (DOI 10.1042/BJ20111103)"
+}

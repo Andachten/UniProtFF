@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ForceField>
+  <Residues>
+    <Residue name="LYSISO">
+      <Atom charge="-0.3479" name="N" type="cmap-LYS-N" />
+      <Atom charge="0.2747" name="H" type="protein-H" />
+      <Atom charge="-0.24" name="CA" type="cmap-LYS-CA" />
+      <Atom charge="0.1426" name="HA" type="protein-H1" />
+      <Atom charge="-0.04845" name="CB" type="protein-CT" />
+      <Atom charge="0.034" name="HB2" type="protein-HC" />
+      <Atom charge="0.034" name="HB3" type="protein-HC" />
+      <Atom charge="0.06612" name="CG" type="protein-CT" />
+      <Atom charge="0.01041" name="HG2" type="protein-HC" />
+      <Atom charge="0.01041" name="HG3" type="protein-HC" />
+      <Atom charge="-0.03768" name="CD" type="protein-CT" />
+      <Atom charge="0.01155" name="HD2" type="protein-HC" />
+      <Atom charge="0.01155" name="HD3" type="protein-HC" />
+      <Atom charge="-0.1174100000" name="CE" type="protein-CT" />
+      <Atom charge="0.0976" name="HE2" type="protein-H1" />
+      <Atom charge="0.0976" name="HE3" type="protein-H1" />
+      <Atom charge="-0.4157" name="NZ" type="protein-N" />
+      <Atom charge="0.2719" name="HZ1" type="protein-H" />
+      <Atom charge="0.7341" name="C" type="cmap-LYS-C" />
+      <Atom charge="-0.5894" name="O" type="protein-O" />
+      <Bond atomName1="N" atomName2="H" />
+      <Bond atomName1="N" atomName2="CA" />
+      <Bond atomName1="CA" atomName2="HA" />
+      <Bond atomName1="CA" atomName2="CB" />
+      <Bond atomName1="CA" atomName2="C" />
+      <Bond atomName1="CB" atomName2="HB2" />
+      <Bond atomName1="CB" atomName2="HB3" />
+      <Bond atomName1="CB" atomName2="CG" />
+      <Bond atomName1="CG" atomName2="HG2" />
+      <Bond atomName1="CG" atomName2="HG3" />
+      <Bond atomName1="CG" atomName2="CD" />
+      <Bond atomName1="CD" atomName2="HD2" />
+      <Bond atomName1="CD" atomName2="HD3" />
+      <Bond atomName1="CD" atomName2="CE" />
+      <Bond atomName1="CE" atomName2="HE2" />
+      <Bond atomName1="CE" atomName2="HE3" />
+      <Bond atomName1="CE" atomName2="NZ" />
+      <Bond atomName1="NZ" atomName2="HZ1" />
+      <Bond atomName1="C" atomName2="O" />
+      <ExternalBond atomName="N" />
+      <ExternalBond atomName="C" />
+      <ExternalBond atomName="NZ" />
+    </Residue>
+  </Residues>
+</ForceField>

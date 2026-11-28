@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "forcefield": "amber19sb",
+  "water_model": "opc",
+  "bonds": [
+    {
+      "atoms": [
+        6,
+        22
+      ],
+      "length_angstrom": 1.3308850792395515,
+      "k_kcal_mol_angstrom2": 829.371302202857,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "angles": [
+    {
+      "atoms": [
+        5,
+        6,
+        22
+      ],
+      "angle_degrees": 124.31476575041174,
+      "k_kcal_mol_rad2": 101.74410393359904,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        22,
+        21
+      ],
+      "angle_degrees": 113.38359044230864,
+      "k_kcal_mol_rad2": 109.36922861333159,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        6,
+        22,
+        23
+      ],
+      "angle_degrees": 124.63241442741109,
+      "k_kcal_mol_rad2": 83.3560944923601,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    },
+    {
+      "atoms": [
+        19,
+        6,
+        22
+      ],
+      "angle_degrees": 117.92916421950763,
+      "k_kcal_mol_rad2": 44.63693226136238,
+      "source": "modified Seminario (Allen, Payne and Cole, 2018)"
+    }
+  ],
+  "torsions": [],
+  "cmaps": [],
+  "charges": [
+    {
+      "atom": 0,
+      "charge_e": -0.34789999999999993,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 1,
+      "charge_e": -0.2400000000000004,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 2,
+      "charge_e": -0.40790495560205586,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 3,
+      "charge_e": 0.1127951189020685,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 4,
+      "charge_e": -0.1011399313518659,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 5,
+      "charge_e": -0.20465296038042363,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 6,
+      "charge_e": -0.5273778905740929,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 7,
+      "charge_e": 0.7341000000000005,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 8,
+      "charge_e": -0.5894,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 9,
+      "charge_e": 0.2747,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 10,
+      "charge_e": 0.1425999999999996,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 11,
+      "charge_e": 0.14469116089573106,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 12,
+      "charge_e": 0.14469116089573106,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 13,
+      "charge_e": 0.02518998435091783,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 14,
+      "charge_e": 0.025189984350918387,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 15,
+      "charge_e": 0.07021111140292635,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 16,
+      "charge_e": 0.07021111140292632,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 17,
+      "charge_e": 0.13887939480844408,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 18,
+      "charge_e": 0.1388793948084441,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 19,
+      "charge_e": 0.39623731609033047,
+      "source": "multi-conformer RESP"
+    },
+    {
+      "atom": 20,
+      "charge_e": -0.4156999999999995,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 21,
+      "charge_e": -0.025200000000000215,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 22,
+      "charge_e": 0.5973,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 23,
+      "charge_e": -0.5679000000000002,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 24,
+      "charge_e": 0.27190000000000025,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 25,
+      "charge_e": 0.06979999999999982,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 26,
+      "charge_e": 0.06980000000000025,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 27,
+      "charge_e": 0.5972000000000004,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 28,
+      "charge_e": -0.5679000000000002,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 29,
+      "charge_e": -0.36619999999999964,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 30,
+      "charge_e": -0.4156999999999999,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 31,
+      "charge_e": -0.14899999999999988,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 32,
+      "charge_e": 0.5971999999999996,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 33,
+      "charge_e": -0.5678999999999996,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 34,
+      "charge_e": -0.3662000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 35,
+      "charge_e": 0.1122999999999999,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 36,
+      "charge_e": 0.11229999999999976,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 37,
+      "charge_e": 0.11229999999999989,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 38,
+      "charge_e": 0.2719000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 39,
+      "charge_e": 0.09759999999999976,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 40,
+      "charge_e": 0.09759999999999998,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 41,
+      "charge_e": 0.09760000000000006,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 42,
+      "charge_e": 0.11230000000000001,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 43,
+      "charge_e": 0.11229999999999982,
+      "source": "parent force-field anchor"
+    },
+    {
+      "atom": 44,
+      "charge_e": 0.11230000000000064,
+      "source": "parent force-field anchor"
+    }
+  ],
+  "nonbonded": [
+    {
+      "atom": 0,
+      "type": "cmap-LYS-N",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.2499985237759583,
+      "epsilon_kcal_mol": 0.17,
+      "charge_e": -0.3479
+    },
+    {
+      "atom": 1,
+      "type": "cmap-LYS-CA",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.24
+    },
+    {
+      "atom": 2,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.04845
+    },
+    {
+      "atom": 3,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": 0.06612
+    },
+    {
+      "atom": 4,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.03768
+    },
+    {
+      "atom": 5,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.11741
+    },
+    {
+      "atom": 6,
+      "type": "protein-N",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.2499985237759583,
+      "epsilon_kcal_mol": 0.17,
+      "charge_e": -0.4157
+    },
+    {
+      "atom": 7,
+      "type": "cmap-LYS-C",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.086,
+      "charge_e": 0.7341
+    },
+    {
+      "atom": 8,
+      "type": "protein-O",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.959921901149463,
+      "epsilon_kcal_mol": 0.21,
+      "charge_e": -0.5894
+    },
+    {
+      "atom": 9,
+      "type": "protein-H",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 1.069078461768407,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.2747
+    },
+    {
+      "atom": 10,
+      "type": "protein-H1",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1426
+    },
+    {
+      "atom": 11,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.034
+    },
+    {
+      "atom": 12,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.034
+    },
+    {
+      "atom": 13,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.01041
+    },
+    {
+      "atom": 14,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.01041
+    },
+    {
+      "atom": 15,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.01155
+    },
+    {
+      "atom": 16,
+      "type": "protein-HC",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.01155
+    },
+    {
+      "atom": 17,
+      "type": "protein-H1",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0976
+    },
+    {
+      "atom": 18,
+      "type": "protein-H1",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0976
+    },
+    {
+      "atom": 19,
+      "type": "protein-H",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 1.069078461768407,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.2719
+    },
+    {
+      "atom": 20,
+      "type": "cmap-GLY-N",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.2499985237759583,
+      "epsilon_kcal_mol": 0.17,
+      "charge_e": -0.4157
+    },
+    {
+      "atom": 21,
+      "type": "cmap-GLY-CA",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.0252
+    },
+    {
+      "atom": 22,
+      "type": "cmap-GLY-C",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.086,
+      "charge_e": 0.5973
+    },
+    {
+      "atom": 23,
+      "type": "protein-O",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.959921901149463,
+      "epsilon_kcal_mol": 0.21,
+      "charge_e": -0.5679
+    },
+    {
+      "atom": 24,
+      "type": "protein-H",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 1.069078461768407,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.2719
+    },
+    {
+      "atom": 25,
+      "type": "protein-H1",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0698
+    },
+    {
+      "atom": 26,
+      "type": "protein-H1",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0698
+    },
+    {
+      "atom": 27,
+      "type": "protein-C",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.086,
+      "charge_e": 0.5972
+    },
+    {
+      "atom": 28,
+      "type": "protein-O",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.959921901149463,
+      "epsilon_kcal_mol": 0.21,
+      "charge_e": -0.5679
+    },
+    {
+      "atom": 29,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.3662
+    },
+    {
+      "atom": 30,
+      "type": "protein-N",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.2499985237759583,
+      "epsilon_kcal_mol": 0.17,
+      "charge_e": -0.4157
+    },
+    {
+      "atom": 31,
+      "type": "NME:CH3",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.149
+    },
+    {
+      "atom": 32,
+      "type": "protein-C",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.086,
+      "charge_e": 0.5972
+    },
+    {
+      "atom": 33,
+      "type": "protein-O",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.959921901149463,
+      "epsilon_kcal_mol": 0.21,
+      "charge_e": -0.5679
+    },
+    {
+      "atom": 34,
+      "type": "protein-CT",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 3.399669508423535,
+      "epsilon_kcal_mol": 0.1094,
+      "charge_e": -0.3662
+    },
+    {
+      "atom": 35,
+      "type": "ACE:HH31",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    },
+    {
+      "atom": 36,
+      "type": "ACE:HH32",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    },
+    {
+      "atom": 37,
+      "type": "ACE:HH33",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    },
+    {
+      "atom": 38,
+      "type": "protein-H",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 1.069078461768407,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.2719
+    },
+    {
+      "atom": 39,
+      "type": "NME:HH31",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0976
+    },
+    {
+      "atom": 40,
+      "type": "NME:HH32",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0976
+    },
+    {
+      "atom": 41,
+      "type": "NME:HH33",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.471353044121301,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.0976
+    },
+    {
+      "atom": 42,
+      "type": "ACE:HH31",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    },
+    {
+      "atom": 43,
+      "type": "ACE:HH32",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    },
+    {
+      "atom": 44,
+      "type": "ACE:HH33",
+      "source": "amber19sb:amber19-all.xml",
+      "sigma_angstrom": 2.649532787749369,
+      "epsilon_kcal_mol": 0.0157,
+      "charge_e": 0.1123
+    }
+  ],
+  "diagnostics": {
+    "bonded": {
+      "method": "modified Seminario (Allen, Payne and Cole, 2018)",
+      "requested_bonds": 1,
+      "requested_angles": 4,
+      "imaginary_frequencies_cm-1": [],
+      "warnings": []
+    },
+    "electrostatics": {
+      "method": "multi-conformer RESP",
+      "calibration_source": null,
+      "conformers": 1,
+      "free_parameter_rank": 9,
+      "condition_number": 66.0278323441247,
+      "net_charge_e": 4.85722573273506e-16,
+      "max_constraint_error_e": 9.020562075079397e-16,
+      "cap_groups": [
+        {
+          "atoms": [
+            27,
+            28,
+            29,
+            35,
+            36,
+            37
+          ],
+          "charge_e": 1.249000902703301e-16
+        },
+        {
+          "atoms": [
+            30,
+            31,
+            38,
+            39,
+            40,
+            41
+          ],
+          "charge_e": 1.1102230246251565e-16
+        },
+        {
+          "atoms": [
+            32,
+            33,
+            34,
+            42,
+            43,
+            44
+          ],
+          "charge_e": 3.7470027081099033e-16
+        }
+      ],
+      "anchor_charges_e": {
+        "0": -0.3479,
+        "1": -0.24,
+        "7": 0.7341,
+        "8": -0.5894,
+        "9": 0.2747,
+        "10": 0.1426,
+        "20": -0.4157,
+        "21": -0.0252,
+        "22": 0.5973,
+        "23": -0.5679,
+        "24": 0.2719,
+        "25": 0.0698,
+        "26": 0.0698,
+        "27": 0.5972,
+        "28": -0.5679,
+        "29": -0.3662,
+        "30": -0.4157,
+        "31": -0.149,
+        "32": 0.5972,
+        "33": -0.5679,
+        "34": -0.3662,
+        "35": 0.1123,
+        "36": 0.1123,
+        "37": 0.1123,
+        "38": 0.2719,
+        "39": 0.0976,
+        "40": 0.0976,
+        "41": 0.0976,
+        "42": 0.1123,
+        "43": 0.1123,
+        "44": 0.1123
+      },
+      "resp_restraint": {
+        "strength": 0.0005,
+        "tightness_e": 0.1,
+        "include_hydrogen": false
+      },
+      "datasets": [
+        {
+          "source": "ORCA HF/6-31G(d) gas-phase SCF density",
+          "points": 2090,
+          "scale": 1.0,
+          "kind": "esp",
+          "rmse_au": 0.002898867243578506
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "reference": "Native capped graph using amber19sb-lyn-isopeptide.xml; parent Amber NME or CHARMM ALY retained",
+    "cluster": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/source/lys-gly-isopeptide.pdb",
+    "hessian": "/home/b208/large_data/zb/design/UniProtFF/runs/special-extra-10ns/isopeptide/qm/isopeptide.hess"
+  }
+}

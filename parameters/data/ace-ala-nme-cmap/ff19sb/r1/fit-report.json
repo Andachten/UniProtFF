@@ -1,0 +1,9 @@
+{
+  "forcefield": "ff19sb",
+  "water_model": "OPC",
+  "points": 16,
+  "angle_max_error_degrees": 0.0007926508260140963,
+  "native_cmaps_replaced": 2,
+  "qm_mm_grid_rmse_kcal_mol": 1.382809844473606e-06,
+  "qm_mm_grid_max_error_kcal_mol": 3.6350073076008016e-06
+}

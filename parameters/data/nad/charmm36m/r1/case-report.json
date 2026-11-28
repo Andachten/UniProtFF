@@ -1,0 +1,261 @@
+{
+  "charge_e": -0.9999999999999998,
+  "component": "NAD",
+  "native_forcefield": "CHARMM February 2026",
+  "reference_structure": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/extended/ccd/NAD.cif",
+  "reference_sha256": "f202c206d06c8aafa01516df17e91d21a6c60ed1a02f815e60bca00d12a62439",
+  "atom_names_to_ccd": {
+    "PA": "PA",
+    "O1A": "O1A",
+    "O2A": "O2A",
+    "O5B": "O5B",
+    "C5B": "C5B",
+    "C4B": "C4B",
+    "O4B": "O4B",
+    "C3B": "C3B",
+    "O3B": "O3B",
+    "C2B": "C2B",
+    "O2B": "O2B",
+    "C1B": "C1B",
+    "N9A": "N9A",
+    "C8A": "C8A",
+    "N7A": "N7A",
+    "C5A": "C5A",
+    "C6A": "C6A",
+    "N6A": "N6A",
+    "N1A": "N1A",
+    "C2A": "C2A",
+    "N3A": "N3A",
+    "C4A": "C4A",
+    "O3": "O3",
+    "PN": "PN",
+    "O1N": "O1N",
+    "O2N": "O2N",
+    "O5D": "O5D",
+    "C5D": "C5D",
+    "C4D": "C4D",
+    "O4D": "O4D",
+    "C3D": "C3D",
+    "O3D": "O3D",
+    "C2D": "C2D",
+    "O2D": "O2D",
+    "C1D": "C1D",
+    "N1N": "N1N",
+    "C2N": "C2N",
+    "C3N": "C3N",
+    "C7N": "C7N",
+    "O7N": "O7N",
+    "N7N": "N7N",
+    "C4N": "C4N",
+    "C5N": "C5N",
+    "C6N": "C6N",
+    "H51A": "H51A",
+    "H52A": "H52A",
+    "H4B": "H4B",
+    "H3B": "H3B",
+    "HO3A": "HO3A",
+    "H2B": "H2B",
+    "HO2A": "HO2A",
+    "H1B": "H1B",
+    "H8A": "H8A",
+    "H62A": "H62A",
+    "H61A": "H61A",
+    "H2A": "H2A",
+    "H52N": "H52N",
+    "H51N": "H51N",
+    "H4D": "H4D",
+    "H3D": "H3D",
+    "HO3N": "HO3N",
+    "H2D": "H2D",
+    "HO2N": "HO2N",
+    "H1D": "H1D",
+    "H2N": "H2N",
+    "H72N": "H72N",
+    "H71N": "H71N",
+    "H41N": "H4N",
+    "H5N": "H5N",
+    "HN6": "H6N"
+  },
+  "native_parameters": {
+    "path": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/nad/charmm36m/native-cofactor.xml",
+    "residue_names": [
+      "NAD"
+    ],
+    "source_files": [
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_prot.rtf",
+        "sha256": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_na.rtf",
+        "sha256": "57fed4acc6bc755f2f422b136a385f0c1b1b0a9958e79ea6c6e392b90227ee49"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/top_all36_cgenff.rtf",
+        "sha256": "18b0f76e4d9fba1918e321327984850b1bb216403a2fe21e251d038f84b48069"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36m_prot.prm",
+        "sha256": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_na.prm",
+        "sha256": "1ada57015c112529aa985ee60163f11a94e991a334cc9928e030d2236899df05"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/par_all36_cgenff.prm",
+        "sha256": "32e4d2fee31b5170384d1f9bb8e0064adf72b25408e6eba2d64fd702e15df183"
+      },
+      {
+        "path": "/home/b208/large_data/zb/design/UniProtFF/downloads/forcefields/charmm-feb26/toppar/stream/na/toppar_all36_na_nad_ppi.str",
+        "sha256": "f5da81a3e8be305023713294b325a930e4447b2ec418ea1a9dfaae000f23d6ab"
+      }
+    ],
+    "required_parent_classes": [
+      "BRGR1"
+    ],
+    "nbfix": [
+      {
+        "types": [
+          "BRGR1",
+          "NN1"
+        ],
+        "sigma_angstrom": 3.608139808468374,
+        "epsilon_kcal_mol": 0.3,
+        "sigma_14_angstrom": 3.608139808468374,
+        "epsilon_14_kcal_mol": 0.3,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "BRGR1",
+          "NN2"
+        ],
+        "sigma_angstrom": 3.385415128933289,
+        "epsilon_kcal_mol": 0.72,
+        "sigma_14_angstrom": 3.385415128933289,
+        "epsilon_14_kcal_mol": 0.72,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "BRGR1",
+          "NN3A"
+        ],
+        "sigma_angstrom": 3.2161443724866245,
+        "epsilon_kcal_mol": 0.22,
+        "sigma_14_angstrom": 3.2161443724866245,
+        "epsilon_14_kcal_mol": 0.22,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "BRGR1",
+          "NN4"
+        ],
+        "sigma_angstrom": 3.2161443724866245,
+        "epsilon_kcal_mol": 0.22,
+        "sigma_14_angstrom": 3.2161443724866245,
+        "epsilon_14_kcal_mol": 0.22,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "BRGR1",
+          "ON1"
+        ],
+        "sigma_angstrom": 3.1359634878539944,
+        "epsilon_kcal_mol": 0.27,
+        "sigma_14_angstrom": 3.1359634878539944,
+        "epsilon_14_kcal_mol": 0.27,
+        "source": "native CHARMM NBFIX"
+      }
+    ],
+    "out_of_scope_nbfix": [
+      {
+        "types": [
+          "CLGR1",
+          "NN1"
+        ],
+        "sigma_angstrom": 3.4566870263845164,
+        "epsilon_kcal_mol": 0.4,
+        "sigma_14_angstrom": 3.4566870263845164,
+        "epsilon_14_kcal_mol": 0.4,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "CLGR1",
+          "NN2"
+        ],
+        "sigma_angstrom": 3.340870193026272,
+        "epsilon_kcal_mol": 0.48,
+        "sigma_14_angstrom": 3.340870193026272,
+        "epsilon_14_kcal_mol": 0.48,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "CLGR1",
+          "NN3A"
+        ],
+        "sigma_angstrom": 3.04687361603996,
+        "epsilon_kcal_mol": 0.46,
+        "sigma_14_angstrom": 3.04687361603996,
+        "epsilon_14_kcal_mol": 0.46,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "CLGR1",
+          "NN4"
+        ],
+        "sigma_angstrom": 3.04687361603996,
+        "epsilon_kcal_mol": 0.46,
+        "sigma_14_angstrom": 3.04687361603996,
+        "epsilon_14_kcal_mol": 0.46,
+        "source": "native CHARMM NBFIX"
+      },
+      {
+        "types": [
+          "CLGR1",
+          "ON1"
+        ],
+        "sigma_angstrom": 3.0290556416771532,
+        "epsilon_kcal_mol": 0.2,
+        "sigma_14_angstrom": 3.0290556416771532,
+        "epsilon_14_kcal_mol": 0.2,
+        "source": "native CHARMM NBFIX"
+      }
+    ]
+  },
+  "validation": {
+    "schema_version": 1,
+    "passed": true,
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "quality_report": "qc/qc-report.json",
+    "exports": {
+      "schema_version": 1,
+      "forcefield": "charmm36m",
+      "water_model": "CHARMM-modified TIP3P",
+      "num_atoms": 5109,
+      "total_charge_e": 2.0816681711721685e-16,
+      "topology_ir": "topology-ir.json",
+      "artifacts": {
+        "gromacs": {
+          "topology": "system.top",
+          "parameters": "system.itp",
+          "coordinates": "system.gro"
+        },
+        "openmm": {
+          "system": "system.xml",
+          "coordinates": "system.pdb",
+          "coordinates_mmcif": "system.cif"
+        }
+      },
+      "directory": "exports"
+    }
+  },
+  "starting_coordinates": "native-minimized.cif"
+}

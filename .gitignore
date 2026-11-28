@@ -1,0 +1,12 @@
+.venv/
+.local/
+.cache/
+.build/
+downloads/
+runs/
+__pycache__/
+*.egg-info/
+build/
+dist/
+/runlogs/
+/fort.*

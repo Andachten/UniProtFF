@@ -1,0 +1,114 @@
+{
+  "case": "9gxh",
+  "forcefield": "amber19sb",
+  "water_model": "OPC",
+  "n_atoms": 50425,
+  "mapped_source_heavy_atoms": 1407,
+  "source": "/home/b208/large_data/zb/design/UniProtFF/runs/special-advanced-10ns/9gxh/source/9gxh-assembly1-complete.cif",
+  "box_vectors_nm": [
+    [
+      7.389270675956512,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      7.389270675956512,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      7.389270675956512
+    ]
+  ],
+  "source_model": 1,
+  "checks": [
+    {
+      "name": "total_charge",
+      "value": 1.0975594675732142e-09,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "energy_minimization",
+      "value": -112960.31019948928,
+      "maximum": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "bond_error_angstrom",
+      "value": 0.08816428044116087,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_error_degrees",
+      "value": 12.747568069557985,
+      "maximum": 40.0,
+      "passed": true
+    },
+    {
+      "name": "bond_drift_angstrom",
+      "value": 0.12066543380612416,
+      "maximum": 0.35,
+      "passed": true
+    },
+    {
+      "name": "angle_drift_degrees",
+      "value": 39.71252556202306,
+      "maximum": 40.0,
+      "passed": true
+    },
+    {
+      "name": "metal_distance_drift_angstrom",
+      "value": 0.1746064119153461,
+      "maximum": 0.5,
+      "passed": true
+    },
+    {
+      "name": "metal_angle_drift_degrees",
+      "value": 19.74407008571032,
+      "maximum": 25.0,
+      "passed": true
+    }
+  ],
+  "exports": {
+    "schema_version": 1,
+    "forcefield": "amber19sb",
+    "water_model": "OPC",
+    "num_atoms": 50425,
+    "total_charge_e": 1.0975594675732142e-09,
+    "topology_ir": "topology-ir.json",
+    "artifacts": {
+      "gromacs": {
+        "topology": "system.top",
+        "parameters": "system.itp",
+        "coordinates": "system.gro"
+      },
+      "openmm": {
+        "system": "system.xml",
+        "coordinates": "system.pdb",
+        "coordinates_mmcif": "system.cif"
+      }
+    }
+  },
+  "exchangeable_surface_hydration": [
+    {
+      "particles_zero_based": [
+        1760,
+        2019
+      ],
+      "initial_distance_angstrom": 3.2048463631942234,
+      "post_QC_distance_angstrom": 2.729348200578301
+    },
+    {
+      "particles_zero_based": [
+        1760,
+        2147
+      ],
+      "initial_distance_angstrom": 3.405173382228813,
+      "post_QC_distance_angstrom": 2.685110295686194
+    }
+  ]
+}

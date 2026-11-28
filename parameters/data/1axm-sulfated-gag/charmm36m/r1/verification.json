@@ -1,0 +1,23 @@
+{
+  "output_dir": "/home/b208/large_data/zb/design/UniProtFF/runs/heparan-sulfate-check-BkMkN6/production-1AXM/md",
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "ed92318ee1a818dd5023ce3b2bc2f4d7c95994637cf74e7fc45f7c5dd795e32c",
+  "checkpoint_sha256": "bbcefae4453d0cf4df54a354a0c47936fe2f583ab230c9e72cec546e997d32df",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -73251.39776629476,
+    "Temperature": 300.2013231048948,
+    "Pressure": 18.312364988011947,
+    "Density": 1052.828605828172
+  }
+}

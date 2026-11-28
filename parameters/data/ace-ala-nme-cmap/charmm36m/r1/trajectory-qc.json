@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "passed",
+  "report": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc.json",
+  "run": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production",
+  "native_artifacts": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc-gmxml53v",
+  "checks": {
+    "export_inputs": {
+      "status": "verified",
+      "exports": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/solvated",
+      "matching_files": 3,
+      "missing_files": [],
+      "changed_files": []
+    },
+    "production_artifacts": {
+      "status": "verified",
+      "elapsed_ns": 10.0,
+      "ten_ns_verified": true,
+      "frames": 1001,
+      "first_time_ps": 0.0,
+      "last_time_ps": 10000.0,
+      "trajectory_stride_steps": 5000,
+      "periodic_box_frames": 1001,
+      "trajectory_atoms": 2101,
+      "previous_verification": null
+    },
+    "dynamics_log": {
+      "status": "verified"
+    },
+    "thermodynamics": {
+      "status": "verified"
+    }
+  },
+  "reasons": [],
+  "geometry": {
+    "status": "verified",
+    "atom_map": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/solvated/topology-ir.json",
+    "atom_map_sha256": "2c11730d6d218fded4e8347e82149e1180ae16cc91eb2c092162f85d3507c55d",
+    "forcefield": "charmm36m",
+    "water_model": "CHARMM-modified TIP3P",
+    "model": "modelled heavy-atom covalent bonds and recorded metal coordination contacts",
+    "covalent_distance_bounds": {
+      "lower_ratio": 0.5,
+      "upper_ratio": 2.0,
+      "basis": "gross collapse or rupture relative to the topology equilibrium length"
+    },
+    "nonbonded_contacts": "descriptive minimum-image distances; donor exchange is permitted",
+    "periodic_boundary_treatment": "GROMACS distance -pbc yes -rmpbc yes",
+    "frames": 1001,
+    "pairs": 9,
+    "pair_counts": {
+      "intra_residue_covalent": 9,
+      "inter_residue_covalent": 0,
+      "bonded_coordination": 0,
+      "nonbonded_coordination": 0
+    },
+    "failed_covalent_pairs": 0,
+    "gromacs_log": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc-gmxml53v/geometry-gromacs.log",
+    "atom_pair_selections": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc-gmxml53v/atom-pairs.sel",
+    "special_pair_statistics": [],
+    "routine_bond_outliers": [],
+    "bonded_coordination_angles": {
+      "status": "no_applicable_terms",
+      "angles": []
+    }
+  },
+  "thermodynamics": {
+    "samples": 1001,
+    "first_time_ps": 0.0,
+    "last_time_ps": 10000.0,
+    "configured_stride_ps": 10.0,
+    "observables": {
+      "Potential": {
+        "unit": "kJ/mol",
+        "min": -29093.552734,
+        "max": -27800.199219,
+        "mean": -28436.402361305692,
+        "standard_deviation": 167.9216602811038,
+        "p05": -28708.15625,
+        "p95": -28164.509766,
+        "first": -28074.697266,
+        "last": -28469.792969
+      },
+      "Temperature": {
+        "unit": "K",
+        "min": 278.703674,
+        "max": 320.312622,
+        "mean": 299.9797277422577,
+        "standard_deviation": 6.320655699137099,
+        "p05": 289.681824,
+        "p95": 310.333221,
+        "first": 296.607117,
+        "last": 300.638611
+      },
+      "Pressure": {
+        "unit": "bar",
+        "min": -1424.359375,
+        "max": 1761.281738,
+        "mean": 23.033021920079914,
+        "standard_deviation": 528.6085543053505,
+        "p05": -786.915527,
+        "p95": 914.691467,
+        "first": -508.316132,
+        "last": 276.380493
+      },
+      "Density": {
+        "unit": "kg/m^3",
+        "min": 973.760254,
+        "max": 1049.954712,
+        "mean": 1007.4605366573426,
+        "standard_deviation": 11.1051617994873,
+        "p05": 989.322815,
+        "p95": 1025.154541,
+        "first": 996.361816,
+        "last": 1001.736511
+      }
+    },
+    "target_temperature_kelvin": 300,
+    "target_pressure_bar": 1.0,
+    "pressure_assessment": "instantaneous pressure is summarized without a pressure threshold",
+    "acceptance": "finite series on the sampling schedule with positive absolute temperature and density",
+    "source": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/thermo.xvg"
+  },
+  "engine": {
+    "executable": "/home/b208/large_data/zb/design/UniProtFF/.local/gromacs-2026.4-cuda/bin/gmx",
+    "version": "2026.4",
+    "version_log": "/home/b208/large_data/zb/design/UniProtFF/runs/cmap-full-demo-4we5gC/portable/charmm36m/production/trajectory-qc-gmxml53v/gmx-version.log"
+  },
+  "source_sha256": {
+    "prod.xtc": "49cb576fe21e278b20bd892a04b86a8f5039df51702e46980619275c8c5a4922",
+    "prod.cpt": "c89e65fddc22ed54bb80cdfb1acfe4d598e86fe1778ea60f1f626715635b838f",
+    "prod.edr": "e76d4b2e1317d4424e496beb6524ed22fbcd594534fa8d791f6b796292671964",
+    "prod.tpr": "59933ca5470efa4c7d2c077955960035923e39ca31a549e9b9149b2443003583",
+    "prod.log": "ccb64291ecf65400424982332b2539e12efc25cc2798e2c8efcd1b348902d0cb",
+    "plan.json": "c3e1a5965b0502b22796f67bd7e2af97c65b2d03b19b012465ba150e55a90b8f"
+  }
+}

@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ForceField>
+  <AtomTypes>
+    <Type name="ckt-iodine" class="ckt-iodine" element="I" mass="126.90447" />
+    <Type name="ckt-platinum" class="ckt-platinum" element="Pt" mass="195.084" />
+    <Type name="ckt-ammine-n" class="ckt-ammine-n" element="N" mass="14.0067" />
+    <Type name="ckt-ammine-h" class="ckt-ammine-h" element="H" mass="1.00794" />
+  </AtomTypes>
+  <Residues>
+    <Residue name="CKT_DG_Pt">
+      <Atom name="P" type="DNA-P" charge="1.1659" />
+      <Atom name="OP1" type="DNA-O2" charge="-0.7761" />
+      <Atom name="OP2" type="DNA-O2" charge="-0.7761" />
+      <Atom name="O5'" type="DNA-OS" charge="-0.4954" />
+      <Atom name="C5'" type="DNA-CJ" charge="-0.0069" />
+      <Atom name="H5'" type="DNA-H1" charge="0.0754" />
+      <Atom name="H5''" type="DNA-H1" charge="0.0754" />
+      <Atom name="C4'" type="DNA-CT" charge="0.1629" />
+      <Atom name="H4'" type="DNA-H1" charge="0.1176" />
+      <Atom name="O4'" type="DNA-OS" charge="-0.3691" />
+      <Atom name="C1'" type="DNA-CT" charge="-0.05300000000000002" />
+      <Atom name="H1'" type="DNA-H2" charge="0.1746" />
+      <Atom name="N9" type="DNA-N*" charge="0.0577" />
+      <Atom name="C8" type="DNA-CK" charge="0.0736" />
+      <Atom name="H8" type="DNA-H5" charge="0.1997" />
+      <Atom name="N7" type="DNA-NB" charge="-0.5725" />
+      <Atom name="C5" type="DNA-CB" charge="0.1991" />
+      <Atom name="C6" type="DNA-C" charge="0.4918" />
+      <Atom name="O6" type="DNA-O" charge="-0.5699" />
+      <Atom name="N1" type="DNA-NA" charge="-0.5053" />
+      <Atom name="H1" type="DNA-H" charge="0.352" />
+      <Atom name="C2" type="DNA-CA" charge="0.7432" />
+      <Atom name="N2" type="DNA-N2" charge="-0.923" />
+      <Atom name="H21" type="DNA-H" charge="0.4235" />
+      <Atom name="H22" type="DNA-H" charge="0.4235" />
+      <Atom name="N3" type="DNA-NC" charge="-0.6636" />
+      <Atom name="C4" type="DNA-CB" charge="0.1814" />
+      <Atom name="C3'" type="DNA-C7" charge="0.0713" />
+      <Atom name="H3'" type="DNA-H1" charge="0.0985" />
+      <Atom name="C2'" type="DNA-CT" charge="-0.0854" />
+      <Atom name="H2'" type="DNA-HC" charge="0.0718" />
+      <Atom name="H2''" type="DNA-HC" charge="0.0718" />
+      <Atom name="O3'" type="DNA-OS" charge="-0.5232" />
+      <Bond atomName1="P" atomName2="OP1" />
+      <Bond atomName1="P" atomName2="OP2" />
+      <Bond atomName1="P" atomName2="O5'" />
+      <Bond atomName1="O5'" atomName2="C5'" />
+      <Bond atomName1="C5'" atomName2="H5'" />
+      <Bond atomName1="C5'" atomName2="H5''" />
+      <Bond atomName1="C5'" atomName2="C4'" />
+      <Bond atomName1="C4'" atomName2="H4'" />
+      <Bond atomName1="C4'" atomName2="O4'" />
+      <Bond atomName1="C4'" atomName2="C3'" />
+      <Bond atomName1="O4'" atomName2="C1'" />
+      <Bond atomName1="C1'" atomName2="H1'" />
+      <Bond atomName1="C1'" atomName2="N9" />
+      <Bond atomName1="C1'" atomName2="C2'" />
+      <Bond atomName1="N9" atomName2="C8" />
+      <Bond atomName1="N9" atomName2="C4" />
+      <Bond atomName1="C8" atomName2="H8" />
+      <Bond atomName1="C8" atomName2="N7" />
+      <Bond atomName1="N7" atomName2="C5" />
+      <Bond atomName1="C5" atomName2="C6" />
+      <Bond atomName1="C5" atomName2="C4" />
+      <Bond atomName1="C6" atomName2="O6" />
+      <Bond atomName1="C6" atomName2="N1" />
+      <Bond atomName1="N1" atomName2="H1" />
+      <Bond atomName1="N1" atomName2="C2" />
+      <Bond atomName1="C2" atomName2="N2" />
+      <Bond atomName1="C2" atomName2="N3" />
+      <Bond atomName1="N2" atomName2="H21" />
+      <Bond atomName1="N2" atomName2="H22" />
+      <Bond atomName1="N3" atomName2="C4" />
+      <Bond atomName1="C3'" atomName2="H3'" />
+      <Bond atomName1="C3'" atomName2="C2'" />
+      <Bond atomName1="C3'" atomName2="O3'" />
+      <Bond atomName1="C2'" atomName2="H2'" />
+      <Bond atomName1="C2'" atomName2="H2''" />
+      <ExternalBond atomName="P" />
+      <ExternalBond atomName="O3'" />
+      <ExternalBond atomName="N7" />
+    </Residue>
+    <Residue name="CKT_5IU">
+      <Atom name="P" type="DNA-P" charge="1.1659" />
+      <Atom name="OP1" type="DNA-O2" charge="-0.7761" />
+      <Atom name="OP2" type="DNA-O2" charge="-0.7761" />
+      <Atom name="O5'" type="DNA-OS" charge="-0.4954" />
+      <Atom name="C5'" type="DNA-CJ" charge="-0.0069" />
+      <Atom name="H5'" type="DNA-H1" charge="0.0754" />
+      <Atom name="H5''" type="DNA-H1" charge="0.0754" />
+      <Atom name="C4'" type="DNA-CT" charge="0.1629" />
+      <Atom name="H4'" type="DNA-H1" charge="0.1176" />
+      <Atom name="O4'" type="DNA-OS" charge="-0.3691" />
+      <Atom name="C1'" type="DNA-CT" charge="-0.05879999999999999" />
+      <Atom name="H1'" type="DNA-H2" charge="0.1804" />
+      <Atom name="N1" type="DNA-N*" charge="-0.0239" />
+      <Atom name="C6" type="DNA-CM" charge="-0.2209" />
+      <Atom name="H6" type="DNA-H4" charge="0.2607" />
+      <Atom name="C5" type="DNA-CM" charge="0.0025" />
+      <Atom name="C4" type="DNA-C" charge="0.5194" />
+      <Atom name="O4" type="DNA-O" charge="-0.5563" />
+      <Atom name="N3" type="DNA-NA" charge="-0.434" />
+      <Atom name="H3" type="DNA-H" charge="0.342" />
+      <Atom name="C2" type="DNA-C" charge="0.5677" />
+      <Atom name="O2" type="DNA-O" charge="-0.5881" />
+      <Atom name="C3'" type="DNA-C7" charge="0.0713" />
+      <Atom name="H3'" type="DNA-H1" charge="0.0985" />
+      <Atom name="C2'" type="DNA-CT" charge="-0.0854" />
+      <Atom name="H2'" type="DNA-HC" charge="0.0718" />
+      <Atom name="H2''" type="DNA-HC" charge="0.0718" />
+      <Atom name="O3'" type="DNA-OS" charge="-0.5232" />
+      <Bond atomName1="P" atomName2="OP1" />
+      <Bond atomName1="P" atomName2="OP2" />
+      <Bond atomName1="P" atomName2="O5'" />
+      <Bond atomName1="O5'" atomName2="C5'" />
+      <Bond atomName1="C5'" atomName2="H5'" />
+      <Bond atomName1="C5'" atomName2="H5''" />
+      <Bond atomName1="C5'" atomName2="C4'" />
+      <Bond atomName1="C4'" atomName2="H4'" />
+      <Bond atomName1="C4'" atomName2="O4'" />
+      <Bond atomName1="C4'" atomName2="C3'" />
+      <Bond atomName1="O4'" atomName2="C1'" />
+      <Bond atomName1="C1'" atomName2="H1'" />
+      <Bond atomName1="C1'" atomName2="N1" />
+      <Bond atomName1="C1'" atomName2="C2'" />
+      <Bond atomName1="N1" atomName2="C6" />
+      <Bond atomName1="N1" atomName2="C2" />
+      <Bond atomName1="C6" atomName2="H6" />
+      <Bond atomName1="C6" atomName2="C5" />
+      <Bond atomName1="C5" atomName2="C4" />
+      <Bond atomName1="C4" atomName2="O4" />
+      <Bond atomName1="C4" atomName2="N3" />
+      <Bond atomName1="N3" atomName2="H3" />
+      <Bond atomName1="N3" atomName2="C2" />
+      <Bond atomName1="C2" atomName2="O2" />
+      <Bond atomName1="C3'" atomName2="H3'" />
+      <Bond atomName1="C3'" atomName2="C2'" />
+      <Bond atomName1="C3'" atomName2="O3'" />
+      <Bond atomName1="C2'" atomName2="H2'" />
+      <Bond atomName1="C2'" atomName2="H2''" />
+      <ExternalBond atomName="P" />
+      <ExternalBond atomName="O3'" />
+      <Atom name="I5" type="ckt-iodine" charge="0.0" />
+      <Bond atomName1="I5" atomName2="C5" />
+    </Residue>
+    <Residue name="CKT_CPT">
+      <Atom name="PT1" type="ckt-platinum" charge="2.0" />
+      <Atom name="N1" type="ckt-ammine-n" charge="0.0" />
+      <Bond atomName1="PT1" atomName2="N1" />
+      <ExternalBond atomName="PT1" />
+      <Atom name="HN11" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N1" atomName2="HN11" />
+      <Atom name="HN12" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N1" atomName2="HN12" />
+      <Atom name="HN13" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N1" atomName2="HN13" />
+      <Atom name="N2" type="ckt-ammine-n" charge="0.0" />
+      <Bond atomName1="PT1" atomName2="N2" />
+      <ExternalBond atomName="PT1" />
+      <Atom name="HN21" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N2" atomName2="HN21" />
+      <Atom name="HN22" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N2" atomName2="HN22" />
+      <Atom name="HN23" type="ckt-ammine-h" charge="0.0" />
+      <Bond atomName1="N2" atomName2="HN23" />
+    </Residue>
+  </Residues>
+  <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
+    <UseAttributeFromResidue name="charge" />
+    <Atom type="ckt-iodine" sigma="0.38411989131338875" epsilon="2.073172" />
+    <Atom type="ckt-platinum" sigma="0.3659" epsilon="4.41412" />
+    <Atom type="ckt-ammine-n" sigma="0.33783" epsilon="0.190372" />
+    <Atom type="ckt-ammine-h" sigma="0.00936" epsilon="0.077404" />
+  </NonbondedForce>
+  <HarmonicBondForce>
+    <Bond type1="ckt-ammine-n" type2="ckt-ammine-h" length="0.10489486137362865" k="317892.5050707508" />
+    <Bond type1="DNA-CM" type2="ckt-iodine" length="0.2101938364736492" k="110215.75945982602" />
+  </HarmonicBondForce>
+  <HarmonicAngleForce>
+    <Angle type1="ckt-ammine-h" type2="ckt-ammine-n" type3="ckt-ammine-h" angle="1.891322946228368" k="288.3139052110207" />
+    <Angle type1="DNA-C" type2="DNA-CM" type3="ckt-iodine" angle="2.053010811313073" k="336.37991640154695" />
+    <Angle type1="DNA-CM" type2="DNA-CM" type3="ckt-iodine" angle="2.125459901749819" k="337.91657945181913" />
+  </HarmonicAngleForce>
+</ForceField>

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "steps": 5000000,
+  "dt_ps": 0.002,
+  "elapsed_ps": 10000.0,
+  "elapsed_ns": 10.0,
+  "checkpoint_step": 5000000,
+  "checkpoint_time_ps": 10000.0,
+  "trajectory_frames": 1001,
+  "trajectory_stride_steps": 5000,
+  "box_frames": 1001,
+  "trajectory_atoms": 2409,
+  "first_time_ps": 0.0,
+  "last_time_ps": 10000.0,
+  "trajectory_sha256": "29492153e718cf5b38a7be70219cb9398ed75ecf5967fdc4a25949e70df72180",
+  "checkpoint_sha256": "8fd50432b21ff09dd38c539765f0d083569d3ba0c69e21e3911c0964dcec9b9a",
+  "energy_sha256": "0c707dca5de6068c0a46837807cea78d154b681e3d7d22976226d85573e1618a",
+  "topology_sha256": "ce6b3c3e095068e23d4abaa915c672f96d28f662f76f7913a20741fe48922723",
+  "thermodynamic_samples": 1001,
+  "thermo_mean": {
+    "Potential": -32685.455300562455,
+    "Temperature": 300.0529037672329,
+    "Pressure": -14.084772241758257,
+    "Density": 1011.7260612327668
+  },
+  "trajectory_qc": {
+    "passed": true,
+    "status": "passed",
+    "report": "/home/b208/large_data/zb/design/UniProtFF/runs/proposal-p0-9xEHbE/amber-d-ala-wet/md/trajectory-qc.json"
+  }
+}
