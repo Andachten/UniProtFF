@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import hashlib
-from collections import defaultdict, deque
+from collections import Counter, defaultdict, deque
 from dataclasses import asdict, dataclass
 from itertools import combinations
 from math import dist, isfinite
@@ -13,6 +13,7 @@ import gemmi
 import numpy as np
 from rdkit import Chem
 from rdkit.Chem import Lipinski
+from scipy.spatial import cKDTree
 
 from .chemistry import Inventory, Residue, Site, _index_overrides, _inventory, _peptide_pair
 from .components import (
@@ -29,10 +30,12 @@ _PROTONATION_STATES = {
     "ASP": "ASP", "ASH": "ASH", "GLU": "GLU", "GLH": "GLH", "CYS": "CYS",
     "CYM": "CYM", "CYX": "CYX", "LYS": "LYS", "LYN": "LYN",
     "HID": "HID", "HSD": "HID", "HIE": "HIE", "HSE": "HIE", "HIP": "HIP", "HSP": "HIP",
+    "ARG": "ARG", "ARN": "ARN", "TYR": "TYR", "TYM": "TYM",
 }
 _VARIANT_PARENTS = {
     "ASP": {"ASP", "ASH"}, "GLU": {"GLU", "GLH"}, "CYS": {"CYS", "CYM", "CYX"},
     "LYS": {"LYS", "LYN"}, "HIS": {"HID", "HIE", "HIP"},
+    "ARG": {"ARG", "ARN"}, "TYR": {"TYR", "TYM"},
 }
 _PHOSPHO_AMINO_ACIDS = frozenset(("SEP", "TPO", "PTR"))
 
@@ -262,9 +265,11 @@ def _residue_states(residue: Residue, component: Component, hydrogens: dict, coo
                              (variant != "LYN" and "NZ" not in linked and ph <= 10.5 and
                               ("NZ" not in coordinated or sum(atom == "NZ" for atom in hydrogens.values()) >= 3)))
     if parent == "ARG" and "NH2" in charges and component.name == "ARG":
-        charges["NH2"] = int("NH2" not in linked and ph <= 12.5)
+        charges["NH2"] = int("NH2" not in linked and (variant == "ARG" if override else ph <= 12.5))
     if parent == "TYR" and "OH" in charges and component.name == "TYR":
-        charges["OH"] = -int("OH" not in observed | linked and (ph >= 10.1 or "OH" in coordinated))
+        charges["OH"] = -int("OH" not in observed | linked and (
+            variant == "TYM" if override else (ph >= 10.1 or "OH" in coordinated)
+        ))
     if parent == "CYS" and "SG" in charges and component.name == "CYS":
         charges["SG"] = -int("SG" not in linked and (variant == "CYM" or
                              ("SG" not in observed and variant != "CYX" and override is None and
@@ -286,7 +291,9 @@ def _residue_states(residue: Residue, component: Component, hydrogens: dict, coo
         charges["ND1"] = int(variant == "HIP" and "ND1" not in linked)
     if component.name in _PHOSPHO_AMINO_ACIDS:
         _phosphate_charges(component, charges, observed, ph)
-    method = variant or ("reference pKa and connectivity" if component.source.startswith("RDKit amino") else "template formal state")
+    method = (variant if parent not in {"ARG", "TYR"} or override else None) or (
+        "reference pKa and connectivity" if component.source.startswith("RDKit amino") else "template formal state"
+    )
     return charges, explicit_h, method
 
 
@@ -339,7 +346,8 @@ def _bound_atom_names(inventory: Inventory, index: int) -> tuple[set[str], set[s
 
 
 def _assemble_residue(graph: _Cluster, index: int, role: str, component: Component, compact: bool,
-                      preceding: dict, following: dict, overrides: dict, ph: float, atom_charges: dict) -> dict:
+                      preceding: dict, following: dict, overrides: dict, ph: float, atom_charges: dict,
+                      decision: dict | None = None) -> dict:
     inventory = graph.inventory
     residue = inventory.residues[index]
     identity = asdict(residue.identity)
@@ -347,6 +355,8 @@ def _assemble_residue(graph: _Cluster, index: int, role: str, component: Compone
     parents = _hydrogen_parents(sites, component)
     coordinated, linked, isopeptide = _bound_atom_names(inventory, index)
     variant = overrides.get("protonation", {}).get(_key(residue))
+    if decision and decision["state"] != "covalently_modified":
+        variant = decision["state"]
     charges, explicit_h, state = _residue_states(residue, component, parents, coordinated, linked, variant, ph)
     if "C" in isopeptide and (index in following or "OXT" in sites):
         raise ValueError(f"{_key(residue)}: the isopeptide acyl carbon already has a backbone N or OXT neighbor")
@@ -424,7 +434,8 @@ def _assemble_residue(graph: _Cluster, index: int, role: str, component: Compone
         graph.atoms[child].parent_qm_index = index_parent
         graph.bond(index_parent, child, 1.0, "covalent", "observed hydrogen connectivity", "observed")
     return {"residue": identity, "component_source": component.source, "protonation_rule": state,
-            "fragment": "sidechain" if compact else "whole_residue", "indices": indices}
+            "fragment": "sidechain" if compact else "whole_residue", "indices": indices,
+            **({"protonation_decision": decision} if decision is not None else {})}
 
 
 def _boundary_cap(graph: _Cluster, index: int, kind: str, atoms: list[Site], attached: int) -> None:
@@ -689,12 +700,117 @@ def _selected_link_checks(graph: _Cluster, selected: set) -> None:
                        model_atoms=[bond.first, bond.second], distance_angstrom=bond.distance_angstrom)
 
 
+def _ligand_polar_neighbors(inventory, ligands):
+    from .protonation import is_titratable_protein_residue
+
+    sites = [site for residue in inventory.residues if is_titratable_protein_residue(residue.identity.resname)
+             for site in residue.sites if site.name not in _BACKBONE and site.element in {"N", "O", "S"}]
+    if not sites or not ligands:
+        return {}
+    tree = cKDTree([site.position for site in sites])
+    neighbors = {}
+    for index in ligands:
+        rows = [(site, sites[match], dist(site.position, sites[match].position))
+                for site in inventory.residues[index].sites if site.element in {"N", "O", "S"}
+                for match in sorted(tree.query_ball_point(site.position, 3.5))]
+        neighbors[index] = [row for row in rows if row[2] >= 2.4]
+    return neighbors
+
+
+def _resolve_ligand_microstate(inventory, index, component, ph, decisions, polar_neighbors, fixed_reason):
+    from .microstates import ligand_microstates
+
+    residue = inventory.residues[index]
+    sites = _site_names(residue, component)
+    names = {site.index: name for name, site in sites.items()}
+    hydrogens = Counter(_hydrogen_parents(sites, component).values())
+    charges = {name: site.formal_charge for name, site in sites.items() if site.element != "H" and site.formal_charge}
+    metals = []
+    for edge in inventory.connections:
+        endpoints = [inventory.sites[site] for site in (edge.first, edge.second)]
+        if endpoints[0].residue_index == endpoints[1].residue_index:
+            continue
+        first, second = endpoints if endpoints[0].residue_index == index else reversed(endpoints)
+        if first.residue_index != index:
+            continue
+        if edge.kind == "covalent":
+            return component, {"status": "template_state", "reason": "cross-residue covalent ligand template"}
+        if second.metal:
+            constraint = (
+                edge.confidence in {"annotated", "user"}
+                and 1.55 <= edge.distance_angstrom <= (2.95 if first.element == "S" else 2.65)
+            )
+            metals.append({
+                "atom": names[first.index], "metal": second.element, "partner": inventory.source(second),
+                "distance_angstrom": edge.distance_angstrom, "confidence": edge.confidence,
+                "source": edge.source, "state_constraint": constraint,
+            })
+    polar = []
+    for atom, partner, distance in polar_neighbors:
+        state = decisions.get(partner.residue_index, {})
+        expected = state.get("expected_hydrogens_by_parent", {})
+        if partner.name in expected:
+            polar.append({
+                "atom": names[atom.index], "partner": inventory.source(partner),
+                "partner_state": state["state"], "partner_role": "donor" if expected[partner.name] else "acceptor",
+                "partner_state_evidence": state["method"], "distance_angstrom": distance,
+            })
+    return ligand_microstates(component, ph=ph, observed_h=dict(hydrogens), observed_charge=charges,
+                              metals=metals, polar=polar, fixed_reason=fixed_reason)
+
+
+def _source_microstates(inventory: Inventory, selected: set[int], environment: set[int], altloc: str | None,
+                        ph: float, method: str, overrides: dict) -> dict[int, dict]:
+    from .protonation import is_titratable_protein_residue, plan_protonation
+    from .topology import _bond_indices, _read_topology
+
+    inspected = selected | environment
+    if not any(is_titratable_protein_residue(inventory.residues[index].identity.resname) for index in inspected):
+        return {}
+    topology, positions, source_records, _, coordination, _ = _read_topology(
+        inventory.path, inventory.model_number, None, altloc=altloc,
+    )
+    atoms_by_source = {source_records[atom.id]["model_atom_index"]: atom for atom in topology.atoms()}
+    evidence = {pair: pair for pair in coordination}
+    covalent = _bond_indices(topology)
+    for link in inventory.connections:
+        first, second = (atoms_by_source.get(index) for index in (link.first, link.second))
+        if first is None or second is None:
+            continue
+        pair = tuple(sorted((first.index, second.index)))
+        if link.kind == "coordination":
+            evidence[pair] = {"atoms": pair, "source": link.source, "confidence": link.confidence}
+        if (link.kind == "covalent" and pair not in covalent and first.residue is not second.residue
+                and all(inventory.sites[index].residue_index in selected for index in (link.first, link.second))):
+            topology.addBond(first, second, order=link.order)
+            covalent.add(pair)
+    selected_residues = {}
+    declared = {}
+    for index in sorted(inspected):
+        residue = inventory.residues[index]
+        if not is_titratable_protein_residue(residue.identity.resname):
+            continue
+        matches = {atoms_by_source[site.index].residue for site in residue.sites if site.index in atoms_by_source}
+        if len(matches) != 1:
+            raise ValueError(f"{_key(residue)}: QM and whole-system projections select different source atoms")
+        target, = matches
+        selected_residues[target.index] = index
+        if state := overrides.get("protonation", {}).get(_key(residue)):
+            declared[f"{residue.identity.chain}:{residue.identity.residue}"] = state
+    plan = plan_protonation(topology, positions, ph=ph, method=method,
+                            overrides=declared, metal_contacts=evidence.values())
+    return {selected_residues[row["residue_index"]]: row for row in plan.report["sites"]
+            if row["residue_index"] in selected_residues}
+
+
 def build_cluster(path: Path, *, chain_name: str, seqid: str, resname: str | None = None,
                   model_number: int = 1, altloc: str | None = None, ccd_path: Path | None = None,
                   smiles: str | None = None, overrides: dict | None = None, charge: int | None = None,
                   multiplicity: int | None = None, ph: float = 7.0, max_atoms: int = 300,
-                  compact_environment: bool = True) -> dict:
+                  compact_environment: bool = True, protonation_method: str = "auto") -> dict:
     """Build a bounded local QM cluster with zero-based QM and one-based source indices."""
+    from .protonation import protonation_method as resolve_protonation_method
+
     if not isfinite(ph) or not 0 <= ph <= 14:
         raise ValueError("pH must be a finite number between 0 and 14")
     if type(max_atoms) is not int or max_atoms < 1:
@@ -722,11 +838,35 @@ def build_cluster(path: Path, *, chain_name: str, seqid: str, resname: str | Non
                  for index in sorted(selected)}
     compact = _compact_residues(inventory, selected, core, templates, preceding, following) if compact_environment else set()
     atom_charges = _index_overrides(overrides, "formal_charges", inventory.sites)
+    method = resolve_protonation_method(protonation_method)
+    ligand_indices = {index for index, component in templates.items()
+                      if inventory.residues[index].category == "ligand" and component.source.startswith(
+                          ("CCD:", "embedded CCD:", "RDKit user SMILES template")
+                      )}
+    polar_neighbors = _ligand_polar_neighbors(inventory, ligand_indices)
+    environment = {site.residue_index for rows in polar_neighbors.values() for _, site, _ in rows}
+    decisions = _source_microstates(inventory, selected, environment, altloc, ph, method, overrides)
+    ligand_profiles = {}
+    for index in sorted(ligand_indices):
+        component = templates[index]
+        fixed_reason = (
+            "explicit ligand SMILES" if component.source == "RDKit user SMILES template"
+            else "explicit charge override" if charge is not None or any(
+                site.index in atom_charges for site in inventory.residues[index].sites
+            ) else None
+        )
+        templates[index], ligand_profiles[index] = _resolve_ligand_microstate(
+            inventory, index, component, ph, decisions, polar_neighbors.get(index, ()), fixed_reason,
+        )
     components = {
         index: _assemble_residue(graph, index, "core" if index == core else "environment", templates[index],
-                                 index in compact, preceding, following, overrides, ph, atom_charges)
+                                 index in compact, preceding, following, overrides, ph, atom_charges,
+                                 decisions.get(index))
         for index in sorted(selected)
     }
+
+    for index, profile in ligand_profiles.items():
+        components[index]["ligand_microstate"] = profile
 
     for link in inventory.connections:
         if link.first not in graph.mapped or link.second not in graph.mapped:
@@ -757,7 +897,8 @@ def build_cluster(path: Path, *, chain_name: str, seqid: str, resname: str | Non
     return {
         "schema_version": 1,
         "source": str(inventory.path.resolve()), "source_sha256": fingerprint, "model": model_number,
-        "residue": asdict(center.identity), "ph": ph, "charge": total, "multiplicity": spin,
+        "residue": asdict(center.identity), "altloc": altloc, "ph": ph,
+        "protonation_method": method if decisions else None, "charge": total, "multiplicity": spin,
         "electronic_state": electronic_state, "qm_index_base": 0, "source_index_base": 1,
         "atoms": [{**asdict(atom), "qm_index": index} for index, atom in enumerate(graph.atoms)],
         "bonds": [graph.bonds[key] for key in sorted(graph.bonds)],

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "encoder_family": "esmc",
+  "encoder_dir": "../../../downloads/gap-flow/esmc-300m",
+  "encoder_weights_sha256": "b06a03aa359c29a889151da4a07a517f2c307c1fcc61c8b767ec5360dd40cb49",
+  "embedding_dim": 960,
+  "width": 96,
+  "layers": 3,
+  "max_gap": 12,
+  "coordinate_scale_angstrom": 4.0,
+  "seed": 4182,
+  "training_steps": 3000,
+  "weight_sha256": "eaf12d835d3cb5105225e137135307d1dc537dd8f28828922d0cc65d91c4d7c0",
+  "training_masks": 31872,
+  "encoder_source": {
+    "repository": "biohub/ESMC-300M",
+    "revision": "96a2d8d61654ac0c08881be44da6c867686449b9",
+    "files_sha256": {
+      "config.json": "c8487869f71707ba55baf82470861ef12d35a5b679dd73033df33cbbe3375b65",
+      "model.safetensors": "b06a03aa359c29a889151da4a07a517f2c307c1fcc61c8b767ec5360dd40cb49",
+      "special_tokens_map.json": "0b7245ec86c8c3aeaf61523ba70dfa79be137e6283f127bd651adc30b4f15c74",
+      "tokenizer_config.json": "dd886af5f7a21ee11455a243e57e421bcd0289dfd15a2d2df4f5135986766a12",
+      "tokenizer.json": "8d3447b278176e65fb3ef0224472927bf5fee3be46ea2bd77fad0111423cee1f"
+    }
+  }
+}

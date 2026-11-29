@@ -11,9 +11,12 @@ from opi.input.structures.structure import Structure
 from rdkit import Chem
 from scipy.constants import physical_constants
 
+from .qm_identity import esp_identity
+
 
 BOHR_ANGSTROM = physical_constants["Bohr radius"][0] * 1.0e10
 ESP_SCALES = (1.4, 1.6, 1.8, 2.0)
+CMAP_ANGLE_TOLERANCE_DEGREES = 0.5
 
 
 @dataclass(frozen=True)
@@ -133,7 +136,9 @@ def write_vpot_grid(path: Path, grid_bohr: np.ndarray) -> None:
         np.savetxt(stream, grid_bohr, fmt="%.12f")
 
 
-def read_esp(path: Path, geometry: Structure, grid_bohr: np.ndarray) -> dict[str, object]:
+def read_esp(
+    path: Path, geometry: Structure, grid_bohr: np.ndarray, *, charge: int, multiplicity: int,
+) -> dict[str, object]:
     with path.open(encoding="ascii") as stream:
         number_of_points = int(stream.readline())
         values = np.loadtxt(stream, ndmin=2)
@@ -144,7 +149,11 @@ def read_esp(path: Path, geometry: Structure, grid_bohr: np.ndarray) -> dict[str
     return {
         "schema_version": 1,
         "source": "ORCA orca_vpot (SCF density; exposed RDKit van der Waals radius shells)",
-        "positions_angstrom": [atom.get_coords_as_list() for atom in geometry.atoms],
+        **esp_identity(
+            [atom.element.value for atom in geometry.atoms],
+            [atom.get_coords_as_list() for atom in geometry.atoms],
+            charge, multiplicity,
+        ),
         "grid_bohr": values[:, :3].tolist(),
         "potential_au": values[:, 3].tolist(),
     }
@@ -194,20 +203,26 @@ def read_dihedral_scan(
     }
 
 
+def cmap_angle_errors(coordinates, torsions, expected) -> np.ndarray:
+    """Return each geometry's angular error using the shortest periodic difference."""
+    observed = np.degrees([
+        [gemmi.calculate_dihedral(*(gemmi.Position(*frame[index]) for index in axis)) for axis in torsions]
+        for frame in coordinates
+    ])
+    errors = np.abs((observed - expected + 180) % 360 - 180)
+    frame_points = np.asarray(coordinates)[:, np.asarray(torsions), :]
+    bonds = np.diff(frame_points, axis=2)
+    normals = np.cross(bonds[:, :, :-1], bonds[:, :, 1:])
+    has_defined_planes = (np.linalg.norm(normals, axis=-1) > 1e-10).all(axis=-1)
+    return np.where(np.isfinite(errors) & has_defined_planes, errors, np.inf)
+
+
 def read_cmap_scan(attempt: Path, scan: CmapScan, elements: list[str]) -> dict:
     """Verify the geometry and energy at each point of an ORCA nested phi/psi scan."""
     grid = np.stack(np.meshgrid(scan.phi_degrees, scan.psi_degrees, indexing="ij"), axis=-1)
     values, coordinates = _read_relaxed_scan(attempt, grid.reshape(-1, 2), elements)
-    geometry_angles = np.degrees([
-        [
-            gemmi.calculate_dihedral(*(gemmi.Position(*frame[index]) for index in torsion))
-            for torsion in scan.torsions
-        ]
-        for frame in coordinates
-    ])
-    deltas = (geometry_angles - values[:, :2] + 180) % 360 - 180
-    max_delta = float(np.max(np.abs(deltas)))
-    if not np.isfinite(max_delta) or max_delta > 0.5:
+    max_delta = float(cmap_angle_errors(coordinates, scan.torsions, values[:, :2]).max())
+    if max_delta > CMAP_ANGLE_TOLERANCE_DEGREES:
         raise ValueError(f"ORCA CMAP coordinates do not reproduce their declared phi/psi angles ({max_delta:g} degrees)")
     return {
         "schema_version": 1,

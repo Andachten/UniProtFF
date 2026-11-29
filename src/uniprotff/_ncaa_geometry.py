@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-import os
 from pathlib import Path
 
 import gemmi
 import numpy as np
 from rdkit import Chem
 
+from .external_tools import tool_path
 from .components import _RDKIT_ORDERS, _components_in_block, _rows, _value
 from .storage import digest_file
 
@@ -20,7 +20,6 @@ _STEREO = {
 }
 REPAIRABLE_NCAA = frozenset(_STEREO)
 _CIF_SUFFIXES = (".cif", ".mmcif", ".pdbx", ".cif.gz", ".mmcif.gz", ".pdbx.gz")
-_ROOT = Path(__file__).resolve().parents[2]
 
 
 @dataclass(frozen=True)
@@ -107,8 +106,7 @@ def _from_block(block, code: str, path: Path, digests: dict) -> ResidueGeometry 
 
 def load_ncaa_geometry(source: Path, codes: set[str], ccd_path: Path | None = None) -> tuple[dict, dict]:
     """Resolve ideal heavy-atom geometries through the project's CCD conventions."""
-    default = _ROOT / "downloads" / "ccd"
-    library = Path(ccd_path or os.environ.get("UNIPROTFF_CCD") or default).expanduser().resolve()
+    library = tool_path("ccd", ccd_path).resolve()
     requested = codes & REPAIRABLE_NCAA
     templates, unavailable, documents, digests = {}, {}, {}, {}
     for code in sorted(requested):

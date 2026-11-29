@@ -9,6 +9,7 @@ import parmed
 from openmm import app, unit
 
 from uniprotff.cluster import build_cluster
+from uniprotff.cluster_identity import cluster_binding
 from uniprotff.quality import evaluate_mm_surface
 from uniprotff.topology import (
     _atom_key, _remove_closed_peptide_terminal_hydrogens,
@@ -145,7 +146,7 @@ class TopologyTests(unittest.TestCase):
         )
         rotor = [lookup[name] for name in ("N", "CA", "CB")] + [methyl_hydrogen]
         parameters = {
-            "schema_version": 1, "forcefield": "amber19sb", "water_model": "opc",
+            "schema_version": 1, "forcefield": "amber19sb", "water_model": "opc", "cluster_binding": cluster_binding(cluster),
             "torsions": [{
                 "atoms": rotor,
                 "terms": [

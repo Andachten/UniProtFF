@@ -5,7 +5,6 @@ from __future__ import annotations
 import math
 import os
 import re
-import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -15,8 +14,10 @@ import openmm as mm
 import parmed
 from openmm import unit
 from parmed.amber import AmberAsciiRestart
+from parmed.constants import AMBER_ELECTROSTATIC
 from parmed.gromacs import GromacsGroFile
 
+from .external_tools import configured_tool, tool_path, validate_tool
 from ._topology_openmm import pair, read_charmm_lj
 from .storage import digest_file, read_json, write_json
 
@@ -51,25 +52,9 @@ AMBER_TERMS = {
 }
 
 
-def _executable(override: Path | None, project_path: str, *names: str) -> Path:
-    if override is not None:
-        path = Path(override).expanduser().absolute()
-        if path.is_file() and os.access(path, os.X_OK):
-            return path
-        raise ValueError(f"executable does not exist or is not executable: {path}")
-    for root in (Path.cwd(), Path(__file__).resolve().parents[2]):
-        path = root / project_path
-        if path.is_file() and os.access(path, os.X_OK):
-            return path
-    for name in names:
-        if path := shutil.which(name):
-            return Path(path).absolute()
-    raise ValueError(f"could not find {project_path} or one of {names}")
-
-
-def _run(executable: Path, arguments: list[str], directory: Path, log: str) -> str:
+def _run(executable: Path, arguments: list[str], directory: Path, log: str, *, input_text=None) -> str:
     result = subprocess.run(
-        [str(executable), *map(str, arguments)], cwd=directory, capture_output=True, text=True,
+        [str(executable), *map(str, arguments)], cwd=directory, capture_output=True, text=True, input=input_text,
         env={**os.environ, "LC_ALL": "C", "OMP_NUM_THREADS": "1", "GMX_MAXBACKUP": "-1"},
     )
     combined = result.stdout + result.stderr
@@ -190,7 +175,7 @@ def _force_group(force: mm.Force) -> str | None:
     return None
 
 
-def _split_nonbonded(system: mm.System, original: mm.NonbondedForce) -> None:
+def _split_nonbonded(system: mm.System, original: mm.NonbondedForce, *, periodic: bool = False) -> None:
     """Add four native OpenMM forces retaining the original excluded-pair list."""
     for group, particle_q, particle_lj, exception_q, exception_lj in (
         ("coulomb", True, False, False, False),
@@ -199,7 +184,13 @@ def _split_nonbonded(system: mm.System, original: mm.NonbondedForce) -> None:
         ("lj_14", False, False, False, True),
     ):
         force = mm.NonbondedForce()
-        force.setNonbondedMethod(mm.NonbondedForce.NoCutoff)
+        if periodic:
+            force.setNonbondedMethod(original.getNonbondedMethod())
+            force.setCutoffDistance(original.getCutoffDistance())
+            force.setPMEParameters(*original.getPMEParameters())
+            force.setExceptionsUsePeriodicBoundaryConditions(original.getExceptionsUsePeriodicBoundaryConditions())
+        else:
+            force.setNonbondedMethod(mm.NonbondedForce.NoCutoff)
         force.setUseDispersionCorrection(False)
         force.setForceGroup(GROUPS.index(group))
         for index in range(original.getNumParticles()):
@@ -211,8 +202,11 @@ def _split_nonbonded(system: mm.System, original: mm.NonbondedForce) -> None:
         system.addForce(force)
 
 
-def _split_harmonic_bonds(system: mm.System, force: mm.HarmonicBondForce, urey: set) -> None:
+def _split_harmonic_bonds(system: mm.System, force: mm.HarmonicBondForce, urey: set, *, periodic: bool = False) -> None:
     bond, angle = mm.HarmonicBondForce(), mm.HarmonicBondForce()
+    if periodic and force.usesPeriodicBoundaryConditions():
+        bond.setUsesPeriodicBoundaryConditions(True)
+        angle.setUsesPeriodicBoundaryConditions(True)
     for index in range(force.getNumBonds()):
         first, second, length, strength = force.getBondParameters(index)
         destination = angle if pair(first, second) in urey else bond
@@ -332,6 +326,25 @@ def _write_frame(gro: parmed.Structure, coordinates: np.ndarray, work: Path, box
         restart.close()
 
 
+def _standardize_amber_coulomb(amber: dict) -> None:
+    """Compare Amber prmtop electrostatics using the OpenMM physical prefactor."""
+    amber_kj_nm = AMBER_ELECTROSTATIC**2 * 4.184 / 10.0
+    openmm_kj_nm = 138.935456
+    factor = openmm_kj_nm / amber_kj_nm
+    native = amber["grouped_kj_mol"]
+    comparable = {group: native[group] for group in GROUPS}
+    for group in ("coulomb_14", "coulomb"):
+        comparable[group] *= factor
+    comparable["total"] = math.fsum(comparable.values())
+    amber["native_grouped_kj_mol"] = native
+    amber["grouped_kj_mol"] = comparable
+    amber["coulomb_prefactor_normalization"] = {
+        "native_kj_mol_nm_per_e2": amber_kj_nm,
+        "reference_kj_mol_nm_per_e2": openmm_kj_nm,
+        "factor": factor,
+    }
+
+
 def _comparison(engines: dict) -> dict:
     compared = {}
     for group in (*GROUPS, "total"):
@@ -392,8 +405,13 @@ def _amber_linear_angle_diagnostic(topology: Path, frame: Path, result: dict) ->
 
 def run_energy_parity(
     exports_dir: Path, output_dir: Path, *, gmx: Path | None = None, pmemd: Path | None = None,
+    periodic: bool = False,
 ) -> dict:
-    """Compare native exported Hamiltonian components on one common isolated frame."""
+    """Compare native exports using the isolated or periodic protocol."""
+    if periodic:
+        from .periodic_energy_parity import run_periodic_energy_parity
+
+        return run_periodic_energy_parity(exports_dir, output_dir, gmx=gmx, pmemd=pmemd)
     exports, output = Path(exports_dir).resolve(), Path(output_dir).resolve()
     output.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="native-", dir=output))
@@ -434,8 +452,12 @@ def run_energy_parity(
             "amber_frame_sha256": digest_file(work / "frame.rst7"),
             "gromacs_cutoff_nm": cutoff, "gromacs_box_length_nm": box,
         }
-        gmx_exe = _executable(gmx, ".local/gromacs-2026.4/bin/gmx", "gmx")
-        sander = Path(__file__).resolve().parents[2] / ".local/ambertools-26/bin/sander"
+        from .simulation import gromacs_executable
+
+        gmx_exe = gromacs_executable(gmx)
+        if pmemd is None and (configured := configured_tool("amber")):
+            pmemd = configured[0]
+        sander = tool_path("ambertools") / "bin/sander"
         if pmemd is None and sander.is_file() and os.access(sander, os.X_OK):
             if topology.get("provenance", {}).get("zero_energy_amber_torsions_normalized"):
                 pmemd = sander
@@ -443,9 +465,12 @@ def run_energy_parity(
             elif len(coordinates) >= 20_000:
                 pmemd = sander
                 report["amber_selection"] = "Amber 26 Sander for large isolated all-pairs checks"
-        pmemd_exe = _executable(pmemd, ".local/bin/pmemd26", "pmemd26", "pmemd")
+        pmemd_exe = tool_path("amber", pmemd)
+        validate_tool("amber", pmemd_exe)
         engines["gromacs"], unmatched["gromacs"] = _gromacs(gmx_exe, exports, work, cutoff)
         engines["amber"], unmatched["amber"] = _amber(pmemd_exe, exports, work, cutoff)
+        if topology.get("forcefield") == "amber19sb":
+            _standardize_amber_coulomb(engines["amber"])
         report["terms"] = _comparison(engines)
         if any(unmatched.values()):
             report["reasons"].append("engine output contains unmatched potential terms")

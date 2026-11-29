@@ -6,6 +6,7 @@ import unittest
 import openmm as mm
 
 from uniprotff._topology_openmm import exception_parameters, pair
+from uniprotff.cluster_identity import cluster_binding
 from uniprotff.topology import assemble_capped_cluster_topology, assemble_topology
 
 
@@ -29,7 +30,7 @@ def _fixture(directory):
         {"atoms": [0, first], "kind": "coordination", "order": 1} for first in (1, 2)
     ]}
     parameters = {
-        "schema_version": 1, "forcefield": "amber19sb", "water_model": "opc",
+        "schema_version": 1, "forcefield": "amber19sb", "water_model": "opc", "cluster_binding": cluster_binding(cluster),
         "metal_sites": [{"metal": 0, "donors": [1, 2], "charge_atoms": [0, 1, 2], "total_charge_e": 0,
                          "provenance": {"method": "orca", "hessian": "fixture.hess", "esp": "fixture.esp"}}],
         "charges": [{"atom": first, "charge_e": charge} for first, charge in enumerate((1, -0.5, -0.5))],
@@ -95,7 +96,10 @@ class MetalModelTests(unittest.TestCase):
                     self.assertEqual(topology.provenance["metal_sites"][0]["charge_e"], 1.0)
                     interleaved = deepcopy(cluster)
                     interleaved["atoms"][1]["source"]["chain"] = "B"
-                    capped = assemble_capped_cluster_topology(interleaved, parameters=parameters, template_files=(template,))
+                    capped = assemble_capped_cluster_topology(
+                        interleaved, parameters={**parameters, "cluster_binding": cluster_binding(interleaved)},
+                        template_files=(template,),
+                    )
                     self.assertEqual(len(capped.structure.bonds), 2)
                     self.assertEqual(capped.cluster_atoms, {0: 0, 1: 3, 2: 1, 3: 2})
 

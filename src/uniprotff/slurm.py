@@ -33,13 +33,20 @@ def _scheduler(command: list[str]) -> subprocess.CompletedProcess[str]:
     return subprocess.run(command, check=False, capture_output=True, text=True, timeout=30)
 
 
-def _batch_script(path: Path, executable: Path) -> None:
+def _batch_script(path: Path, executable: Path, executable_sha256: str) -> None:
     command = shlex.join([str(executable), "job.inp"])
     prefix = shlex.quote(str(executable.parent))
+    executable_path = shlex.quote(str(executable))
+    expected_checksum = shlex.quote(executable_sha256 + "  -")
     script = f"""#!/bin/sh
 export PATH={prefix}:"$PATH"
-{command} > job.out 2>&1
-status=$?
+if checksum=$(sha256sum < {executable_path}) && [ "$checksum" = {expected_checksum} ]; then
+    {command} > job.out 2>&1
+    status=$?
+else
+    printf '%s\\n' "ORCA executable differs from the submitted SHA-256" > job.out
+    status=125
+fi
 printf '%s\\n' "$status" > .slurm-exit.tmp
 mv -- .slurm-exit.tmp slurm.exit
 exit "$status"
@@ -61,10 +68,11 @@ def _find_submission(name: str) -> str:
 
 
 def _submit(
-    attempt: Path, executable: Path, nprocs: int, memory_mib_per_core: int, options: SlurmOptions
+    attempt: Path, executable: Path, executable_sha256: str,
+    nprocs: int, memory_mib_per_core: int, options: SlurmOptions,
 ) -> dict:
     script = attempt / "slurm.sh"
-    _batch_script(script, executable)
+    _batch_script(script, executable, executable_sha256)
     job_name = "uniprotff-" + fingerprint(str(attempt))[:16]
     journal = attempt / "slurm.json"
     data = {"schema_version": 1, "name": job_name, "job_id": None, "cluster": None}
@@ -148,6 +156,7 @@ def run_slurm(
     attempt: Path,
     executable: Path,
     *,
+    executable_sha256: str,
     nprocs: int,
     memory_mib_per_core: int,
     timeout: float | None,
@@ -155,7 +164,9 @@ def run_slurm(
 ) -> str:
     record = attempt / "slurm.json"
     try:
-        data = read_json(record) if record.is_file() else _submit(attempt, executable, nprocs, memory_mib_per_core, options)
+        data = read_json(record) if record.is_file() else _submit(
+            attempt, executable, executable_sha256, nprocs, memory_mib_per_core, options,
+        )
         if data["job_id"] is None:
             data["job_id"] = _find_submission(data["name"])
             write_json(record, data)

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "encoder_family": "esm2",
+  "encoder_dir": "../../../downloads/gap-flow/esm2-8m",
+  "encoder_weights_sha256": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+  "embedding_dim": 320,
+  "width": 96,
+  "layers": 3,
+  "max_gap": 12,
+  "coordinate_scale_angstrom": 4.0,
+  "seed": 4182,
+  "training_steps": 3000,
+  "weight_sha256": "2c9abab7539c4ac0d502294ea6317fffdab53c746a56ed42be7ad4a32f52fc2f",
+  "training_masks": 31872,
+  "encoder_source": {
+    "repository": "facebook/esm2_t6_8M_UR50D",
+    "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "files_sha256": {
+      "config.json": "facb9355e8252149f6f99dff5fd1e32e890c3c655362b261d0c81cd6b5839c85",
+      "model.safetensors": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+      "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+      "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+      "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+    }
+  }
+}

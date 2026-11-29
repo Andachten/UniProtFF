@@ -7,8 +7,11 @@ import unittest
 import gemmi
 import numpy as np
 
+from uniprotff.chemistry import analyze_structure
+from uniprotff.cluster import build_cluster
 from uniprotff.preparation import prepare_structure
-from uniprotff.structures import inspect_structure
+from uniprotff.structures import inspect_structure, isolate_residue
+from uniprotff.topology import _read_topology, assemble_topology
 
 
 FIXTURE = Path(__file__).parent / "data" / "chemistry_ala_tripeptide.pdb"
@@ -84,6 +87,90 @@ class RepairTests(unittest.TestCase):
 
 
 class PreserveTests(unittest.TestCase):
+    def test_alternate_specific_metal_link_never_moves_to_the_other_conformer(self):
+        with TemporaryDirectory() as location:
+            root = Path(location)
+            for suffix in (".cif", ".pdb"):
+                with self.subTest(suffix=suffix):
+                    source = root / f"source{suffix}"
+                    structure = gemmi.Structure()
+                    model = gemmi.Model(1)
+                    chain = gemmi.Chain("A")
+                    add_component(structure, chain, "MG", 1, [("MG", "Mg", (0., 0., 0.))])
+                    add_component(structure, chain, "HOH", 2, [("O", "O", (2.2, 0., 0.))])
+                    water = chain[-1]
+                    site = water[0]
+                    site.altloc, site.occ = "A", 0.6
+                    alternative = site.clone()
+                    alternative.altloc, alternative.occ, alternative.pos.x = "B", 0.4, 2.1
+                    water.add_atom(alternative)
+                    model.add_chain(chain)
+                    structure.add_model(model)
+                    structure.setup_entities()
+                    structure.assign_serial_numbers()
+                    link = gemmi.Connection()
+                    link.name, link.type, link.asu = "mg-b-water", gemmi.ConnectionType.MetalC, gemmi.Asu.Same
+                    link.partner1 = gemmi.AtomAddress("A", gemmi.SeqId(1, " "), "MG", "MG")
+                    link.partner2 = gemmi.AtomAddress("A", gemmi.SeqId(2, " "), "HOH", "O", "B")
+                    link.reported_distance = 2.1
+                    structure.connections.append(link)
+                    if suffix == ".cif":
+                        structure.make_mmcif_document().write_file(str(source))
+                    else:
+                        source.write_text(structure.make_pdb_string())
+                    output = root / f"prepared-{suffix[1:]}.cif"
+                    prepare_structure(source, output, repair_missing_atoms=False, cap_breaks=False)
+                    for model_path in (source, output):
+                        connection, = inspect_structure(model_path)["connections"]
+                        self.assertEqual(connection["second_altloc"], "B")
+                        self.assertEqual(len(isolate_residue(model_path, chain_name="A", seqid="2", altloc="A")), 1)
+                        with self.assertRaisesRegex(ValueError, "external MetalC"):
+                            isolate_residue(model_path, chain_name="A", seqid="2", altloc="B")
+                        for label, expected in (("A", 0), ("B", 1)):
+                            self.assertEqual(len(analyze_structure(model_path, altloc=label)["connections"]), expected)
+                            *_, contacts, covalent = _read_topology(model_path, 1, None, altloc=label)
+                            self.assertEqual((len(contacts), len(covalent)), (expected, 0))
+
+    def test_public_assembly_respects_an_annotated_disulfide_conformer(self):
+        with TemporaryDirectory() as location:
+            root = Path(location)
+            structure = gemmi.read_structure(str(FIXTURE))
+            first = structure[0][0]
+            second = first.clone()
+            second.name = "B"
+            for residue in second:
+                for atom in residue:
+                    atom.pos.x += 14
+            for chain, x, alternate_x in ((first, 0.0, 5.0), (second, 9.27, 7.03)):
+                residue = chain[1]
+                residue.name = "CYS"
+                for label, occupancy, position in (("A", 0.6, x), ("B", 0.4, alternate_x)):
+                    site = gemmi.Atom()
+                    site.name, site.element = "SG", gemmi.Element("S")
+                    site.altloc, site.occ, site.pos = label, occupancy, gemmi.Position(position, 2., 2.)
+                    residue.add_atom(site)
+            structure[0].add_chain(second)
+            structure.setup_entities()
+            structure.assign_serial_numbers()
+            link = gemmi.Connection()
+            link.name, link.type, link.asu = "b-disulfide", gemmi.ConnectionType.Disulf, gemmi.Asu.Same
+            link.partner1 = gemmi.AtomAddress("A", gemmi.SeqId(2, " "), "CYS", "SG", "B")
+            link.partner2 = gemmi.AtomAddress("B", gemmi.SeqId(2, " "), "CYS", "SG", "B")
+            link.reported_distance = 2.03
+            structure.connections.append(link)
+            source = root / "cys.cif"
+            structure.make_mmcif_document().write_file(str(source))
+            for label, expected in (("A", 0), ("B", 1)):
+                cluster = build_cluster(source, chain_name="A", seqid="2", altloc=label) if expected else None
+                topology = assemble_topology(source, forcefield="ff19sb", cluster=cluster)
+                edges = [(a, b) for a, b in topology.topology.bonds() if a.name == b.name == "SG"]
+                self.assertEqual(len(edges), expected)
+                if expected:
+                    a, b = edges[0]
+                    self.assertEqual({topology.source_atoms[atom.index]["altloc"] for atom in edges[0]}, {"B"})
+                    self.assertAlmostEqual(np.linalg.norm(topology.positions_angstrom[a.index]
+                                                          - topology.positions_angstrom[b.index]), 2.03)
+
     def test_pdb_conect_is_written_to_mmcif_with_original_double_bond(self):
         with TemporaryDirectory() as location:
             work = Path(location)

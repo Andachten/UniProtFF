@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import os
 import re
 import warnings
 from collections import defaultdict
@@ -15,12 +14,12 @@ import openmm as mm
 import parmed
 from openmm import app, unit
 
+from .external_tools import tool_path, validate_tool
 from ._charmm_glycans import (
     _HISTIDINES, _ION_NAMES, _PackingNonbonded, _native_psf_system, _read_psf, _solvent_records,
 )
 from .storage import digest_file
 
-_ROOT = Path(__file__).resolve().parents[2]
 _NATIVE_NAMES = {"N1": "N", "C3": "C", "O3": "O"}
 _RTF_IMPROPERS = (("C", "CA3", "+N", "O"), ("N", "-C", "CA1", "HN"))
 _WATER = {"HOH", "WAT", "TIP3"}
@@ -31,7 +30,7 @@ def has_charmm_chromophore(topology: app.Topology) -> bool:
 
 
 def _native_files(work: Path) -> tuple[list[Path], list[Path]]:
-    root = Path(os.environ.get("UNIPROTFF_CHARMM_TOPPAR", _ROOT / "downloads/forcefields/charmm-feb26/toppar"))
+    root = tool_path("charmm-toppar")
     protein_rtf, _, cgenff_rtf, _, modification_stream, water_stream = native = [
         root / name for name in ("top_all36_prot.rtf", "par_all36m_prot.prm", "top_all36_cgenff.rtf",
                                  "par_all36_cgenff.prm", "stream/prot/toppar_all36_prot_modify_res.str",
@@ -286,9 +285,8 @@ def assemble_charmm_chromophore(
 ):
     from .topology import TopologyIR
 
-    psfgen = Path(os.environ.get("UNIPROTFF_PSFGEN_PYTHON", _ROOT / ".local/psfgen-1.0.5/bin/python")).resolve()
-    if not psfgen.is_file():
-        raise ValueError(f"project-local PSFGen Python is missing at {psfgen}")
+    psfgen = tool_path("psfgen")
+    validate_tool("psfgen", psfgen)
     with TemporaryDirectory(prefix="uniprotff-cro-") as temporary:
         work = Path(temporary)
         native, rtf = _native_files(work)

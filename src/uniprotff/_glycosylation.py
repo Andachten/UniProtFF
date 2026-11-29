@@ -16,12 +16,12 @@ import numpy as np
 import parmed
 from openmm import app, unit
 
+from .external_tools import tool_path
 from ._glycan_graph import is_sugar
 from ._topology_openmm import pair
 from .storage import digest_file
 from ._sulfated_glycans import SULFATED_SUGARS, validate_gag_geometry
 
-_ROOT = Path(__file__).resolve().parents[2]
 _AMINO_ACCEP = {("ASN", "ND2"), ("SER", "OG"), ("THR", "OG1")}
 _MONOVALENT_CATIONS = {"Li+", "Na+", "K+", "Rb+", "Cs+"}
 _MONOVALENT_ANIONS = {"F-", "Cl-", "Br-", "I-"}
@@ -83,7 +83,7 @@ def _native_command(command, work, logfile, env=None):
 
 
 def _amber_environment():
-    amber = Path(os.environ.get("UNIPROTFF_AMBERTOOLS_HOME", _ROOT / ".local/ambertools-26")).resolve()
+    amber = tool_path("ambertools").resolve()
     for tool in ("tleap", "cpptraj"):
         if not (amber / "bin" / tool).is_file():
             raise ValueError(f"AmberTools 26 executable missing at {amber / 'bin' / tool}")

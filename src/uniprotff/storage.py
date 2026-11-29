@@ -5,8 +5,11 @@ from __future__ import annotations
 import hashlib
 import json
 from collections.abc import Iterable
+from contextlib import contextmanager
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+
+from filelock import FileLock, Timeout
 
 
 def digest_file(path: Path) -> str:
@@ -51,3 +54,17 @@ def read_json(path: Path, *, versioned: bool = True) -> dict:
     if not isinstance(data, dict) or (versioned and data.get("schema_version") != 1):
         raise ValueError(f"unsupported JSON object in {path}")
     return data
+
+
+@contextmanager
+def artifact_lock(path: Path, busy: Exception | None = None):
+    """Hold an output lock, waiting only when the caller allows it."""
+    lock = FileLock(str(path))
+    try:
+        acquired = lock.acquire(timeout=-1 if busy is None else 0)
+    except Timeout as exc:
+        if busy is None:
+            raise
+        raise busy from exc
+    with acquired:
+        yield

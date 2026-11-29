@@ -10,6 +10,7 @@ from rdkit import Chem
 from rdkit.Chem import rdMolTransforms
 
 from uniprotff.cluster import build_cluster
+from uniprotff.cluster_identity import cluster_binding
 from uniprotff.cmap_workflow import CmapGeometryError, cmap_targets, match_cmap_surface
 from uniprotff.conformer_screening import ani2x_off_domain
 from uniprotff.electronic_state import advise_electronic_state
@@ -74,7 +75,15 @@ class QuantumEnhancementTests(unittest.TestCase):
                 surface["qm_energies_hartree"] = ((expected - 20.0) / HARTREE_TO_KCAL_MOL).tolist()
                 patch = fit_cluster(cluster, forcefield=family, cmap_paths=[surface])
                 self.assertEqual(patch["diagnostics"]["quality"]["coverage"]["cmaps"]["fitted"], 1)
-                self.assertEqual(patch["diagnostics"]["cmaps"][0]["observed_grid_cells"], 16)
+                fitted_cmap = patch["diagnostics"]["cmaps"][0]
+                self.assertEqual(fitted_cmap["observed_grid_cells"], 16)
+                self.assertLess(fitted_cmap["max_angle_error_degrees"], 1e-6)
+                wrong_baseline = baseline.copy()
+                wrong_baseline[0, 0] += 0.1
+                with self.assertRaisesRegex(ValueError, "CMAP baseline checksum"):
+                    fit_cluster(cluster, forcefield=family, cmap_paths=[{
+                        **surface, "mm_energies_kcal_mol": wrong_baseline.tolist(),
+                    }])
                 tabulation = patch["diagnostics"]["cmaps"][0]["native_tabulation"]
                 self.assertEqual(tabulation["source_points_per_axis"], 4)
                 self.assertEqual(tabulation["runtime_points_per_axis"], 24)
@@ -108,6 +117,29 @@ class QuantumEnhancementTests(unittest.TestCase):
         self.assertEqual([(p["phi_degrees"], p["psi_degrees"]) for p in invalid], [(90.0, 270.0)])
         self.assertEqual(invalid[0]["issues"][0]["kind"], "covalent_bond_length_change")
 
+    def test_cmap_import_and_matching_reject_shifted_grid_frames(self):
+        cluster = build_cluster(DATA / "chemistry_ala_tripeptide.pdb", chain_name="A", seqid="2")
+        target = cluster["fit_targets"]["cmap"][0]
+        torsions = [target["phi"], target["psi"]]
+        axis = [0.0, 90.0, 180.0, 270.0]
+        frames = _rotate_backbone(cluster, torsions, axis)
+        surface = {
+            "torsions": torsions, "phi_degrees": axis, "psi_degrees": axis,
+            "qm_energies_hartree": [[0.] * 4 for _ in range(4)],
+            "mm_energies_kcal_mol": [[0.] * 4 for _ in range(4)],
+            "geometries_angstrom": frames[4:] + frames[:4],
+            "max_angle_error_degrees": 0.0,
+        }
+        with self.assertRaises(CmapGeometryError) as exc:
+            fit_cluster(cluster, cmap_paths=[surface])
+        result = exc.exception.report
+        self.assertEqual(result["verified_points"], 0)
+        self.assertAlmostEqual(result["max_angle_error_degrees"], 90.0)
+        self.assertTrue(all(row["issues"][0]["axis"] == "phi" for row in result["uncovered_points"]))
+        parent = assemble_capped_cluster_topology(cluster)
+        with self.assertRaises(CmapGeometryError):
+            match_cmap_surface(parent, surface, cluster=cluster, platform_name="Reference")
+
     def test_native_cmap_tabulation_preserves_twelve_point_periodic_function(self):
         grid = np.random.default_rng(72).normal(size=(12, 12))
         table, report = native_cmap_table(grid)
@@ -124,7 +156,7 @@ class QuantumEnhancementTests(unittest.TestCase):
         cluster = build_cluster(DATA / "chemistry_ala_tripeptide.pdb", chain_name="A", seqid="2")
         target = cluster["fit_targets"]["cmap"][0]
         patch = {
-            "schema_version": 1, "forcefield": "ff19sb", "water_model": "opc",
+            "schema_version": 1, "forcefield": "ff19sb", "water_model": "opc", "cluster_binding": cluster_binding(cluster),
             "cmaps": [{
                 "torsions": [target["phi"], target["psi"]],
                 "angles_degrees": list(range(0, 360, 72)), "grid_kcal_mol": grid.tolist(),

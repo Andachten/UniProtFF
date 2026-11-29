@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from collections import defaultdict
 import json
-import os
 from pathlib import Path
 import re
 import warnings
@@ -15,12 +14,12 @@ import openmm as mm
 import parmed
 from openmm import app, unit
 
+from .external_tools import tool_path, validate_tool
 from ._glycan_graph import is_sugar
 from ._topology_openmm import KCAL_TO_KJ, _set_gromacs_angle_functions
 from ._sulfated_glycans import GAG_SUGARS, SULFATED_SUGARS
 from .storage import digest_file
 
-_ROOT = Path(__file__).resolve().parents[2]
 _CARB_TYPES = {"Y": "GLCNA", "V": "GALNA", "M": "MAN", "G": "GLC", "L": "GAL", "f": "FUC", "X": "XYL"}
 _AXIAL_ACCEPTORS = {"AMAN": {"O2"}, "BMAN": {"O2"},
                     "AGAL": {"O4"}, "BGAL": {"O4"}, "AGALNA": {"O4"}, "BGALNA": {"O4"},
@@ -30,7 +29,7 @@ _ION_NAMES = {"Li+": "LIT", "Na+": "SOD", "K+": "POT", "Rb+": "RUB", "Cs+": "CES
 
 
 def _charmm_files(work):
-    root = Path(os.environ.get("UNIPROTFF_CHARMM_TOPPAR", _ROOT / "downloads/forcefields/charmm-feb26/toppar")).resolve()
+    root = tool_path("charmm-toppar").resolve()
     native = [
         root / "top_all36_prot.rtf", root / "top_all36_carb.rtf",
         root / "par_all36m_prot.prm", root / "par_all36_carb.prm",
@@ -261,9 +260,8 @@ def _native_psf_system(psf, cutoff):
 def build_charmm_glycan(work, topology, positions, links, prepared, padding, salt, neutralize, positive, negative, cutoff):
     from .topology import TopologyIR
 
-    psfgen = Path(os.environ.get("UNIPROTFF_PSFGEN_PYTHON", _ROOT / ".local/psfgen-1.0.5/bin/python")).resolve()
-    if not psfgen.is_file():
-        raise ValueError(f"project-local PSFGen Python is missing at {psfgen}")
+    psfgen = tool_path("psfgen")
+    validate_tool("psfgen", psfgen)
     native, rtf = _charmm_files(work)
     (work / "empty.pdb").write_text("END\n", encoding="utf-8")
     segments, address, names = _segments(topology, prepared)

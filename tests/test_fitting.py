@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 from scipy.spatial.distance import cdist
 
+from uniprotff.cluster_identity import cluster_binding
 from uniprotff.fitting import OrcaHessian, fit_cluster, read_orca_hessian
 from uniprotff.fitting.bonded import fit_bonded
 from uniprotff.fitting.common import (
@@ -16,6 +17,8 @@ from uniprotff.fitting.common import (
     COULOMB_KCAL_MOL_ANGSTROM,
     HARTREE_TO_KCAL_MOL,
 )
+
+from uniprotff.qm_identity import esp_identity
 
 _REAL_HESSIAN = Path("runs/water-smoke/attempts/0001/job.hess")
 
@@ -34,12 +37,15 @@ def _cluster(elements, positions, pairs, **extra):
     }
 
 
-def _esp(positions, charges):
+def _esp(positions, charges, cluster):
     samples = np.random.default_rng(195).normal(size=(128, 3))
     grid = 5.5 * samples / np.linalg.norm(samples, axis=1, keepdims=True)
     potential = (1 / cdist(grid, np.asarray(positions) / BOHR_TO_ANGSTROM)) @ charges
     return {
-        "positions_angstrom": np.asarray(positions).tolist(),
+        **esp_identity(
+            [atom["element"] for atom in cluster["atoms"]], positions, cluster["charge"], cluster["multiplicity"],
+        ),
+        "cluster_binding": cluster_binding(cluster),
         "grid_bohr": grid.tolist(),
         "potential_au": potential.tolist(),
     }
@@ -100,7 +106,7 @@ class FittingTests(unittest.TestCase):
             atom.update(role="cap", cap_group=cap)
         second = positions.copy()
         second[4, 2] += 0.4
-        profiles = [_esp(positions, target), _esp(second, target)]
+        profiles = [_esp(positions, target, cluster), _esp(second, target, cluster)]
         reference = {
             "forcefield": "ff19sb",
             "water_model": "opc",
@@ -123,7 +129,7 @@ class FittingTests(unittest.TestCase):
     def test_resp_restraint_shrinks_unconstrained_charge(self):
         geometry = [[0, 0, 0], [1, 0, 0]]
         cluster = _cluster(["C", "H"], geometry, [(0, 1)])
-        target = _esp(geometry, np.array([-0.5, 0.5]))
+        target = _esp(geometry, np.array([-0.5, 0.5]), cluster)
         fitted = fit_cluster(cluster, esp_paths=[target])
         self.assertGreater(fitted["charges"][0]["charge_e"], -0.5)
         self.assertLess(fitted["charges"][0]["charge_e"], 0.0)
@@ -132,7 +138,7 @@ class FittingTests(unittest.TestCase):
     def test_charmm_esp_requires_calibration_and_parent_water_model(self):
         geometry = [[0, 0, 0], [1, 0, 0]]
         cluster = _cluster(["C", "O"], geometry, [(0, 1)])
-        target = _esp(geometry, np.array([0.3, -0.3]))
+        target = _esp(geometry, np.array([0.3, -0.3]), cluster)
         with self.assertRaisesRegex(ValueError, "explicit ESP scale"):
             fit_cluster(cluster, esp_paths=[target], forcefield="charmm36m")
         reference = {"esp_scale": 1.1, "calibration_source": "synthetic calibrated target"}
@@ -235,8 +241,14 @@ class FittingTests(unittest.TestCase):
             "psi_degrees": psi.tolist(),
             "qm_energies_hartree": (grid / HARTREE_TO_KCAL_MOL - 120.0).tolist(),
             "mm_energies_kcal_mol": np.zeros_like(grid).tolist(),
+            "max_angle_error_degrees": 0.0,
+            "geometry_quality": {"status": "accepted"},
         }
-        result = fit_cluster(cluster, cmap_paths=[surface])["cmaps"][0]
+        patch = fit_cluster(cluster, cmap_paths=[surface])
+        diagnosis = patch["diagnostics"]["cmaps"][0]
+        self.assertEqual(diagnosis["geometry_verification"], "energy_only")
+        self.assertIsNone(diagnosis["max_angle_error_degrees"])
+        result = patch["cmaps"][0]
         self.assertEqual(result["angles_degrees"], [0, 90, 180, 270])
         expected = np.array([0, 1, 0, -1])[:, None] + np.array([2, 0, -2, 0])
         np.testing.assert_allclose(result["grid_kcal_mol"], expected, atol=1.0e-8)

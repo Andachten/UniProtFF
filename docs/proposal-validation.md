@@ -13,7 +13,11 @@
 
 新配体走本地 CCD 结构证据、ORCA 几何优化和 ESP、RESP、AmberTools 原生 GAFF2 赋型、OpenMM QC 及导出。默认 RESP 电荷使用传统气相 HF/6-31G*。有多个受验证微态、非独立组件或电子态信息不足的候选需要匹配的位点参数。CHARMM36m 可以复用项目已核验的原生模板。新 CHARMM 配体的通用 CGenFF 自动赋型待接入。
 
-Energy Parity 使用同一坐标帧和经核对的比较口径逐项核验 Amber 26、GROMACS 2026.4、OpenMM。湿体系会在报告中注明统一的非周期比较条件、固定粒子与水虚拟位点映射。20,000 粒子及以上的隔离全配对计算优先使用项目的 Amber 26 Sander，报告标明实际 Amber 后端。生产 PME、积分器与周期长程修正应按具体引擎另行验证。
+Energy Parity 使用同一坐标帧和经核对的比较口径逐项核验 Amber 26、GROMACS 2026.4、OpenMM。湿体系会在报告中注明统一的非周期比较条件、固定粒子与水虚拟位点映射。20,000 粒子及以上的隔离全配对计算优先使用项目的 Amber 26 Sander，报告标明实际 Amber 后端。隔离对拍记录势能分项。湿体系可运行 `uniprotff energy-parity runs/source --periodic`，在多个共享坐标帧和周期盒上核对生产势能与逐原子力。报告记录 PME 网格、开关、色散校正、力 RMS 与最大偏差。采用统一的 PME 截断及势能参考约定计算对拍，同时单列原生默认生产设置的诊断。OPC 按共同刚性水自由度报告投影后的实体原子力，同时保留原始粒子力差异。CHARMM36m/改进 TIP3P 的周期全势比较覆盖 GROMACS 与 OpenMM，Amber 原生开关差异在覆盖记录中注明。
+
+`simulate` 和 `trajectory-qc` 的 `execution` 记录能核实的步数、时长与采样，`evidence` 记录必需产物及其完整性。顶层 `status` 和 `passed` 给出最终验收结论。缺少核验证据时，结果为 `blocked`。哈希不符或已执行的 Auto-QC 检查失败时，结果为 `failed`。两种结果均返回退出码 2。通过验收的生产在 `status.json` 中为 `completed`，达到 10 ns 的验收另有 `ten_ns_accepted` 标记。
+
+GROMACS 独立复核需要原始生产计划、导出拓扑与对应的原子映射、生产 TPR、日志、检查点、XTC 和 EDR。核验包含 TPR 时间设置、检查点与采样时序、热力数据和适用的几何检查。OpenMM 生产时重载最终检查点。独立复核使用该检查点的已记录步数、时间和 SHA-256，并对照生产计划核验导出的 XML、坐标、原子映射及每段的轨迹、检查点和采样记录。OpenMM 的物理检查覆盖记录中的势能、温度、盒体积以及适用的金属与最近水氧距离。迁移时保留导出文件和 `md` 目录内的原始证据及 `verification.json`。
 
 ## P1 专项模型
 
@@ -23,6 +27,23 @@ Energy Parity 使用同一坐标帧和经核对的比较口径逐项核验 Amber
 - ORCA 工作流将电子态证据、标量相对论处理、构象筛选和 SCF 恢复写入结果。自动 CMAP 在原母力场和同一组映射坐标上拟合耦合残差。用于生产的参数按相应微态、网格可信度和轨迹验证分别验收。
 - 建模与轨迹质检对键合金属核对固定几何，为非键配位保留距离与角度的实际分布。轨迹 Auto-QC 检查真实帧数、生产时长、压缩轨迹和检查点的校验值、有限热力统计、盒子和可定位的结构或配位几何。稳定性和采样充分性需要针对具体研究目标判断。
 
+## 微态与定制参数验收
+
+构建与 QM 簇使用同一套微态证据。蛋白走 PROPKA 环境 pKa、沉积氢、已声明的配位和模板规则。配体候选由 Dimorphite-DL 与 RDKit 生成，再按沉积氢、电荷和局部配位筛选。微态接近时，报告会列出候选和依据，原生模板专项模型按各自已验证的化学态处理。
+
+主链 CMAP 在同一 ORCA 方法层级用预先确定的偏移网格取得独立点。候选参数冻结后，报告比较相对能、最低采样点、两条离散势垒及删一敏感性。采用结果写入 fit/cmap-validation.json，可用证据不足时保留母力场。已有匹配条件的实验值和轨迹统计可以通过拟合参考数据参与比较，Karplus 三键标量耦合在逐帧角度上计算。
+
+## 轨迹采样精度
+
+```bash
+uniprotff trajectory-qc runs/source
+uniprotff trajectory-qc runs/source-r1 runs/source-r2 runs/source-r3
+```
+
+生产验收通过后自动读取 GROMACS 的 XTC 或 OpenMM 的分段 DCD。详细资料写入 `sampling-precision.json`，包含已核验坐标和原子映射的 SHA-256、实际帧数、采样间隔、观测量定义以及每项的自相关时间、有效样本数和分块 95% 置信区间。统计涵盖主链 φ/ψ 区域占比、周期几何氢键占比，以及具有定义距离阈值的金属第一配位层配位数。恒值序列标为 `no_observed_variation`，置信区间留空。
+
+默认精度目标为占比的绝对半宽 0.10，以及平均配位数的半宽 0.50。项目内可选的 `md/sampling.toml` 支持 `[precision]` 下的 `occupancy`、`coordination_count`，以及 `[metal_cutoffs_nm]` 下按元素或离子定义的距离阈值。Mg²⁺ 默认采用 0.30 nm。多目录入口要求同一套导出和生产设置、不同的随机种子以及不同的轨迹内容，输出 `sampling-replicates.json`。至少三条独立轨迹才估计重复间置信区间。
+
 ## 参数复用
 
 ```bash
@@ -31,7 +52,7 @@ Energy Parity 使用同一坐标帧和经核对的比较口径逐项核验 Amber
 .venv/bin/uniprotff build source.pdb --auto-param -o runs/source
 ```
 
-参数目录记录母力场、水模型、适用化学态、实现来源、适用范围与产物校验值。对新模拟保留 `verification.json`、`trajectory-qc.json` 与轨迹和检查点。详见 [QM 工作流](qm-workflow.md) 和 [结构修复与质子化](structure_preparation.md)。
+参数目录记录母力场、水模型、适用化学态、实现来源、适用范围与产物校验值。 流水线计划记录实际使用的 CCD 路径及内容校验值。文件内容或有效来源变更时，请为该输入使用新的输出目录。对新模拟保留 `verification.json`、`trajectory-qc.json` 与轨迹和检查点。详见 [QM 工作流](qm-workflow.md) 和 [结构修复与质子化](structure_preparation.md)。
 
 ## 已完成的代表性生产
 
@@ -47,7 +68,7 @@ Energy Parity 使用同一坐标帧和经核对的比较口径逐项核验 Amber
 | Mg²⁺ 12–6–4 | ff19SB/OPC，OpenMM 原生 C4 势 | 10 ns、1000 帧，原生 Amber 数据重读的 C4 项一致，Auto-QC 通过 |
 | 2LDO 共价血红素 | ff19SB/OPC，原生还原态低自旋双 His 模板 | 10 ns、1001 帧，Auto-QC 通过，12 条共价连接全帧验收 |
 
-13 套生产的时长、最后检查点与轨迹 SHA-256 已逐条复核。详见 [生产核验目录](../runs/proposal-p0-9xEHbE/validated-production-index.json)。报告位于 [P0/P1 构建用例](../runs/proposal-p0-9xEHbE/)、[1C4F GFP](../runs/gfp-full-1C4F-charmm36m-v2/)、[DALA/ALY](../runs/structure-preparation/native-dal-aly/) 和 [CMAP 验收](../runs/cmap-full-demo-4we5gC/portable/production-validation.json)。结构修复运行环境使用 PDBFixer 1.12.0 和 PROPKA 3.5.1。
+13 套生产的时长、最后检查点与轨迹 SHA-256 已逐条复核。各用例的原始构建、能量对照及生产报告保存在运行工作区，相应的已登记证据可用 `params --verify` 查看。结构修复运行环境使用 PDBFixer 1.12.0 和 PROPKA 3.5.1。
 
 原始 2LDO 的已知还原态可用 `build parameters/data/ppc-a-reduced-c-heme/ff19sb/r1/2ldo.cif --auto-param` 自动选中。证据绑定原始 mmCIF 的 SHA-256 和第一模型。位点资料记录六条 Cys–血红素硫醚和六条 Fe–His 共价键，以及固定 pH 7.1 质子化假设。Energy Parity 保留 PMEMD 的原始近线性角能量差，并为可重复的余弦截断差异写入诊断。
 

@@ -8,7 +8,9 @@ from typing import TYPE_CHECKING
 import gemmi
 import numpy as np
 
-from .qm_artifacts import CmapPoint, CmapScan
+from .cluster_identity import cluster_binding
+from .qm_artifacts import CMAP_ANGLE_TOLERANCE_DEGREES, CmapPoint, CmapScan, cmap_angle_errors
+from .storage import fingerprint
 
 if TYPE_CHECKING:
     from .structures import Atom
@@ -50,7 +52,7 @@ def prepare_cmap_scan(cluster: dict, target: dict, atoms: list[Atom], points: in
 
 
 class CmapGeometryError(ValueError):
-    """At least one grid cell changed covalent connectivity or stereochemistry."""
+    """At least one grid cell has inconsistent covalent geometry or angles."""
 
     def __init__(self, report: dict):
         self.report = report
@@ -63,9 +65,13 @@ class CmapGeometryError(ValueError):
 
 def cmap_geometry_quality(cluster: dict, surface: dict) -> dict:
     """Check the mapped local chemistry even when ORCA reports optimizer convergence."""
-    phi, psi = surface["phi_degrees"], surface["psi_degrees"]
+    phi, psi = (np.asarray(surface[axis], dtype=float) for axis in ("phi_degrees", "psi_degrees"))
+    if any(axis.ndim != 1 or not axis.size or not np.isfinite(axis).all() for axis in (phi, psi)):
+        raise ValueError("CMAP geometry needs nonempty, finite angle labels")
     coords = np.asarray(surface["geometries_angstrom"], dtype=float)
     atom_count = len(cluster["atoms"])
+    torsions = tuple(tuple(axis) for axis in surface["torsions"])
+    CmapPoint(torsions, (0., 0.)).validate(atom_count)
     if coords.shape != (len(phi) * len(psi), atom_count, 3) or not np.isfinite(coords).all():
         raise ValueError("CMAP coordinates must cover the finite Cartesian grid in the mapped atom order")
     reference = np.asarray(
@@ -95,7 +101,7 @@ def cmap_geometry_quality(cluster: dict, surface: dict) -> dict:
             "observed_angstrom": float(distances[point, edge]),
         })
 
-    _, nitrogen, alpha, carbonyl = surface["torsions"][0]
+    _, nitrogen, alpha, carbonyl = torsions[0]
     neighbors = {int(second[e]) for e in np.flatnonzero(first == alpha)}
     neighbors.update(int(first[e]) for e in np.flatnonzero(second == alpha))
     substituents = neighbors - {nitrogen, carbonyl}
@@ -109,9 +115,19 @@ def cmap_geometry_quality(cluster: dict, surface: dict) -> dict:
             raise ValueError("CMAP reference geometry has a degenerate chiral alpha carbon")
         for point in np.flatnonzero(volume * volumes <= 0):
             failures.setdefault(int(point), []).append({"kind": "changed_backbone_stereochemistry", "atom": alpha})
+    expected = np.stack(np.meshgrid(phi, psi, indexing="ij"), axis=-1).reshape(-1, 2)
+    errors = cmap_angle_errors(coords, torsions, expected)
+    for point, axis in np.argwhere(errors > CMAP_ANGLE_TOLERANCE_DEGREES):
+        error = errors[point, axis]
+        failures.setdefault(int(point), []).append({
+            "kind": "dihedral_angle_mismatch",
+            "axis": ("phi", "psi")[axis],
+            "periodic_error_degrees": float(error) if np.isfinite(error) else None,
+        })
+    maximum_angle_error = errors.max()
     uncovered = [
         {
-            "point_index": index, "phi_degrees": phi[index // len(psi)], "psi_degrees": psi[index % len(psi)],
+            "point_index": index, "phi_degrees": float(phi[index // len(psi)]), "psi_degrees": float(psi[index % len(psi)]),
             "issues": issues,
         }
         for index, issues in sorted(failures.items())
@@ -121,18 +137,23 @@ def cmap_geometry_quality(cluster: dict, surface: dict) -> dict:
         "grid_points": len(coords),
         "verified_points": len(coords) - len(uncovered),
         "uncovered_points": uncovered,
+        "max_angle_error_degrees": float(maximum_angle_error) if np.isfinite(maximum_angle_error) else None,
+        "angle_tolerance_degrees": CMAP_ANGLE_TOLERANCE_DEGREES,
         "max_bond_length_change_angstrom": float(delta.max()),
         "bond_length_tolerance": {"absolute_floor_angstrom": 0.35, "relative_to_reference": 0.35},
     }
 
 
-def cmap_point_angle_error(specification: CmapPoint, positions) -> float:
-    observed = np.degrees([
-        gemmi.calculate_dihedral(*(gemmi.Position(*positions[index]) for index in torsion))
-        for torsion in specification.torsions
-    ])
-    delta = (observed - specification.angles_degrees + 180) % 360 - 180
-    return float(np.max(np.abs(delta)))
+def cmap_baseline_sha256(cluster: dict, surface: dict) -> str:
+    fields = ("torsions", "phi_degrees", "psi_degrees", "geometries_angstrom", "mm_energies_kcal_mol")
+    if any(field not in surface for field in fields):
+        raise ValueError("a bound CMAP baseline needs ordered grid coordinates and energies")
+    return fingerprint({
+        "cluster_binding": cluster_binding(cluster),
+        "forcefield": surface.get("baseline_forcefield"),
+        "water_model": surface.get("baseline_water_model"),
+        **{field: np.asarray(surface[field], dtype=float).tolist() for field in fields},
+    })
 
 
 def cmap_repair_seeds(
@@ -222,12 +243,14 @@ def match_cmap_surface(
         replace(topology, system=system), surface, cluster=cluster, platform_name=platform_name,
     )
     shape = len(specification.phi_degrees), len(specification.psi_degrees)
-    return {
+    matched = {
         **surface,
         "mm_energies_kcal_mol": np.asarray(energies).reshape(shape).tolist(),
         "baseline_source": f"{topology.forcefield} matched QM poses with the target CMAP excluded",
         "removed_native_cmap_terms": removed,
         "geometry_quality": integrity,
+        "max_angle_error_degrees": integrity["max_angle_error_degrees"],
         "baseline_forcefield": topology.forcefield,
         "baseline_water_model": topology.provenance["water_model"],
     }
+    return {**matched, "baseline_sha256": cmap_baseline_sha256(cluster, matched)}

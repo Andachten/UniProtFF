@@ -11,9 +11,11 @@ import numpy as np
 from openmm import app, unit
 from parmed.topologyobjects import CmapType
 
+from .workspace import project_root
 from ._d_alanine import FF19SB_D_RESIDUE_ALIASES, reflect_ff19sb_d_residues
 from ._glycosylation import _amber_environment, _amber_model, _run_leap, _source_map
-from ._topology_openmm import pair, parmed_structure
+from ._topology_openmm import pair
+from .native import prepare_native_cmap_export
 from .storage import digest_file
 
 _CHROMOPHORE = {"CRO"}
@@ -323,7 +325,7 @@ def assemble_amber_special(
     data = amber / "dat" / "leap"
     sources = {name: digest_file(data / name) for cmd in commands
                for name in ("cmd/" + cmd, *_SOURCE_FILES[cmd]) if (data / name).is_file()}
-    root = Path(__file__).resolve().parents[2] / "runs"
+    root = project_root() / "runs"
     root.mkdir(exist_ok=True)
     with TemporaryDirectory(prefix=".native-protein-", dir=root) as directory:
         work = Path(directory)
@@ -371,13 +373,8 @@ def assemble_amber_special(
     )
     if d_residues:
         _reflect_native_cmaps(ir.native_amber, d_residues)
-    contextual_types = ir.reference_types.copy()
-    for term in ir.structure.cmaps:
-        for index in range(1, 6):
-            atom = getattr(term, f"atom{index}")
-            contextual_types[atom.idx] = f"{atom.type}:{atom.residue.idx}"
     if metal_record is None:
-        ir.structure = parmed_structure(ir.topology, ir.system, ir.positions, contextual_types, set())
+        prepare_native_cmap_export(ir)
     reports = [{"chain": residue.chain.id, "residue": residue.id, "resname": residue.name,
                 "state": "ground-state anionic phenolate", "template": "Amber xFP CRO",
                 "connections": [{"atoms": [mapped[first.index], mapped[second.index]],

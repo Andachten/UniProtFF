@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
+from .workspace import project_root
 from .storage import digest_file
 from .structures import Atom, atomic_numbers
 
@@ -14,7 +15,7 @@ from .structures import Atom, atomic_numbers
 _ANI2X_ELEMENTS = frozenset(("H", "C", "N", "O", "F", "S", "Cl"))
 _MODEL_REPO = "roitberg-group/ani2x"
 _WEIGHT_NAME = "ani2x_state_dict.pt"
-_PROJECT = Path(__file__).resolve().parents[2]
+_PROJECT = project_root()
 
 
 def ani2x_off_domain(cluster: dict) -> str | None:

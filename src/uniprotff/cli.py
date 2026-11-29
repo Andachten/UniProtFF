@@ -4,14 +4,13 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
-import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 from .chemistry import analyze_structure
 from .cluster import build_cluster
+from .cluster_identity import bound_atom_count, cluster_binding
 from .elements import coverage_text, element_coverage
 from .fitting import fit_cluster
 from .ncaa import ncaa_catalog, ncaa_text
@@ -290,7 +289,9 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
     auto_output = output_dir.resolve() if quick and output_dir is not None and args.auto_param else None
     native_entry = None
     cluster = read_json(args.cluster) if args.cluster else None
+    ph = args.ph if args.ph is not None else cluster.get("ph") if cluster else None
     parameters = read_json(args.parameters) if args.parameters else None
+    preparation = getattr(args, "preparation_report", None)
     templates = list(args.template)
     residue_templates = {}
     hydrogen_templates = []
@@ -321,14 +322,19 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
         path = catalog_path(args.catalog)
         for identity in presets:
             entry, = find_parameters(path, identity, args.forcefield)
-            files = entry.build_files(args.structure, args.model)
             scope = entry.record["scope"]
+            if preparation is not None and scope["kind"] == "site" and "parameters" in entry.record["files"]:
+                files = entry.build_files(Path(preparation["source"]), preparation["source_model"])
+            else:
+                files = entry.build_files(args.structure, args.model)
             if scope.get("native_workflow"):
                 if len(presets) != 1 or templates or cluster is not None or parameters is not None:
                     raise ValueError(f"{entry.id} already supplies the complete mapped native topology")
                 native_entry = entry
             if scope.get("requires_explicit_hydrogens"):
-                if args.ph != scope["ph"]:
+                if ph is None:
+                    ph = scope["ph"]
+                if ph != scope["ph"]:
                     raise ValueError(f"{entry.id} uses the registered explicit pH {scope['ph']:g} state")
                 preserve_hydrogens = True
             if template_name := scope.get("template_name"):
@@ -343,8 +349,11 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
                 if cluster is not None or parameters is not None:
                     raise ValueError("select one mapped parameter set from --preset or --cluster and --params")
                 cluster = read_json(files["cluster"][0])
+                if ph is None:
+                    ph = cluster.get("ph")
                 parameters = read_json(files["parameters"][0])
             selected.append({"catalog": str(path), "id": entry.id, "revision": entry.record["revision"]})
+    args = argparse.Namespace(**{**vars(args), "ph": 7.0 if ph is None else ph})
     if cluster is None and hydrogen_templates and not preserve_hydrogens:
         if len(hydrogen_templates) > 1:
             raise ValueError("use structures with explicit ligand hydrogens when choosing multiple small-molecule presets")
@@ -357,8 +366,20 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
         cluster = build_cluster(
             args.structure, chain_name=selected_residue["chain"], seqid=selected_residue["residue"],
             resname=scope["residue"], smiles=scope["smiles"],
-            model_number=args.model, ph=args.ph,
+            model_number=args.model, ph=args.ph, protonation_method=args.protonation,
         )
+    if preparation is not None and cluster is not None:
+        from .preparation import remap_prepared_cluster
+
+        count = bound_atom_count(cluster, parameters) if parameters else None
+        prepared_cluster = remap_prepared_cluster(cluster, preparation)
+        if prepared_cluster is not cluster and count is not None:
+            parameters = {
+                **parameters,
+                "cluster_binding": cluster_binding(prepared_cluster, atom_count=count),
+                "original_cluster_binding": cluster_binding(cluster, atom_count=count),
+            }
+        cluster = prepared_cluster
     padding, salt, cutoff = args.solvent_padding_nm, args.ionic_strength_molar, args.cutoff_nm
     if quick and args.dry and (padding is not None or salt not in (None, 0)):
         raise ValueError("--dry cannot be combined with solvent padding or a salt concentration")
@@ -382,7 +403,11 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
         for record in selected if record["id"] in auto_sites
     ]
     if native_entry is not None:
+        from .protonation import record_template_protonation
+
         ir = _native_catalog_site(args, output_dir, native_entry, padding=padding, salt=salt, cutoff=cutoff)
+        evidence, = native_entry.files("electronic_state")
+        record_template_protonation(ir, read_json(evidence)["solution_ph"], "verified native metal-site parameter entry")
         ir.provenance["parameter_catalog"] = selected
         if auto_output is not None:
             ir.provenance["auto_parameterization"] = {"components": automatic, "status": "resolved"}
@@ -423,6 +448,10 @@ def _assemble_input(args: argparse.Namespace, output_dir: Path | None = None):
             templates.extend(files)
             if template_name is not None:
                 residue_templates[name] = template_name
+            if graphs and parameters and "cluster_binding" not in parameters:
+                # Only an archived pair verified by the first assembly attempt can reach here.
+                bound_atom_count(cluster, parameters)
+                parameters = {**parameters, "cluster_binding": cluster_binding(cluster)}
             for graph in graphs:
                 cluster = combine_clusters(cluster, graph)
     if auto_output is not None:
@@ -464,6 +493,7 @@ def _prepared_structure(args: argparse.Namespace, output_dir: Path) -> tuple[arg
     write_json(report_path, report)
     prepared = argparse.Namespace(**vars(args))
     prepared.structure, prepared.model = Path(report["prepared"]), report["prepared_model_index"]
+    prepared.preparation_report = report
     if args.metal_site:
         from collections import defaultdict
 
@@ -598,7 +628,7 @@ def _build_text(result: dict) -> str:
 
 
 def _simulate(args: argparse.Namespace) -> dict:
-    from .simulation import run_production
+    from .simulation import gromacs_executable, run_production
 
     source = args.build_dir.resolve()
     build_report = source / "simulation-report.json"
@@ -625,40 +655,28 @@ def _simulate(args: argparse.Namespace) -> dict:
         record = read_json(exports / "export-report.json")
         default_output = source / "md"
     artifacts = record.get("artifacts", {})
+    output = (args.output_dir or default_output).resolve()
     engine = args.engine if args.engine != "auto" else "gromacs" if "gromacs" in artifacts else "openmm"
     if engine == "openmm":
         from .openmm_production import run_openmm_production
 
         if "openmm" not in artifacts:
             raise ValueError("the build did not export an OpenMM system. Use build --format openmm")
-        names = [artifacts["openmm"]["system"], artifacts["openmm"]["coordinates_mmcif"], "topology-ir.json"]
-        if "artifact_sha256" in record and artifact_digests(exports, names) != {
-            name: record["artifact_sha256"][name] for name in names
-        }:
-            raise ValueError(f"OpenMM files changed since export. Re-run build for {source}")
-        output = (args.output_dir or default_output).resolve()
         print(f"OpenMM output    {output}", file=sys.stderr, flush=True)
         result = run_openmm_production(
             exports, output, duration_ns=args.ns, gpu=args.gpu, threads=args.threads, seed=args.seed,
-            artifacts=artifacts["openmm"], progress=lambda stage: print(f"  {stage.upper()}", file=sys.stderr, flush=True),
+            artifacts=artifacts["openmm"], expected_inputs=record.get("artifact_sha256"),
+            progress=lambda stage: print(f"  {stage.upper()}", file=sys.stderr, flush=True),
         )
         return {"output_dir": str(output), **result}
     if "gromacs" not in record.get("artifacts", {}):
         raise ValueError("the build did not export GROMACS files. Use build --format gromacs")
-    if "artifact_sha256" in record:
+    if "artifact_sha256" in record and not (output / "plan.json").is_file():
         names = record["artifacts"]["gromacs"].values()
         expected = {name: record["artifact_sha256"][name] for name in names}
         if artifact_digests(exports, names) != expected:
             raise ValueError(f"GROMACS files changed since export. Re-run build for {source}")
-    output = (args.output_dir or default_output).resolve()
-    gmx = args.gmx
-    if gmx is None:
-        root = Path(__file__).resolve().parents[2]
-        install = "gromacs-2026.4-cuda" if args.gpu is not None else "gromacs-2026.4"
-        local = root / ".local" / install / "bin" / "gmx"
-        gmx = local if local.is_file() else shutil.which("gmx")
-    if gmx is None:
-        raise ValueError("GROMACS 2026.4 was not found. Pass its executable with --gmx")
+    gmx = args.gmx or gromacs_executable(gpu=args.gpu is not None)
     print(f"GROMACS output   {output}", file=sys.stderr, flush=True)
 
     def progress(phase: str) -> None:
@@ -673,22 +691,32 @@ def _simulate(args: argparse.Namespace) -> dict:
 
 def _simulation_text(result: dict) -> str:
     output = Path(result["output_dir"])
-    lines = [
-        f"Production   {result['elapsed_ns']:g} ns, {result['steps']:,} steps, {result['trajectory_frames']:,} frames",
-    ]
+    execution = result.get("execution", {})
+    production = f"Production   {execution.get('status', 'completed')}"
+    if "elapsed_ns" in result:
+        production += f"  {result['elapsed_ns']:g} ns"
+    if step := result.get("checkpoint_step", result.get("steps")):
+        production += f", {step:,} steps"
+    if "trajectory_frames" in result:
+        production += f", {result['trajectory_frames']:,} frames"
+    lines = [production]
     if result.get("engine") == "OpenMM":
-        lines.extend([
-            f"Trajectories {output} ({len(result['trajectories'])} DCD segments)",
-            f"Checkpoint   {output / result['checkpoint']}",
-        ])
+        if "trajectories" in result:
+            lines.append(f"Trajectories {output} ({len(result['trajectories'])} DCD files)")
+        if "checkpoint" in result:
+            lines.append(f"Checkpoint   {output / result['checkpoint']}")
     else:
         lines.extend([
             f"Trajectory   {output / 'prod.xtc'}",
             f"Checkpoint   {output / 'prod.cpt'}",
         ])
-    lines.append(f"Report       {output / 'verification.json'}")
-    if result.get("trajectory_qc"):
-        lines.append(f"Auto-QC      {output / 'trajectory-qc.json'}  {result['trajectory_qc']['status']}")
+    if (output / "verification.json").is_file():
+        lines.append(f"Report       {output / 'verification.json'}")
+    if "evidence" in result:
+        lines.append(f"Evidence     {result['evidence']['status']}")
+    if qc := result.get("trajectory_qc"):
+        lines.append(f"Auto-QC      {qc['status']}  {qc['report']}")
+        lines.extend(f"             {reason}" for reason in qc["reasons"])
     return "\n".join(lines)
 
 
@@ -701,21 +729,21 @@ def _energy_parity(args: argparse.Namespace) -> dict:
         root = (build / read_json(build / "simulation-report.json")["exports"]["directory"]).resolve()
         if not root.is_relative_to(build):
             raise ValueError("the export directory sits outside its build record")
-    output = args.output_dir if args.output_dir is not None else root / "energy-parity"
-    return run_energy_parity(root, output, gmx=args.gmx, pmemd=args.pmemd)
+    default = "periodic-energy-parity" if args.periodic else "energy-parity"
+    output = args.output_dir if args.output_dir is not None else root / default
+    return run_energy_parity(root, output, gmx=args.gmx, pmemd=args.pmemd, periodic=args.periodic)
 
 
 def _trajectory_qc(args: argparse.Namespace) -> dict:
     from .trajectory_qc import run_trajectory_qc
 
-    root = args.run_dir / "md" if (args.run_dir / "md").is_dir() else args.run_dir
-    if (root / "verification.json").is_file():
-        verification = read_json(root / "verification.json")
-        if verification.get("engine") == "OpenMM":
-            if artifact_digests(root, verification["artifact_sha256"]) != verification["artifact_sha256"]:
-                raise ValueError("OpenMM production artifacts changed after verification")
-            return read_json(root / "trajectory-qc.json")
-    return run_trajectory_qc(root, gmx=args.gmx)
+    roots = [path / "md" if (path / "md").is_dir() else path for path in args.run_dir]
+    reports = [run_trajectory_qc(root, gmx=args.gmx) for root in roots]
+    if len(reports) == 1:
+        return reports[0]
+    from .sampling_precision import combine_sampling_replicates
+
+    return combine_sampling_replicates(reports)
 
 
 def _qc(args: argparse.Namespace) -> dict:
@@ -744,7 +772,7 @@ def _chemical_args(parser: argparse.ArgumentParser) -> None:
 
 
 def _execution_args(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--orca", type=Path, default=os.environ.get("UNIPROTFF_ORCA"))
+    parser.add_argument("--orca", type=Path, help="override the configured ORCA executable")
     parser.add_argument("--timeout", type=float, help="timeout in seconds per ORCA calculation or Slurm wait")
     parser.add_argument("--retries", type=int, default=0, help="number of extra attempts on confirmed failure")
     parser.add_argument("--executor", choices=("local", "slurm"), default="local")
@@ -764,9 +792,9 @@ def _assembly_args(parser: argparse.ArgumentParser, *, quick: bool = False) -> N
     parser.add_argument("--preset", action="append", default=[], metavar="ID", help="apply a verified local parameter entry")
     parser.add_argument("--catalog", type=Path, help="parameter catalog path (default parameters/catalog.json)")
     parser.add_argument("--model", type=int, default=1)
-    parser.add_argument("--ph", type=float, default=7.0)
+    parser.add_argument("--ph", type=float, help="solution pH (inherit a mapped cluster or use 7.0)")
     parser.add_argument("--protonation", choices=("auto", "model", "propka"), default="auto",
-                        help="pH state selection (auto uses PROPKA for non-default pH)")
+                        help="protein protonation method (auto uses environment pKa where supported)")
     parser.add_argument("--padding", "--solvent-padding-nm", dest="solvent_padding_nm", type=float, metavar="NM")
     parser.add_argument("--salt", "--ionic-strength-molar", dest="ionic_strength_molar", type=float, metavar="MOLAR")
     parser.add_argument("--cutoff-nm", type=float, default=None if quick else 1.0)
@@ -782,6 +810,60 @@ def _assembly_args(parser: argparse.ArgumentParser, *, quick: bool = False) -> N
     parser.add_argument("--quality", type=Path, help="TOML quality settings")
     parser.add_argument("-o", "--output-dir", type=Path, required=not quick,
                         help="result directory" + (" (default runs/STRUCTURE-FORCEFIELD)" if quick else ""))
+
+
+def _repair_gaps(args: argparse.Namespace) -> dict:
+    try:
+        from .gap_repair.repair import repair_gaps
+        from .model_assets import checkpoint_directory
+        import torch
+    except ImportError as exc:
+        raise RuntimeError("install the project gap extras to repair internal gaps") from exc
+    checkpoint = args.checkpoint or checkpoint_directory("esmc" if args.esmc else "esm2")
+    default_encoder = not (args.esmc or args.checkpoint or args.encoder)
+    fallback = None
+    if default_encoder:
+        from .model_assets import model_status
+
+        esmc = model_status("esmc")
+        if esmc["status"] == "ready":
+            fallback = Path(esmc["checkpoint"])
+    previous_threads = torch.get_num_threads()
+    torch.set_num_threads(min(previous_threads, 6))
+    try:
+        return repair_gaps(args.structure, args.output, checkpoint=checkpoint, encoder=args.encoder,
+                           report=args.report, model=args.model, chain=args.chain, device=args.device,
+                           samples=args.samples, seed=args.seed, fallback_checkpoint=fallback)
+    finally:
+        torch.set_num_threads(previous_threads)
+
+
+def _config(args: argparse.Namespace) -> dict:
+    from .external_tools import configure_interactively, tool_report, validated_input, write_tool_settings
+
+    if args.config_command == "set":
+        write_tool_settings({args.tool: validated_input(args.tool, args.path)})
+    elif args.config_command == "unset":
+        write_tool_settings({args.tool: None})
+    elif args.config_command is None and sys.stdin.isatty():
+        configure_interactively()
+    return tool_report()
+
+
+def _doctor(args: argparse.Namespace) -> dict:
+    from .doctor import environment_report
+
+    return environment_report(args.require, verify=args.verify)
+
+
+def _models(args: argparse.Namespace) -> dict:
+    from .model_assets import MODELS, download_encoder, model_status
+
+    if args.download:
+        result = download_encoder(args.family or "esm2")
+        return {"passed": result["status"] == "ready", "models": [result]}
+    families = (args.family,) if args.family else MODELS
+    return {"models": [model_status(family, verify=args.verify) for family in families]}
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -800,7 +882,37 @@ def _parser() -> argparse.ArgumentParser:
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
+    from .doctor import installed_version
+
+    parser.add_argument("--version", action="version", version=installed_version())
     actions = parser.add_subparsers(required=True, dest="command", metavar="COMMAND")
+
+    from .external_tools import TOOLS
+
+    config = actions.add_parser("config", help="set up and inspect external tools")
+    config_actions = config.add_subparsers(dest="config_command")
+    config_show = config_actions.add_parser("show", help="show saved and detected paths")
+    config_show.add_argument("--json", action="store_true")
+    config_set = config_actions.add_parser("set", help="validate and save one tool path")
+    config_set.add_argument("tool", choices=TOOLS)
+    config_set.add_argument("path")
+    config_unset = config_actions.add_parser("unset", help="remove a saved tool path")
+    config_unset.add_argument("tool", choices=TOOLS)
+    config.set_defaults(action=_config, json=False)
+
+    doctor = actions.add_parser("doctor", help="check Python, local resources and engine paths")
+    doctor.add_argument("--verify", action="store_true", help="verify catalog and model SHA-256 values")
+    doctor.add_argument("--require", action="append", default=[],
+                        choices=("gap", "esmc", "gromacs", "amber", "orca", "ambertools", "charmm-native", "ccd"))
+    doctor.add_argument("--json", action="store_true")
+    doctor.set_defaults(action=_doctor)
+
+    models = actions.add_parser("models", help="check or download the exact sequence encoder")
+    models.add_argument("family", nargs="?", choices=("esm2", "esmc"))
+    models.add_argument("--download", action="store_true", help="download pinned encoder files, default esm2")
+    models.add_argument("--verify", action="store_true", help="verify SHA-256 values")
+    models.add_argument("--json", action="store_true")
+    models.set_defaults(action=_models)
 
     show = actions.add_parser("show", help="summarize special components, metal sites and links")
     _chemical_args(show)
@@ -836,6 +948,22 @@ def _parser() -> argparse.ArgumentParser:
         args.element, args.inventory, args.catalog, verify=args.verify,
     ))
 
+    gaps = actions.add_parser("repair-gaps", help="fill internal protein gaps while preserving experimental atoms")
+    gaps.add_argument("structure", type=Path, metavar="STRUCTURE.cif")
+    gaps.add_argument("-o", "--output", type=Path, required=True, metavar="REPAIRED.cif")
+    gaps.add_argument("--chain", help="only fill gaps in this deposited chain")
+    gaps.add_argument("--model", type=int, default=1, help="one-based deposited model number")
+    gaps.add_argument("--report", type=Path, help="path to the coordinate preservation and geometry report")
+    checkpoints = gaps.add_mutually_exclusive_group()
+    checkpoints.add_argument("--checkpoint", type=Path, help="local trained flow directory")
+    checkpoints.add_argument("--esmc", action="store_true", help="use the optional ESM-C 300M flow checkpoint")
+    gaps.add_argument("--encoder", type=Path, help="override the local sequence encoder directory")
+    gaps.add_argument("--device", default="auto", help="auto, cpu or a Torch CUDA device")
+    gaps.add_argument("--samples", type=int, default=48, help="flow candidates generated per gap")
+    gaps.add_argument("--seed", type=int, default=4182)
+    gaps.add_argument("--json", action="store_true", help="print the full JSON report")
+    gaps.set_defaults(action=_repair_gaps)
+
     build = actions.add_parser(
         "build", help="solvate, check and export GROMACS input",
         description="Build a solvated system, run OpenMM QC and export GROMACS input. "
@@ -863,22 +991,24 @@ def _parser() -> argparse.ArgumentParser:
     simulate.add_argument("--gpu", type=int, help="GPU device index (default CPU)")
     simulate.add_argument("--threads", type=int, default=2, help="OpenMP threads (default 2)")
     simulate.add_argument("--seed", type=int, default=2026, help="initial velocity and thermostat seed")
-    simulate.add_argument("--gmx", type=Path, default=os.environ.get("UNIPROTFF_GMX"),
+    simulate.add_argument("--gmx", type=Path,
                           help="GROMACS 2026.4 executable (defaults to the project installation)")
     simulate.add_argument("-o", "--output-dir", type=Path, help="run directory (default BUILD_DIR/md)")
     simulate.add_argument("--json", action="store_true", help="print the checkpoint verification report")
     simulate.set_defaults(action=_simulate)
 
-    parity = actions.add_parser("energy-parity", help="compare one frame in OpenMM, GROMACS and Amber")
-    parity.add_argument("exports", type=Path, help="build or exports directory with all three formats")
+    parity = actions.add_parser("energy-parity", help="compare exported energies and periodic production forces")
+    parity.add_argument("exports", type=Path, help="build or exports directory with engine files")
+    parity.add_argument("--periodic", action="store_true", help="compare periodic production energies and forces on multiple frames")
     parity.add_argument("-o", "--output-dir", type=Path)
     parity.add_argument("--gmx", type=Path, help="override the project GROMACS executable")
     parity.add_argument("--pmemd", type=Path, help="override the Amber 26 PMEMD or Sander executable")
     parity.add_argument("--json", action="store_true")
     parity.set_defaults(action=_energy_parity)
 
-    trajectory = actions.add_parser("trajectory-qc", help="check production trajectory and thermodynamics")
-    trajectory.add_argument("run_dir", type=Path, help="simulation directory from build or simulate")
+    trajectory = actions.add_parser("trajectory-qc", help="verify production and estimate observable sampling precision")
+    trajectory.add_argument("run_dir", type=Path, nargs="+", metavar="RUN",
+                            help="simulation directory, or several independently seeded replicates")
     trajectory.add_argument("--gmx", type=Path, help="override the project GROMACS executable")
     trajectory.add_argument("--json", action="store_true")
     trajectory.set_defaults(action=_trajectory_qc)
@@ -1008,8 +1138,50 @@ def main(argv: list[str] | None = None) -> int:
         print(_build_text(result))
     elif args.command == "simulate" and not args.json:
         print(_simulation_text(result))
+    elif args.command == "config" and not args.json:
+        from .external_tools import tool_report_text
+
+        print(tool_report_text(result))
+    elif args.command == "doctor" and not args.json:
+        from .doctor import report_text
+
+        print(report_text(result))
+    elif args.command == "models" and not args.json:
+        for model in result["models"]:
+            print(f"{model['family']:<6} {model['status']}  {model.get('encoder', model['checkpoint'])}")
+            for file in model["missing"] + model["changed"]:
+                print(f"       {file}")
+    elif args.command == "repair-gaps" and not args.json:
+        print(f"Status       {result['status']}")
+        print(f"Modeled      {result['modeled_gaps']} gap(s), {result['added_atoms']} new heavy atoms")
+        print(f"Unresolved   {result['unresolved_internal_gaps']} internal gap(s)")
+        if result["unobserved_chains"]:
+            print(f"Unobserved   chains {', '.join(result['unobserved_chains'])}")
+        pending = [gap for gap in result["gaps"] if gap.get("status") != "modeled"
+                   and gap.get("reason") not in {"terminus", "entire_chain_unobserved"}]
+        for gap in pending[:3]:
+            location = f"{gap['label_asym_id']}:{gap['first_label_seq_id']}-{gap['last_label_seq_id']}"
+            reason = gap.get("reason", gap.get("status", "unresolved")).replace("_", " ")
+            print(f"Pending      {location}  {reason}")
+        print(f"Preserved    {result['observed_rows_preserved']} deposited atom records")
+        print(f"Structure    {result['prepared']}")
+        print(f"Report       {result['report']}")
     elif args.command in {"energy-parity", "trajectory-qc"} and not args.json:
         print(f"Status       {result['status']}")
+        if args.command == "trajectory-qc":
+            if "runs" in result:
+                print(f"Replicates   {len(result['runs'])}")
+                if "observables" in result:
+                    print(f"Observables  {len(result['observables'])}")
+            else:
+                execution = result["execution"]
+                duration = f"  {execution['elapsed_ns']:g} ns" if "elapsed_ns" in execution else ""
+                print(f"Production   {execution['status']}{duration}")
+                print(f"Evidence     {result['evidence']['status']}")
+                if sampling := result.get("sampling_precision"):
+                    print(f"Sampling     {sampling['status']}")
+        for reason in result.get("reasons", []):
+            print(f"             {reason}")
         print(f"Report       {result['report']}")
     else:
         print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))

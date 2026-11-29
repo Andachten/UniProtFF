@@ -11,6 +11,8 @@ import numpy as np
 from scipy import linalg, optimize
 from scipy.spatial.distance import cdist
 
+from ..cluster_identity import cluster_binding
+from ..qm_identity import esp_identity
 from .common import (
     BOHR_TO_ANGSTROM,
     HARTREE_TO_KCAL_MOL,
@@ -201,15 +203,38 @@ def _constraints(
 
 def _esp_data(
     conformers: Sequence[dict],
+    cluster: Mapping[str, Any],
     elements: tuple[str, ...],
+    reference_positions: np.ndarray,
     scale: float,
 ) -> list[ChargeData]:
     datasets = []
+    expected_binding = cluster_binding(cluster) if conformers else None
     for conformer in conformers:
+        if conformer.get("elements") is None:
+            raise ValueError(
+                "ESP input needs ordered elements and electronic state. Use uniprotff qm or the original verified ORCA archive"
+            )
         element_order(conformer, elements, "ESP conformer")
-        positions = values(
-            conformer.get("positions_angstrom"), (len(elements), 3), "ESP positions_angstrom"
-        ) / BOHR_TO_ANGSTROM
+        charge, multiplicity = conformer.get("charge"), conformer.get("multiplicity")
+        if type(charge) is not int or type(multiplicity) is not int or multiplicity < 1:
+            raise ValueError("ESP input needs an integer charge and positive integer multiplicity")
+        if charge != cluster.get("charge") or multiplicity != cluster.get("multiplicity"):
+            raise ValueError("ESP charge or multiplicity differs from the QM cluster")
+        positions = values(conformer.get("positions_angstrom"), (len(elements), 3), "ESP positions_angstrom")
+        identity = esp_identity(elements, positions, charge, multiplicity)
+        digest = conformer.get("conformer_sha256")
+        binding = conformer.get("cluster_binding")
+        if binding is not None and binding != expected_binding:
+            raise ValueError("ESP ordered cluster binding differs from the QM cluster")
+        if (digest is not None or binding is not None) and digest != identity["conformer_sha256"]:
+            raise ValueError("ESP conformer checksum differs from its ordered geometry or electronic state")
+        if binding is None and not np.allclose(positions, reference_positions, rtol=0, atol=2e-6):
+            raise ValueError(
+                "ESP without an ordered cluster binding must match its reference geometry. "
+                "Use uniprotff qm for multiple or optimized conformers"
+            )
+        positions = positions / BOHR_TO_ANGSTROM
         grid = values(conformer.get("grid_bohr"), (None, 3), "ESP grid_bohr")
         potentials = values(conformer.get("potential_au"), (len(grid),), "ESP potential_au")
         distances = cdist(grid, positions)
@@ -217,7 +242,12 @@ def _esp_data(
             raise ValueError("ESP grid contains a point coincident with a solute atom")
         weights = positive_weights(conformer, len(grid), "ESP", "point_weights")
         datasets.append(ChargeData(1 / distances, scale * potentials, weights, "esp", {
-            "source": conformer.get("source", "supplied ORCA ESP"),
+            "source": conformer.get("source", "supplied ESP"),
+            "identity": "ordered cluster" if binding is not None else "ordered reference geometry",
+            "conformer_sha256": identity["conformer_sha256"],
+            "identity_source": conformer.get("identity_source"),
+            "charge": charge,
+            "multiplicity": multiplicity,
             "points": len(grid),
             "scale": scale,
         }))
@@ -341,7 +371,7 @@ def fit_charges(
         or (scale != 1 and not declared_calibration)
     ):
         raise ValueError("CHARMM36m needs water targets or an explicit ESP scale with calibration_source")
-    datasets = _esp_data(conformers, elements, scale)
+    datasets = _esp_data(conformers, cluster, elements, positions, scale)
     for target in water_targets:
         if not isinstance(target, Mapping):
             raise ValueError("reference water_targets must contain objects")

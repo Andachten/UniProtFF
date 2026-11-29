@@ -36,11 +36,13 @@ def _opc_reference():
     return np.asarray(particle_parameters(reference)), weights, _constraints(reference)
 
 
-def _verify_opc(topology: app.Topology, system: mm.System) -> dict:
+def _verify_opc(topology: app.Topology, system: mm.System, *, restore_charge_precision: bool = False) -> dict:
     reference, expected_weights, expected_constraints = _opc_reference()
     constrained = _constraints(system)
     particle = np.asarray(particle_parameters(system))
     waters = 0
+    water_charge_offset = 0.0
+    force = nonbonded_force(system) if restore_charge_precision else None
     for residue in topology.residues():
         if residue.name not in {"HOH", "WAT", "SOL"}:
             continue
@@ -69,8 +71,19 @@ def _verify_opc(topology: app.Topology, system: mm.System) -> dict:
             pair = tuple(sorted((ordered[first], ordered[second])))
             if pair not in constrained or not np.isclose(constrained[pair], length, rtol=0, atol=1e-6):
                 raise ValueError(f"{residue.name} {residue.id} has bond constraints different from OPC")
+        if force is not None:
+            # Amber stores charges scaled by its electrostatic conversion.
+            # Restore exact OPC charges before reporting or balancing the
+            # solute so tiny per-water errors do not accumulate in a large box.
+            for index, canonical in zip(ordered, reference[:, 0], strict=True):
+                original, sigma, epsilon = force.getParticleParameters(index)
+                water_charge_offset += float(canonical) - original.value_in_unit(unit.elementary_charge)
+                force.setParticleParameters(index, float(canonical), sigma, epsilon)
         waters += 1
-    return {"water_model": "OPC", "water_molecules": waters}
+    report = {"water_model": "OPC", "water_molecules": waters}
+    if restore_charge_precision and waters:
+        report["opc_charge_roundoff_e"] = water_charge_offset
+    return report
 
 
 def _balance_charge_roundoff(system: mm.System, topology: app.Topology, target_charge: int) -> dict:
@@ -145,7 +158,7 @@ def read_amber_opc(
         nonbondedCutoff=cutoff_nm * unit.nanometer, rigidWater=True, flexibleConstraints=True,
     )
     zero_torsions = _normalize_zero_torsions(system)
-    water = _verify_opc(topology, system)
+    water = _verify_opc(topology, system, restore_charge_precision=target_charge is not None)
     charge_roundoff = _balance_charge_roundoff(system, topology, target_charge) if target_charge is not None else {}
     model = app.Modeller(topology, coordinate.positions)
     model.delete([pair for pair in topology.bonds() if any(system.isVirtualSite(atom.index) for atom in pair)])
@@ -168,3 +181,13 @@ def read_amber_opc(
         model.topology, system, model.positions, structure, "amber19sb", types,
         residue_names, atoms, {}, [], provenance, [],
     )
+
+
+def prepare_native_cmap_export(ir: TopologyIR) -> None:
+    """Give native Amber CMAP sites unambiguous GROMACS atom-type contexts."""
+    contextual_types = ir.reference_types.copy()
+    for term in ir.structure.cmaps:
+        for index in range(1, 6):
+            atom = getattr(term, f"atom{index}")
+            contextual_types[atom.idx] = f"{atom.type}:{atom.residue.idx}"
+    ir.structure = parmed_structure(ir.topology, ir.system, ir.positions, contextual_types, set())

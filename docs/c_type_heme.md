@@ -18,7 +18,7 @@ AmberTools 26 随附的 Guberman-Pfeffer 还原态 `Guberman_Reduced_HisHisLigat
 
 用两个独立坐标帧核对 10 ns 生产实际使用的 GROMACS TPR，3,616 项非零原生 1–4 相互作用的总能量相符。LJ 和静电两项的最大绝对差分别为 0.00098 和 0.01743 kJ/mol。核对脚本 `audit_2ldo_pairs.py --production-tpr` 和结果 `ff19sb/production-14-audit/report.json` 与案例一同保存。
 
-同一干态坐标的角能在 OpenMM、GROMACS 和 Amber 26 PMEMD 中分别为 2533.0093、2533.0000、2539.9420 kJ/mol。隔离 Fe 为中心的 45 个角重算，PMEMD 将接近线性的角的余弦限制在 ±0.999，按这一规则重算可解释实测差值 6.9327 kJ/mol。三引擎对照中的角能和总能量门槛仍记录为未通过。GROMACS 生产采用发布参数定义的谐和角势，与 OpenMM 的角能计算一致。 [三引擎原报告](../runs/proposal-p0-9xEHbE/2ldo-cli-dry/energy-parity/energy-parity.json)
+同一干态坐标的角能在 OpenMM、GROMACS 和 Amber 26 PMEMD 中分别为 2533.0093、2533.0000、2539.9420 kJ/mol。隔离 Fe 为中心的 45 个角重算，PMEMD 将接近线性的角的余弦限制在 ±0.999，按这一规则重算可解释实测差值 6.9327 kJ/mol。三引擎对照中的角能和总能量门槛仍记录为未通过。GROMACS 生产采用发布参数定义的谐和角势，与 OpenMM 的角能计算一致。 对应的三引擎报告由 \`energy-parity\` 写到运行工作区。
 
 ## 10 ns 生产验证
 

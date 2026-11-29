@@ -10,3 +10,5 @@ build/
 dist/
 /runlogs/
 /fort.*
+/uniprotff-config.json
+/uniprotff-config.lock

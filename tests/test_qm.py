@@ -2,7 +2,6 @@
 
 import json
 import os
-import shutil
 import subprocess
 import tempfile
 import unittest
@@ -82,6 +81,10 @@ class OrcaArtifactTests(unittest.TestCase):
         result = run_job(esp, self.orca, timeout=60)
         data = json.loads((esp / result["artifacts"]["esp.json"]).read_text())
         self.assertEqual(len(data["positions_angstrom"]), 3)
+        self.assertEqual(data["elements"], ["O", "H", "H"])
+        self.assertEqual((data["charge"], data["multiplicity"]), (0, 1))
+        self.assertEqual(len(data["conformer_sha256"]), 64)
+        self.assertTrue(run_job(esp, self.orca, timeout=60)["reused"])
         self.assertGreater(len(data["grid_bohr"]), 100)
         self.assertEqual(len(data["grid_bohr"]), len(data["potential_au"]))
         self.assertGreater(max(data["potential_au"]), min(data["potential_au"]))
@@ -207,16 +210,12 @@ class OrcaArtifactTests(unittest.TestCase):
         self.assertEqual(result["rejected_conformers"][0]["id"], "0001")
 
     def test_frequency_recovers_from_converged_optimization(self):
-        atoms = load_xyz(self.water)
-        optimization = self.root / "opt"
-        prepare_job(optimization, atoms, self.water, OrcaSettings(0, 1, "HF", "STO-3G", "opt"))
-        run_job(optimization, self.orca, timeout=60)
         combined = self.root / "combined"
-        prepare_job(combined, atoms, self.water, OrcaSettings(0, 1, "HF", "STO-3G", "opt-freq"))
-        prior = combined / "attempts" / "0001"
-        prior.mkdir(parents=True)
-        for name in ("job.xyz", "job.out"):
-            shutil.copyfile(optimization / "attempts" / "0001" / name, prior / name)
+        settings = OrcaSettings(0, 1, "HF", "STO-3G", "opt-freq")
+        prepare_job(combined, load_xyz(self.water), self.water, settings)
+        with patch("uniprotff.orca._collect", side_effect=RuntimeError("interrupted before result collection")):
+            with self.assertRaisesRegex(RuntimeError, "interrupted before result collection"):
+                run_job(combined, self.orca, timeout=60)
         result = run_job(combined, self.orca, timeout=60)
         self.assertEqual(result["optimized_geometry_checkpoint"], "attempts/0001/job.xyz")
         self.assertEqual(result["attempt"], "0002")

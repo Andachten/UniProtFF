@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import fcntl
 import math
 import subprocess
 import tempfile
@@ -12,11 +11,19 @@ from pathlib import Path
 import numpy as np
 
 from . import simulation
-from .storage import digest_file, read_json, write_json
+from .production_evidence import (
+    finish_trajectory_qc, inspect_artifacts, locate_exports, summarize_evidence,
+    trajectory_report, valid_digest, write_production_status,
+)
+from .storage import artifact_lock, digest_file, read_json
 
 
 THERMO_UNITS = {"Potential": "kJ/mol", "Temperature": "K", "Pressure": "bar", "Density": "kg/m^3"}
-SOURCE_ARTIFACTS = ("prod.tpr", "prod.xtc", "prod.edr", "prod.cpt", "prod.log", "plan.json")
+SOURCE_ARTIFACTS = ("prod.tpr", "prod.xtc", "prod.edr", "prod.cpt", "prod.log")
+LEGACY_HASH_KEYS = {
+    "prod.xtc": "trajectory_sha256", "prod.cpt": "checkpoint_sha256",
+    "prod.edr": "energy_sha256", "prod.tpr": "topology_sha256",
+}
 ROUTINE_BOND = "intra_residue_covalent"
 SPECIAL_BONDS = ("inter_residue_covalent", "bonded_coordination", "nonbonded_coordination")
 SELECTION_SIZE = 48
@@ -221,10 +228,14 @@ def _geometry(
 ) -> tuple[dict, list[str]]:
     topology = read_json(mapping)
     atoms = topology.get("atoms", [])
-    if topology.get("atom_index_base") != 0 or not atoms or any(atom.get("index") != i for i, atom in enumerate(atoms)):
-        return {"status": "unavailable", "reason": "topology export has no contiguous zero-based atom map"}, []
-    if any("atomic_number" not in atom or "residue" not in atom for atom in atoms):
-        return {"status": "unavailable", "reason": "topology atom map lacks elements or residue membership"}, []
+    if (
+        topology.get("atom_index_base") != 0 or not isinstance(atoms, list) or not atoms
+        or any(not isinstance(atom, dict) or type(atom.get("index")) is not int or atom["index"] != i
+               for i, atom in enumerate(atoms))
+    ):
+        raise ValueError("topology export has no contiguous zero-based atom map")
+    if any(type(atom.get("atomic_number")) is not int or "residue" not in atom for atom in atoms):
+        raise ValueError("topology atom map lacks elements or residue membership")
     if duration.get("trajectory_atoms") is not None and len(atoms) != duration["trajectory_atoms"]:
         raise ValueError("trajectory particle count does not match the topology atom map")
     measurements = _measurements(topology)
@@ -268,35 +279,44 @@ def _geometry(
     }, issues
 
 
-def _input_integrity(plan: dict, directory: Path) -> tuple[dict, Path | None, list[str]]:
-    missing, changed = [], []
-    location = plan.get("exports")
-    if not location:
-        return {"status": "unavailable", "reason": "production plan has no exported-input location"}, None, []
-    exports = Path(location)
-    if not exports.is_absolute():
-        candidate = directory / exports
-        exports = candidate if candidate.is_dir() else exports.resolve()
-    expected = plan.get("inputs_sha256", {})
-    for name, digest in expected.items():
-        source = exports / name
-        if not source.is_file():
-            missing.append(name)
-        elif digest_file(source) != digest:
-            changed.append(name)
-    export_report = exports / "export-report.json"
+def _input_integrity(plan: dict, directory: Path, exports: Path | None = None) -> tuple[dict, Path]:
+    exports = exports if exports is not None else locate_exports(directory, plan.get("exports"))
     mapping = exports / "topology-ir.json"
-    if export_report.is_file() and mapping.is_file():
-        declared = read_json(export_report).get("artifact_sha256", {}).get(mapping.name)
-        if declared and digest_file(mapping) != declared:
-            changed.append(mapping.name)
-    issues = [f"production inputs changed after export or planning: {', '.join(sorted(changed))}"] if changed else []
-    checked_count = len(expected) - len(missing) - len(set(changed) & expected.keys())
-    return {
-        "status": "failed" if changed else "partial" if missing or not expected else "verified",
-        "exports": str(exports), "matching_files": checked_count, "missing_files": sorted(missing),
-        "changed_files": sorted(changed),
-    }, mapping if mapping.is_file() and not changed else None, issues
+    expected = plan.get("inputs_sha256")
+    if (
+        not isinstance(expected, dict) or not {"system.top", "system.gro", "system.itp"} <= expected.keys()
+        or not all(Path(name).name == name and valid_digest(value) for name, value in expected.items())
+    ):
+        return {"status": "incomplete", "reason": "production plan lacks valid exported-input SHA-256 values"}, mapping
+    recorded = plan.get("topology_ir_sha256")
+    if recorded is None and (export_report := exports / "export-report.json").is_file():
+        export_hashes = read_json(export_report).get("artifact_sha256", {})
+        if isinstance(export_hashes, dict):
+            recorded = export_hashes.get(mapping.name)
+    names = {*expected, mapping.name}
+    hashes = {**expected, **({mapping.name: recorded} if valid_digest(recorded) else {})}
+    result = inspect_artifacts(exports, names, hashes)
+    if not valid_digest(recorded):
+        if result["status"] == "verified":
+            result["status"] = "incomplete"
+        result["reason"] = "the production plan or export report must record the topology atom map SHA-256"
+    return result, mapping
+
+
+def _previous_hashes(verification: Path) -> dict:
+    if not verification.exists():
+        return {}
+    record = read_json(verification)
+    if "recorded_production_sha256" in record:
+        hashes = record["recorded_production_sha256"]
+    else:
+        hashes = {name: record[key] for name, key in LEGACY_HASH_KEYS.items() if record.get(key) is not None}
+        if not {"prod.xtc", "prod.cpt"} <= hashes.keys():
+            raise ValueError(f"prior verification lacks trajectory or checkpoint SHA-256: {verification}")
+    if not isinstance(hashes, dict) or not all(name in SOURCE_ARTIFACTS and valid_digest(value)
+                                               for name, value in hashes.items()):
+        raise ValueError(f"invalid production SHA-256 values in {verification}")
+    return hashes
 
 
 def _production_setup(plan: dict) -> tuple[dict, int, int, float]:
@@ -306,7 +326,7 @@ def _production_setup(plan: dict) -> tuple[dict, int, int, float]:
     dt = float(prod.get("dt", simulation.DT_PS))
     target = float(plan.get("target_production_ns", steps * dt / 1000))
     if (
-        steps < 1 or stride < 1 or not math.isfinite(dt) or dt <= 0
+        steps < 1 or stride < 1 or int(prod["nstenergy"]) < 1 or not math.isfinite(dt) or dt <= 0
         or not math.isclose(steps * dt, target * 1000, rel_tol=0, abs_tol=1e-4)
         or float(prod.get("tinit", 0)) != 0 or int(prod.get("init-step", 0)) != 0
     ):
@@ -314,76 +334,104 @@ def _production_setup(plan: dict) -> tuple[dict, int, int, float]:
     return prod, steps, stride, dt
 
 
-def _run_trajectory_qc(directory: Path, gmx: Path, verification: dict | None = None) -> dict:
-    path = directory / "trajectory-qc.json"
+def _run_trajectory_qc(
+    directory: Path, gmx: Path | None, *, exports: Path | None = None, during_simulate: bool = False,
+) -> tuple[dict, dict, dict | None]:
+    report = trajectory_report(directory, "GROMACS")
     work = Path(tempfile.mkdtemp(prefix="trajectory-qc-", dir=directory))
-    report = {
-        "schema_version": 1, "passed": False, "status": "blocked", "report": str(path),
-        "run": str(directory), "native_artifacts": str(work), "checks": {}, "reasons": [],
-        "geometry": {"status": "unavailable"}, "thermodynamics": {},
-    }
-    issues = report["reasons"]
+    report.update(native_artifacts=str(work), geometry={"status": "unavailable"}, thermodynamics={})
+    verification = directory / "verification.json"
+    duration, issues = {}, []
+    recorded = None
+    groups = {"plan": {"status": "incomplete"}, "export_inputs": {"status": "incomplete"},
+              "production_artifacts": {"status": "incomplete"}, "verification_record": {"status": "verified"}}
+    checked = False
+    errors = (OSError, RuntimeError, ValueError, TypeError, KeyError, subprocess.SubprocessError)
     try:
         plan = read_json(directory / "plan.json")
+        prod, steps, stride, dt = _production_setup(plan)
+        groups["plan"]["status"] = "verified"
+        requested_ns = steps * dt / 1000
+        report["execution"]["requested_ns"] = requested_ns
+        try:
+            recorded = _previous_hashes(verification)
+        except errors as exc:
+            groups["verification_record"] = {"status": "incomplete", "reason": str(exc)}
+        native = inspect_artifacts(directory, SOURCE_ARTIFACTS, recorded)
+        groups["production_artifacts"] = native
+        report["source_sha256"] = {**native["sha256"], "plan.json": digest_file(directory / "plan.json")}
+        try:
+            groups["export_inputs"], mapping = _input_integrity(plan, directory, exports)
+        except errors as exc:
+            groups["export_inputs"] = {"status": "incomplete", "reason": str(exc)}
+        gmx = gmx if during_simulate else simulation.gromacs_executable(gmx)
         version_path = work / "gmx-version.log"
         version_path.write_text(simulation.gromacs_version(gmx))
-        report["engine"] = {"executable": str(gmx), "version": "2026.4", "version_log": str(version_path)}
-        prod, steps, stride, dt = _production_setup(plan)
-        integrity, mapping, source_issues = _input_integrity(plan, directory)
-        report["checks"]["export_inputs"] = integrity
-        issues.extend(source_issues)
-        if verification is None:
-            duration = simulation.production_report(gmx, directory, steps, stride, dt=dt, evidence_dir=work)
-            thermo = work / "thermo.xvg"
-        else:
-            duration = verification
-            thermo = directory / "thermo.xvg"
-        verification_path = directory / "verification.json"
-        previous = read_json(verification_path) if verification_path.is_file() else {}
-        fields = ("trajectory_sha256", "checkpoint_sha256", "energy_sha256", "topology_sha256")
-        changed = [key for key in fields if previous.get(key) and previous[key] != duration.get(key)]
-        if changed:
-            issues.append("production artifacts changed after verification: " + ", ".join(changed))
-        report["checks"]["production_artifacts"] = {
-            "status": "failed" if changed else "verified", "elapsed_ns": duration["elapsed_ns"],
-            "ten_ns_verified": bool(duration["elapsed_ns"] >= 10.0 and not changed),
-            "frames": duration["trajectory_frames"], "first_time_ps": duration["first_time_ps"],
-            "last_time_ps": duration["last_time_ps"], "trajectory_stride_steps": stride,
-            "periodic_box_frames": duration.get("box_frames"), "trajectory_atoms": duration.get("trajectory_atoms"),
-            "previous_verification": str(verification_path) if previous else None,
-        }
-        digests = dict(zip(("prod.xtc", "prod.cpt", "prod.edr", "prod.tpr"),
-                           (duration.get(key) for key in fields), strict=True))
-        for name in SOURCE_ARTIFACTS:
-            if digests.get(name) is None and (source := directory / name).is_file():
-                digests[name] = digest_file(source)
-        report["source_sha256"] = digests
-        prod_log = directory / "prod.log"
-        if prod_log.is_file():
+        report["engine_details"] = {"executable": str(gmx), "version": "2026.4", "version_log": str(version_path)}
+        state = simulation.checkpoint(gmx, directory / "prod.cpt") if "prod.cpt" in native["sha256"] else None
+        if state is not None:
+            step, time = state
+            elapsed = time / 1000
+            complete = step == steps and abs(time - steps * dt) <= 1e-4
+            report["execution"].update(
+                status="completed" if complete else "incomplete", elapsed_ns=elapsed,
+                checkpoint_step=step, checkpoint_time_ps=time,
+            )
+            duration = {"steps": steps, "dt_ps": dt, "elapsed_ns": elapsed, "elapsed_ps": time,
+                        "checkpoint_step": step, "checkpoint_time_ps": time}
+            if not complete:
+                report["reasons"].append(f"production checkpoint reached step {step} at {time:g} ps, requested {steps} steps")
+        if "prod.log" in native["sha256"]:
             try:
-                simulation.healthy_log(prod_log)
+                simulation.healthy_log(directory / "prod.log", finished=True)
+            except ValueError as exc:
+                groups["dynamics_log"] = {"status": "incomplete", "reason": str(exc)}
+                report["checks"]["dynamics_log"] = {"status": "unavailable"}
             except RuntimeError as exc:
                 issues.append(str(exc))
                 report["checks"]["dynamics_log"] = {"status": "failed"}
             else:
                 report["checks"]["dynamics_log"] = {"status": "verified"}
-        else:
-            report["checks"]["dynamics_log"] = {"status": "unavailable"}
-        summary, thermo_issues = _thermo(thermo, prod, duration["elapsed_ps"], dt)
-        report["thermodynamics"] = {**summary, "source": str(thermo)}
-        report["checks"]["thermodynamics"] = {"status": "failed" if thermo_issues else "verified"}
-        issues.extend(thermo_issues)
-        if mapping is not None:
-            temperature = summary["observables"]["Temperature"]["mean"]
-            report["geometry"], geometry_issues = _geometry(gmx, directory, work, mapping, duration, temperature)
-            issues.extend(geometry_issues)
-        else:
-            report["geometry"]["reason"] = "verified topology atom map unavailable"
-        report.update(status="failed" if issues else "passed", passed=not issues)
-    except (OSError, RuntimeError, ValueError, KeyError, subprocess.SubprocessError) as exc:
-        issues.append(str(exc))
-    write_json(path, report)
-    return report
+        if report["execution"]["status"] == "completed" and native["status"] == "verified":
+            evidence_dir = directory if during_simulate else work
+            hamiltonian = simulation.verify_production_tpr(gmx, directory, work, prod)
+            report["checks"]["production_tpr"] = {
+                "status": "verified", "scope": "native timing, sampling strides, and nonbonded settings",
+                "settings": str(work / "prod-tpr.mdp"),
+            }
+            duration = simulation.production_report(
+                gmx, directory, steps, stride, dt=dt, evidence_dir=evidence_dir,
+                checkpoint_state=state, source_sha256=native["sha256"],
+            )
+            if isinstance(hamiltonian, dict):
+                duration["nonbonded_hamiltonian"] = hamiltonian
+                report["engine_details"]["nonbonded_hamiltonian"] = hamiltonian
+            if recorded is not None:
+                recorded = native["sha256"]
+            report["checks"]["production_artifacts"] = {
+                "status": "verified", "elapsed_ns": duration["elapsed_ns"],
+                "ten_ns_verified": duration["elapsed_ns"] >= 10.0,
+                "frames": duration["trajectory_frames"], "first_time_ps": duration["first_time_ps"],
+                "last_time_ps": duration["last_time_ps"], "trajectory_stride_steps": stride,
+                "periodic_box_frames": duration["box_frames"], "trajectory_atoms": duration["trajectory_atoms"],
+                "previous_verification": str(verification) if verification.is_file() else None,
+            }
+            report["execution"]["trajectory_frames"] = duration["trajectory_frames"]
+            thermo = evidence_dir / "thermo.xvg"
+            summary, thermo_issues = _thermo(thermo, prod, duration["elapsed_ps"], dt)
+            report["thermodynamics"] = {**summary, "source": str(thermo)}
+            report["checks"]["thermodynamics"] = {"status": "failed" if thermo_issues else "verified"}
+            issues.extend(thermo_issues)
+            if groups["export_inputs"]["status"] == "verified":
+                temperature = summary["observables"]["Temperature"]["mean"]
+                report["geometry"], geometry_issues = _geometry(gmx, directory, work, mapping, duration, temperature)
+                issues.extend(geometry_issues)
+                checked = True
+    except errors as exc:
+        groups["native_validation"] = {"status": "incomplete", "reason": str(exc)}
+    summarize_evidence(report, **groups)
+    finish_trajectory_qc(directory, report, checked=checked, issues=issues)
+    return report, duration, recorded
 
 
 def run_trajectory_qc(run_dir: Path, *, gmx: Path | None = None) -> dict:
@@ -391,10 +439,21 @@ def run_trajectory_qc(run_dir: Path, *, gmx: Path | None = None) -> dict:
     directory = Path(run_dir).resolve()
     if not directory.is_dir():
         raise ValueError(f"production directory does not exist: {directory}")
-    gmx = simulation.gromacs_executable(gmx)
-    with (directory / "run.lock").open("a") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError as exc:
-            raise RuntimeError(f"a production or quality check is active in {directory}") from exc
-        return _run_trajectory_qc(directory, gmx)
+    with artifact_lock(directory / "run.lock", RuntimeError(f"a production or quality check is active in {directory}")):
+        engine = None
+        for filename in ("plan.json", "verification.json"):
+            try:
+                record = read_json(directory / filename)
+            except (OSError, ValueError):
+                continue
+            if record.get("engine") == "OpenMM" or "stages" in record:
+                engine = record.get("engine", "GROMACS")
+                break
+        if engine == "OpenMM" or (engine is None and (directory / "equilibrated.cpt").exists()):
+            from .openmm_production import _verify_openmm
+
+            report, _ = _verify_openmm(directory)
+        else:
+            report, _, _ = _run_trajectory_qc(directory, gmx)
+        write_production_status(directory, report)
+        return report

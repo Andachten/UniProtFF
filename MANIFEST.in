@@ -1,0 +1,8 @@
+include AGENTS.md
+recursive-include docs *.md *.svg
+recursive-include examples *.cif *.pdb *.toml
+recursive-include models *.json *.safetensors *.md
+graft parameters
+graft tests/data
+recursive-include scripts *.py
+global-exclude __pycache__ *.py[cod]

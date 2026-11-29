@@ -15,7 +15,7 @@ from openmm import Platform, unit
 
 from ._ncaa_geometry import REPAIRABLE_NCAA, load_ncaa_geometry, reconstruct_fragments, unobserved_ncaa
 from .storage import digest_file
-from .structures import _altloc, _category, _read_model
+from .structures import _altloc, _category, _read_model, _same_atom_identity
 
 
 _PEPTIDE_PORTS = {"CRO": ("N1", "C3")}
@@ -132,7 +132,9 @@ def _split_peptide_breaks(structure, diagnostics):
         first, second = (_address(endpoint) for endpoint in (edge.partner1, edge.partner2))
         first_n, first_c = _PEPTIDE_PORTS.get(first[2], ("N", "C"))
         second_n, second_c = _PEPTIDE_PORTS.get(second[2], ("N", "C"))
-        if (first[3], second[3]) in ((first_c, second_n), (first_n, second_c)):
+        if first[4] is None and second[4] is None and (
+            (first[3], second[3]) in ((first_c, second_n), (first_n, second_c))
+        ):
             peptide_bonds.add(frozenset((first[:3], second[:3])))
     preceding_records = {}
     residue_counts = Counter(_residue_id(chain, residue) for chain in model for residue in chain)
@@ -401,7 +403,7 @@ def _modified_atom_overlap(template, key, label, observed, positions, occupied, 
     return None
 
 
-def _repair_atoms(structure, repair, cap, diagnostics, seed):
+def _repair_atoms(structure, repair, cap, diagnostics, seed, *, allowed_residues=None):
     try:
         from pdbfixer import PDBFixer
     except ImportError as exc:
@@ -409,7 +411,8 @@ def _repair_atoms(structure, repair, cap, diagnostics, seed):
 
     terminal = _terminal_residues(structure)
     protected = _protected_atoms(structure)
-    labels = {label for _, _, a in _records(structure[0]) if (label := _altloc(a.altloc))}
+    labels = {label for chain, residue, a in _records(structure[0]) if (label := _altloc(a.altloc))
+              and (allowed_residues is None or _residue_id(chain, residue) in allowed_residues)}
     added = []
     completed = set()
     for requested in ("", *sorted(labels)):
@@ -428,7 +431,9 @@ def _repair_atoms(structure, repair, cap, diagnostics, seed):
             for residue in list(candidates):
                 chain, original, atoms, label = mapped[(residue.chain.id, residue.id)]
                 key = _residue_id(chain, original)
-                if not enabled or (requested and label != requested) or (*key, label) in completed:
+                if not enabled or (requested and label != requested) or (*key, label) in completed or (
+                    allowed_residues is not None and key not in allowed_residues
+                ):
                     del candidates[residue]
                     continue
                 if purpose == "native_free_termini" and key not in terminal:
@@ -515,18 +520,24 @@ def _recorded_orders(source):
 
 
 def _retain_unobserved_connection_endpoints(block, structure):
-    """Restore deposited atom names Gemmi omits when a site has no coordinates."""
+    """Retain declared names and alternate labels, even for sites without coordinates."""
     rows = block.find_values("_struct_conn.id")
+    if not rows:
+        return
+    loop = rows.get_loop()
     connections = {connection.name: connection for connection in structure.connections}
+    alt_tags = [f"_struct_conn.pdbx_ptnr{side}_label_alt_id" for side in (1, 2)]
+    missing = [tag for tag in alt_tags if tag not in loop.tags]
+    if missing:
+        loop.add_columns(missing, "?")
     names = [block.find_values(f"_struct_conn.ptnr{side}_label_atom_id") for side in (1, 2)]
-    labels = [block.find_values(f"_struct_conn.pdbx_ptnr{side}_label_alt_id") for side in (1, 2)]
+    labels = [block.find_values(tag) for tag in alt_tags]
     for index, identifier in enumerate(rows):
         if connection := connections.get(gemmi.cif.as_string(identifier)):
             for endpoint, name, label in zip((connection.partner1, connection.partner2), names, labels, strict=True):
                 if endpoint.atom_name and name and gemmi.cif.is_null(name[index]):
                     name[index] = gemmi.cif.quote(endpoint.atom_name)
-                if _altloc(endpoint.altloc) and label and gemmi.cif.is_null(label[index]):
-                    label[index] = gemmi.cif.quote(endpoint.altloc)
+                label[index] = gemmi.cif.quote(altloc) if (altloc := _altloc(endpoint.altloc)) else "?"
 
 
 def _write_coordinates(structure, path, order):
@@ -625,4 +636,65 @@ def prepare_structure(
         "excluded_source_atom_indices": sorted(original.keys() - {row["source"]["model_atom_index"] for row in mapped}),
         "observed_atom_mapping": mapped, "added_atoms": added, "breaks": breaks,
         "caps": [row for row in added if row["reason"] == "native_free_termini"], "diagnostics": diagnostics,
+    }
+
+
+def remap_prepared_cluster(cluster: dict, preparation: dict) -> dict:
+    """Translate observed source addresses through a one-to-one preparation map."""
+    source_hash = cluster.get("source_sha256")
+    prepared_model = preparation["prepared_model_index"]
+    if source_hash == preparation["prepared_sha256"] and cluster.get("model", prepared_model) == prepared_model:
+        return cluster
+    source_model = preparation["source_model"]
+    if (source_hash not in (None, preparation["source_sha256"])
+            or cluster.get("model", source_model) != source_model):
+        raise ValueError("cluster source structure or model differs from the input to structure preparation")
+
+    indexed = defaultdict(list)
+    named = defaultdict(list)
+    fields = ("chain", "residue", "resname", "atom")
+    for row in preparation["observed_atom_mapping"]:
+        source = row["source"]
+        indexed[source["model_atom_index"]].append(row)
+        named[tuple(source[key] for key in fields)].append(row)
+
+    atoms = []
+    qm_to_source = []
+    used = set()
+    for index, atom in enumerate(cluster["atoms"]):
+        reference = atom.get("source")
+        prepared_index = None
+        if reference:
+            if "model_atom_index" in reference:
+                rows = indexed.get(reference["model_atom_index"], ())
+            else:
+                rows = named.get(tuple(reference[key] for key in fields), ())
+            matches = [row["prepared"] for row in rows if _same_atom_identity(row["source"], reference)]
+            if len(matches) != 1:
+                raise ValueError(
+                    f"structure preparation mapped cluster source atom {index} to {len(matches)} observed atoms. "
+                    "Build the cluster from the prepared structure when a source atom is removed or copied"
+                )
+            target, = matches
+            prepared_index = target["model_atom_index"]
+            if prepared_index in used:
+                raise ValueError("prepared cluster atom mapping must be one-to-one")
+            used.add(prepared_index)
+            atom = {**atom, "source": {**target, "model": prepared_model}}
+        atoms.append(atom)
+        qm_to_source.append(prepared_index)
+
+    if any(atom.get("source") is None and atom.get("role") != "cap" for atom in atoms):
+        for group in preparation["assembly"].get("generators", ()):
+            if any(any(op["translation_angstrom"]) or op["matrix"] != [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+                   for op in group["operators"]):
+                raise ValueError("build the cluster from the prepared biological assembly to place generated atoms")
+
+    return {
+        **cluster, "atoms": atoms, "source": preparation["prepared"],
+        "source_sha256": preparation["prepared_sha256"], "model": prepared_model,
+        "atom_map": {
+            "qm_to_source": qm_to_source,
+            "source_to_qm": {str(source): index for index, source in enumerate(qm_to_source) if source is not None},
+        },
     }

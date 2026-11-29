@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import fcntl
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path
@@ -12,15 +11,18 @@ from rdkit import Chem
 from rdkit.Chem import AllChem
 
 from .cmap_workflow import (
-    cmap_geometry_quality, cmap_point_angle_error, cmap_repair_seeds, cmap_targets, prepare_cmap_scan,
+    cmap_geometry_quality, cmap_repair_seeds, cmap_targets, prepare_cmap_scan,
 )
 from .conformer_screening import ani2x_off_domain, score_ani2x
 from .electronic_state import advise_electronic_state
 from .fitting.common import HARTREE_TO_KCAL_MOL
-from .orca import MinimumNotFound, OrcaSettings, ScfNotConverged, load_xyz, prepare_job, run_job
+from .orca import (
+    MinimumNotFound, OrcaInstallation, OrcaSettings, ScfNotConverged, load_xyz, prepare_job, resolve_orca, run_job,
+)
 from .qm_artifacts import DihedralScan
+from .qm_identity import cluster_atoms
 from .slurm import SlurmOptions, SlurmPending
-from .storage import digest_file, fingerprint, read_json, write_json
+from .storage import artifact_lock, digest_file, fingerprint, read_json, write_json
 from .structures import Atom, atomic_numbers
 
 
@@ -83,7 +85,7 @@ def _compare_metal_spins(
     cluster: dict,
     options: QmWorkflowOptions,
     multiplicities: list[int],
-    executable: Path | None,
+    executable: Path | OrcaInstallation | None,
     timeout: float | None,
     retries: int,
     slurm: SlurmOptions | None,
@@ -103,6 +105,8 @@ def _compare_metal_spins(
             raise ValueError(f"spin screen cluster fingerprint differs in {screening_root}")
     else:
         write_json(source, cluster)
+    installation = None
+    software = None
     results = []
     for multiplicity in multiplicities:
         job = screening_root / f"m{multiplicity:03d}"
@@ -111,7 +115,10 @@ def _compare_metal_spins(
             prepare_job(job, atoms, source, attempt_settings)
         record = {"multiplicity": multiplicity, "job": str(job.relative_to(root))}
         try:
-            result = run_job(job, executable, timeout=timeout, retries=retries, slurm=slurm)
+            if installation is None:
+                installation = resolve_orca(executable)
+                software = installation.software()
+            result = run_job(job, installation, timeout=timeout, retries=retries, slurm=slurm)
         except SlurmPending:
             raise
         except (OSError, RuntimeError, ValueError) as exc:
@@ -139,6 +146,7 @@ def _compare_metal_spins(
     return {
         "status": "comparison_complete" if len(converged) == len(results) else "partial",
         "scope": "same geometry and total charge, vertical energies and spin diagnostics",
+        "orca_software": software,
         "method": options.method,
         "basis": options.basis,
         "scalar_relativity": settings.relativity(atomic_numbers(atoms)),
@@ -147,7 +155,7 @@ def _compare_metal_spins(
 
 
 def _check_electronic_state(
-    root: Path, cluster: dict, options: QmWorkflowOptions, executable: Path | None,
+    root: Path, cluster: dict, options: QmWorkflowOptions, executable: Path | OrcaInstallation | None,
     timeout: float | None, retries: int, slurm: SlurmOptions | None,
 ) -> dict:
     report = advise_electronic_state(cluster)
@@ -162,25 +170,6 @@ def _check_electronic_state(
             write_json(path, report)
         raise ValueError(f"Cannot establish the requested electronic state from the available evidence. See {path}")
     return report
-
-
-def cluster_atoms(cluster: dict) -> list[Atom]:
-    try:
-        return [
-            Atom(
-                atom["element"],
-                tuple(atom["position_angstrom"]),
-                {
-                    **(atom.get("source") or {}),
-                    "cluster_index": index,
-                    "role": atom.get("role", "core"),
-                    "name": atom.get("name"),
-                },
-            )
-            for index, atom in enumerate(cluster["atoms"])
-        ]
-    except (KeyError, TypeError) as exc:
-        raise ValueError("the QM workflow requires mapped cluster atoms with Cartesian coordinates") from exc
 
 
 def _apply_positions(atoms: list[Atom], geometry: list[Atom]) -> list[Atom]:
@@ -300,8 +289,10 @@ def _certify_cmap(
     geometry: list[Atom],
     settings: OrcaSettings,
     run_stage: Callable,
+    orca_version: str,
 ) -> Path:
     surface = read_json(source)
+    surface["orca_version"] = orca_version
     reference = [list(atom.position_angstrom) for atom in geometry]
     surface["reference_geometry_angstrom"] = reference
     report = cmap_geometry_quality(cluster, surface)
@@ -337,22 +328,20 @@ def _certify_cmap(
                 continue
             xyz_file = _artifact(job, result, "final.xyz")
             xyz = [list(atom.position_angstrom) for atom in load_xyz(xyz_file)]
-            angle_error = cmap_point_angle_error(specification, xyz)
             quality = cmap_geometry_quality(cluster, {
                 **surface, "phi_degrees": [point["phi_degrees"]], "psi_degrees": [point["psi_degrees"]],
                 "geometries_angstrom": [xyz],
             })
             row.update(
-                status="evaluated", angle_error_degrees=angle_error, quality=quality,
+                status="evaluated", angle_error_degrees=quality["max_angle_error_degrees"], quality=quality,
                 result_sha256=digest_file(job / "result.json"),
                 geometry=str(xyz_file.relative_to(root)), geometry_sha256=digest_file(xyz_file),
             )
-            if not np.isfinite(angle_error) or angle_error > 0.5 or quality["uncovered_points"]:
+            if quality["uncovered_points"]:
                 continue
             row_index, col_index = divmod(index, len(surface["psi_degrees"]))
             surface["qm_energies_hartree"][row_index][col_index] = result["energy_hartree"]
             surface["geometries_angstrom"][index] = xyz
-            surface["max_angle_error_degrees"] = max(surface["max_angle_error_degrees"], angle_error)
             repair.update(status="recovered", selected_seed=seed, energy_hartree=result["energy_hartree"])
             valid.append(index)
             break
@@ -366,6 +355,7 @@ def _certify_cmap(
     if final_quality["uncovered_points"]:
         raise ValueError(f"The coupled CMAP grid has unresolved chemical geometry. See {report_path}")
     surface["geometry_quality"] = final_quality
+    surface["max_angle_error_degrees"] = final_quality["max_angle_error_degrees"]
     surface["grid_quality_report"] = str(report_path.relative_to(root))
     surface["grid_quality_sha256"] = digest_file(report_path)
     verified = prefix.with_name(f"{prefix.name}-verified.json")
@@ -378,7 +368,7 @@ def _run_workflow(
     cluster: dict,
     options: QmWorkflowOptions,
     extra_conformers: Sequence[Path],
-    executable: Path | None,
+    executable: Path | OrcaInstallation | None,
     timeout: float | None,
     retries: int,
     slurm: SlurmOptions | None,
@@ -395,15 +385,24 @@ def _run_workflow(
     }
     manifest = root / "qm-plan.json"
     prepared = manifest.is_file()
+    installation = None
+    previous_software = None
     if prepared:
         previous = read_json(manifest)
+        previous_software = previous.pop("orca_software", None)
         previous["options"] = asdict(QmWorkflowOptions(**previous["options"]))
         if previous != plan or fingerprint(read_json(cluster_path)) != plan["cluster_sha256"]:
             raise ValueError("the QM workflow directory contains a different cluster or quantum plan")
-    electronic_state = _check_electronic_state(root, cluster, options, executable, timeout, retries, slurm)
+        if previous_software is not None:
+            installation = resolve_orca(executable, esp=options.esp)
+            if previous_software != installation.software(esp=options.esp):
+                raise ValueError("the QM workflow uses a different ORCA build. Choose a new output directory")
+    electronic_state = _check_electronic_state(root, cluster, options, installation or executable, timeout, retries, slurm)
+    installation = installation or resolve_orca(executable, esp=options.esp)
+    software = installation.software(esp=options.esp)
     if not prepared:
         write_json(cluster_path, cluster)
-        write_json(manifest, plan)
+        write_json(manifest, {**plan, "orca_software": software})
     atoms = cluster_atoms(cluster)
     geometries = [atoms, *(_apply_positions(atoms, load_xyz(path)) for path in extra_conformers)]
     if options.generated_conformers:
@@ -421,9 +420,13 @@ def _run_workflow(
     def run_stage(job: Path, geometry: list[Atom], task: OrcaSettings) -> tuple[Path, dict]:
         geometry_hash = fingerprint([asdict(atom) for atom in geometry])
         state = read_json(job / "job.json") if job.exists() else None
-        if state is not None and state.get("geometry_sha256") != geometry_hash:
-            # A repaired upstream stage can produce a new valid geometry at the same level.
-            job = job.with_name(f"{job.name}-{geometry_hash[:16]}")
+        if state is not None and (
+            state.get("geometry_sha256") != geometry_hash
+            or (task.task == "esp" and "cluster_binding" not in state)
+        ):
+            # Reuse the prior optimization but keep its historical ESP job intact.
+            suffix = "-bound" if task.task == "esp" else ""
+            job = job.with_name(f"{job.name}-{geometry_hash[:16]}{suffix}")
             state = read_json(job / "job.json") if job.exists() else None
         if state is None:
             prepare_job(job, geometry, cluster_path, task)
@@ -433,7 +436,7 @@ def _run_workflow(
                 stored["relativistic"] = task.relativistic
             if fingerprint(stored) != fingerprint(asdict(task)) or state.get("geometry_sha256") != geometry_hash:
                 raise ValueError(f"changed inputs for prepared stage {job}")
-        return job, run_job(job, executable, timeout=timeout, retries=retries, slurm=slurm)
+        return job, run_job(job, installation, timeout=timeout, retries=retries, slurm=slurm)
 
     initial = []
     for index, geometry in enumerate(geometries, start=1):
@@ -507,17 +510,28 @@ def _run_workflow(
     best = min(profiles, key=lambda profile: profile["energy_hartree"])
     grid_points, backbone_targets, cmap_reason = cmap_targets(cluster, options.cmap_points)
     cmap_surfaces = []
+    cmap_holdouts = {}
     if backbone_targets:
+        from .cmap_validation import run_cmap_holdout
+
         geometry = _apply_positions(atoms, load_xyz(root / best["geometry"]))
         for number, target in enumerate(backbone_targets, start=1):
             specification = prepare_cmap_scan(cluster, target, geometry, grid_points)
             task = replace(settings, task="cmap-scan", scan=specification)
             prefix = root / "conformers" / best["id"] / f"cmap-{number:03d}"
             job, result = run_stage(prefix, geometry, task)
-            verified = _certify_cmap(root, job, _artifact(job, result, "cmap.json"), cluster, geometry, settings, run_stage)
-            cmap_surfaces.append(str(verified.relative_to(root)))
+            verified = _certify_cmap(
+                root, job, _artifact(job, result, "cmap.json"), cluster, geometry, settings, run_stage, result["orca_version"],
+            )
+            independent = run_cmap_holdout(
+                root, job / "independent-holdout", cluster, read_json(verified), geometry, settings, run_stage,
+            )
+            relative = str(verified.relative_to(root))
+            cmap_surfaces.append(relative)
+            cmap_holdouts[relative] = str(independent.relative_to(root))
     report = {
         "schema_version": 1,
+        "orca_software": software,
         "relativity": relativity,
         "electronic_state": electronic_state,
         "rejected_conformers": rejected,
@@ -530,8 +544,12 @@ def _run_workflow(
         "conformers": profiles,
         "lowest_energy_conformer": best["id"],
         "cmap_surfaces": cmap_surfaces,
+        "cmap_holdouts": cmap_holdouts,
         "cmap_grid": {"points_per_axis": grid_points, "reason": cmap_reason},
     }
+    installation.software(esp=options.esp)
+    if prepared and previous_software is None:
+        write_json(manifest, {**plan, "orca_software": software})
     write_json(root / "qm-result.json", report)
     return report
 
@@ -539,7 +557,7 @@ def _run_workflow(
 def run_qm_workflow(
     cluster: dict,
     output_dir: Path,
-    executable: Path | None,
+    executable: Path | OrcaInstallation | None,
     *,
     options: QmWorkflowOptions | Mapping | None = None,
     extra_conformers: Sequence[Path] = (),
@@ -551,10 +569,6 @@ def run_qm_workflow(
         raise ValueError("unsupported cluster schema")
     root = output_dir.resolve()
     root.mkdir(parents=True, exist_ok=True)
-    with (root / "qm-workflow.lock").open("a", encoding="utf-8") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError as exc:
-            raise RuntimeError(f"a QM workflow is already running in {root}") from exc
+    with artifact_lock(root / "qm-workflow.lock", RuntimeError(f"a QM workflow is already running in {root}")):
         chosen = _workflow_options(root, cluster, options)
         return _run_workflow(root, cluster, chosen, extra_conformers, executable, timeout, retries, slurm)

@@ -2,18 +2,19 @@
 
 from __future__ import annotations
 
-import fcntl
 import math
 import os
 import re
-import shutil
 import subprocess
 from collections.abc import Callable, Mapping
 from pathlib import Path
 
 import numpy as np
 
-from .storage import digest_file, read_json, write_json
+from .external_tools import tool_path, validate_tool
+from .production_evidence import acceptance_fields, export_location, write_production_status
+from .production_hamiltonian import CHARMM_CUTOFF_NM, CHARMM_LJ_SWITCH_NM, check_periodic_cutoff
+from .storage import artifact_digests, artifact_lock, read_json, write_json
 from .topology import normalize_forcefield
 
 
@@ -26,23 +27,14 @@ TIME = re.compile(r"^\s*(?:time|t)\s*=\s*([-+0-9.eE]+)\s*$", re.MULTILINE | re.I
 FRAME = re.compile(r"(Reading|Last)\s+frame\s+(\d+)\s+time\s+([-+0-9.eE]+)", re.IGNORECASE)
 
 
-def gromacs_executable(override: Path | None = None) -> Path:
-    if override is not None:
-        path = Path(override).expanduser().absolute()
-        if path.is_file() and os.access(path, os.X_OK):
-            return path
-        raise ValueError(f"GROMACS executable not found at {path}")
-    for root in (Path.cwd(), Path(__file__).resolve().parents[2]):
-        path = root / ".local/gromacs-2026.4/bin/gmx"
-        if path.is_file() and os.access(path, os.X_OK):
-            return path
-    if path := shutil.which("gmx"):
-        return Path(path).absolute()
-    raise ValueError("GROMACS executable gmx not found")
+def gromacs_executable(override: Path | None = None, *, gpu: bool = False) -> Path:
+    path = tool_path("gromacs", override, gpu=gpu)
+    validate_tool("gromacs", path)
+    return path
 
 
 def gromacs_version(gmx: Path) -> str:
-    version = subprocess.check_output([str(gmx), "--version"], text=True, stderr=subprocess.STDOUT)
+    version = subprocess.check_output([str(gmx), "--version"], text=True, stderr=subprocess.STDOUT, timeout=15)
     if not re.search(r"GROMACS version:\s+2026\.4(?:\s|$)", version):
         raise ValueError(f"expected GROMACS 2026.4 at {gmx}")
     return version
@@ -76,7 +68,7 @@ def checkpoint(gmx: Path, file: Path) -> tuple[int, float] | None:
 
 def settings(family: str, steps: dict[str, int], seed: int) -> dict[str, dict]:
     charmm = family == "charmm36m"
-    cutoff = 1.2 if charmm else 1.0
+    cutoff = CHARMM_CUTOFF_NM if charmm else 1.0
     common = {
         "cutoff-scheme": "Verlet", "pbc": "xyz", "nstlist": 20,
         "coulombtype": "PME", "rcoulomb": cutoff, "fourierspacing": 0.12,
@@ -86,7 +78,7 @@ def settings(family: str, steps: dict[str, int], seed: int) -> dict[str, dict]:
         "DispCorr": "no" if charmm else "EnerPres",
     }
     if charmm:
-        common["rvdw-switch"] = 1.0
+        common["rvdw-switch"] = CHARMM_LJ_SWITCH_NM
     em = {
         **common, "integrator": "steep", "nsteps": 5_000, "emtol": 500, "emstep": 0.001,
         "constraints": "none", "nstlog": 100, "nstenergy": 100,
@@ -120,19 +112,15 @@ def check_box(gro: Path, cutoff: float) -> None:
                               [sizes[7], sizes[8], sizes[2]]])
     else:
         raise ValueError(f"invalid GROMACS periodic box in {gro}")
-    volume = abs(float(np.linalg.det(vectors)))
-    heights = [volume / np.linalg.norm(np.cross(vectors[i - 1], vectors[i - 2])) for i in range(3)]
-    if not np.isfinite(heights).all() or min(heights) <= 2 * cutoff:
-        raise ValueError(
-            f"minimum periodic box height {min(heights):.4g} nm is too small for {cutoff} nm cutoff. "
-            "Use the default solvated build or increase build --padding."
-        )
+    check_periodic_cutoff(vectors, cutoff)
 
 
-def healthy_log(log: Path) -> None:
+def healthy_log(log: Path, *, finished: bool = False) -> None:
     text = log.read_text(errors="replace")
     if re.search(r"LINCS WARNING|fatal error|settle.*could not|constraint failure", text, re.IGNORECASE):
         raise RuntimeError(f"constraint or fatal error recorded in {log}")
+    if finished and "Finished mdrun" not in text:
+        raise ValueError(f"production dynamics log lacks a finished mdrun record: {log}")
 
 
 def runtime(gpu: int | None, threads: int) -> list[str]:
@@ -174,7 +162,8 @@ def run_phase(
         if state and state[0] == steps and gro.is_file():
             if abs(state[1] - steps * DT_PS) > 1e-4:
                 raise ValueError(f"checkpoint time {state[1]} ps is inconsistent with the {phase} plan")
-            healthy_log(log)
+            if phase != "prod":
+                healthy_log(log)
             return state
         if state and not 0 <= state[0] <= steps:
             raise ValueError(f"checkpoint step {state[0]} is outside {phase} plan")
@@ -182,7 +171,8 @@ def run_phase(
     if cpt.is_file():
         args.extend(("-cpi", cpt.name, "-append"))
     command(gmx, args, directory, directory / f"{phase}-driver.log", env=env)
-    healthy_log(log)
+    if phase != "prod":
+        healthy_log(log)
     if not gro.is_file():
         raise RuntimeError(f"phase {phase} has no final coordinates")
     if phase == "em":
@@ -193,18 +183,65 @@ def run_phase(
     return state
 
 
+def read_tpr_parameters(gmx: Path, tpr: Path, mdp: Path, log: Path) -> dict:
+    with log.open("w") as output:
+        subprocess.run(
+            [str(gmx), "dump", "-s", str(tpr), "-om", str(mdp)],
+            cwd=tpr.parent, stdout=subprocess.DEVNULL, stderr=output, check=True,
+        )
+    return {key.strip().lower(): value.partition(";")[0].strip()
+            for line in mdp.read_text().splitlines()
+            if "=" in line and not line.lstrip().startswith(";")
+            for key, _, value in [line.partition("=")]}
+
+
+def verify_production_tpr(gmx: Path, directory: Path, evidence: Path, settings: dict) -> dict:
+    fields = read_tpr_parameters(gmx, directory / "prod.tpr", evidence / "prod-tpr.mdp", evidence / "prod-tpr-check.log")
+    timing = ("nsteps", "nstenergy", "nstxout-compressed", "dt", "tinit", "init-step")
+    numeric = ("rcoulomb", "rvdw", "rvdw-switch", "ewald-rtol", "fourierspacing", "pme-order")
+    for name in (*timing, *(name for name in numeric if name in settings)):
+        default = DT_PS if name == "dt" else 0
+        if name not in fields or not math.isclose(float(fields[name]), float(settings.get(name, default)),
+                                                   rel_tol=0, abs_tol=1e-12):
+            raise ValueError(f"production TPR {name} disagrees with plan.json")
+    for native, planned in (("coulombtype", "coulombtype"), ("vdw-type", "vdwtype"),
+                            ("vdw-modifier", "vdw-modifier"), ("dispcorr", "DispCorr")):
+        if planned in settings and fields.get(native, "").casefold() != str(settings[planned]).casefold():
+            raise ValueError(f"production TPR {native} disagrees with plan.json")
+    return gromacs_nonbonded_settings(fields)
+
+
+def gromacs_nonbonded_settings(fields: dict) -> dict:
+    return {
+        "source": "native GROMACS TPR",
+        "electrostatics": {
+            "method": fields["coulombtype"], "modifier": fields["coulomb-modifier"],
+            "cutoff_nm": float(fields["rcoulomb"]), "ewald_rtol": float(fields["ewald-rtol"]),
+            "pme_order": int(fields["pme-order"]), "fourier_spacing_nm": float(fields["fourierspacing"]),
+            "pme_grid": [int(fields[f"fourier-n{axis}"]) for axis in "xyz"],
+        },
+        "van_der_waals": {
+            "method": fields["vdw-type"], "modifier": fields["vdw-modifier"],
+            "cutoff_nm": float(fields["rvdw"]), "switch_nm": float(fields["rvdw-switch"]) or None,
+            "dispersion_correction": fields["dispcorr"].casefold() != "no",
+            "dispersion_correction_mode": fields["dispcorr"],
+        },
+    }
+
+
 def production_report(
     gmx: Path, directory: Path, steps: int, stride: int, *,
     dt: float = DT_PS, evidence_dir: Path | None = None,
+    checkpoint_state: tuple[int, float] | None = None, source_sha256: dict | None = None,
 ) -> dict:
     evidence = directory if evidence_dir is None else evidence_dir
     expected_ps = steps * dt
-    state = checkpoint(gmx, directory / "prod.cpt")
+    state = checkpoint_state if checkpoint_state is not None else checkpoint(gmx, directory / "prod.cpt")
     if state is None or state[0] != steps or abs(state[1] - expected_ps) > 1e-4:
         raise ValueError(f"production checkpoint does not certify {expected_ps} ps: {state}")
     trajectory, energy = directory / "prod.xtc", directory / "prod.edr"
-    if not trajectory.is_file() or not energy.is_file():
-        raise ValueError("production trajectory and energy files are both required")
+    if source_sha256 is None:
+        source_sha256 = artifact_digests(directory, ("prod.xtc", "prod.edr", "prod.cpt", "prod.tpr"))
     result = subprocess.run([str(gmx), "check", "-f", str(trajectory)], cwd=directory, text=True,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=True)
     (evidence / "prod-trajectory-check.log").write_text(result.stdout)
@@ -222,6 +259,9 @@ def production_report(
         raise ValueError("trajectory does not match the production sampling schedule")
     if box_frames is None or int(box_frames[1]) != last_frame + 1:
         raise ValueError("trajectory lacks periodic box vectors in one or more frames")
+    coordinates = re.search(r"^\s*Coords\s+(\d+)", result.stdout, re.MULTILINE)
+    if coordinates is None or int(coordinates[1]) != last_frame + 1 or atom_count is None or int(atom_count[1]) < 1:
+        raise ValueError("trajectory lacks coordinates or a valid atom count")
     thermo = evidence / "thermo.xvg"
     selections = ["Potential", "Temperature", "Pressure", "Density"]
     command(gmx, ["energy", "-f", energy, "-o", thermo], evidence, evidence / "prod-energy.log",
@@ -236,11 +276,10 @@ def production_report(
         "checkpoint_step": state[0], "checkpoint_time_ps": state[1],
         "trajectory_frames": int(last.group(2)) + 1,
         "trajectory_stride_steps": stride,
-        "box_frames": int(box_frames[1]), "trajectory_atoms": int(atom_count[1]) if atom_count else None,
+        "box_frames": int(box_frames[1]), "trajectory_atoms": int(atom_count[1]),
         "first_time_ps": float(first.group(3)), "last_time_ps": float(last.group(3)),
-        "trajectory_sha256": digest_file(trajectory), "checkpoint_sha256": digest_file(directory / "prod.cpt"),
-        "energy_sha256": digest_file(energy),
-        "topology_sha256": digest_file(directory / "prod.tpr") if (directory / "prod.tpr").is_file() else None,
+        "trajectory_sha256": source_sha256["prod.xtc"], "checkpoint_sha256": source_sha256["prod.cpt"],
+        "energy_sha256": source_sha256["prod.edr"], "topology_sha256": source_sha256["prod.tpr"],
         "thermodynamic_samples": len(values),
         "thermo_mean": dict(zip(selections, values[:, 1:].mean(axis=0).tolist(), strict=True)),
     }
@@ -272,57 +311,80 @@ def run_production(
         raise ValueError("threads must be positive and the GPU index must be nonnegative")
     if seed < 0 or seed > 2**31 - 1:
         raise ValueError("seed must be a nonnegative 32-bit integer")
-    if not all((exports / name).is_file() for name in ("system.top", "system.gro")):
-        raise ValueError(f"GROMACS needs system.top and system.gro in {exports}")
+    from .trajectory_qc import _input_integrity, _run_trajectory_qc
+
     family = "ff19sb" if normalize_forcefield(family) == "amber19sb" else "charmm36m"
     version = gromacs_version(gmx)
     env = {**os.environ, "OMP_NUM_THREADS": str(threads)}
     if gpu is not None:
         env.setdefault("CUDA_DEVICE_ORDER", "PCI_BUS_ID")
         env["CUDA_VISIBLE_DEVICES"] = str(gpu)
-    steps = {"nvt": NVT_STEPS, "npt": NPT_STEPS, "prod": prod_steps}
-    stages = settings(family, steps, seed)
-    check_box(exports / "system.gro", stages["prod"]["rvdw"])
-    source = {path.name: digest_file(path) for path in sorted(exports.glob("*.itp"))}
-    source.update({name: digest_file(exports / name) for name in ("system.top", "system.gro")})
-    plan = {
-        "schema_version": 1, "family": family, "exports": str(exports), "inputs_sha256": source,
-        "stages": stages, "target_production_ns": prod_steps * DT_PS / 1000,
-    }
+    stages = settings(family, {"nvt": NVT_STEPS, "npt": NPT_STEPS, "prod": prod_steps}, seed)
+    target = prod_steps * DT_PS / 1000
     launch = runtime(gpu, threads)
     directory.mkdir(parents=True, exist_ok=True)
-    with (directory / "run.lock").open("a") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError as exc:
-            raise RuntimeError(f"a production run is already active in {directory}") from exc
-        plan_path = directory / "plan.json"
-        if plan_path.is_file() and read_json(plan_path) != plan:
-            raise ValueError(f"production inputs or duration changed. Select a new output directory instead of {directory}")
-        write_json(plan_path, plan)
-        (directory / "engine-version.txt").write_text(version)
-        previous = None
+    with artifact_lock(directory / "run.lock", RuntimeError(f"a production run is already active in {directory}")):
+        plan_path, verification = directory / "plan.json", directory / "verification.json"
+        location = export_location(exports, directory)
+        plan = {"schema_version": 1, "family": family, "stages": stages, "target_production_ns": target}
+        resumable = False
+        if plan_path.is_file():
+            try:
+                previous_plan = read_json(plan_path)
+            except (OSError, ValueError):
+                pass
+            else:
+                if any(previous_plan.get(key) != value for key, value in plan.items()):
+                    raise ValueError(f"production inputs or duration changed. Select a new output directory instead of {directory}")
+                plan = previous_plan
+                resumable = True
+        elif not verification.exists() and not any((directory / f"{stage}.tpr").exists() for stage in stages) and not (
+            directory / "prod.cpt"
+        ).exists():
+            names = {"system.top", "system.gro", "system.itp", *(path.name for path in exports.glob("*.itp"))}
+            plan["inputs_sha256"] = artifact_digests(exports, names)
+            plan["exports"] = location
+            write_json(plan_path, plan)
+            resumable = True
         status_path = directory / "status.json"
-        state = {"schema_version": 1, "pid": os.getpid(), "gpu": gpu, "threads": threads}
+        process = {"schema_version": 1, "pid": os.getpid(), "gpu": gpu, "threads": threads}
+        phase = "prod"
         try:
-            for phase, mdp in stages.items():
-                write_json(status_path, {**state, "status": "running", "phase": phase})
-                if progress is not None:
-                    progress(phase)
-                prepare(gmx, directory, exports, phase, mdp, previous)
-                phase_launch = runtime(None, threads) if phase == "em" else launch
-                run_phase(gmx, directory, phase, mdp["nsteps"], phase_launch, env)
-                previous = phase
-            write_json(status_path, {**state, "status": "verifying", "phase": "prod"})
-            report = production_report(gmx, directory, prod_steps, stages["prod"]["nstxout-compressed"])
-            from .trajectory_qc import _run_trajectory_qc
-
-            qc = _run_trajectory_qc(directory, gmx, report)
-            report["trajectory_qc"] = {key: qc[key] for key in ("passed", "status", "report")}
-            write_json(directory / "verification.json", report)
-            write_json(status_path, {**state, "status": "completed", "phase": "prod", "elapsed_ns": report["elapsed_ns"],
-                                     "trajectory_qc": report["trajectory_qc"]})
+            # A completed checkpoint sends us straight to acceptance. Regenerating
+            # missing production files here would replace the original evidence.
+            may_integrate = resumable and not verification.exists()
+            state = checkpoint(gmx, directory / "prod.cpt") if may_integrate else None
+            final_checkpoint = state is not None and state[0] == prod_steps
+            if may_integrate and not final_checkpoint:
+                inputs, _ = _input_integrity(plan, directory, exports)
+                if inputs["status"] == "verified":
+                    plan["exports"] = location
+                    plan["topology_ir_sha256"] = inputs["sha256"]["topology-ir.json"]
+                    write_json(plan_path, plan)
+                    check_box(exports / "system.gro", stages["prod"]["rvdw"])
+                    (directory / "engine-version.txt").write_text(version)
+                    previous = None
+                    for phase, mdp in stages.items():
+                        write_json(status_path, {**process, "status": "running", "phase": phase})
+                        if progress is not None:
+                            progress(phase)
+                        prepare(gmx, directory, exports, phase, mdp, previous)
+                        phase_launch = runtime(None, threads) if phase == "em" else launch
+                        run_phase(gmx, directory, phase, mdp["nsteps"], phase_launch, env)
+                        previous = phase
+            write_json(status_path, {**process, "status": "verifying", "phase": "prod"})
+            qc, duration, recorded = _run_trajectory_qc(directory, gmx, exports=exports, during_simulate=True)
+            report = {"schema_version": 1, **duration, **acceptance_fields(qc)}
+            if recorded is not None:
+                report["recorded_production_sha256"] = recorded
+                if verification.is_file() or qc["execution"]["status"] == "completed":
+                    write_json(verification, report)
+            if qc["evidence"].get("export_inputs", {}).get("status") == "verified":
+                plan["exports"] = location
+                plan["topology_ir_sha256"] = qc["evidence"]["export_inputs"]["sha256"]["topology-ir.json"]
+                write_json(plan_path, plan)
+            write_production_status(directory, qc, **process)
         except (OSError, subprocess.SubprocessError, RuntimeError, ValueError) as exc:
-            write_json(status_path, {**state, "status": "failed", "phase": phase, "error": str(exc)})
+            write_json(status_path, {**process, "status": "failed", "phase": phase, "error": str(exc)})
             raise
         return report

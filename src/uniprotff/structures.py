@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections import Counter, defaultdict
+from collections.abc import Iterable
 from dataclasses import asdict, dataclass
 from math import isfinite
 from pathlib import Path
@@ -35,6 +36,8 @@ class Link:
     second: ResidueId | None
     second_atom: str
     symmetry: str = "Unknown"
+    first_altloc: str | None = None
+    second_altloc: str | None = None
 
     def crosses(self, residue: ResidueId) -> bool:
         return residue in (self.first, self.second) and (
@@ -71,7 +74,25 @@ def _category(residue: gemmi.Residue) -> str:
 
 
 def _altloc(value: str) -> str:
-    return value.strip("\0 ")
+    label = value.strip("\0 ")
+    return "" if label in {".", "?"} else label
+
+
+def _choose_altloc(records: Iterable[tuple[str, str, float]], preferred: str | None) -> str | None:
+    names: dict[str, set[str]] = defaultdict(set)
+    occupancy: Counter = Counter()
+    for name, label, value in records:
+        if label:
+            names[label].add(name)
+            occupancy[label] += value if isfinite(value) else 0.0
+    if preferred in names:
+        return preferred
+    return min(names, key=lambda label: (-len(names[label]), -occupancy[label], label), default=None)
+
+
+def _same_atom_identity(record: dict, expected: dict) -> bool:
+    fields = ("chain", "residue", "resname", "atom", "model", "altloc")
+    return all(record.get(key) == expected[key] for key in fields if key in expected)
 
 
 def _alternates(residue: gemmi.Residue) -> list[str]:
@@ -91,18 +112,20 @@ def _links(structure: gemmi.Structure, model: gemmi.Model) -> list[Link]:
                 ResidueId(second.chain_name, str(second.res_id.seqid), second.res_id.name),
                 second.atom_name,
                 connection.asu.name,
+                first_altloc=_altloc(first.altloc) or None,
+                second_altloc=_altloc(second.altloc) or None,
             )
         )
 
     if not structure.conect_map:
         return links
 
-    by_serial: dict[int, list[tuple[ResidueId, str]]] = defaultdict(list)
+    by_serial: dict[int, list[tuple[ResidueId, str, str | None]]] = defaultdict(list)
     for chain in model:
         for residue in chain:
             identity = _identity(chain, residue)
             for atom in residue:
-                by_serial[atom.serial].append((identity, atom.name))
+                by_serial[atom.serial].append((identity, atom.name, _altloc(atom.altloc) or None))
     bonds = {
         tuple(sorted((first, second)))
         for first, partners in structure.conect_map.items()
@@ -110,12 +133,13 @@ def _links(structure: gemmi.Structure, model: gemmi.Model) -> list[Link]:
         if first != second
     }
     for first, second in sorted(bonds):
-        first_atoms = by_serial.get(first) or [(None, str(first))]
-        second_atoms = by_serial.get(second) or [(None, str(second))]
-        for first_id, first_name in first_atoms:
-            for second_id, second_name in second_atoms:
+        first_atoms = by_serial.get(first) or [(None, str(first), None)]
+        second_atoms = by_serial.get(second) or [(None, str(second), None)]
+        for first_id, first_name, first_alt in first_atoms:
+            for second_id, second_name, second_alt in second_atoms:
                 if first_id != second_id:
-                    links.append(Link("Conect", "CONECT", first_id, first_name, second_id, second_name))
+                    links.append(Link("Conect", "CONECT", first_id, first_name, second_id, second_name,
+                                      first_altloc=first_alt, second_altloc=second_alt))
     return links
 
 
@@ -171,19 +195,22 @@ def isolate_residue(
     category = _category(residue)
     if category not in {"ligand", "water", "metal"}:
         raise ValueError(f"{identity.resname} is classified as {category}. Provide a separately prepared QM cluster")
-    for link in _links(structure, model):
-        if link.kind != "Hydrog" and link.crosses(identity):
-            raise ValueError(
-                f"{identity.resname} has an external {link.kind} connection ({link.source}). "
-                "Provide a separately prepared QM cluster with the bonded or coordinating atoms"
-            )
-
     alternates = _alternates(residue)
     if altloc is not None and altloc not in alternates:
         raise ValueError(f"altloc {altloc!r} is absent. Available labels: {', '.join(alternates) or '(none)'}")
     if altloc is None and len(alternates) > 1:
         raise ValueError(f"multiple conformers are present. Select --altloc from {', '.join(alternates)}")
     chosen = altloc or next(iter(alternates), "")
+    for link in _links(structure, model):
+        if link.kind == "Hydrog" or not link.crosses(identity):
+            continue
+        endpoints = ((link.first, link.first_altloc), (link.second, link.second_altloc))
+        if any(site == identity and label and label != chosen for site, label in endpoints):
+            continue
+        raise ValueError(
+            f"{identity.resname} has an external {link.kind} connection ({link.source}). "
+            "Provide a separately prepared QM cluster with the bonded or coordinating atoms"
+        )
     atoms = []
     names = set()
     for offset, atom in enumerate(residue, start=1):

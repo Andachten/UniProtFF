@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
-import os
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
@@ -15,6 +14,8 @@ import openmm as mm
 from openmm import app, unit
 import parmed
 
+from .external_tools import tool_path, validate_tool
+from .workspace import project_root
 from ._charmm_glycans import (
     _HISTIDINES, _ION_NAMES, _PackingNonbonded, _native_psf_system, _patches, _read_psf,
     _solute_coordinates, _solvent_records,
@@ -26,7 +27,6 @@ from ._native_charmm_residues import (
 from .storage import digest_file
 
 
-_ROOT = Path(__file__).resolve().parents[2]
 _RTF_ENTRIES = re.compile(r"(?im)^[ \t]*(?:RESI|PRES)[ \t]+(\S+)")
 _RTF_MASSES = re.compile(r"(?im)^[ \t]*MASS[ \t]+\S+[ \t]+(\S+)[^\n]*")
 _MIRROR_TYPES = {"CTD1": "CT1", "CPD1": "CP1"}
@@ -46,7 +46,7 @@ def has_native_charmm_residues(topology: app.Topology) -> bool:
 
 
 def _native_files(sites, work):
-    top = Path(os.environ.get("UNIPROTFF_CHARMM_TOPPAR", _ROOT / "downloads/forcefields/charmm-feb26/toppar"))
+    top = tool_path("charmm-toppar")
     top = top.resolve()
     selected = {}
     for site in sites:
@@ -315,11 +315,10 @@ def assemble_charmm_special(
         raise ValueError("this native CHARMM preparation requires a curated noncanonical peptide residue")
     segments, address, names, external, inferred = _peptide_segments(topology, xyz, special)
     patches = _patches(topology, (), address, names)
-    psfgen = Path(os.environ.get("UNIPROTFF_PSFGEN_PYTHON", _ROOT / ".local/psfgen-1.0.5/bin/python")).resolve()
-    if not psfgen.is_file():
-        raise ValueError(f"project-local PSFGen is missing at {psfgen}")
-    temporary_root = _ROOT / ".cache"
-    temporary_root.mkdir(exist_ok=True)
+    psfgen = tool_path("psfgen")
+    validate_tool("psfgen", psfgen)
+    temporary_root = project_root() / ".cache"
+    temporary_root.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=temporary_root, prefix="charmm-protein-") as location:
         work = Path(location)
         native, rtfs = _native_files(special, work)

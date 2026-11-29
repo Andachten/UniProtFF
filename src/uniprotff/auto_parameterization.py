@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import fcntl
 import gzip
 import os
 import re
@@ -19,14 +18,16 @@ from parmed.openmm import OpenMMParameterSet
 from parmed.parameters import ParameterSet
 from rdkit import Chem
 
+from .external_tools import tool_path
+from .workspace import project_root
 from .chemistry import analyze_structure
 from .cluster import build_cluster
 from .components import ComponentLibrary
 from .fitting.electrostatics import fit_charges
-from .orca import _orca_binary
+from .orca import resolve_orca
 from .parameters import catalog_path, find_parameters
 from .qm_workflow import QmWorkflowOptions, run_qm_workflow
-from .storage import artifact_digests, digest_file, fingerprint, read_json, write_json
+from .storage import artifact_lock, artifact_digests, digest_file, fingerprint, read_json, write_json
 
 _UNKNOWN_TEMPLATE = (
     re.compile(r"No template found for chainid <(?P<chain>.*?)> resid <(?P<id>.*?)> resname <(?P<name>.*?)>"),
@@ -63,7 +64,7 @@ def _cached_ccd(source: Path, name: str, ccd: Path | None) -> Path | None:
     definition = ComponentLibrary(source, ccd).lookup(name)
     if ccd is not None or (definition and definition.atoms) or not re.fullmatch(r"[A-Z0-9]{1,5}", name):
         return ccd
-    root = Path(__file__).resolve().parents[2] / "downloads"
+    root = project_root() / "downloads"
     archive = root / "wwpdb" / "components.cif.gz"
     if not archive.is_file():
         return None
@@ -216,8 +217,7 @@ def _rename_mol2(path: Path, positions: np.ndarray, names: list[str], charges: l
 
 
 def _amber_template(cluster: dict, work: Path) -> dict:
-    project_amber = Path(__file__).resolve().parents[2] / ".local" / "ambertools-26"
-    amber = Path(os.environ.get("UNIPROTFF_AMBERTOOLS_HOME", project_amber)).expanduser().resolve()
+    amber = tool_path("ambertools").resolve()
     if not all((amber / "bin" / binary).is_file() for binary in _AMBER_TOOLS):
         raise FileNotFoundError(f"project AmberTools 26 is required in {amber}")
     residue = cluster["residue"]["resname"]
@@ -229,8 +229,7 @@ def _amber_template(cluster: dict, work: Path) -> dict:
         raise ValueError(f"{residue} requires a parameter set matched to its elements and electronic state")
     molecule, names, neighbors = _molecule(cluster)
     work.mkdir(parents=True, exist_ok=True)
-    with (work / "parameters.lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with artifact_lock(work / "parameters.lock"):
         return _build_amber_template(cluster, work, amber, residue, molecule, names, neighbors)
 
 
@@ -239,11 +238,11 @@ def _build_amber_template(cluster, work, amber, residue, molecule, names, neighb
     qm_dir = work / "qm"
     options = QmWorkflowOptions(keep_conformers=1, scan_points=0,
                                 basis="def2-SVPD" if cluster["charge"] < 0 else "def2-SVP")
-    configured_orca = os.environ.get("UNIPROTFF_ORCA")
-    executable = _orca_binary(Path(configured_orca) if configured_orca else None)
+    installation = resolve_orca(None, esp=options.esp)
     plan = {
         "cluster_sha256": fingerprint(cluster), "implementation_sha256": digest_file(Path(__file__)),
-        "qm_options": asdict(options), "orca_executable_sha256": digest_file(executable),
+        "qm_options": asdict(options), "orca_software": installation.software(esp=options.esp),
+        "resp_input_validation": "ordered_atomic_identity",
         "ambertools": {name: digest_file(amber / "bin" / name) for name in _AMBER_TOOLS},
     }
     if manifest.is_file():
@@ -251,17 +250,39 @@ def _build_amber_template(cluster, work, amber, residue, molecule, names, neighb
         if report["plan"] == plan and all((work / path).is_file() and digest_file(work / path) == sha
                                           for path, sha in report["artifact_sha256"].items()):
             return report
-    qm = run_qm_workflow(cluster, qm_dir, executable, options=options, retries=2, timeout=1800)
+    qm = run_qm_workflow(cluster, qm_dir, installation, options=options, retries=2, timeout=1800)
     profile = next(profile for profile in qm["conformers"] if profile["id"] == qm["lowest_energy_conformer"])
     esp = read_json(qm_dir / profile["esp"])
+    _write_gaff2_template(cluster, work, amber, residue, molecule, names, neighbors, [esp])
+    report = {
+        "schema_version": 1, "plan": plan, "template": "ligand.xml",
+        "strategy": "GAFF2 with ORCA RESP", "bonded_parameters": "native GAFF2",
+        "total_charge_e": cluster["charge"], "multiplicity": cluster["multiplicity"],
+        "charge_method": f"{options.esp_method}/{options.esp_basis}",
+        "microstate_source": cluster["components"][0]["component_source"],
+        "qm": "qm/qm-result.json", "charge_fit": "resp-fit.json",
+    }
+    report["artifact_sha256"] = artifact_digests(work, [
+        "ligand.xml", "ligand.parm7", "ligand.rst7", "ligand.mol2", "ligand.frcmod",
+        "resp-fit.json", "qm/cluster.json", "qm/qm-result.json", Path("qm") / profile["esp"],
+    ])
+    write_json(manifest, report)
+    return report
+
+
+def _write_gaff2_template(cluster, work, amber, residue, molecule, names, neighbors, esp, *,
+                          equivalence_groups=None, charge_reference=None) -> None:
+    """Fit mapped ESP data and write a native Amber and OpenMM residue template."""
     atoms = cluster["atoms"]
-    ranks = defaultdict(list)
-    for index, rank in enumerate(Chem.CanonicalRankAtoms(molecule, breakTies=False)):
-        ranks[rank].append(index)
-    equivalent = [group for group in ranks.values() if len(group) > 1]
+    if equivalence_groups is None:
+        ranks = defaultdict(list)
+        for index, rank in enumerate(Chem.CanonicalRankAtoms(molecule, breakTies=False)):
+            ranks[rank].append(index)
+        equivalence_groups = [group for group in ranks.values() if len(group) > 1]
     positions = molecule.GetConformer().GetPositions()
+    reference = {**(charge_reference or {}), "equivalence_groups": equivalence_groups}
     fitted, diagnostics = fit_charges(
-        cluster, atoms, positions, neighbors, [esp], "amber19sb", {"equivalence_groups": equivalent}, {}, {},
+        cluster, atoms, positions, neighbors, esp, "amber19sb", reference, {}, {},
     )
     charges = [row["charge_e"] for row in fitted]
     if abs(sum(charges) - cluster["charge"]) > 1e-8:
@@ -288,27 +309,13 @@ def _build_amber_template(cluster, work, amber, residue, molecule, names, neighb
     model = parmed.load_file(str(work / "ligand.parm7"))
     named_atoms = {atom.name: atom for atom in model.atoms}
     if (set(named_atoms) != set(names) or len(model.residues) != 1
-            or any(named_atoms[row["name"]].element_name != row["element"] for row in atoms)
+            or any(named_atoms[name].element_name != row["element"] for name, row in zip(names, atoms, strict=True))
             or any(abs(named_atoms[name].charge - charge) > 1e-6 for name, charge in zip(names, charges, strict=True))):
         raise ValueError("the native Amber topology did not preserve the named atoms and fitted charges")
     parameters = ParameterSet.from_structure(model)
     parameters.residues[residue] = ResidueTemplate.from_residue(model.residues[0])
     mm_xml = OpenMMParameterSet.from_parameterset(parameters, unique_atom_types=True)
     mm_xml.write(str(work / "ligand.xml"), write_unused=False)
-    report = {
-        "schema_version": 1, "plan": plan, "template": "ligand.xml",
-        "strategy": "GAFF2 with ORCA RESP", "bonded_parameters": "native GAFF2",
-        "total_charge_e": cluster["charge"], "multiplicity": cluster["multiplicity"],
-        "charge_method": f"{options.esp_method}/{options.esp_basis}",
-        "microstate_source": cluster["components"][0]["component_source"],
-        "qm": "qm/qm-result.json", "charge_fit": "resp-fit.json",
-    }
-    report["artifact_sha256"] = artifact_digests(work, [
-        "ligand.xml", "ligand.parm7", "ligand.rst7", "ligand.mol2", "ligand.frcmod",
-        "resp-fit.json", "qm/cluster.json", "qm/qm-result.json", Path("qm") / profile["esp"],
-    ])
-    write_json(manifest, report)
-    return report
 
 
 def resolve_template(
@@ -346,6 +353,7 @@ def resolve_template(
         return graphs, files["template"], scope.get("template_name"), {
             **common, "strategy": "verified parameter catalog", "id": entry.id,
             "revision": entry.record["revision"], "catalog": str(path),
+            "microstates": [graph["components"][0].get("ligand_microstate") for graph in graphs],
         }
     if forcefield != "amber19sb":
         raise ValueError(f"{name} needs a verified native CHARMM/CGenFF template for this chemical state")
@@ -360,4 +368,5 @@ def resolve_template(
     generated = _amber_template(first, work)
     return graphs, (work / generated["template"],), name, {
         **common, "strategy": generated["strategy"], "record": str((work / "parameterization.json").relative_to(output_dir)),
+        "microstates": [graph["components"][0].get("ligand_microstate") for graph in graphs],
     }

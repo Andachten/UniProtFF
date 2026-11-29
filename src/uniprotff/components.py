@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import os
 from collections import defaultdict
 from dataclasses import dataclass
 from functools import lru_cache
@@ -11,6 +10,8 @@ from pathlib import Path
 import gemmi
 from rdkit import Chem
 from rdkit.Chem import rdDetermineBonds
+
+from .external_tools import select_tool
 
 
 _AMINO_ACIDS = dict(zip(
@@ -118,6 +119,12 @@ def _components_in_block(block: gemmi.cif.Block, source: str) -> dict[str, Compo
     }
 
 
+def effective_ccd_path(explicit: Path | None = None) -> Path | None:
+    """Resolve the dictionary used by structure chemistry."""
+    candidate, location = select_tool("ccd", explicit)
+    return candidate if location != "default" else None
+
+
 class ComponentLibrary:
     """Resolve an external CCD file/directory and definitions embedded in the input."""
 
@@ -129,15 +136,7 @@ class ComponentLibrary:
         if structure.name.lower().endswith((".cif", ".cif.gz", ".mmcif", ".mmcif.gz")):
             for block in gemmi.cif.read(str(structure)):
                 self._embedded.update(_components_in_block(block, f"embedded CCD:{structure.name}"))
-        if ccd_path is None:
-            configured = os.environ.get("UNIPROTFF_CCD")
-            project_cache = Path(__file__).resolve().parents[2] / "downloads" / "ccd"
-            if configured:
-                ccd_path = Path(configured)
-            elif project_cache.is_dir():
-                ccd_path = project_cache
-        if ccd_path is not None:
-            path = Path(ccd_path)
+        if (path := effective_ccd_path(ccd_path)) is not None:
             if path.is_dir():
                 self._directory = path
             else:

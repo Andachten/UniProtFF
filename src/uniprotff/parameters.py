@@ -9,6 +9,7 @@ from math import isfinite
 from pathlib import Path
 from typing import Any
 
+from .workspace import project_root, resource_path
 from .storage import digest_file, read_json
 from .topology import normalize_forcefield
 
@@ -26,11 +27,17 @@ def catalog_path(explicit: Path | None = None) -> Path:
     if configured := os.environ.get("UNIPROTFF_PARAMETER_CATALOG"):
         return Path(configured).expanduser().resolve(strict=True)
     cwd = Path.cwd()
-    for directory in (cwd, *cwd.parents, Path(__file__).resolve().parents[2]):
+    directories = (cwd, *cwd.parents)
+    if os.environ.get("UNIPROTFF_ROOT"):
+        directories = (project_root(), *directories)
+    for directory in directories:
         candidate = directory / _FILENAME
         if candidate.is_file():
             return candidate.resolve()
-    raise FileNotFoundError("find parameters/catalog.json in the project or pass --catalog PATH")
+    shipped = resource_path(_FILENAME)
+    if shipped.is_file():
+        return shipped.resolve()
+    raise FileNotFoundError("parameters/catalog.json not found. Install the UniProtFF wheel or pass --catalog PATH")
 
 
 def _number(value: object) -> bool:

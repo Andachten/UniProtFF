@@ -16,7 +16,7 @@ from rdkit import Chem
 from scipy.spatial import cKDTree
 
 from .components import ComponentLibrary, is_known_ptm, standard_parent
-from .structures import ResidueId, _altloc, _category, _identity, _read_model
+from .structures import ResidueId, _altloc, _category, _choose_altloc, _identity, _read_model
 
 
 _PERIODIC = Chem.GetPeriodicTable()
@@ -118,14 +118,8 @@ class Inventory:
 
 
 def _active_sites(records: list[Site], label: str | None) -> tuple[tuple[Site, ...], tuple[str, ...], str | None]:
-    names_by_label: dict[str, set[str]] = defaultdict(set)
-    occupancy: Counter = Counter()
-    for site in records:
-        names_by_label[site.label].add(site.name)
-        occupancy[site.label] += site.occupancy
-    alternates = tuple(sorted(names_by_label.keys() - {""}))
-    if label is None or label not in alternates:
-        label = min(alternates, key=lambda alt: (-len(names_by_label[alt]), -occupancy[alt], alt), default=None)
+    alternates = tuple(sorted({site.label for site in records if site.label}))
+    label = _choose_altloc(((site.name, site.label, site.occupancy) for site in records), label)
     selected = {}
     # A labeled copy is preferred over a shared copy of the same atom.
     for site in sorted(records, key=lambda a: (a.label != label, -a.occupancy, a.index)):
@@ -223,7 +217,8 @@ def _address(address: gemmi.AtomAddress) -> tuple[ResidueId, str, str]:
 
 
 def _annotated_links(structure: gemmi.Structure, model: gemmi.Model, residues: list[Residue],
-                     sites: dict[int, Site]) -> tuple[dict, list]:
+                     sites: dict[int, Site]) -> tuple[dict, list, set]:
+    selected_labels = {residue.identity: residue.active_altloc for residue in residues}
     by_address = defaultdict(list)
     by_serial = defaultdict(list)
     for atom in sites.values():
@@ -232,6 +227,7 @@ def _annotated_links(structure: gemmi.Structure, model: gemmi.Model, residues: l
     all_serials = {atom.serial for chain in model for residue in chain for atom in residue}
     connections = {}
     unresolved = []
+    inactive_pairs = set()
 
     for record in structure.connections:
         if record.type.name == "Hydrog":
@@ -242,7 +238,13 @@ def _annotated_links(structure: gemmi.Structure, model: gemmi.Model, residues: l
         second_active = by_address[(second_id, second_atom)]
         first_sites = [site for site in first_active if not first_alt or first_alt == site.label]
         second_sites = [site for site in second_active if not second_alt or second_alt == site.label]
-        if (first_alt and first_active and not first_sites) or (second_alt and second_active and not second_sites):
+        inactive = (
+            first_alt and first_id in selected_labels and first_alt != selected_labels[first_id]
+            or second_alt and second_id in selected_labels and second_alt != selected_labels[second_id]
+        )
+        if inactive:
+            if record.asu.name != "Different" and len(first_active) == len(second_active) == 1:
+                inactive_pairs.add(tuple(sorted((first_active[0].index, second_active[0].index))))
             continue
         category = connection_source(structure, record)
         source = f"PDB {category}" if structure.input_format == gemmi.CoorFormat.Pdb else f"mmCIF {category}"
@@ -283,7 +285,7 @@ def _annotated_links(structure: gemmi.Structure, model: gemmi.Model, residues: l
             existing = connections.get(key)
             if existing is None or (existing.source == "PDB CONECT" and link.order > existing.order):
                 connections[key] = link
-    return connections, unresolved
+    return connections, unresolved, inactive_pairs
 
 
 def _override_pair(value: list, sites: dict[int, Site]) -> tuple[int, int]:
@@ -452,7 +454,7 @@ def _inventory(path: Path, model_number: int, altloc: str | None, ccd_path: Path
     sites = {atom.index: atom for residue in residues for atom in residue.sites}
     if not sites:
         raise ValueError("the selected structure model contains no atoms")
-    connections, unresolved = _annotated_links(structure, model, residues, sites)
+    connections, unresolved, inactive_pairs = _annotated_links(structure, model, residues, sites)
     ignored = _connection_overrides(connections, sites, residues, overrides)
     for key, link in connections.items():
         if link.kind != "covalent" or link.peptide or link.order != 1.0:
@@ -460,7 +462,7 @@ def _inventory(path: Path, model_number: int, altloc: str | None, ccd_path: Path
         isopeptide = _lysine_isopeptide_pair(sites[link.first], sites[link.second], residues)
         if isopeptide is not None:
             connections[key] = replace(link, isopeptide=isopeptide)
-    candidates = _infer_links(residues, sites, connections, ignored)
+    candidates = _infer_links(residues, sites, connections, ignored | inactive_pairs)
     donors: dict[int, list[Site]] = defaultdict(list)
     for link in connections.values():
         if link.kind != "coordination":

@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-import fcntl
 import os
 import re
 import signal
+import stat
 import subprocess
 from dataclasses import asdict, dataclass, replace
 from math import isfinite
@@ -21,12 +21,15 @@ from opi.output.core import Output, PropertyResults
 from pydantic import ValidationError
 from scipy.spatial.distance import pdist
 
+from .cluster_identity import cluster_binding
+from .external_tools import tool_path, validate_tool
 from .fitting.bonded import read_orca_hessian, read_orca_normal_mode
 from .qm_artifacts import (
     CmapPoint, CmapScan, DihedralScan, build_esp_grid, read_cmap_scan, read_dihedral_scan, read_esp, write_vpot_grid,
 )
+from .qm_identity import cluster_atoms, esp_identity, qm_atom_map
 from .slurm import SlurmOptions, SlurmPending, run_slurm
-from .storage import digest_file as _digest
+from .storage import artifact_lock, digest_file as _digest
 from .storage import artifact_digests, fingerprint
 from .storage import read_json as _read_json
 from .storage import write_json as _write_json
@@ -46,15 +49,19 @@ _TASK_KEYWORDS = {
 _RELATIVISTIC_MODES = ("auto", "none", "ecp", "x2c", "dkh", "zora")
 _RELATIVISTIC_KEYWORDS = {"x2c": "X2C", "dkh": "DKH2", "zora": "ZORA"}
 _KEYWORD = re.compile(r"[A-Za-z0-9][A-Za-z0-9_+*().,-]*")
+_VERSION = re.compile(r"^\s*Program Version\s+(\S+)", re.M)
 
 
-_PROJECT_ORCA = Path(__file__).resolve().parents[2] / ".local" / "orca-6.1.1" / "orca"
 _RECOVERY_DISPLACEMENT_ANGSTROM = 0.30
 _SOFT_IMAGINARY_CM1 = -20.0
 _SCF_RECOVERY_STEPS = (("SlowConv", 300), ("TRAH", 500))
 _SCF_FAILURE = re.compile(r"(?:SCF\s+NOT CONVERGED AFTER|SCF has not converged|SCF failed to converge)", re.I)
 _SCF_SUCCESS = re.compile(r"SCF (?:IS )?CONVERGED AFTER", re.I)
 _SCF_BLOCK = re.compile(r"^%scf\n  MaxIter [0-9]+\nend\n", re.M)
+
+
+class _OrcaSoftwareChanged(ValueError):
+    """An attempt can no longer certify the software used to produce its files."""
 
 
 class ScfNotConverged(RuntimeError):
@@ -79,6 +86,7 @@ class OrcaSettings:
     element_basis: dict[str, str] | None = None
     tight_optimization: bool = False
     scf_max_iterations: int | None = None
+    ri_jcosx: bool = False
 
     def relativity(self, numbers: list[int]) -> dict:
         """Resolve the basis-dependent scalar relativistic Hamiltonian."""
@@ -213,6 +221,8 @@ def _format_input(geometry: Structure, settings: OrcaSettings, relativity: dict)
     if relativity["keyword"]:
         keywords.append(relativity["keyword"])
     keywords.append("TightSCF")
+    if settings.ri_jcosx:
+        keywords.extend(("RIJCOSX", "AutoAux", "DefGrid3"))
     if settings.tight_optimization and settings.task in ("opt", "opt-freq"):
         keywords.append("TightOpt")
     keywords.extend(_TASK_KEYWORDS[settings.task])
@@ -241,6 +251,16 @@ def prepare_job(job_dir: Path, atoms: list[Atom], source: Path, settings: OrcaSe
         multiplicity=settings.multiplicity,
     )
     input_text = _format_input(geometry, settings, relativity)
+    atom_map = qm_atom_map(atoms)
+    source_sha256 = _digest(source)
+    esp_binding = {}
+    if settings.task == "esp" and source.suffix.lower() == ".json" and all(
+        atom.source.get("cluster_index") == index for index, atom in enumerate(atoms)
+    ):
+        cluster = _read_json(source)
+        if qm_atom_map(cluster_atoms(cluster)) != atom_map or _digest(source) != source_sha256:
+            raise ValueError("the ordered ESP input atoms differ from the source cluster")
+        esp_binding["cluster_binding"] = cluster_binding(cluster)
 
     job_dir = job_dir.resolve()
     if job_dir.exists():
@@ -254,10 +274,7 @@ def prepare_job(job_dir: Path, atoms: list[Atom], source: Path, settings: OrcaSe
             {
                 "schema_version": 1,
                 "qm_index_base": 0,
-                "atoms": [
-                    {"qm_index": index, "element": atom.element, "source": atom.source}
-                    for index, atom in enumerate(atoms)
-                ],
+                "atoms": atom_map,
             },
         )
         _write_json(
@@ -265,7 +282,8 @@ def prepare_job(job_dir: Path, atoms: list[Atom], source: Path, settings: OrcaSe
             {
                 "schema_version": 1,
                 "source": str(source.resolve()),
-                "source_sha256": _digest(source),
+                "source_sha256": source_sha256,
+                **esp_binding,
                 "settings": asdict(settings),
                 "relativity": relativity,
                 "elements": elements,
@@ -278,15 +296,94 @@ def prepare_job(job_dir: Path, atoms: list[Atom], source: Path, settings: OrcaSe
 
 
 def _orca_binary(executable: Path | None) -> Path:
-    if executable is None:
-        if not _PROJECT_ORCA.is_file():
-            raise ValueError("set --orca or UNIPROTFF_ORCA to the executable path of ORCA 6.1.1 or later")
-        executable = _PROJECT_ORCA
-    binary = executable.expanduser().resolve(strict=True)
-    for program in (binary, binary.with_name("orca_2json")):
-        if not program.is_file() or not os.access(program, os.X_OK):
-            raise ValueError(f"cannot execute {program}. Use the computational chemistry ORCA installation")
-    return binary
+    binary = tool_path("orca", executable)
+    validate_tool("orca", binary)
+    return binary.resolve()
+
+
+def _orca_companion(binary: Path, name: str) -> Path:
+    return binary.with_name(name + (".exe" if binary.suffix.casefold() == ".exe" else ""))
+
+
+def _orca_environment(binary: Path) -> dict[str, str]:
+    return {**os.environ, "PATH": f"{binary.parent}{os.pathsep}{os.environ.get('PATH', '')}"}
+
+
+def _executable_stamp(path: Path) -> tuple[int, ...]:
+    try:
+        state = path.stat()
+    except FileNotFoundError as exc:
+        raise ValueError(f"ORCA executable missing at {path}") from exc
+    if not stat.S_ISREG(state.st_mode) or not os.access(path, os.X_OK):
+        raise ValueError(f"ORCA executable missing or not executable at {path}")
+    return (state.st_dev, state.st_ino, state.st_mode, state.st_size, state.st_mtime_ns, state.st_ctime_ns)
+
+
+@dataclass(frozen=True)
+class _OrcaFile:
+    name: str
+    path: Path
+    sha256: str
+    stamp: tuple[int, ...]
+
+    @classmethod
+    def read(cls, name: str, path: Path) -> _OrcaFile:
+        stamp = _executable_stamp(path)
+        digest = _digest(path)
+        if _executable_stamp(path) != stamp:
+            raise ValueError(f"ORCA executable changed while reading {path}")
+        return cls(name, path, digest, stamp)
+
+    def verify(self) -> None:
+        try:
+            matches = (
+                _executable_stamp(self.path) == self.stamp
+                or self.read(self.name, self.path).sha256 == self.sha256
+            )
+        except (OSError, ValueError) as exc:
+            raise _OrcaSoftwareChanged(f"cannot verify the selected ORCA executable {self.path}: {exc}") from exc
+        if not matches:
+            raise _OrcaSoftwareChanged(f"ORCA executable changed: {self.path}")
+
+
+@dataclass(frozen=True)
+class OrcaInstallation:
+    """The executable paths and software evidence pinned to a workflow invocation."""
+
+    executable: Path
+    version: str
+    files: tuple[_OrcaFile, ...]
+
+    def software(self, *, esp: bool = False) -> dict:
+        files = self.files if esp else self.files[:2]
+        if esp and len(files) != 3:
+            raise ValueError("the ORCA installation was resolved without orca_vpot")
+        for member in files:
+            member.verify()
+        return {"version": self.version, "sha256": {member.name: member.sha256 for member in files}}
+
+
+def resolve_orca(executable: Path | OrcaInstallation | None, *, esp: bool = False) -> OrcaInstallation:
+    if isinstance(executable, OrcaInstallation):
+        return executable
+    binary = _orca_binary(executable)
+    names = ("orca_2json", "orca_vpot") if esp else ("orca_2json",)
+    files = (
+        _OrcaFile.read("orca", binary),
+        *(_OrcaFile.read(name, _orca_companion(binary, name)) for name in names),
+    )
+    try:
+        # ORCA prints its banner before reporting that --version is not an input file.
+        with TemporaryDirectory(prefix="uniprotff-orca-") as scratch:
+            probe = subprocess.run(
+                [str(binary), "--version"], cwd=scratch, env=_orca_environment(binary),
+                stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace", timeout=15,
+            )
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise ValueError(f"could not read the ORCA version from {binary}: {exc}") from exc
+    if (version := _VERSION.search(probe.stdout)) is None:
+        raise ValueError(f"could not read the ORCA version from {binary}")
+    return OrcaInstallation(binary, version.group(1), files)
 
 
 def _execute(command: list[str], attempt: Path, name: str, timeout: float | None, env: dict[str, str]) -> None:
@@ -385,7 +482,7 @@ def _collect(
     if optimize and checkpoint is None and not output.geometry_optimization_converged():
         raise RuntimeError(f"ORCA geometry optimization did not converge. See {attempt / 'job.out'}")
 
-    _execute([str(binary.with_name("orca_2json")), "job", "-property"], attempt, "orca_2json.log", 60, env)
+    _execute([str(_orca_companion(binary, "orca_2json")), "job", "-property"], attempt, "orca_2json.log", 60, env)
     thermo_valid = _optional_thermochemistry(output)
     energy = output.get_final_energy()
     geometry = output.get_structure()
@@ -400,7 +497,7 @@ def _collect(
     files = [*_required_artifacts(task), "job.inp"]
     frequency = task in ("opt-freq", "freq")
     if task == "esp":
-        converter = binary.with_name("orca_vpot")
+        converter = _orca_companion(binary, "orca_vpot")
         grid = build_esp_grid(geometry)
         write_vpot_grid(attempt / "esp-grid.dat", grid)
         _execute(
@@ -410,7 +507,13 @@ def _collect(
             None,
             env,
         )
-        _write_json(attempt / "esp.json", read_esp(attempt / "esp-vpot.dat", geometry, grid))
+        esp = read_esp(
+            attempt / "esp-vpot.dat", geometry, grid,
+            charge=settings["charge"], multiplicity=settings["multiplicity"],
+        )
+        if "cluster_binding" in manifest:
+            esp["cluster_binding"] = manifest["cluster_binding"]
+        _write_json(attempt / "esp.json", esp)
     if task == "scan":
         specification = settings["scan"]
         scan = DihedralScan(tuple(specification["atoms"]), tuple(specification["angles_degrees"]))
@@ -436,9 +539,7 @@ def _collect(
         ir_modes = output.get_ir() or {}
     return {
         "schema_version": 1,
-        "orca_executable": str(binary),
         "orca_version": output.results_properties.calculation_status.version,
-        "job_sha256": _digest(job_dir / "job.json"),
         "attempt": attempt.name,
         "settings": settings,
         "energy_hartree": energy,
@@ -455,12 +556,16 @@ def _collect(
     }
 
 
-def _checked_result(job_dir: Path, path: Path, manifest: dict) -> dict | None:
+def _checked_result(job_dir: Path, path: Path, manifest: dict, job_digest: str, software: dict) -> dict | None:
     if not path.is_file():
         return None
     try:
         result = _read_json(path)
-        if result.get("job_sha256") != _digest(job_dir / "job.json"):
+        if (
+            result.get("job_sha256") != job_digest
+            or result.get("orca_software") != software
+            or result.get("orca_version") != software["version"]
+        ):
             return None
         artifacts = result["artifacts"]
         task = manifest["settings"]["task"]
@@ -468,18 +573,40 @@ def _checked_result(job_dir: Path, path: Path, manifest: dict) -> dict | None:
                 or not isfinite(result["energy_hartree"])):
             return None
         hashes = artifact_digests(job_dir, artifacts.values())
-        if "artifact_sha256" in result and hashes != result["artifact_sha256"]:
+        if hashes != result.get("artifact_sha256"):
             return None
+        if task == "esp":
+            esp = _read_json(job_dir / artifacts["esp.json"])
+            settings = manifest["settings"]
+            identity = esp_identity(manifest["elements"], esp["positions_angstrom"],
+                                    settings["charge"], settings["multiplicity"])
+            if any(esp.get(key) != value for key, value in identity.items()) or (
+                esp.get("cluster_binding") != manifest.get("cluster_binding")
+            ):
+                return None
         if task in ("freq", "opt-freq"):
             result["vibrations"] = _verified_vibrations(
                 job_dir / artifacts["job.hess"],
                 load_xyz(job_dir / artifacts["final.xyz"]),
                 manifest["elements"],
             )
-        result["artifact_sha256"] = hashes
         return result
     except (OSError, KeyError, TypeError, ValueError):
         return None
+
+
+def _publish_result(job_dir: Path, result: dict) -> None:
+    path = job_dir / "result.json"
+    archive = job_dir / "legacy-result.json"
+    if path.is_file() and not archive.exists():
+        try:
+            historical = _read_json(path)
+        except (OSError, ValueError):
+            pass
+        else:
+            if historical.get("orca_software") is None:
+                _write_json(archive, {**historical, "orca_software_status": "unverified_legacy"})
+    _write_json(path, result)
 
 
 def _needs_minimum(manifest: dict, result: dict) -> bool:
@@ -490,7 +617,7 @@ def _needs_minimum(manifest: dict, result: dict) -> bool:
 
 
 def _recover_stationary_point(
-    job_dir: Path, manifest: dict, stationary: dict, executable: Path | None,
+    job_dir: Path, manifest: dict, stationary: dict, installation: OrcaInstallation,
     *, timeout: float | None, retries: int, slurm: SlurmOptions | None, recover: bool,
 ) -> dict:
     attempt = job_dir / stationary["artifacts"]["job.hess"]
@@ -514,7 +641,6 @@ def _recover_stationary_point(
         ))
     atom_map = _read_json(job_dir / "atom-map.json")["atoms"]
     settings = replace(OrcaSettings(**manifest["settings"]), tight_optimization=True)
-    binary = executable or Path(stationary["orca_executable"])
     record.update(
         source_hessian=str(attempt.relative_to(job_dir)), source_hessian_sha256=_digest(attempt),
         mode=mode, maximum_atom_displacement_angstrom=_RECOVERY_DISPLACEMENT_ANGSTROM if mode else 0.0,
@@ -542,7 +668,7 @@ def _recover_stationary_point(
         _write_json(record_path, {**record, "status": "searching"})
         try:
             result = run_job(
-                branch, binary, timeout=timeout, retries=retries, slurm=slurm, _recover_minimum=False,
+                branch, installation, timeout=timeout, retries=retries, slurm=slurm, _recover_minimum=False,
             )
         except SlurmPending:
             raise
@@ -574,7 +700,7 @@ def _recover_stationary_point(
         "minimum_recovery": str(record_path.relative_to(job_dir)),
     }
     published.pop("reused", None)
-    _write_json(job_dir / "result.json", published)
+    _publish_result(job_dir, published)
     return {**published, "reused": False}
 
 
@@ -588,7 +714,9 @@ def _unfinished_slurm(attempts: list[Path]) -> tuple[Path, dict] | None:
     return None
 
 
-def _frequency_checkpoint(previous: list[Path], manifest: dict) -> tuple[Path, str] | None:
+def _frequency_checkpoint(
+    previous: list[Path], manifest: dict, job_digest: str, software: dict,
+) -> tuple[Path, str] | None:
     settings = manifest["settings"]
     if settings["task"] != "opt-freq":
         return None
@@ -596,11 +724,25 @@ def _frequency_checkpoint(previous: list[Path], manifest: dict) -> tuple[Path, s
         log, xyz = attempt / "job.out", attempt / "job.xyz"
         if not log.is_file() or not xyz.is_file():
             continue
-        with log.open(encoding="utf-8", errors="replace") as stream:
-            converged = any("THE OPTIMIZATION HAS CONVERGED" in line for line in stream)
-        if not converged:
-            continue
         try:
+            state = _read_json(attempt / "attempt.json")
+            if (
+                state.get("job_sha256") != job_digest
+                or state.get("orca_software") != software
+                or state.get("optimized_geometry_checkpoint") is not None
+                or state.get("failure_kind") == "software_identity"
+                or state.get("effective_input_sha256") != _digest(attempt / "job.inp")
+            ):
+                continue
+            version = None
+            with log.open(encoding="utf-8", errors="replace") as stream:
+                for line in stream:
+                    if match := _VERSION.match(line):
+                        version = match.group(1)
+                    if "THE OPTIMIZATION HAS CONVERGED" in line and version == software["version"]:
+                        break
+                else:
+                    continue
             atoms = load_xyz(xyz)
             numbers = atomic_numbers(atoms)
         except (OSError, TypeError, ValueError):
@@ -620,23 +762,31 @@ def _frequency_checkpoint(previous: list[Path], manifest: dict) -> tuple[Path, s
 def _run_attempt(
     job_dir: Path,
     attempt: Path,
-    binary: Path,
+    installation: OrcaInstallation,
     manifest: dict,
+    job_digest: str,
     *,
     timeout: float | None,
     slurm: SlurmOptions | None,
     checkpoint: str | None,
     scf_recovery: dict | None,
+    submitted: dict | None,
 ) -> dict[str, object]:
-    env = {**os.environ, "PATH": f"{binary.parent}{os.pathsep}{os.environ.get('PATH', '')}"}
+    binary = installation.executable
+    env = _orca_environment(binary)
+    esp = manifest["settings"]["task"] == "esp"
+    software = installation.software(esp=esp)
     state = {
         "schema_version": 1,
         "orca_executable": str(binary),
+        "orca_software": software,
+        "job_sha256": job_digest,
         "executor": "slurm" if slurm is not None else "local",
-        "status": "running",
         "optimized_geometry_checkpoint": checkpoint,
         "effective_input_sha256": _digest(attempt / "job.inp"),
         "scf_recovery": scf_recovery,
+        **(submitted or {}),
+        "status": "running",
     }
     status_path = attempt / "attempt.json"
     _write_json(status_path, state)
@@ -647,13 +797,24 @@ def _run_attempt(
         else:
             scheduler_id = run_slurm(
                 attempt,
-                binary,
+                Path(state["orca_executable"]),
+                executable_sha256=software["sha256"]["orca"],
                 nprocs=manifest["settings"]["nprocs"],
                 memory_mib_per_core=manifest["settings"]["memory_mib_per_core"],
                 timeout=timeout,
                 options=slurm,
             )
+        installation.software(esp=esp)
         result = _collect(job_dir, attempt, binary, manifest, env, checkpoint)
+        installation.software(esp=esp)
+        if result["orca_version"] != software["version"]:
+            raise _OrcaSoftwareChanged(
+                f"ORCA output version differs from the selected installation. See {attempt / 'job.out'}"
+            )
+        result.update(orca_executable=state["orca_executable"], orca_software=software, job_sha256=job_digest)
+    except _OrcaSoftwareChanged as exc:
+        _write_json(status_path, {**state, "status": "failed", "error": str(exc), "failure_kind": "software_identity"})
+        raise
     except subprocess.TimeoutExpired as exc:
         _write_json(status_path, {**state, "status": "failed", "error": str(exc)})
         raise RuntimeError(f"ORCA operation timed out after {exc.timeout} seconds. See {attempt}") from exc
@@ -678,7 +839,7 @@ def _run_attempt(
         _write_json(attempt / "stationary-result.json", result)
         status = "unverified_minimum"
     else:
-        _write_json(job_dir / "result.json", result)
+        _publish_result(job_dir, result)
         status = "succeeded"
     _write_json(status_path, {**state, "status": status, "slurm_job_id": scheduler_id})
     return {**result, "reused": False}
@@ -686,7 +847,7 @@ def _run_attempt(
 
 def run_job(
     job_dir: Path,
-    executable: Path | None,
+    executable: Path | OrcaInstallation | None,
     *,
     timeout: float | None = None,
     rerun: bool = False,
@@ -699,16 +860,14 @@ def run_job(
     if not isinstance(retries, int) or retries < 0:
         raise ValueError("retries must be a nonnegative integer")
     job_dir = job_dir.resolve(strict=True)
-    with (job_dir / "run.lock").open("a", encoding="utf-8") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError as exc:
-            raise RuntimeError(f"an ORCA attempt is already running in {job_dir}") from exc
+    with artifact_lock(job_dir / "run.lock", RuntimeError(f"an ORCA attempt is already running in {job_dir}")):
         manifest = _read_json(job_dir / "job.json")
         for name in ("job.inp", "atom-map.json"):
             if manifest.get("sha256", {}).get(name) != _digest(job_dir / name):
                 raise ValueError(f"{name} differs from the prepared job. Prepare a new job directory")
 
+        job_digest = _digest(job_dir / "job.json")
+        esp = manifest["settings"]["task"] == "esp"
         attempt_root = job_dir / "attempts"
         previous = []
         if attempt_root.is_dir():
@@ -717,40 +876,49 @@ def run_job(
                 key=lambda path: int(path.name),
             )
         resumable = _unfinished_slurm(previous)
-        follow_up = dict(timeout=timeout, retries=retries, slurm=slurm, recover=_recover_minimum)
-        if resumable is None and not rerun:
-            result_path = job_dir / "result.json"
-            cached = _checked_result(job_dir, result_path, manifest)
-            if cached is not None:
-                if not _needs_minimum(manifest, cached):
-                    if "artifact_sha256" not in _read_json(result_path):
-                        _write_json(result_path, cached)
-                    return {**cached, "reused": True}
-                _write_json(result_path, {**cached, "accepted": False})
-                return _recover_stationary_point(job_dir, manifest, cached, executable, **follow_up)
-            for old in reversed(previous):
-                stationary = _checked_result(job_dir, old / "stationary-result.json", manifest)
-                if stationary is not None:
-                    return _recover_stationary_point(job_dir, manifest, stationary, executable, **follow_up)
         attempt = None
+        submitted = None
         checkpoint = None
         scf_recovery = None
         if resumable is not None:
             if slurm is None:
                 raise SlurmPending("the job has a persisted Slurm submission. Reattach with --executor slurm")
-            attempt, status = resumable
-            checkpoint = status.get("optimized_geometry_checkpoint")
-            scf_recovery = status.get("scf_recovery")
+            attempt, submitted = resumable
+            if submitted.get("orca_software") is None:
+                raise SlurmPending(
+                    f"cannot establish the software identity of the historical Slurm submission in {attempt}. "
+                    "Check its scheduler state before starting a new job directory"
+                )
             if (
-                status.get("effective_input_sha256")
-                and status["effective_input_sha256"] != _digest(attempt / "job.inp")
+                submitted.get("job_sha256") != job_digest
+                or submitted.get("effective_input_sha256") != _digest(attempt / "job.inp")
             ):
-                raise ValueError(f"reattachment cannot verify the submitted input in {attempt}")
-            original_executable = Path(status["orca_executable"])
-            if executable is not None and executable.resolve() != original_executable:
-                raise ValueError("reattachment requires the original ORCA executable")
-            executable = original_executable
-        binary = _orca_binary(executable)
+                raise SlurmPending(f"reattachment cannot verify the submitted input in {attempt}")
+            checkpoint = submitted.get("optimized_geometry_checkpoint")
+            scf_recovery = submitted.get("scf_recovery")
+            if executable is None:
+                executable = Path(submitted["orca_executable"])
+
+        installation = resolve_orca(executable, esp=esp)
+        software = installation.software(esp=esp)
+        if submitted is not None and submitted["orca_software"] != software:
+            raise SlurmPending(
+                f"reattachment requires the submitted ORCA software in {attempt}. "
+                "Select an installation matching the recorded SHA-256 values"
+            )
+        follow_up = dict(timeout=timeout, retries=retries, slurm=slurm, recover=_recover_minimum)
+        if resumable is None and not rerun:
+            cached = _checked_result(job_dir, job_dir / "result.json", manifest, job_digest, software)
+            if cached is not None:
+                if not _needs_minimum(manifest, cached):
+                    installation.software(esp=esp)
+                    return {**cached, "reused": True}
+                _write_json(job_dir / "result.json", {**cached, "accepted": False})
+                return _recover_stationary_point(job_dir, manifest, cached, installation, **follow_up)
+            for old in reversed(previous):
+                stationary = _checked_result(job_dir, old / "stationary-result.json", manifest, job_digest, software)
+                if stationary is not None:
+                    return _recover_stationary_point(job_dir, manifest, stationary, installation, **follow_up)
         attempt_root.mkdir(exist_ok=True)
         next_attempt = int(previous[-1].name) + 1 if previous else 1
         solver_steps = () if "xtb" in manifest["settings"]["method"].casefold() else _SCF_RECOVERY_STEPS
@@ -758,7 +926,7 @@ def run_job(
         ordinary_retries = retries
         while True:
             if attempt is None:
-                restart = _frequency_checkpoint(previous, manifest) if not rerun else None
+                restart = _frequency_checkpoint(previous, manifest, job_digest, software) if not rerun else None
                 if restart is None:
                     checkpoint = None
                     contents = (job_dir / "job.inp").read_text(encoding="ascii")
@@ -774,10 +942,10 @@ def run_job(
                 previous.append(attempt)
             try:
                 result = _run_attempt(
-                    job_dir, attempt, binary, manifest, timeout=timeout, slurm=slurm,
-                    checkpoint=checkpoint, scf_recovery=scf_recovery,
+                    job_dir, attempt, installation, manifest, job_digest, timeout=timeout, slurm=slurm,
+                    checkpoint=checkpoint, scf_recovery=scf_recovery, submitted=submitted,
                 )
-            except SlurmPending:
+            except (SlurmPending, _OrcaSoftwareChanged):
                 raise
             except (OSError, RuntimeError, ValueError) as exc:
                 if isinstance(exc, ScfNotConverged) and recovery_index < len(solver_steps):
@@ -792,7 +960,8 @@ def run_job(
                 else:
                     raise
                 attempt = None
+                submitted = None
                 continue
             if _needs_minimum(manifest, result):
-                return _recover_stationary_point(job_dir, manifest, result, binary, **follow_up)
+                return _recover_stationary_point(job_dir, manifest, result, installation, **follow_up)
             return result

@@ -54,6 +54,36 @@ class ProtonationPlan:
     report: dict
 
 
+class _PkaProjectionUnsupported(ValueError):
+    pass
+
+
+def protonation_method(method: str) -> str:
+    if method not in {"auto", "model", "propka"}:
+        raise ValueError("protonation_method must be auto, model or propka")
+    return method
+
+
+def is_titratable_protein_residue(name: str) -> bool:
+    return _ALIASES.get(name, (name, None))[0] in _PKA
+
+
+def record_template_protonation(ir, ph: float, policy: str):
+    ir.provenance.setdefault("protonation", {
+        "schema_version": 1, "ph": ph, "method": "fixed_native_templates",
+        "sites": [], "ligand_candidates_evaluated": False, "policy": policy,
+    })
+    return ir
+
+
+def cluster_microstate_records(cluster: dict | None) -> list[dict]:
+    return [
+        {"residue": component["residue"], **{key: component[key] for key in keys}}
+        for component in (cluster or {}).get("components", ())
+        if (keys := [key for key in ("protonation_decision", "ligand_microstate") if key in component])
+    ]
+
+
 def _residue_key(residue):
     return f"{residue.chain.id}:{residue.id}{residue.insertionCode.strip()}"
 
@@ -63,7 +93,7 @@ def _site(residue):
             "resname": residue.name, "residue_index": residue.index}
 
 
-def _predict_pka(topology, positions, ph):
+def _predict_pka(topology, positions, ph, excluded_hydrogens):
     try:
         from propka.input import read_molecule_file, read_parameter_file
         from propka.lib import loadOptions
@@ -73,26 +103,32 @@ def _predict_pka(topology, positions, ph):
         raise RuntimeError("environment pKa prediction requires the project-local PROPKA package") from exc
     chains = list(topology.chains())
     alphabet = ascii_letters + digits
-    if len(chains) > len(alphabet) or topology.getNumAtoms() > 99999:
-        raise ValueError("PROPKA PDB projection exceeds its unique chain or atom capacity")
+    if len(chains) > len(alphabet) or topology.getNumAtoms() - len(excluded_hydrogens) > 99999:
+        raise _PkaProjectionUnsupported("PROPKA PDB projection exceeds its unique chain or atom capacity")
     projection = app.Topology()
     aliases = {}
     atoms = {}
+    projected_positions = []
+    coordinates = positions.value_in_unit(unit.angstrom)
     # The temporary PDB gets bijective chain/residue IDs regardless of author ID lengths.
     for chain, letter in zip(chains, alphabet):
         projected_chain = projection.addChain(letter)
         for i, residue in enumerate(chain.residues(), start=1):
             if i > 9999 or len(residue.name) > 3:
-                raise ValueError("PROPKA PDB projection exceeds its residue ID or component-name capacity")
+                raise _PkaProjectionUnsupported("PROPKA PDB projection exceeds its residue ID or component-name capacity")
             parent = _ALIASES.get(residue.name, (residue.name, None))[0]
             copy = projection.addResidue(parent, projected_chain, str(i))
             aliases[(letter, i)] = residue.index
             for atom in residue.atoms():
+                if atom in excluded_hydrogens:
+                    continue
                 atoms[atom.index] = projection.addAtom(atom.name, atom.element, copy)
+                projected_positions.append(coordinates[atom.index])
     for bond in topology.bonds():
-        projection.addBond(atoms[bond.atom1.index], atoms[bond.atom2.index], order=bond.order)
+        if bond.atom1.index in atoms and bond.atom2.index in atoms:
+            projection.addBond(atoms[bond.atom1.index], atoms[bond.atom2.index], order=bond.order)
     stream = StringIO()
-    app.PDBFile.writeFile(projection, positions, stream, keepIds=True)
+    app.PDBFile.writeFile(projection, projected_positions * unit.angstrom, stream, keepIds=True)
     stream.seek(0)
     filename = "uniprotff-protonation.pdb"
     options = loadOptions([f"--pH={ph}", filename])
@@ -106,6 +142,7 @@ def _predict_pka(topology, positions, ph):
     molecule.calculate_pka()
     estimates = defaultdict(dict)
     conflicts = []
+    coupled = defaultdict(set)
     for group in molecule.conformations["AVR"].groups:
         kind = group.residue_type
         if not group.titratable or kind not in {*_PKA, "N+", "C-"} or not isfinite(group.pka_value):
@@ -118,9 +155,19 @@ def _predict_pka(topology, positions, ph):
         if current is not None and abs(current - pka) > 0.05:
             conflicts.append((index, kind))
         estimates[index][kind] = pka
+        linked = (
+            ("noncovalent", group.get_non_covalently_coupled_groups()),
+            ("covalent", group.get_covalently_coupled_groups()),
+            ("titration", [group.coupled_titrating_group] if group.coupled_titrating_group is not None else []),
+        )
+        for relation, partners in linked:
+            for partner in partners:
+                target = aliases.get((partner.atom.chain_id, partner.atom.res_num))
+                if target is not None and target != index:
+                    coupled[(index, kind)].add((target, partner.residue_type, relation))
     for index, kind in conflicts:
         estimates[index].pop(kind, None)
-    return estimates, conflicts
+    return estimates, conflicts, coupled
 
 
 def _contact_data(atoms, positions, contacts, bonded):
@@ -145,7 +192,7 @@ def _contact_data(atoms, positions, contacts, bonded):
         distance = float(np.linalg.norm(positions[donor.index] - positions[metal.index]))
         edge = tuple(sorted(endpoints))
         modeled_bond = edge in bonded
-        endorsed = (confidence in {"annotated", "explicit", "override"} or modeled_bond)
+        endorsed = (confidence in {"annotated", "explicit", "override", "user"} or modeled_bond)
         donor_override = endorsed and (
             1.55 <= distance <= (2.95 if donor.element == app.element.sulfur else 2.65)
             and symbol in {*_THIOLATE_METALS, "Mn", "Mg", "Ca"}
@@ -196,6 +243,57 @@ def _coordinated_state(parent, contacts):
     return None, None
 
 
+def _candidate_profile(parent, selected, reason, ph, pka, observed, metal_state, coupled_sites):
+    protonated, unprotonated = _STATES[parent]
+    states = (protonated, "HID", unprotonated) if parent == "HIS" else (protonated, unprotonated)
+    if selected not in states:
+        states += (selected,)
+    constrained = reason in {"user_override", "residue_name", "explicit_disulfide"} or metal_state is not None
+
+    def fraction(value):
+        return 1.0 / (1.0 + 10.0 ** (ph - value))
+
+    nominal = fraction(pka)
+    # Report a sensitivity interval for an illustrative one-pH-unit pKa
+    # perturbation. A fixed structure calculation does not give a posterior.
+    sensitivity = [fraction(pka - 1), fraction(pka + 1)]
+    candidates = []
+    for state in states:
+        expected = _HYDROGEN_COUNTS.get(state, {})
+        exclusions = [
+            f"deposited hydrogen on {name}" for name, hydrogens in observed.items()
+            if name in expected and len(hydrogens) > expected[name]
+        ]
+        if state != selected and constrained:
+            exclusions.append("selected state constrained by " + reason)
+        candidates.append({
+            "state": state, "sidechain_formal_charge_e": _CHARGES.get(state, 0), "selected": state == selected,
+            "compatible_with_evidence": not exclusions, "excluded_by": exclusions,
+            "expected_hydrogens_by_parent": expected,
+            "ionization_fraction_group": (
+                "protonated" if state == protonated else "deprotonated" if state in {unprotonated, "HID"} else None
+            ),
+        })
+    competing = any(row["compatible_with_evidence"] and not row["selected"] for row in candidates)
+    near_transition = abs(ph - pka) <= 1.0
+    split_histidine = parent == "HIS" and selected != "HIP"
+    return {
+        "candidates": candidates,
+        "coupled_sites": coupled_sites,
+        "near_pka_within_one_unit": near_transition,
+        "decision_confidence": ("competing" if competing and (near_transition or split_histidine or coupled_sites)
+                                else "model_preference" if competing else "evidence_constrained"),
+        "ionization_model": {
+            "method": "one-site Henderson–Hasselbalch sensitivity calculation",
+            "protonated_fraction": nominal,
+            "protonated_fraction_at_pka_plus_minus_one": sensitivity,
+            "pka_half_width": 1.0,
+            "independent_site_assumption": True,
+            "valid_for_selected_state": not constrained and not coupled_sites and not any(observed.values()),
+        },
+    }
+
+
 def plan_protonation(
     topology: app.Topology,
     positions,
@@ -205,10 +303,12 @@ def plan_protonation(
     overrides: Mapping[str, str] | None = None,
     metal_contacts=(),
     bonded_contacts=(),
+    observed_atom_ids: set[str] | None = None,
 ) -> ProtonationPlan:
     """Assign evidence-backed variants, leaving connectivity and atom positions untouched."""
-    if not isfinite(ph) or method not in ("model", "propka"):
-        raise ValueError("protonation needs a finite pH and method 'model' or 'propka'")
+    if not isfinite(ph) or not 0 <= ph <= 14:
+        raise ValueError("protonation requires a finite pH between 0 and 14")
+    requested_method = protonation_method(method)
     overrides = {} if overrides is None else overrides
     if not isinstance(overrides, Mapping) or any(not isinstance(k, str) or not isinstance(v, str) for k, v in overrides.items()):
         raise ValueError("protonation overrides must map exact 'CHAIN:RESIDUE' labels to protonation states")
@@ -217,16 +317,32 @@ def plan_protonation(
     if xyz.shape != (len(atoms), 3) or not np.isfinite(xyz).all():
         raise ValueError("protonation requires one finite Cartesian position per OpenMM atom")
     residues = list(topology.residues())
+    excluded_hydrogens = {atom for atom in atoms if observed_atom_ids is not None
+                          and atom.element == app.element.hydrogen and atom.id not in observed_atom_ids}
     neighbors = defaultdict(list)
     for bond in topology.bonds():
-        neighbors[bond.atom1].append(bond.atom2)
-        neighbors[bond.atom2].append(bond.atom1)
-    pka, duplicate = _predict_pka(topology, positions, ph) if method == "propka" else ({}, [])
+        if bond.atom1 not in excluded_hydrogens and bond.atom2 not in excluded_hydrogens:
+            neighbors[bond.atom1].append(bond.atom2)
+            neighbors[bond.atom2].append(bond.atom1)
+    pka, duplicate, coupled = {}, [], {}
+    method = requested_method
+    fallback = None
+    if requested_method == "auto":
+        method = "propka" if any(is_titratable_protein_residue(r.name) for r in residues) else "model"
+    if method == "propka":
+        try:
+            pka, duplicate, coupled = _predict_pka(topology, positions, ph, excluded_hydrogens)
+        except _PkaProjectionUnsupported as exc:
+            if requested_method != "auto":
+                raise
+            fallback, method = str(exc), "model"
     bonded = {tuple(sorted(edge)) for edge in bonded_contacts}
     contacts = _contact_data(atoms, xyz, metal_contacts, bonded)
     variants = [None] * len(residues)
     sites = []
     warnings = [{"code": "ambiguous_propka_group", "residue_index": i, "type": group} for i, group in duplicate]
+    if fallback is not None:
+        warnings.append({"code": "propka_projection_unavailable", "detail": fallback})
     used_overrides = set()
     for residue in residues:
         parent, named = _ALIASES.get(residue.name, (residue.name, None))
@@ -241,7 +357,7 @@ def plan_protonation(
             explicit = _ALIASES.get(explicit.upper(), (None, explicit.upper()))[1]
             if explicit not in _ALLOWED[parent]:
                 raise ValueError(f"{key}: illegal protonation variant {explicit!r} for {parent}")
-        atoms_in_residue = list(residue.atoms())
+        atoms_in_residue = [atom for atom in residue.atoms() if atom not in excluded_hydrogens]
         observed = _observed_hydrogens(atoms_in_residue, residue, parent, neighbors, xyz)
         case_pka = pka.get(residue.index, {}).get(parent)
         effective = _PKA[parent] if case_pka is None else case_pka
@@ -297,25 +413,31 @@ def plan_protonation(
         # distinction between CYM and CYX remains in the graph and state report.
         variant = "CYX" if state == "CYM" else state if parent not in {"TYR", "ARG"} else None
         variants[residue.index] = variant
+        partners = [{**_site(residues[index]), "titratable_group": group, "relationship": relationship}
+                    for index, group, relationship in sorted(coupled.get((residue.index, parent), ()))]
         sites.append({
             **_site(residue), "state": state, "variant": variant, "method": reason, "reference_pka": _PKA[parent],
             "predicted_pka": case_pka, "pka_used": effective, "close_to_pka": abs(ph - effective) <= 0.5,
             "observed_titratable_hydrogens": observed, "expected_hydrogens_by_parent": expected,
             "sidechain_formal_charge_e": _CHARGES.get(state, 0),
             "template_required": blocked, "metal_evidence": coordination,
+            **_candidate_profile(parent, state, reason, ph, effective, observed, metal_state, partners),
         })
     if unmatched := overrides.keys() - used_overrides:
         raise ValueError(f"protonation overrides refer to unselected or unsupported residues: {sorted(unmatched)}")
     termini = [{**_site(residues[i]), "site": kind, "predicted_pka": value}
                for i, values in sorted(pka.items()) for kind, value in values.items() if kind in {"N+", "C-"}]
     return ProtonationPlan(tuple(variants), {
-        "schema_version": 1, "ph": ph, "method": method, "propka_version": version("propka") if method == "propka" else None,
+        "schema_version": 1, "ph": ph, "method": method, "requested_method": requested_method,
+        "propka_version": version("propka") if method == "propka" else None,
         "sites": sites, "terminal_pka_predictions": termini, "diagnostics": warnings,
     })
 
 
-def add_planned_hydrogens(modeller: app.Modeller, plan: ProtonationPlan, *, platform=None) -> dict:
-    """Apply the selected states and verify that all deposited atoms were retained."""
+def add_planned_hydrogens(
+    modeller: app.Modeller, plan: ProtonationPlan, *, platform=None, observed_atom_ids: set[str] | None = None,
+) -> dict:
+    """Apply the selected states while protecting only deposited atoms."""
     residues = list(modeller.topology.residues())
     if len(residues) != len(plan.variants):
         raise ValueError("protonation variant plan does not match the supplied topology")
@@ -323,12 +445,13 @@ def add_planned_hydrogens(modeller: app.Modeller, plan: ProtonationPlan, *, plat
     if blocked:
         raise ValueError("the requested pH needs a custom template for " + ", ".join(
             f"{row['chain']}:{row['residue']} {row['state']}" for row in blocked))
-    def observed_positions():
+    def indexed_positions(ids=None):
         xyz = modeller.positions.value_in_unit(unit.angstrom)
         return {(atom.residue.index, atom.name, atom.element): xyz[atom.index]
-                for atom in modeller.topology.atoms()}
+                for atom in modeller.topology.atoms() if ids is None or atom.id in ids}
 
-    original_positions = observed_positions()
+    before = indexed_positions()
+    original_positions = before if observed_atom_ids is None else indexed_positions(observed_atom_ids)
     original = original_positions.keys()
     aliases = {residue.index: residue.name for residue in residues if residue.name in _ALIASES}
     for index, name in aliases.items():
@@ -353,7 +476,7 @@ def add_planned_hydrogens(modeller: app.Modeller, plan: ProtonationPlan, *, plat
             unverified.append(first)
     if unverified:
         modeller.delete(unverified)
-    final_positions = observed_positions()
+    final_positions = indexed_positions()
     final = final_positions.keys()
     if missing := original - final:
         raise ValueError(f"planned hydrogen assignment removed observed atoms {sorted((i, name) for i,name,_ in missing)}")
@@ -376,7 +499,7 @@ def add_planned_hydrogens(modeller: app.Modeller, plan: ProtonationPlan, *, plat
             "discarded_unverified_generated_linker_hydrogens": len(unverified),
             "maximum_observed_atom_displacement_angstrom": displacement,
             "added_hydrogens": [{**_site(current[i]), "atom": name} for i, name, element in sorted(
-                final-original, key=lambda row: (row[0], row[1])
+                final-before.keys(), key=lambda row: (row[0], row[1])
             ) if element == app.element.hydrogen]}
 
 

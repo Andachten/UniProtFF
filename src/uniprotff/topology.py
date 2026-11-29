@@ -19,6 +19,7 @@ import numpy as np
 import openmm as mm
 import parmed
 from openmm import app, unit
+from scipy.optimize import linear_sum_assignment
 
 from ._glycan_graph import is_sugar
 from ._glycosylation import assemble_glycosylated, glycan_links
@@ -41,8 +42,9 @@ from ._nucleic_topology import (
     split_nucleic_chain_records,
 )
 from ._sulfated_glycans import SULFATED_SUGARS
+from .cluster_identity import bound_atom_count
 from .storage import artifact_digests
-from .structures import _altloc, _links, _read_model
+from .structures import _altloc, _choose_altloc, _links, _read_model, _same_atom_identity
 
 
 ANGSTROM = unit.angstrom
@@ -161,10 +163,6 @@ def _bond_indices(topology: app.Topology) -> set[tuple[int, int]]:
     return {pair(first.index, second.index) for first, second in topology.bonds()}
 
 
-def _same_identity(record: dict, expected: dict) -> bool:
-    return all(record.get(key) == expected[key] for key in ("chain", "residue", "resname", "atom", "model", "altloc") if key in expected)
-
-
 def _label(chain: str, residue: str, resname: str, name: str) -> tuple[str, str, str, str]:
     return chain, residue, resname, name
 
@@ -192,7 +190,7 @@ def _insert_hydrogens(topology, positions, pending):
 
 
 def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
-                   residue_names: Mapping[str, str] | None = None):
+                   residue_names: Mapping[str, str] | None = None, altloc: str | None = None):
     structure, model = _read_model(source, model_number)
     aliases = residue_names or {}
     topology = app.Topology()
@@ -201,8 +199,9 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
     by_source_index = {}
     by_identity: dict[tuple[str, str, str, str], list] = {}
     by_serial: dict[int, list] = {}
-    altlocs = {}
+    altlocs, selected_alternates = {}, {}
     if cluster:
+        altloc = cluster.get("altloc", altloc)
         for atom in cluster["atoms"]:
             identity = atom.get("source")
             if not identity or not identity.get("altloc"):
@@ -221,21 +220,19 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
             insertion = _altloc(residue.seqid.icode)
             numerical_id = residue_id[:-len(insertion)] if insertion else residue_id
             out_residue = topology.addResidue(residue_name, out_chain, numerical_id, insertion)
-            scores: dict[str, float] = {}
-            for atom in residue:
-                alt = _altloc(atom.altloc)
-                if alt:
-                    scores[alt] = scores.get(alt, 0.0) + atom.occ
-            chosen = altlocs.get((chain.name, residue_id, residue.name))
-            if chosen is not None and chosen not in scores:
-                raise ValueError(f"alternate location {chosen!r} missing at {chain.name}:{residue_id}")
-            if chosen is None and scores:
-                chosen = min(scores, key=lambda label: (-scores[label], label))
+            residue_key = (chain.name, residue_id, residue.name)
+            required = altlocs.get(residue_key)
+            chosen = _choose_altloc(((atom.name, _altloc(atom.altloc), atom.occ) for atom in residue),
+                                    required or altloc)
+            if required is not None and chosen != required:
+                raise ValueError(f"alternate location {required!r} missing at {chain.name}:{residue_id}")
+            selected_alternates[residue_key] = chosen
+            labeled_names = {atom.name for atom in residue if chosen and _altloc(atom.altloc) == chosen}
             existing_names: set[str] = set()
             for atom in residue:
                 source_index += 1
                 alt = _altloc(atom.altloc)
-                if alt and alt != chosen:
+                if (alt and alt != chosen) or (not alt and atom.name in labeled_names):
                     continue
                 if atom.name in existing_names:
                     raise ValueError(f"ambiguous atom {atom.name!r} at {chain.name}:{residue_id}")
@@ -262,7 +259,6 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
         if atom.residue.name == "HOH" and atom.element is None and atom.name not in ("M", "EP", "EPW"):
             raise ValueError(f"unrecognized water virtual particle {atom.name}")
     topology.createStandardBonds()
-    topology.createDisulfideBonds(positions * ANGSTROM)
     existing = _bond_indices(topology)
     coordination = set()
     explicit_covalent = set()
@@ -295,17 +291,40 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
             if first.element is None or second.element is None:
                 continue
             add_link(first, second)
-    declared_residues = {key[:3] for key in by_identity}
+    annotated_disulfide_sites = set()
     for link in _links(structure, model):
         if link.kind not in {"Covale", "Disulf", "MetalC"} or link.symmetry == "Different" or not link.first or not link.second:
             continue
-        firsts = by_identity.get(_label(link.first.chain, link.first.residue, link.first.resname, link.first_atom), [])
-        seconds = by_identity.get(_label(link.second.chain, link.second.residue, link.second.resname, link.second_atom), [])
+        first = _label(link.first.chain, link.first.residue, link.first.resname, link.first_atom)
+        second = _label(link.second.chain, link.second.residue, link.second.resname, link.second_atom)
+        firsts, seconds = by_identity.get(first, []), by_identity.get(second, [])
+        if first[-1] == second[-1] == "SG" and (link.first_altloc or link.second_altloc):
+            # A conformer-specific annotation takes precedence over proximity inference.
+            annotated_disulfide_sites.update(firsts + seconds)
+        if any(label and key[:3] in selected_alternates and label != selected_alternates[key[:3]]
+               for key, label in ((first, link.first_altloc), (second, link.second_altloc))):
+            continue
+        firsts = [atom for atom in firsts if not link.first_altloc or source_records[atom.id]["altloc"] == link.first_altloc]
+        seconds = [atom for atom in seconds if not link.second_altloc or source_records[atom.id]["altloc"] == link.second_altloc]
         if len(firsts) == len(seconds) == 1:
+            if first[-1] == second[-1] == "SG":
+                annotated_disulfide_sites.update(firsts + seconds)
             add_link(firsts[0], seconds[0], coordination_only=link.kind == "MetalC", covalent=link.kind == "Covale")
         elif link.kind == "Covale" and (is_sugar(link.first.resname) or is_sugar(link.second.resname)):
-            if all((res.chain, res.residue, res.resname) in declared_residues for res in (link.first, link.second)):
+            if first[:3] in selected_alternates and second[:3] in selected_alternates:
                 raise ValueError(f"missing or ambiguous source atom in deposited glycan connection {link}")
+
+    if annotated_disulfide_sites:
+        projection = app.Modeller(topology, positions * ANGSTROM)
+        projection.delete(annotated_disulfide_sites)
+        projection.topology.createDisulfideBonds(projection.positions)
+        original = {atom.id: atom for atom in topology.atoms()}
+        for first, second in projection.topology.bonds():
+            if first.name == second.name == "SG":
+                add_link(original[first.id], original[second.id])
+    else:
+        topology.createDisulfideBonds(positions * ANGSTROM)
+        existing = _bond_indices(topology)
 
     cluster_ids: dict[int, str] = {}
     if cluster:
@@ -320,7 +339,7 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
                 identity = _label(reference["chain"], reference["residue"], reference["resname"], reference["atom"])
                 candidates = by_identity.get(identity, [])
                 source_atom = candidates[0] if len(candidates) == 1 else None
-            if source_atom is None or not _same_identity(source_records[source_atom.id], reference):
+            if source_atom is None or not _same_atom_identity(source_records[source_atom.id], reference):
                 raise ValueError(f"could not resolve cluster source atom {index} uniquely")
             if source_atom.element is None or source_atom.element.symbol != atom["element"]:
                 raise ValueError(f"element mismatch at cluster source atom {index}")
@@ -365,6 +384,8 @@ def _read_topology(source: Path, model_number: int, cluster: dict | None, *,
                 coordination_only=entry.get("kind") == "coordination", covalent=entry.get("kind") == "covalent",
             )
         cluster_ids = {index: atom.id for index, atom in local.items()}
+        if len(set(cluster_ids.values())) != len(cluster_ids):
+            raise ValueError("cluster atom mapping must be one-to-one")
 
     if structure.cell.is_crystal():
         cell = structure.cell
@@ -386,7 +407,7 @@ def _indices(indices, size: int, length: int):
         raise ValueError(f"expected {length} distinct zero-based indices in [0, {size})")
 
 
-def _validate_patch(parameters: dict, cluster: dict, mapping: dict[int, int], forcefield: str) -> list[dict]:
+def _validate_patch(parameters: dict, cluster: dict, forcefield: str) -> tuple[list[tuple[str, list[int]]], int]:
     if parameters.get("schema_version") != 1 or normalize_forcefield(parameters["forcefield"]) != forcefield:
         raise ValueError("fitted parameters use a different force-field family or schema")
     if "water_model" in parameters:
@@ -394,8 +415,8 @@ def _validate_patch(parameters: dict, cluster: dict, mapping: dict[int, int], fo
         allowed = {"opc"} if forcefield == "amber19sb" else {"charmm-tip3p", "charmm-modified-tip3p"}
         if water not in allowed:
             raise ValueError("fitted parameters were calibrated against a different water model")
-    diagnostics = []
-    count = len(cluster["atoms"])
+    terms = []
+    count = bound_atom_count(cluster, parameters)
     for name, length in (("bonds", 2), ("angles", 3), ("torsions", 4), ("charges", 1), ("nonbonded", 1), ("cmaps", 5)):
         seen = set()
         for term in parameters.get(name, []):
@@ -413,11 +434,18 @@ def _validate_patch(parameters: dict, cluster: dict, mapping: dict[int, int], fo
             if key in seen:
                 raise ValueError(f"duplicate fitted {name} entry at cluster indices {indices}")
             seen.add(key)
-            unmapped = [index for index in indices if index not in mapping]
-            if any(cluster["atoms"][index].get("role") != "cap" for index in unmapped):
-                raise ValueError(f"fitted {name} entry refers to unmapped non-cap atoms {unmapped}")
-            if unmapped:
-                diagnostics.append({"level": "info", "code": "cap_term_not_transferred", "kind": name, "cluster_atoms": indices})
+            terms.append((name, list(indices)))
+    return terms, count
+
+
+def _patch_mapping_diagnostics(terms, cluster, mapping) -> list[dict]:
+    diagnostics = []
+    for name, indices in terms:
+        unmapped = [index for index in indices if index not in mapping]
+        if any(cluster["atoms"][index].get("role") != "cap" for index in unmapped):
+            raise ValueError(f"fitted {name} entry refers to unmapped non-cap atoms {unmapped}")
+        if unmapped:
+            diagnostics.append({"level": "info", "code": "cap_term_not_transferred", "kind": name, "cluster_atoms": indices})
     return diagnostics
 
 
@@ -514,6 +542,72 @@ def _atom_lookup(topology: app.Topology, origin: dict[tuple, str]) -> dict[str, 
                 raise ValueError("source identities became ambiguous during system assembly")
             atoms[identifier] = atom.index
     return atoms
+
+
+def _remap_generated_hydrogens(modeller, cluster, cluster_ids, origin):
+    """Associate replaced native hydrogen names using their bonded heavy parent and geometry."""
+    if not cluster:
+        return []
+    final = _atom_lookup(modeller.topology, origin)
+    available = defaultdict(list)
+    mapped_indices = set(final.values())
+    for first, second in modeller.topology.bonds():
+        if second.element == app.element.hydrogen:
+            first, second = second, first
+        if first.element == app.element.hydrogen and first.index not in mapped_indices:
+            available[second.index].append(first)
+
+    pending = defaultdict(list)
+    for index, identifier in cluster_ids.items():
+        if not identifier.startswith("cluster:") or identifier in final:
+            continue
+        atom = cluster["atoms"][index]
+        parent_id = cluster_ids.get(atom.get("parent_qm_index"))
+        if parent_id in final:
+            pending[final[parent_id]].append((index, identifier))
+    positions = list(modeller.positions.value_in_unit(ANGSTROM))
+    old_keys = {identifier: key for key, identifier in origin.items()}
+    report = []
+    for parent, hydrogens in pending.items():
+        candidates = sorted(available[parent], key=lambda atom: atom.index)
+        if not candidates:
+            continue
+        source = np.asarray([cluster["atoms"][index]["position_angstrom"] for index, _ in hydrogens])
+        target = np.asarray([positions[atom.index] for atom in candidates])
+        costs = np.linalg.norm(source[:, None, :] - target[None, :, :], axis=-1)
+        rows, columns = linear_sum_assignment(costs)
+        for row, column in zip(rows, columns, strict=True):
+            index, identifier = hydrogens[row]
+            atom = candidates[column]
+            if identifier in old_keys:
+                del origin[old_keys[identifier]]
+            origin[_atom_key(atom)] = identifier
+            positions[atom.index] = mm.Vec3(*source[row])
+            report.append({"qm_index": index, "qm_name": cluster["atoms"][index]["name"], "native_name": atom.name,
+                           "assignment_distance_angstrom": float(costs[row, column])})
+    if report:
+        modeller.positions = positions * ANGSTROM
+    return report
+
+
+def _cluster_microstate_constraints(cluster, topology, cluster_indices):
+    bound = {}
+    if not cluster:
+        return bound
+    residues = {atom.index: atom.residue for atom in topology.atoms()}
+    for component in cluster.get("components", ()):
+        decision = component.get("protonation_decision")
+        if decision is None:
+            continue
+        targets = {residues[cluster_indices[index]] for index in component["indices"].values()
+                   if index in cluster_indices}
+        if len(targets) != 1:
+            raise ValueError("a QM microstate does not map to one unique source residue")
+        residue, = targets
+        if residue.index in bound:
+            raise ValueError("multiple QM microstates map to the same source residue")
+        bound[residue.index] = (residue, decision)
+    return bound
 
 
 def _typing(forcefield: app.ForceField, topology: app.Topology) -> tuple[list[str], list[str]]:
@@ -621,7 +715,7 @@ def assemble_topology(
     positive_ion: str = "Na+",
     negative_ion: str = "Cl-",
     add_hydrogens: bool = True,
-    ph: float = 7.0,
+    ph: float | None = None,
     protonation_method: str = "auto",
     model_number: int = 1,
     cutoff_nm: float = 1.0,
@@ -643,13 +737,25 @@ def assemble_topology(
         raise ValueError("cutoff must be positive")
     if solvent_padding_nm is not None and (not isfinite(solvent_padding_nm) or solvent_padding_nm <= 0):
         raise ValueError("solvent padding must be positive")
+    from .protonation import cluster_microstate_records, record_template_protonation
+    from .protonation import protonation_method as resolve_protonation_method
+
+    if ph is None:
+        ph = cluster.get("ph", 7.0) if cluster else 7.0
     if not isfinite(ph) or not 0 <= ph <= 14:
         raise ValueError("pH must be finite and between 0 and 14")
-    if protonation_method not in {"auto", "model", "propka"}:
-        raise ValueError("protonation_method must be auto, model or propka")
-    method = ("propka" if ph != 7.0 else "model") if protonation_method == "auto" else protonation_method
+    cluster_method = cluster.get("protonation_method") if cluster else None
+    method = resolve_protonation_method(cluster_method if protonation_method == "auto" and cluster_method
+                                        else protonation_method)
+    native_standard_state = ph == 7.0 and method in {"auto", "model"}
     if cluster:
         _validate_cluster(cluster)
+    microstates = cluster_microstate_records(cluster)
+    if microstates and cluster["ph"] != ph:
+        raise ValueError(f"cluster microstates use pH {cluster['ph']:g}, different from assembly pH {ph:g}")
+    patch_terms, fitted_atom_count = [], len(cluster["atoms"]) if cluster else 0
+    if parameters:
+        patch_terms, fitted_atom_count = _validate_patch(parameters, cluster, family)
     custom_parameters = cluster or parameters or template_files or residue_template_names
     residue_aliases = None
     if family == "amber19sb" and not custom_parameters:
@@ -668,17 +774,18 @@ def assemble_topology(
         if family != "amber19sb":
             raise ValueError("the available 12-6-4 parameter set requires ff19SB with OPC")
         if (custom_parameters or has_d_residues or covalent or bond_coordination or "bonded" in metal_overrides.values()
-                or metal_model == "bonded" or not add_hydrogens or ph != 7.0 or method != "model"
+                or metal_model == "bonded" or not add_hydrogens or not native_standard_state
                 or any(is_sugar(residue.name) for residue in topology.residues())):
             raise ValueError("OPC 12-6-4 currently requires native Amber solute and protonation templates "
                              "with noncovalent monatomic metal sites")
         centers = select_centers(topology, source_records, model=metal_model, overrides=metal_overrides,
                                  covalent=covalent)
-        return assemble_amber_special(
+        ir = assemble_amber_special(
             source, topology, positions, source_records, model_number=model_number, cutoff=cutoff_nm,
             padding=solvent_padding_nm, salt=ionic_strength_molar, neutralize=neutralize,
             positive=positive_ion, negative=negative_ion, centers=centers, coordination=coordination,
         )
+        return record_template_protonation(ir, ph, "native Amber OPC 12-6-4 protein and ion templates")
     carbohydrate_links = [] if custom_parameters else glycan_links(topology)
     sulfated_sugars = not custom_parameters and any(r.name in SULFATED_SUGARS for r in topology.residues())
     if carbohydrate_links or sulfated_sugars:
@@ -686,53 +793,58 @@ def assemble_topology(
             raise ValueError("combined Amber glycan and D-residue modeling requires a matched native topology")
         if coordination or metal_site_models or bond_coordination:
             raise ValueError("glycan assembly with metal coordination requires a compatible combined parameter template")
-        if not add_hydrogens or ph != 7.0 or method == "propka":
+        if not add_hydrogens or not native_standard_state:
             raise ValueError("native glycan assembly currently uses the force fields' hydrogen assignment at their standard protonation state")
-        return assemble_glycosylated(
+        ir = assemble_glycosylated(
             source, topology, positions, source_records, carbohydrate_links,
             family=family, model_number=model_number, cutoff=cutoff_nm, padding=solvent_padding_nm,
             salt=ionic_strength_molar, neutralize=neutralize, positive=positive_ion, negative=negative_ion,
         )
+        return record_template_protonation(ir, ph, "force-field-specific native glycan assembly")
     if family == "amber19sb" and not custom_parameters:
         from ._native_protein import assemble_amber_special, has_native_amber_residues
 
-        if has_native_amber_residues(topology) and add_hydrogens and ph == 7.0 and method == "model" and not (
+        if has_native_amber_residues(topology) and add_hydrogens and native_standard_state and not (
             coordination or metal_site_models or bond_coordination or metal_model != "auto"
         ):
-            return assemble_amber_special(
+            ir = assemble_amber_special(
                 source, topology, positions, source_records, model_number=model_number,
                 cutoff=cutoff_nm, padding=solvent_padding_nm, salt=ionic_strength_molar,
                 neutralize=neutralize, positive=positive_ion, negative=negative_ion,
             )
+            return record_template_protonation(ir, ph, "native Amber modified residue templates")
     if family == "charmm36m" and not custom_parameters and any(r.name == "CRO" for r in topology.residues()):
         from ._charmm_chromophore import assemble_charmm_chromophore, has_charmm_chromophore
 
-        if has_charmm_chromophore(topology) and add_hydrogens and ph == 7.0 and method == "model" and not (
+        if has_charmm_chromophore(topology) and add_hydrogens and native_standard_state and not (
             coordination or metal_site_models or bond_coordination or metal_model != "auto"
         ):
-            return assemble_charmm_chromophore(
+            ir = assemble_charmm_chromophore(
                 source, topology, positions, source_records, model_number=model_number,
                 cutoff=cutoff_nm, padding=solvent_padding_nm, salt=ionic_strength_molar,
                 neutralize=neutralize, positive=positive_ion, negative=negative_ion,
             )
+            return record_template_protonation(ir, ph, "native CHARMM chromophore template")
     if family == "charmm36m" and not custom_parameters:
         from ._native_charmm_protein import assemble_charmm_special, has_native_charmm_residues
 
-        if has_native_charmm_residues(topology) and add_hydrogens and ph == 7.0 and method == "model" and not (
+        if has_native_charmm_residues(topology) and add_hydrogens and native_standard_state and not (
             coordination or metal_site_models or bond_coordination or metal_model != "auto"
         ):
-            return assemble_charmm_special(
+            ir = assemble_charmm_special(
                 source, topology, positions, source_records, model_number=model_number,
                 cutoff=cutoff_nm, padding=solvent_padding_nm, salt=ionic_strength_molar,
                 neutralize=neutralize, positive=positive_ion, negative=negative_ion,
             )
+            return record_template_protonation(ir, ph, "native CHARMM modified residue templates")
     topology = split_nucleic_chain_records(topology)
     original_ids = {atom.index: atom.id for atom in topology.atoms()}
     original_indices = {identifier: index for index, identifier in original_ids.items()}
     original_sources = {original_indices[identifier]: record for identifier, record in source_records.items()}
     cluster_indices = {index: original_indices[identifier] for index, identifier in cluster_ids.items()}
     metal_plan = apply_metal_models(
-        topology, coordination, covalent, original_sources, cluster_indices,
+        topology, coordination, covalent, original_sources,
+        {index: full for index, full in cluster_indices.items() if index < fitted_atom_count},
         parameters or {}, metal_model, metal_site_models, bond_coordination,
     )
     origin = {_atom_key(atom): atom.id for atom in topology.atoms()}
@@ -762,13 +874,36 @@ def assemble_topology(
                         "atoms": edge, "source": bond.get("source", "cluster mapping"),
                         "confidence": bond.get("confidence", "low"),
                     }
+        bound_states = _cluster_microstate_constraints(cluster, topology, cluster_indices)
+        declared = {f"{residue.chain.id}:{residue.id}{residue.insertionCode.strip()}": row["state"]
+                    for residue, row in bound_states.values() if row["method"] == "user_override"}
+        observed_atom_ids = set(source_records)
         plan = plan_protonation(
-            topology, positions, ph=ph, method=method,
+            topology, positions, ph=ph, method=method, overrides=declared,
             metal_contacts=[mapped_evidence.get(edge, edge) for edge in sorted(coordination)],
-            bonded_contacts=metal_plan.bonds,
+            bonded_contacts=metal_plan.bonds, observed_atom_ids=observed_atom_ids,
         )
-        protonation = add_planned_hydrogens(modeller, plan, platform=mm.Platform.getPlatformByName("Reference"))
+        chosen = {row["residue_index"]: row["state"] for row in plan.report["sites"]}
+        for index, (residue, row) in bound_states.items():
+            if chosen.get(index) != row["state"]:
+                raise ValueError(f"{residue.chain.id}:{residue.id}: QM cluster uses {row['state']}, "
+                                 f"but assembly resolved {chosen.get(index)}. Rebuild the cluster from the prepared model")
+        # OpenMM counts every pre-existing bonded hydrogen before filtering names
+        # for an explicit variant. Regenerate provisional QM hydrogens where a
+        # native variant supplies its own names, then remap to the same parent.
+        provisional = [atom for atom in topology.atoms() if atom.id.startswith("cluster:")
+                       and atom.element == app.element.hydrogen and plan.variants[atom.residue.index] is not None]
+        if provisional:
+            modeller.delete(provisional)
+            for atom in provisional:
+                del origin[_atom_key(atom)]
+        protonation = add_planned_hydrogens(
+            modeller, plan, platform=mm.Platform.getPlatformByName("Reference"), observed_atom_ids=observed_atom_ids,
+        )
         removed_cyclic_terminal_hydrogens = _remove_closed_peptide_terminal_hydrogens(modeller, origin)
+        protonation["renamed_generated_qm_hydrogens"] = _remap_generated_hydrogens(modeller, cluster, cluster_ids, origin)
+        protonation["matched_qm_microstates"] = len(bound_states)
+        protonation["qm_microstate_records"] = microstates
         if metal_plan.bonds:
             retained = _atom_lookup(modeller.topology, origin)
             fit_atoms = {original_ids[i] for term in metal_plan.bonds | metal_plan.angles for i in term}
@@ -780,6 +915,11 @@ def assemble_topology(
                 first, second = bond
                 if (first.index in sites and second.index not in old_atoms) or (second.index in sites and first.index not in old_atoms):
                     raise ValueError("automatic hydrogen placement changed a bonded metal donor; supply the explicitly protonated site")
+    if protonation is None:
+        protonation = {
+            "schema_version": 1, "ph": ph, "method": "deposited_hydrogens",
+            "sites": [], "qm_microstate_records": microstates,
+        }
     modeller.addExtraParticles(ff)
     relaxed_polymer_hydrogens = relax_added_nucleic_hydrogens(
         modeller, ff, lambda atom: _atom_key(atom) not in origin,
@@ -808,7 +948,7 @@ def assemble_topology(
     sources = {final_ids[identifier]: record for identifier, record in source_records.items() if identifier in final_ids}
     mapping = {index: final_ids[identifier] for index, identifier in cluster_ids.items() if identifier in final_ids}
     contacts = sorted(pair(final_indices[i], final_indices[j]) for i, j in coordination)
-    diagnostics = template_diagnostics + (_validate_patch(parameters, cluster, mapping, family) if parameters else [])
+    diagnostics = template_diagnostics + _patch_mapping_diagnostics(patch_terms, cluster, mapping)
     system = _native_system(ff, topology, cutoff_nm)
     reference_types, template_names = _typing(ff, topology)
     fitted = (
@@ -888,8 +1028,11 @@ def assemble_capped_cluster_topology(
     metal_site_models: Mapping[int, str] | None = None,
 ) -> TopologyIR:
     """Parameterize the explicit QM cluster graph as the dry MM comparison model."""
+    from .protonation import cluster_microstate_records
+
     _validate_cluster(cluster)
     family = normalize_forcefield(forcefield)
+    patch_terms, fitted_atom_count = _validate_patch(parameters, cluster, family) if parameters else ([], len(cluster["atoms"]))
     xml, water_file, water_name, _, coulomb14, lj14 = _FAMILIES[family]
     ff, template_diagnostics = _load_forcefield(xml, water_file, template_files, family)
     atoms = cluster["atoms"]
@@ -960,12 +1103,13 @@ def assemble_capped_cluster_topology(
     sources = {mapping[index]: atom["source"] for index, atom in enumerate(atoms) if atom.get("source")}
     local_indices = {index: index for index in range(len(atoms))}
     metal_plan = apply_metal_models(
-        topology, contacts, covalent, sources, mapping, parameters or {}, metal_model, metal_site_models, bond_coordination,
+        topology, contacts, covalent, sources, {index: full for index, full in mapping.items() if index < fitted_atom_count},
+        parameters or {}, metal_model, metal_site_models, bond_coordination,
     )
     exact_positions = positions * ANGSTROM
     system = ff.createSystem(topology, nonbondedMethod=app.NoCutoff, constraints=None, rigidWater=False)
     reference_types, template_names = _typing(ff, topology)
-    diagnostics = template_diagnostics + (_validate_patch(parameters, cluster, mapping, family) if parameters else [])
+    diagnostics = template_diagnostics + _patch_mapping_diagnostics(patch_terms, cluster, mapping)
     fitted = (
         patch_system(system, topology, parameters, mapping, family, **metal_plan.patch_targets(local_indices))
         if parameters else set()
@@ -976,6 +1120,7 @@ def assemble_capped_cluster_topology(
     provenance = {
         "source": cluster.get("source"),
         "system_scope": "capped_cluster",
+        "qm_microstate_records": cluster_microstate_records(cluster),
         "bonded_coordination": bool(metal_plan.bonds),
         "metal_model": metal_plan.requested_model,
         "metal_sites": metal_sites,
@@ -1020,7 +1165,7 @@ def extract_reference_parameters(topology: TopologyIR, cluster: dict | None = No
             if index in topology.cluster_atoms:
                 atom_map[index] = topology.cluster_atoms[index]
             elif source:
-                candidates = [full for full, record in topology.source_atoms.items() if _same_identity(record, source)]
+                candidates = [full for full, record in topology.source_atoms.items() if _same_atom_identity(record, source)]
                 if len(candidates) == 1:
                     atom_map[index] = candidates[0]
     return {

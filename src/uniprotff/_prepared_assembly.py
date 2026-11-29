@@ -49,7 +49,7 @@ def select_assembly(structure, assembly_id, diagnostics, original, bond_orders):
     if not expected:
         raise ValueError(f"biological assembly {assembly_id!r} contains no matching atoms")
     expected_orders = {
-        _connection_key(conn, lambda address: address[:4]): bond_orders[conn.name]
+        _connection_key(conn, lambda address: address): bond_orders[conn.name]
         for conn in structure.connections if conn.name in bond_orders
     }
     original_connections = [conn.name for conn in structure.connections]
@@ -64,13 +64,15 @@ def select_assembly(structure, assembly_id, diagnostics, original, bond_orders):
             raise RuntimeError("Gemmi assembly transform and source lineage disagree at a copied atom")
         atom.serial = row[5]
         old = original[atom.serial]
-        links_resolver[identity[:4]].add(tuple(old[key] for key in ("chain", "residue", "resname", "atom")))
+        source_address = tuple(old[key] for key in ("chain", "residue", "resname", "atom", "altloc"))
+        links_resolver[(*identity[:4], old["altloc"])].add(source_address)
+        links_resolver[(*identity[:4], None)].add((*source_address[:4], None))
         copy_counts[chain.name].add(old["chain"])
     if any(len(sources) != 1 for sources in copy_counts.values()):
         raise RuntimeError("an assembled chain combines multiple author chain names")
 
     for conn in structure.connections:
-        first, second = (_address(endpoint)[:4] for endpoint in (conn.partner1, conn.partner2))
+        first, second = (_address(endpoint) for endpoint in (conn.partner1, conn.partner2))
         parents = [links_resolver[first], links_resolver[second]]
         if all(len(choices) == 1 for choices in parents):
             key = conn.type.name, frozenset(next(iter(choices)) for choices in parents)
